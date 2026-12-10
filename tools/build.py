@@ -137,6 +137,7 @@ def forever_status(name, fs):
     if lo <= name <= hi: return "not seen"
     return "unverified"
 
+FS = {}
 BADGE = {"yes": "✅ yes", "no": "❌ no", "not seen": "⚠️ not seen", "unverified": "❔ unverified"}
 
 def esc(s):
@@ -224,7 +225,8 @@ def write_essentials(all_fns, all_evs, label):
                 L.append(f"| `{n}` | {kind} | [{s}]({p}) | {BADGE[st]} |")
             else:
                 kind = "event" if n.isupper() else "function"
-                L.append(f"| `{n}` | {kind} | 📜 [legacy global](LEGACY_GLOBALS.md#{n.lower()}) | ❔ unverified |")
+                ok = n in FS.get("function_level_verified", {})
+                L.append(f"| `{n}` | {kind} | 📜 [legacy global](LEGACY_GLOBALS.md#{n.lower()}) | {'✅ yes' if ok else '❔ unverified'} |")
         L.append("")
     open(os.path.join(ROOT, "ESSENTIALS.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
@@ -236,6 +238,7 @@ def main():
     docs = load_docs(a.src)
     with open(os.path.join(ROOT, "data", "forever-status.json"), encoding="utf-8") as f:
         fs = json.load(f)
+    FS.update(fs)
     for d in ("systems", "widgets"):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
         os.makedirs(os.path.join(ROOT, d))

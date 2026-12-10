@@ -13,12 +13,12 @@ Links go to the full system page (Retail 12.1.7 (build 71401)).
 | `LOOT_OPENED` | event | [Loot](systems/Loot.md) | ✅ yes |
 | `LOOT_SLOT_CLEARED` | event | [Loot](systems/Loot.md) | ✅ yes |
 | `LOOT_CLOSED` | event | [Loot](systems/Loot.md) | ✅ yes |
-| `GetNumLootItems` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getnumlootitems) | ❔ unverified |
-| `GetLootSlotInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslotinfo) | ❔ unverified |
-| `GetLootSlotLink` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslotlink) | ❔ unverified |
+| `GetNumLootItems` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getnumlootitems) | ✅ yes |
+| `GetLootSlotInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslotinfo) | ✅ yes |
+| `GetLootSlotLink` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslotlink) | ✅ yes |
 | `GetLootSlotType` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslottype) | ❔ unverified |
-| `GetLootSourceInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootsourceinfo) | ❔ unverified |
-| `IsFishingLoot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#isfishingloot) | ❔ unverified |
+| `GetLootSourceInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootsourceinfo) | ✅ yes |
+| `IsFishingLoot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#isfishingloot) | ✅ yes |
 | `LootSlot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#lootslot) | ❔ unverified |
 | `CloseLoot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#closeloot) | ❔ unverified |
 | `C_Loot.IsLegacyLootModeEnabled` | function | [Loot](systems/Loot.md) | ✅ yes |

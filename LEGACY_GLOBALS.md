@@ -2,41 +2,47 @@
 
 Some older functions still work in the modern client but are **not** in Blizzard's generated API docs, so `/api` won't show them and they aren't in [FUNCTIONS.md](FUNCTIONS.md). The signatures below come from community documentation ([warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft_API)) and common addon use.
 
-**Status: ❔ unverified in Forever and Retail 12.x.** Check one in game with `/dump FunctionName(...)`, or `/dump type(FunctionName)` to see if it exists. If you confirm one, please open a PR (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+Each entry is marked ✅ when it's been confirmed to exist in Forever, otherwise ❔ unverified. Check one in game with `/run print(FunctionName ~= nil)`: it prints `true` if the function exists. (`/dump` can print nothing in Forever, so use `/run print`.) If you confirm one, please open a PR (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Loot window
 
 ## GetNumLootItems
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetNumLootItems() -> numLootItems: number
 ```
 Number of slots in the open loot window. Call after `LOOT_READY` / `LOOT_OPENED`.
 
 ## GetLootSlotInfo
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetLootSlotInfo(slot) -> lootIcon, lootName, lootQuantity, currencyID, lootQuality, locked, isQuestItem, questID, isActive, isCoin
 ```
 For money slots, `lootName` holds the coin text and `lootQuantity` is 0.
 
 ## GetLootSlotLink
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetLootSlotLink(slot) -> itemLink: string?
 ```
 `nil` for money and some currency slots.
 
 ## GetLootSlotType
+❔ unverified
 ```lua
 GetLootSlotType(slot) -> slotType: number
 ```
-Community docs give `Enum.LootSlotType`: 0 None, 1 Item, 2 Money, 3 Currency. The enum isn't in the generated docs either, so check with `/dump Enum.LootSlotType`.
+Community docs give `Enum.LootSlotType`: 0 None, 1 Item, 2 Money, 3 Currency. The enum isn't in the generated docs either, so check with `/run for k, v in pairs(Enum.LootSlotType) do print(k, v) end`.
 
 ## GetLootSourceInfo
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetLootSourceInfo(slot) -> guid1, quantity1, guid2, quantity2, ...
 ```
 GUID of each corpse, node or container that contributed to the slot. Useful for telling mob loot, gathering nodes and skinning apart.
 
 ## IsFishingLoot
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 IsFishingLoot() -> isFishing: bool
 ```
@@ -48,6 +54,7 @@ LootSlot(slot)
 Loots one slot. Protected-ish: may ask for bind confirmation.
 
 ## CloseLoot
+❔ unverified
 ```lua
 CloseLoot([errorCode])
 ```
@@ -55,6 +62,7 @@ CloseLoot([errorCode])
 ## Repairs
 
 ## GetRepairAllCost
+❔ unverified
 ```lua
 GetRepairAllCost() -> repairAllCost: number, canRepair: bool
 ```
@@ -63,27 +71,32 @@ Copper. Only meaningful while a repair-capable merchant is open.
 ## Mail
 
 ## GetInboxNumItems
+❔ unverified
 ```lua
 GetInboxNumItems() -> numItems: number, totalItems: number
 ```
 
 ## GetInboxHeaderInfo
+❔ unverified
 ```lua
 GetInboxHeaderInfo(index) -> packageIcon, stationeryIcon, sender, subject, money, CODAmount, daysLeft, itemCount, wasRead, wasReturned, textCreated, canReply, isGM
 ```
 
 ## GetInboxInvoiceInfo
+❔ unverified
 ```lua
 GetInboxInvoiceInfo(index) -> invoiceType, itemName, playerName, bid, buyout, deposit, consignment, moneyDelay, etaHour, etaMin, count, commerceAuction
 ```
 `invoiceType` is `"seller"`, `"seller_temp_invoice"`, `"buyer"` or nil. This is how you learn what sold on the auction house and for how much.
 
 ## TakeInboxMoney
+❔ unverified
 ```lua
 TakeInboxMoney(index)
 ```
 
 ## TakeInboxItem
+❔ unverified
 ```lua
 TakeInboxItem(index, attachmentIndex)
 ```
@@ -91,17 +104,20 @@ TakeInboxItem(index, attachmentIndex)
 ## Trade window
 
 ## GetTradePlayerItemInfo
+❔ unverified
 ```lua
 GetTradePlayerItemInfo(tradeSlot) -> name, texture, numItems, quality, isUsable, enchantment
 ```
 `GetTradeTargetItemInfo` is the same for the other player.
 
 ## GetPlayerTradeMoney
+❔ unverified
 ```lua
 GetPlayerTradeMoney() -> copper: number
 ```
 
 ## GetTargetTradeMoney
+❔ unverified
 ```lua
 GetTargetTradeMoney() -> copper: number
 ```

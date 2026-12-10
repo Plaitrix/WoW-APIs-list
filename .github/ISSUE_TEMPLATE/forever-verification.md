@@ -5,7 +5,7 @@ title: "Forever: "
 labels: forever-verification
 ---
 
-**Client build** (`/dump GetBuildInfo()`):
+**Client build** (`/run print(GetBuildInfo())`):
 
 **What you checked** (e.g. `/api system list`, range A–C, or a single function):
 

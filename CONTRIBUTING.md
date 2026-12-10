@@ -10,9 +10,9 @@ Thanks for helping! The most valuable thing right now is **checking which system
    - add names you saw to `"seen"`,
    - add names you confirmed are missing to `"absent"`,
    - widen `"covered_range"` if you checked a full alphabetical range. Note `/api` sorts by plain ASCII, so uppercase comes first (`TTSSettings` before `TalkingHead`).
-5. Mention the client version (`/dump GetBuildInfo()`).
+5. Mention the client version (`/run print(GetBuildInfo())`).
 
-To check a single function or global: `/dump type(C_Loot.GetLootRollDuration)` prints `function` if it exists.
+To check a single function or global, use `/run print(...)`, not `/dump` (in Forever `/dump` can print nothing). Example: `/run print(C_Loot.GetLootRollDuration ~= nil, GetLootSlotInfo ~= nil)` prints `true true` if both exist.
 
 ## 2. Fix hand-written pages
 These are written by people and PRs are welcome:

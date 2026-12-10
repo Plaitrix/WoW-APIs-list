@@ -148,7 +148,12 @@
  "function_level_verified": {
   "TSM_API.GetCustomPriceValue": "used by Ledger of Azeroth, TSM confirmed working in Forever",
   "TSM_API.ToItemString": "used by Ledger of Azeroth",
-  "Auctionator.API.v1.GetAuctionPriceByItemLink": "used by Ledger of Azeroth, Auctionator confirmed working in Forever"
+  "Auctionator.API.v1.GetAuctionPriceByItemLink": "used by Ledger of Azeroth, Auctionator confirmed working in Forever",
+  "GetNumLootItems": "exists in Forever: /run print(GetNumLootItems ~= nil) printed true, 2026-12-10",
+  "GetLootSlotLink": "exists in Forever: /run print(GetLootSlotLink ~= nil) printed true, 2026-12-10",
+  "GetLootSlotInfo": "exists in Forever: /run print(GetLootSlotInfo ~= nil) printed true, 2026-12-10",
+  "GetLootSourceInfo": "exists in Forever: /run print(GetLootSourceInfo ~= nil) printed true, 2026-12-10",
+  "IsFishingLoot": "exists in Forever: /run print(IsFishingLoot ~= nil) printed true, 2026-12-10"
  },
  "systems_checked_in_full": {
   "Loot": {
