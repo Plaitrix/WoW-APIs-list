@@ -4,7 +4,7 @@ Source: Blizzard's generated API docs, Retail 12.1.7 (build 71401). Forever stat
 
 Legend: ✅ yes = listed by `/api` in Forever. ❌ no = confirmed missing. ⚠️ not seen = inside the range checked in game but not listed, so probably missing. ❔ unverified = not checked yet.
 
-Forever: 82 confirmed, 0 not seen, 2 missing, 250 unverified.
+Forever: 84 confirmed, 0 not seen, 2 missing, 248 unverified.
 
 Widget (frame/region) APIs are in [widgets/](widgets/).
 
@@ -185,8 +185,8 @@ Widget (frame/region) APIs are in [widgets/](widgets/).
 | [Localization](systems/Localization.md) | _global_ | 11 | 0 | ❔ unverified |
 | [Log](systems/Log.md) | `C_Log` | 4 | 0 | ❔ unverified |
 | [Loot](systems/Loot.md) | `C_Loot` | 2 | 37 | ✅ yes (full list checked) |
-| [LootFrame](systems/LootFrame.md) | `C_LootFrame` | 1 | 0 | ❔ unverified |
-| [LootHistory](systems/LootHistory.md) | `C_LootHistory` | 5 | 5 | ❔ unverified |
+| [LootFrame](systems/LootFrame.md) | `C_LootFrame` | 1 | 0 | ✅ yes (full list checked) |
+| [LootHistory](systems/LootHistory.md) | `C_LootHistory` | 5 | 5 | ✅ yes (full list checked) |
 | [LootJournal](systems/LootJournal.md) | `C_LootJournal` | 2 | 1 | ❔ unverified |
 | [LoreText](systems/LoreText.md) | `C_LoreText` | 1 | 1 | ❔ unverified |
 | [LossOfControl](systems/LossOfControl.md) | `C_LossOfControl` | 5 | 6 | ❔ unverified |

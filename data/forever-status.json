@@ -8,6 +8,8 @@
  ],
  "seen": [
   "Loot",
+  "LootFrame",
+  "LootHistory",
   "SecretUtil",
   "SecureTransfer",
   "SettingsUtil",
@@ -152,6 +154,20 @@
    "functions": 2,
    "events": 37,
    "result": "Identical to Retail 12.1.7 (same functions, events and payloads)."
+  },
+  "LootFrame": {
+   "date": "2026-12-10",
+   "functions": 1,
+   "events": 0,
+   "tables": 0,
+   "result": "Identical to Retail 12.1.7."
+  },
+  "LootHistory": {
+   "date": "2026-12-10",
+   "functions": 5,
+   "events": 5,
+   "tables": 5,
+   "result": "Identical to Retail 12.1.7."
   }
  }
 }

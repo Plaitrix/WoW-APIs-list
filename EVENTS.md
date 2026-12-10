@@ -976,11 +976,11 @@
 | `LOGOUT_CANCEL` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
 | `LOOT_BIND_CONFIRM` | [Loot](systems/Loot.md) | ✅ yes |
 | `LOOT_CLOSED` | [Loot](systems/Loot.md) | ✅ yes |
-| `LOOT_HISTORY_CLEAR_HISTORY` | [LootHistory](systems/LootHistory.md) | ❔ unverified |
-| `LOOT_HISTORY_GO_TO_ENCOUNTER` | [LootHistory](systems/LootHistory.md) | ❔ unverified |
-| `LOOT_HISTORY_ONE_HUNDRED_ROLL` | [LootHistory](systems/LootHistory.md) | ❔ unverified |
-| `LOOT_HISTORY_UPDATE_DROP` | [LootHistory](systems/LootHistory.md) | ❔ unverified |
-| `LOOT_HISTORY_UPDATE_ENCOUNTER` | [LootHistory](systems/LootHistory.md) | ❔ unverified |
+| `LOOT_HISTORY_CLEAR_HISTORY` | [LootHistory](systems/LootHistory.md) | ✅ yes |
+| `LOOT_HISTORY_GO_TO_ENCOUNTER` | [LootHistory](systems/LootHistory.md) | ✅ yes |
+| `LOOT_HISTORY_ONE_HUNDRED_ROLL` | [LootHistory](systems/LootHistory.md) | ✅ yes |
+| `LOOT_HISTORY_UPDATE_DROP` | [LootHistory](systems/LootHistory.md) | ✅ yes |
+| `LOOT_HISTORY_UPDATE_ENCOUNTER` | [LootHistory](systems/LootHistory.md) | ✅ yes |
 | `LOOT_ITEM_AVAILABLE` | [Loot](systems/Loot.md) | ✅ yes |
 | `LOOT_ITEM_ROLL_WON` | [Loot](systems/Loot.md) | ✅ yes |
 | `LOOT_JOURNAL_ITEM_UPDATE` | [LootJournal](systems/LootJournal.md) | ❔ unverified |

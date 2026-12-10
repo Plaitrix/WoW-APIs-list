@@ -159,7 +159,7 @@ def render_system(t, label, fs_status, kind, full=None):
     L.append(f"- **Retail:** ✅ in {label}")
     L.append(f"- **Forever:** {BADGE[fs_status]}" + (" (system listed by `/api` in Forever)" if fs_status == "yes" and not full else ""))
     if full:
-        L.append(f"- **Forever full check ({full['date']}):** {full['functions']} functions, {full['events']} events. {full['result']}")
+        L.append(f"- **Forever full check ({full['date']}):** {full['functions']} functions, {full['events']} events" + (f", {full['tables']} tables" if full.get('tables') else "") + f". {full['result']}")
     if t.get("Environment") and t["Environment"] != "All": L.append(f"- **Environment:** {t['Environment']}")
     L.append("")
     fns = t.get("Functions") or []
