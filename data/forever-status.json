@@ -153,7 +153,11 @@
   "GetLootSlotLink": "exists in Forever: /run print(GetLootSlotLink ~= nil) printed true, 2026-12-10",
   "GetLootSlotInfo": "exists in Forever: /run print(GetLootSlotInfo ~= nil) printed true, 2026-12-10",
   "GetLootSourceInfo": "exists in Forever: /run print(GetLootSourceInfo ~= nil) printed true, 2026-12-10",
-  "IsFishingLoot": "exists in Forever: /run print(IsFishingLoot ~= nil) printed true, 2026-12-10"
+  "IsFishingLoot": "exists in Forever: /run print(IsFishingLoot ~= nil) printed true, 2026-12-10",
+  "GetInboxInvoiceInfo": "exists in Forever: /run print(GetInboxInvoiceInfo ~= nil) printed true, 2026-12-10",
+  "GetInboxHeaderInfo": "exists in Forever: /run print(GetInboxHeaderInfo ~= nil) printed true, 2026-12-10",
+  "TakeInboxMoney": "exists in Forever: /run print(TakeInboxMoney ~= nil) printed true, 2026-12-10",
+  "AutoLootMailItem": "exists in Forever: /run print(AutoLootMailItem ~= nil) printed true, 2026-12-10"
  },
  "systems_checked_in_full": {
   "Loot": {

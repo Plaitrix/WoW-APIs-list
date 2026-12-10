@@ -77,23 +77,30 @@ GetInboxNumItems() -> numItems: number, totalItems: number
 ```
 
 ## GetInboxHeaderInfo
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetInboxHeaderInfo(index) -> packageIcon, stationeryIcon, sender, subject, money, CODAmount, daysLeft, itemCount, wasRead, wasReturned, textCreated, canReply, isGM
 ```
 
 ## GetInboxInvoiceInfo
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetInboxInvoiceInfo(index) -> invoiceType, itemName, playerName, bid, buyout, deposit, consignment, moneyDelay, etaHour, etaMin, count, commerceAuction
 ```
 `invoiceType` is `"seller"`, `"seller_temp_invoice"`, `"buyer"` or nil. This is how you learn what sold on the auction house and for how much.
 
 ## TakeInboxMoney
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 TakeInboxMoney(index)
 ```
+
+## AutoLootMailItem
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
+```lua
+AutoLootMailItem(index)
+```
+Takes all money and items from one mail, like the "Open All" button does per mail.
 
 ## TakeInboxItem
 ❔ unverified
