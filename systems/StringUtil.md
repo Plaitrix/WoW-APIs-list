@@ -45,8 +45,7 @@ C_StringUtil.CreateSecondsFormatter() -> formatter: SecondsFormatter
 ```
 
 #### C_StringUtil.EscapeDecimalNonPrintables
-> Returns a string with ASCII control characters (except 
-, , and 	) and invalid UTF-8 bytes replaced by decimal escape sequences (e.g. \127).
+> Returns a string with ASCII control characters (except \n, \r, and \t) and invalid UTF-8 bytes replaced by decimal escape sequences (e.g. \127).
 ```lua
 C_StringUtil.EscapeDecimalNonPrintables(text: stringView) -> escapedText: string
 ```

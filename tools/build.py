@@ -144,6 +144,10 @@ def flags(fn):
 FS = {}
 YES, NO, DIFF = "✅", "❌", "⚠️"
 
+def doc(items):
+    """Documentation text on one line, control characters shown as escapes (\\n, \\t)."""
+    return re.sub(r"[\x00-\x1f]", lambda m: repr(m.group())[1:-1], " ".join(map(str, items)))
+
 def esc(s):
     return str(s).replace("|", "\\|").replace("\n", " ")
 
@@ -163,7 +167,7 @@ def render_fields(lines, fields):
         note = []
         if f.get("Default") is not None: note.append(f"default {f['Default']}")
         if f.get("EnumValue") is not None: note.append(f"= {f['EnumValue']}")
-        if f.get("Documentation"): note.append(" ".join(f["Documentation"]))
+        if f.get("Documentation"): note.append(doc(f["Documentation"]))
         lines.append(f"| `{f['Name']}` | {esc(type_str(f))} | {esc('; '.join(map(str, note)))} |")
 
 def merge(rt, ft, src):
@@ -209,7 +213,7 @@ def render_system(rt, ft, labels):
         for n, r, f in fns:
             x = r or f
             L.append(f"#### {prefix}{n}")
-            if x.get("Documentation"): L.append("> " + " ".join(x["Documentation"]))
+            if x.get("Documentation"): L.append("> " + doc(x["Documentation"]))
             L += ["```lua", sig_text(prefix, x), "```"]
             if r and f and sig(r) != sig(f):
                 L += ["Forever signature differs:", "```lua", sig_text(prefix, f), "```"]
