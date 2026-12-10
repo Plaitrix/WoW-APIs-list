@@ -160,7 +160,16 @@
   "GetInboxInvoiceInfo": "exists in Forever: /run print(GetInboxInvoiceInfo ~= nil) printed true, 2026-12-10",
   "GetInboxHeaderInfo": "exists in Forever: /run print(GetInboxHeaderInfo ~= nil) printed true, 2026-12-10",
   "TakeInboxMoney": "exists in Forever: /run print(TakeInboxMoney ~= nil) printed true, 2026-12-10",
-  "AutoLootMailItem": "exists in Forever: /run print(AutoLootMailItem ~= nil) printed true, 2026-12-10"
+  "AutoLootMailItem": "exists in Forever: /run print(AutoLootMailItem ~= nil) printed true, 2026-12-10",
+  "GetLootSlotType": "exists in Forever: /run print(GetLootSlotType ~= nil) printed true, 2026-12-10",
+  "LootSlot": "exists in Forever: /run print(LootSlot ~= nil) printed true, 2026-12-10",
+  "CloseLoot": "exists in Forever: /run print(CloseLoot ~= nil) printed true, 2026-12-10",
+  "GetRepairAllCost": "exists in Forever: /run print(GetRepairAllCost ~= nil) printed true, 2026-12-10",
+  "GetInboxNumItems": "exists in Forever: /run print(GetInboxNumItems ~= nil) printed true, 2026-12-10",
+  "TakeInboxItem": "exists in Forever: /run print(TakeInboxItem ~= nil) printed true, 2026-12-10",
+  "GetTradePlayerItemInfo": "exists in Forever: /run print(GetTradePlayerItemInfo ~= nil) printed true, 2026-12-10",
+  "GetPlayerTradeMoney": "exists in Forever: /run print(GetPlayerTradeMoney ~= nil) printed true, 2026-12-10",
+  "GetTargetTradeMoney": "exists in Forever: /run print(GetTargetTradeMoney ~= nil) printed true, 2026-12-10"
  },
  "systems_checked_in_full": {
   "Loot": {

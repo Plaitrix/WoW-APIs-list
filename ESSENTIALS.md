@@ -16,11 +16,11 @@ Links go to the full system page (Retail 12.1.7 (build 71401)).
 | `GetNumLootItems` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getnumlootitems) | ✅ yes |
 | `GetLootSlotInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslotinfo) | ✅ yes |
 | `GetLootSlotLink` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslotlink) | ✅ yes |
-| `GetLootSlotType` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslottype) | ❔ unverified |
+| `GetLootSlotType` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslottype) | ✅ yes |
 | `GetLootSourceInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootsourceinfo) | ✅ yes |
 | `IsFishingLoot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#isfishingloot) | ✅ yes |
-| `LootSlot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#lootslot) | ❔ unverified |
-| `CloseLoot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#closeloot) | ❔ unverified |
+| `LootSlot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#lootslot) | ✅ yes |
+| `CloseLoot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#closeloot) | ✅ yes |
 | `C_Loot.IsLegacyLootModeEnabled` | function | [Loot](systems/Loot.md) | ✅ yes |
 | `CHAT_MSG_LOOT` | event | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
 | `ENCOUNTER_LOOT_RECEIVED` | event | [Loot](systems/Loot.md) | ✅ yes |
@@ -32,7 +32,7 @@ Links go to the full system page (Retail 12.1.7 (build 71401)).
 | `GetMoney` | function | [PlayerScript](systems/PlayerScript.md) | ❔ unverified |
 | `PLAYER_MONEY` | event | [CurrencySystem](systems/CurrencySystem.md) | ❔ unverified |
 | `CHAT_MSG_MONEY` | event | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `GetRepairAllCost` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getrepairallcost) | ❔ unverified |
+| `GetRepairAllCost` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getrepairallcost) | ✅ yes |
 
 ## Items and prices
 
@@ -64,12 +64,12 @@ Links go to the full system page (Retail 12.1.7 (build 71401)).
 | `MAIL_SHOW` | event | [MailInfo](systems/MailInfo.md) | ✅ yes |
 | `MAIL_CLOSED` | event | [MailInfo](systems/MailInfo.md) | ✅ yes |
 | `MAIL_INBOX_UPDATE` | event | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `GetInboxNumItems` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getinboxnumitems) | ❔ unverified |
+| `GetInboxNumItems` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getinboxnumitems) | ✅ yes |
 | `GetInboxHeaderInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getinboxheaderinfo) | ✅ yes |
 | `GetInboxInvoiceInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getinboxinvoiceinfo) | ✅ yes |
 | `TakeInboxMoney` | function | 📜 [legacy global](LEGACY_GLOBALS.md#takeinboxmoney) | ✅ yes |
 | `AutoLootMailItem` | function | 📜 [legacy global](LEGACY_GLOBALS.md#autolootmailitem) | ✅ yes |
-| `TakeInboxItem` | function | 📜 [legacy global](LEGACY_GLOBALS.md#takeinboxitem) | ❔ unverified |
+| `TakeInboxItem` | function | 📜 [legacy global](LEGACY_GLOBALS.md#takeinboxitem) | ✅ yes |
 | `C_Mail.HasInboxMoney` | function | [MailInfo](systems/MailInfo.md) | ✅ yes |
 | `AUCTION_HOUSE_SHOW` | event | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
 | `AUCTION_HOUSE_CLOSED` | event | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
@@ -91,9 +91,9 @@ Links go to the full system page (Retail 12.1.7 (build 71401)).
 | `TAXIMAP_CLOSED` | event | [TaxiMap](systems/TaxiMap.md) | ✅ yes |
 | `TRADE_SHOW` | event | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
 | `TRADE_CLOSED` | event | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `GetTradePlayerItemInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#gettradeplayeriteminfo) | ❔ unverified |
-| `GetPlayerTradeMoney` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getplayertrademoney) | ❔ unverified |
-| `GetTargetTradeMoney` | function | 📜 [legacy global](LEGACY_GLOBALS.md#gettargettrademoney) | ❔ unverified |
+| `GetTradePlayerItemInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#gettradeplayeriteminfo) | ✅ yes |
+| `GetPlayerTradeMoney` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getplayertrademoney) | ✅ yes |
+| `GetTargetTradeMoney` | function | 📜 [legacy global](LEGACY_GLOBALS.md#gettargettrademoney) | ✅ yes |
 
 ## XP and quests
 

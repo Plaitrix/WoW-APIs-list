@@ -28,7 +28,7 @@ GetLootSlotLink(slot) -> itemLink: string?
 `nil` for money and some currency slots.
 
 ## GetLootSlotType
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetLootSlotType(slot) -> slotType: number
 ```
@@ -54,7 +54,7 @@ LootSlot(slot)
 Loots one slot. Protected-ish: may ask for bind confirmation.
 
 ## CloseLoot
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 CloseLoot([errorCode])
 ```
@@ -62,7 +62,7 @@ CloseLoot([errorCode])
 ## Repairs
 
 ## GetRepairAllCost
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetRepairAllCost() -> repairAllCost: number, canRepair: bool
 ```
@@ -71,7 +71,7 @@ Copper. Only meaningful while a repair-capable merchant is open.
 ## Mail
 
 ## GetInboxNumItems
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetInboxNumItems() -> numItems: number, totalItems: number
 ```
@@ -103,7 +103,7 @@ AutoLootMailItem(index)
 Takes all money and items from one mail, like the "Open All" button does per mail.
 
 ## TakeInboxItem
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 TakeInboxItem(index, attachmentIndex)
 ```
@@ -111,20 +111,20 @@ TakeInboxItem(index, attachmentIndex)
 ## Trade window
 
 ## GetTradePlayerItemInfo
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetTradePlayerItemInfo(tradeSlot) -> name, texture, numItems, quality, isUsable, enchantment
 ```
 `GetTradeTargetItemInfo` is the same for the other player.
 
 ## GetPlayerTradeMoney
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetPlayerTradeMoney() -> copper: number
 ```
 
 ## GetTargetTradeMoney
-❔ unverified
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 GetTargetTradeMoney() -> copper: number
 ```
