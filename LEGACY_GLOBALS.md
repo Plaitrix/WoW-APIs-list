@@ -48,6 +48,7 @@ IsFishingLoot() -> isFishing: bool
 ```
 
 ## LootSlot
+✅ **Exists in Forever** (checked 2026-12-10). Signature still from community docs.
 ```lua
 LootSlot(slot)
 ```
