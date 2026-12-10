@@ -15,15 +15,15 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `ClearVertexOffsets()` |  | ✅ | ✅ |  |
 | `GetAtlas()` | atlas | ✅ | ✅ |  |
 | `GetBlendMode()` | blendMode | ✅ | ✅ |  |
-| `GetDesaturation()` | desaturation | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Desaturation |
+| `GetDesaturation()` | desaturation | ✅ | ✅ | secret for aspect: 4096 |
 | `GetHorizTile()` | tiling | ✅ | ✅ |  |
 | `GetRadialProgressBarEndOffset()` | offset | ✅ | ✅ |  |
 | `GetRadialProgressBarFeather()` | feather | ✅ | ✅ |  |
-| `GetRadialProgressBarPercent()` | percent | ✅ | ✅ | secret for aspect: Enum.SecretAspect.RadialProgress |
+| `GetRadialProgressBarPercent()` | percent | ✅ | ✅ | secret for aspect: 8388608 |
 | `GetRadialProgressBarReverse()` | reverse | ✅ | ✅ |  |
 | `GetRadialProgressBarStartOffset()` | offset | ✅ | ✅ |  |
-| `GetRotation()` | radians, normalizedRotationPoint | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Rotation |
-| `GetTexCoord()` | ulX, ulY, llX, llY, urX, urY, lrX, lrY | ✅ | ✅ | secret for aspect: Enum.SecretAspect.TexCoords |
+| `GetRotation()` | radians, normalizedRotationPoint | ✅ | ✅ | secret for aspect: 65536 |
+| `GetTexCoord()` | ulX, ulY, llX, llY, urX, urY, lrX, lrY | ✅ | ✅ | secret for aspect: 8192 |
 | `GetTexelSnappingBias()` | bias | ✅ | ✅ |  |
 | `GetTexture()` | textureFile | ✅ | ✅ |  |
 | `GetTextureFileID()` | textureFile | ✅ | ✅ |  |
@@ -33,7 +33,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `GetVertTile()` | tiling | ✅ | ✅ |  |
 | `GetVertexOffset(vertexIndex)` | offsetX, offsetY | ✅ | ✅ |  |
 | `IsBlockingLoadRequested()` | blocking | ✅ | ✅ |  |
-| `IsDesaturated()` | desaturated | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Desaturation |
+| `IsDesaturated()` | desaturated | ✅ | ✅ | secret for aspect: 4096 |
 | `IsSnappingToPixelGrid()` | snap | ✅ | ✅ |  |
 | `ResetTexCoord()` |  | ✅ | ✅ |  |
 | `SetAtlas(atlas, useAtlasSize, [filterMode], [resetTexCoords], [wrapModeHorizontal], [wrapModeVertical])` |  | ✅ | ✅ | secret args ok |
@@ -100,7 +100,7 @@ GetBlendMode() -> blendMode: BlendMode
 ```lua
 GetDesaturation() -> desaturation: normalizedValue
 ```
-Flags: secret for aspect: Enum.SecretAspect.Desaturation
+Flags: secret for aspect: 4096
 
 #### GetHorizTile
 ```lua
@@ -124,7 +124,7 @@ GetRadialProgressBarFeather() -> feather: normalizedValue
 ```lua
 GetRadialProgressBarPercent() -> percent: normalizedValue
 ```
-Flags: secret for aspect: Enum.SecretAspect.RadialProgress
+Flags: secret for aspect: 8388608
 
 #### GetRadialProgressBarReverse
 > Returns whether the radial progress bar fills in reverse (counterclockwise) direction.
@@ -142,13 +142,13 @@ GetRadialProgressBarStartOffset() -> offset: normalizedValue
 ```lua
 GetRotation() -> radians: number, normalizedRotationPoint: Vector2DMixin
 ```
-Flags: secret for aspect: Enum.SecretAspect.Rotation
+Flags: secret for aspect: 65536
 
 #### GetTexCoord
 ```lua
 GetTexCoord() -> ulX: number, ulY: number, llX: number, llY: number, urX: number, urY: number, lrX: number, lrY: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.TexCoords
+Flags: secret for aspect: 8192
 
 #### GetTexelSnappingBias
 ```lua
@@ -200,7 +200,7 @@ IsBlockingLoadRequested() -> blocking: bool
 ```lua
 IsDesaturated() -> desaturated: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.Desaturation
+Flags: secret for aspect: 4096
 
 #### IsSnappingToPixelGrid
 ```lua

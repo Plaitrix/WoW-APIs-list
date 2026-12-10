@@ -11,7 +11,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 |---|---|---|---|---|
 | `ClearParentKey()` |  | ✅ | ✅ |  |
 | `GetDebugName(preferParentKey)` | debugName | ✅ | ✅ |  |
-| `GetParent()` | parent | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
+| `GetParent()` | parent | ✅ | ✅ | secret for aspect: 1 |
 | `GetParentKey()` | parentKey | ✅ | ✅ |  |
 | `SetParentKey(parentKey, clearOtherKeys)` |  | ✅ | ✅ |  |
 
@@ -32,7 +32,7 @@ Flags: secret args only when untainted
 ```lua
 GetParent() -> parent: CScriptObject
 ```
-Flags: secret for aspect: Enum.SecretAspect.Hierarchy
+Flags: secret for aspect: 1
 
 #### GetParentKey
 ```lua

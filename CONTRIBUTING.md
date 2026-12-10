@@ -4,8 +4,7 @@ Thanks for helping! The most valuable thing right now is **checking which system
 
 ## 1. Refresh the data after a game patch
 When Retail or Forever patches, the pages need new data:
-- **Forever (or any client):** install the [APIDump](tools/APIDump) addon, type `/apidump`, then `/reload`, and attach `WTF/Account/<ACCOUNT>/SavedVariables/APIDump.lua` to an issue (or add it to `data/dumps/` in a PR).
-- **Retail:** update the `wow-ui-source` checkout. See [tools/README.md](tools/README.md).
+- **Retail or Forever:** install the [APIDump](tools/APIDump) addon, type `/apidump`, then `/reload`, and attach `WTF/Account/<ACCOUNT>/SavedVariables/APIDump.lua` to an issue (or add it to `data/dumps/` in a PR).
 
 To check a single function or global in game, use `/run print(...)`, not `/dump` (in Forever `/dump` can print nothing). Example: `/run print(C_Loot.GetLootRollDuration ~= nil, GetLootSlotInfo ~= nil)` prints `true true` if both exist.
 

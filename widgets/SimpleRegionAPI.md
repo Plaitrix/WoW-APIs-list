@@ -9,11 +9,11 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 
 | Function | Returns | Retail | Forever | Flags |
 |---|---|---|---|---|
-| `GetAlpha()` | alpha | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Alpha |
+| `GetAlpha()` | alpha | ✅ | ✅ | secret for aspect: 128 |
 | `GetDrawLayer()` | layer, sublayer | ✅ | ✅ |  |
-| `GetEffectiveScale()` | effectiveScale | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Scale |
-| `GetScale()` | scale | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Scale |
-| `GetVertexColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ | secret for aspect: Enum.SecretAspect.VertexColor, Enum.SecretAspect.Alpha |
+| `GetEffectiveScale()` | effectiveScale | ✅ | ✅ | secret for aspect: 64 |
+| `GetScale()` | scale | ✅ | ✅ | secret for aspect: 64 |
+| `GetVertexColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ | secret for aspect: 2048, 128 |
 | `IsIgnoringParentAlpha()` | isIgnoring | ✅ | ✅ |  |
 | `IsIgnoringParentScale()` | isIgnoring | ✅ | ✅ |  |
 | `IsObjectLoaded()` | isLoaded | ✅ | ✅ |  |
@@ -32,7 +32,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 ```lua
 GetAlpha() -> alpha: SingleColorValue
 ```
-Flags: secret for aspect: Enum.SecretAspect.Alpha
+Flags: secret for aspect: 128
 
 #### GetDrawLayer
 ```lua
@@ -43,19 +43,19 @@ GetDrawLayer() -> layer: DrawLayer, sublayer: number
 ```lua
 GetEffectiveScale() -> effectiveScale: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Scale
+Flags: secret for aspect: 64
 
 #### GetScale
 ```lua
 GetScale() -> scale: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Scale
+Flags: secret for aspect: 64
 
 #### GetVertexColor
 ```lua
 GetVertexColor() -> colorR: number, colorG: number, colorB: number, colorA: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.VertexColor, Enum.SecretAspect.Alpha
+Flags: secret for aspect: 2048, 128
 
 #### IsIgnoringParentAlpha
 ```lua

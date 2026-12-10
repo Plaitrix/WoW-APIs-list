@@ -19,7 +19,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `GetLooping()` | loopType | ✅ | ✅ |  |
 | `GetProgress()` | progress | ✅ | ✅ |  |
 | `GetScript(scriptTypeName, bindingType)` | script | ✅ | ✅ |  |
-| `HasScript(scriptName)` | hasScript | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectType |
+| `HasScript(scriptName)` | hasScript | ✅ | ✅ | secret for aspect: 1 |
 | `HookScript(scriptTypeName, script, bindingType)` | success | ✅ | ✅ |  |
 | `IsDone()` | isDone | ✅ | ✅ |  |
 | `IsPaused()` | isPaused | ✅ | ✅ |  |
@@ -96,7 +96,7 @@ Flags: secret args only when untainted
 ```lua
 HasScript(scriptName: cstring) -> hasScript: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.ObjectType, secret args only when untainted
+Flags: secret for aspect: 1, secret args only when untainted
 
 #### HookScript
 ```lua

@@ -20,7 +20,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `GetSmoothing()` | weights | ✅ | ✅ |  |
 | `GetStartDelay()` | delaySec | ✅ | ✅ |  |
 | `GetTarget()` | target | ✅ | ✅ |  |
-| `HasScript(scriptName)` | hasScript | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectType |
+| `HasScript(scriptName)` | hasScript | ✅ | ✅ | secret for aspect: 1 |
 | `HookScript(scriptTypeName, script, bindingType)` | success | ✅ | ✅ |  |
 | `IsDelaying()` | isDelaying | ✅ | ✅ |  |
 | `IsDone()` | isDone | ✅ | ✅ |  |
@@ -108,7 +108,7 @@ GetTarget() -> target: CScriptObject
 ```lua
 HasScript(scriptName: cstring) -> hasScript: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.ObjectType, secret args only when untainted
+Flags: secret for aspect: 1, secret args only when untainted
 
 #### HookScript
 ```lua

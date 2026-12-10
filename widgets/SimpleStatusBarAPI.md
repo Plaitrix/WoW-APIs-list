@@ -10,19 +10,19 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | Function | Returns | Retail | Forever | Flags |
 |---|---|---|---|---|
 | `GetFillStyle()` | fillStyle | ✅ | ✅ |  |
-| `GetInterpolatedValue()` | value | ✅ | ✅ | secret for aspect: Enum.SecretAspect.BarValue |
-| `GetMinMaxValues()` | minValue, maxValue | ✅ | ✅ | secret for aspect: Enum.SecretAspect.BarValue |
+| `GetInterpolatedValue()` | value | ✅ | ✅ | secret for aspect: 16384 |
+| `GetMinMaxValues()` | minValue, maxValue | ✅ | ✅ | secret for aspect: 16384 |
 | `GetOrientation()` | orientation | ✅ | ✅ |  |
 | `GetRenderMode()` | renderMode | ✅ | ✅ |  |
 | `GetReverseFill()` | isReverseFill | ✅ | ✅ |  |
 | `GetRotatesTexture()` | rotatesTexture | ✅ | ✅ |  |
-| `GetStatusBarColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ | secret for aspect: Enum.SecretAspect.VertexColor, Enum.SecretAspect.Alpha |
-| `GetStatusBarDesaturation()` | desaturation | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Desaturation |
+| `GetStatusBarColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ | secret for aspect: 2048, 128 |
+| `GetStatusBarDesaturation()` | desaturation | ✅ | ✅ | secret for aspect: 4096 |
 | `GetStatusBarTexture()` | texture | ✅ | ✅ |  |
 | `GetTimerDuration()` | duration | ✅ | ✅ |  |
-| `GetValue()` | value | ✅ | ✅ | secret for aspect: Enum.SecretAspect.BarValue |
-| `IsInterpolating()` | isInterpolating | ✅ | ✅ | secret for aspect: Enum.SecretAspect.BarValue |
-| `IsStatusBarDesaturated()` | desaturated | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Desaturation |
+| `GetValue()` | value | ✅ | ✅ | secret for aspect: 16384 |
+| `IsInterpolating()` | isInterpolating | ✅ | ✅ | secret for aspect: 16384 |
+| `IsStatusBarDesaturated()` | desaturated | ✅ | ✅ | secret for aspect: 4096 |
 | `SetColorFill(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
 | `SetFillStyle(fillStyle)` |  | ✅ | ✅ |  |
 | `SetMinMaxValues(minValue, maxValue, interpolation)` |  | ✅ | ✅ | secret args ok |
@@ -50,13 +50,13 @@ GetFillStyle() -> fillStyle: StatusBarFillStyle
 ```lua
 GetInterpolatedValue() -> value: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.BarValue
+Flags: secret for aspect: 16384
 
 #### GetMinMaxValues
 ```lua
 GetMinMaxValues() -> minValue: number, maxValue: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.BarValue
+Flags: secret for aspect: 16384
 
 #### GetOrientation
 ```lua
@@ -82,13 +82,13 @@ GetRotatesTexture() -> rotatesTexture: bool
 ```lua
 GetStatusBarColor() -> colorR: number, colorG: number, colorB: number, colorA: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.VertexColor, Enum.SecretAspect.Alpha
+Flags: secret for aspect: 2048, 128
 
 #### GetStatusBarDesaturation
 ```lua
 GetStatusBarDesaturation() -> desaturation: normalizedValue
 ```
-Flags: secret for aspect: Enum.SecretAspect.Desaturation
+Flags: secret for aspect: 4096
 
 #### GetStatusBarTexture
 ```lua
@@ -104,20 +104,20 @@ GetTimerDuration() -> duration: LuaDurationObject
 ```lua
 GetValue() -> value: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.BarValue
+Flags: secret for aspect: 16384
 
 #### IsInterpolating
 > Returns true if the status bar is currently interpolating toward a target value.
 ```lua
 IsInterpolating() -> isInterpolating: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.BarValue
+Flags: secret for aspect: 16384
 
 #### IsStatusBarDesaturated
 ```lua
 IsStatusBarDesaturated() -> desaturated: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.Desaturation
+Flags: secret for aspect: 4096
 
 #### SetColorFill
 ```lua

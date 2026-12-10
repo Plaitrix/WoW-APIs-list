@@ -9,8 +9,8 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 
 | Function | Returns | Retail | Forever | Flags |
 |---|---|---|---|---|
-| `GetFromAlpha()` | normalizedAlpha | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Alpha |
-| `GetToAlpha()` | normalizedAlpha | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Alpha |
+| `GetFromAlpha()` | normalizedAlpha | ✅ | ✅ | secret for aspect: 128 |
+| `GetToAlpha()` | normalizedAlpha | ✅ | ✅ | secret for aspect: 128 |
 | `SetFromAlpha(normalizedAlpha)` |  | ✅ | ✅ |  |
 | `SetToAlpha(normalizedAlpha)` |  | ✅ | ✅ |  |
 
@@ -20,13 +20,13 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 ```lua
 GetFromAlpha() -> normalizedAlpha: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Alpha
+Flags: secret for aspect: 128
 
 #### GetToAlpha
 ```lua
 GetToAlpha() -> normalizedAlpha: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Alpha
+Flags: secret for aspect: 128
 
 #### SetFromAlpha
 ```lua

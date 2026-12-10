@@ -11,9 +11,9 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 |---|---|---|---|---|
 | `AbortDrag()` |  | ✅ | ✅ |  |
 | `AddRoleset(roleset)` |  | ✅ | ✅ | protected |
-| `CanChangeAttribute()` | canChangeAttributes | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `CanChangeAttribute()` | canChangeAttributes | ✅ | ✅ | secret for aspect: 1 |
 | `ClearAlphaGradient()` |  | ✅ | ✅ |  |
-| `ClearAttribute(attributeName)` | cleared | ✅ | ✅ | no secret args, secret for aspect: Enum.SecretAspect.Attributes, protected |
+| `ClearAttribute(attributeName)` | cleared | ✅ | ✅ | no secret args, secret for aspect: 1, protected |
 | `ClearAttributes()` |  | ✅ | ✅ | protected |
 | `CreateFontString([name], [drawLayer], [templateName])` | line | ✅ | ✅ | no secret args |
 | `CreateLine([name], [drawLayer], [templateName], [subLevel])` | line | ✅ | ✅ | no secret args |
@@ -28,32 +28,32 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `EnableGamePadButton(enable)` |  | ✅ | ✅ | no secret args, protected |
 | `EnableGamePadStick(enable)` |  | ✅ | ✅ | no secret args, protected |
 | `EnableKeyboard(enable)` |  | ✅ | ✅ | no secret args, protected |
-| `ExecuteAttribute(attributeName, [arguments])` | success, returns | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Attributes |
-| `GetAlpha()` | alpha | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Alpha |
-| `GetAttribute(attributeName)` | value | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Attributes |
+| `ExecuteAttribute(attributeName, [arguments])` | success, returns | ✅ | ✅ | secret for aspect: 1 |
+| `GetAlpha()` | alpha | ✅ | ✅ | secret for aspect: 128 |
+| `GetAttribute(attributeName)` | value | ✅ | ✅ | secret for aspect: 1 |
 | `GetBoundsRect()` | left, bottom, width, height | ✅ | ✅ |  |
-| `GetChildren()` | children | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
+| `GetChildren()` | children | ✅ | ✅ | secret for aspect: 1 |
 | `GetClampRectInsets()` | left, right, top, bottom | ✅ | ✅ |  |
 | `GetDontSavePosition()` | dontSave | ✅ | ✅ |  |
-| `GetEffectiveAlpha()` | effectiveAlpha | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Alpha |
-| `GetEffectiveScale()` | effectiveScale | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Scale |
+| `GetEffectiveAlpha()` | effectiveAlpha | ✅ | ✅ | secret for aspect: 128 |
+| `GetEffectiveScale()` | effectiveScale | ✅ | ✅ | secret for aspect: 64 |
 | `GetEffectivelyFlattensRenderLayers()` | flatten | ✅ | ✅ |  |
 | `GetFlattensRenderLayers()` | flatten | ✅ | ✅ |  |
-| `GetFrameLevel()` | frameLevel | ✅ | ✅ | secret for aspect: Enum.SecretAspect.FrameLevel |
-| `GetFrameStrata()` | strata | ✅ | ✅ | secret for aspect: Enum.SecretAspect.FrameStrata |
+| `GetFrameLevel()` | frameLevel | ✅ | ✅ | secret for aspect: 256 |
+| `GetFrameStrata()` | strata | ✅ | ✅ | secret for aspect: 16777216 |
 | `GetHighestFrameLevel(iterateAllChildren)` | frameLevel | ✅ | ✅ |  |
 | `GetHitRectInsets()` | left, right, top, bottom | ✅ | ✅ |  |
 | `GetHyperlinksEnabled()` | enabled | ✅ | ✅ |  |
-| `GetID()` | id | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ID |
-| `GetNumChildren()` | numChildren | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
-| `GetNumRegions()` | numRegions | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
+| `GetID()` | id | ✅ | ✅ | secret for aspect: 2 |
+| `GetNumChildren()` | numChildren | ✅ | ✅ | secret for aspect: 1 |
+| `GetNumRegions()` | numRegions | ✅ | ✅ | secret for aspect: 1 |
 | `GetOnUpdateMode()` | onUpdateMode | ✅ | ✅ |  |
 | `GetPropagateKeyboardInput()` | propagate | ✅ | ✅ |  |
 | `GetRaisedFrameLevel()` | frameLevel | ✅ | ✅ |  |
-| `GetRegions()` | regions | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
+| `GetRegions()` | regions | ✅ | ✅ | secret for aspect: 1 |
 | `GetResizeBounds()` | minWidth, minHeight, maxWidth, maxHeight | ✅ | ✅ |  |
 | `GetRolesetNames()` | rolesets | ✅ | ✅ |  |
-| `GetScale()` | frameScale | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Scale |
+| `GetScale()` | frameScale | ✅ | ✅ | secret for aspect: 64 |
 | `GetWindow()` | window | ✅ | ✅ |  |
 | `HasAlphaGradient()` | hasAlphaGradient | ✅ | ✅ |  |
 | `HasFixedFrameLevel()` | isFixed | ✅ | ✅ |  |
@@ -75,11 +75,11 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `IsObjectLoaded()` | isLoaded | ✅ | ✅ |  |
 | `IsResizable()` | resizable | ✅ | ✅ |  |
 | `IsRolesetFiltered()` | isRolesetFiltered | ✅ | ✅ |  |
-| `IsShown()` | isShown | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Shown |
-| `IsToplevel()` | isTopLevel | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Toplevel |
+| `IsShown()` | isShown | ✅ | ✅ | secret for aspect: 32 |
+| `IsToplevel()` | isTopLevel | ✅ | ✅ | secret for aspect: 4 |
 | `IsUserPlaced()` | isUserPlaced | ✅ | ✅ |  |
 | `IsUsingParentLevel()` | usingParentLevel | ✅ | ✅ |  |
-| `IsVisible()` | isVisible | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Shown |
+| `IsVisible()` | isVisible | ✅ | ✅ | secret for aspect: 32 |
 | `LockHighlight()` |  | ✅ | ✅ |  |
 | `Lower()` |  | ✅ | ✅ | protected |
 | `Raise()` |  | ✅ | ✅ | protected |
@@ -95,8 +95,8 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `SetAlpha(alpha)` |  | ✅ | ✅ | secret args ok |
 | `SetAlphaFromBoolean(value, alphaIfTrue, alphaIfFalse)` |  | ✅ | ✅ | secret args ok |
 | `SetAlphaGradient(index, gradient)` |  | ✅ | ✅ |  |
-| `SetAttribute(attributeName, value)` |  | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Attributes |
-| `SetAttributeNoHandler(attributeName, value)` |  | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Attributes |
+| `SetAttribute(attributeName, value)` |  | ✅ | ✅ | secret for aspect: 1 |
+| `SetAttributeNoHandler(attributeName, value)` |  | ✅ | ✅ | secret for aspect: 1 |
 | `SetClampRectInsets(left, right, top, bottom)` |  | ✅ | ✅ | protected |
 | `SetClampedToScreen(clampedToScreen)` |  | ✅ | ✅ | no secret args, protected |
 | `SetClipsChildren(clipsChildren)` |  | ✅ | ✅ |  |
@@ -154,7 +154,7 @@ Flags: protected, secret args only when untainted
 ```lua
 CanChangeAttribute() -> canChangeAttributes: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.ObjectSecurity
+Flags: secret for aspect: 1
 
 #### ClearAlphaGradient
 ```lua
@@ -165,7 +165,7 @@ ClearAlphaGradient()
 ```lua
 ClearAttribute(attributeName: cstring) -> cleared: bool
 ```
-Flags: no secret args, secret for aspect: Enum.SecretAspect.Attributes, protected
+Flags: no secret args, secret for aspect: 1, protected
 
 #### ClearAttributes
 ```lua
@@ -254,19 +254,19 @@ Flags: no secret args, protected
 ```lua
 ExecuteAttribute(attributeName: cstring, arguments: cstring?) -> success: bool, returns: cstring?
 ```
-Flags: secret for aspect: Enum.SecretAspect.Attributes, secret args only when untainted
+Flags: secret for aspect: 1, secret args only when untainted
 
 #### GetAlpha
 ```lua
 GetAlpha() -> alpha: SingleColorValue
 ```
-Flags: secret for aspect: Enum.SecretAspect.Alpha
+Flags: secret for aspect: 128
 
 #### GetAttribute
 ```lua
 GetAttribute(attributeName: cstring) -> value: cstring
 ```
-Flags: secret for aspect: Enum.SecretAspect.Attributes, secret args only when untainted
+Flags: secret for aspect: 1, secret args only when untainted
 
 #### GetBoundsRect
 ```lua
@@ -277,7 +277,7 @@ GetBoundsRect() -> left: uiUnit, bottom: uiUnit, width: uiUnit, height: uiUnit
 ```lua
 GetChildren() -> children: SimpleFrame
 ```
-Flags: secret for aspect: Enum.SecretAspect.Hierarchy
+Flags: secret for aspect: 1
 
 #### GetClampRectInsets
 ```lua
@@ -293,13 +293,13 @@ GetDontSavePosition() -> dontSave: bool
 ```lua
 GetEffectiveAlpha() -> effectiveAlpha: SingleColorValue
 ```
-Flags: secret for aspect: Enum.SecretAspect.Alpha
+Flags: secret for aspect: 128
 
 #### GetEffectiveScale
 ```lua
 GetEffectiveScale() -> effectiveScale: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Scale
+Flags: secret for aspect: 64
 
 #### GetEffectivelyFlattensRenderLayers
 ```lua
@@ -315,13 +315,13 @@ GetFlattensRenderLayers() -> flatten: bool
 ```lua
 GetFrameLevel() -> frameLevel: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.FrameLevel
+Flags: secret for aspect: 256
 
 #### GetFrameStrata
 ```lua
 GetFrameStrata() -> strata: FrameStrata
 ```
-Flags: secret for aspect: Enum.SecretAspect.FrameStrata
+Flags: secret for aspect: 16777216
 
 #### GetHighestFrameLevel
 > Returns the highest framelevel of the frame and its first order children, or all children if iterateAllChildren is true.
@@ -344,19 +344,19 @@ GetHyperlinksEnabled() -> enabled: bool
 ```lua
 GetID() -> id: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.ID
+Flags: secret for aspect: 2
 
 #### GetNumChildren
 ```lua
 GetNumChildren() -> numChildren: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Hierarchy
+Flags: secret for aspect: 1
 
 #### GetNumRegions
 ```lua
 GetNumRegions() -> numRegions: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Hierarchy
+Flags: secret for aspect: 1
 
 #### GetOnUpdateMode
 > Returns the currently configured OnUpdate script execution mode.
@@ -378,7 +378,7 @@ GetRaisedFrameLevel() -> frameLevel: number
 ```lua
 GetRegions() -> regions: SimpleRegion
 ```
-Flags: secret for aspect: Enum.SecretAspect.Hierarchy
+Flags: secret for aspect: 1
 
 #### GetResizeBounds
 ```lua
@@ -395,7 +395,7 @@ GetRolesetNames() -> rolesets: string[]
 ```lua
 GetScale() -> frameScale: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Scale
+Flags: secret for aspect: 64
 
 #### GetWindow
 ```lua
@@ -511,13 +511,13 @@ IsRolesetFiltered() -> isRolesetFiltered: bool
 ```lua
 IsShown() -> isShown: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.Shown
+Flags: secret for aspect: 32
 
 #### IsToplevel
 ```lua
 IsToplevel() -> isTopLevel: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.Toplevel
+Flags: secret for aspect: 4
 
 #### IsUserPlaced
 ```lua
@@ -533,7 +533,7 @@ IsUsingParentLevel() -> usingParentLevel: bool
 ```lua
 IsVisible() -> isVisible: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.Shown
+Flags: secret for aspect: 32
 
 #### LockHighlight
 ```lua
@@ -628,13 +628,13 @@ Flags: secret args only when untainted
 ```lua
 SetAttribute(attributeName: cstring, value: cstring)
 ```
-Flags: secret for aspect: Enum.SecretAspect.Attributes, secret args only when untainted
+Flags: secret for aspect: 1, secret args only when untainted
 
 #### SetAttributeNoHandler
 ```lua
 SetAttributeNoHandler(attributeName: cstring, value: cstring)
 ```
-Flags: secret for aspect: Enum.SecretAspect.Attributes, secret args only when untainted
+Flags: secret for aspect: 1, secret args only when untainted
 
 #### SetClampRectInsets
 ```lua

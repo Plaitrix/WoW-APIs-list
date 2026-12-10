@@ -11,7 +11,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 |---|---|---|---|---|
 | `ClearModel()` |  | ✅ | ✅ |  |
 | `GetActiveBoundingBox()` | boxBottom, boxTop | ✅ | ✅ |  |
-| `GetAlpha()` | alpha | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Alpha |
+| `GetAlpha()` | alpha | ✅ | ✅ | secret for aspect: 128 |
 | `GetAnimation()` | animation | ✅ | ✅ |  |
 | `GetAnimationBlendOperation()` | blendOp | ✅ | ✅ |  |
 | `GetAnimationVariation()` | variation | ✅ | ✅ |  |
@@ -78,7 +78,7 @@ GetActiveBoundingBox() -> boxBottom: Vector3DMixin, boxTop: Vector3DMixin
 ```lua
 GetAlpha() -> alpha: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Alpha
+Flags: secret for aspect: 128
 
 #### GetAnimation
 ```lua

@@ -20,7 +20,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `GetShadowOffset(textType)` | offsetX, offsetY | ✅ | ✅ |  |
 | `GetSpacing(textType)` | spacing | ✅ | ✅ |  |
 | `GetTextColor(textType)` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
-| `GetTextData()` | content | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `GetTextData()` | content | ✅ | ✅ | secret for aspect: 8 |
 | `SetFont(textType, fontFile, height, flags)` |  | ✅ | ✅ |  |
 | `SetFontObject(textType, font)` |  | ✅ | ✅ |  |
 | `SetHyperlinkFormat(format)` |  | ✅ | ✅ |  |
@@ -103,7 +103,7 @@ Flags: secret args only when untainted
 ```lua
 GetTextData() -> content: HTMLContentNode[]
 ```
-Flags: secret for aspect: Enum.SecretAspect.Text
+Flags: secret for aspect: 8
 
 #### SetFont
 ```lua

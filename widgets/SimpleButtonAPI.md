@@ -16,7 +16,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `Click(button, isDown)` |  | ✅ | ✅ | no secret args |
 | `Disable()` |  | ✅ | ✅ | protected |
 | `Enable()` |  | ✅ | ✅ | protected |
-| `GetButtonState()` | buttonState | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ButtonState |
+| `GetButtonState()` | buttonState | ✅ | ✅ | secret for aspect: 2097152 |
 | `GetDisabledFontObject()` | font | ✅ | ✅ |  |
 | `GetDisabledTexture()` | texture | ✅ | ✅ |  |
 | `GetFontString()` | fontString | ✅ | ✅ |  |
@@ -27,10 +27,10 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `GetNormalTexture()` | texture | ✅ | ✅ |  |
 | `GetPushedTextOffset()` | offsetX, offsetY | ✅ | ✅ |  |
 | `GetPushedTexture()` | texture | ✅ | ✅ |  |
-| `GetText()` | text | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `GetText()` | text | ✅ | ✅ | secret for aspect: 8 |
 | `GetTextHeight()` | height | ✅ | ✅ |  |
 | `GetTextWidth()` | width | ✅ | ✅ |  |
-| `IsEnabled()` | isEnabled | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ButtonState |
+| `IsEnabled()` | isEnabled | ✅ | ✅ | secret for aspect: 2097152 |
 | `RegisterForClicks(buttons)` |  | ✅ | ✅ | no secret args, protected |
 | `RegisterForMouse(buttons)` |  | ✅ | ✅ | no secret args, protected |
 | `SetButtonState(buttonState, lock)` |  | ✅ | ✅ |  |
@@ -96,7 +96,7 @@ Flags: protected
 ```lua
 GetButtonState() -> buttonState: SimpleButtonStateToken
 ```
-Flags: secret for aspect: Enum.SecretAspect.ButtonState
+Flags: secret for aspect: 2097152
 
 #### GetDisabledFontObject
 ```lua
@@ -152,7 +152,7 @@ GetPushedTexture() -> texture: SimpleTexture
 ```lua
 GetText() -> text: cstring
 ```
-Flags: secret for aspect: Enum.SecretAspect.Text
+Flags: secret for aspect: 8
 
 #### GetTextHeight
 ```lua
@@ -168,7 +168,7 @@ GetTextWidth() -> width: uiUnit
 ```lua
 IsEnabled() -> isEnabled: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.ButtonState
+Flags: secret for aspect: 2097152
 
 #### RegisterForClicks
 ```lua

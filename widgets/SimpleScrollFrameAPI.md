@@ -9,11 +9,11 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 
 | Function | Returns | Retail | Forever | Flags |
 |---|---|---|---|---|
-| `GetHorizontalScroll()` | offset | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ScrollOffset |
-| `GetHorizontalScrollRange()` | range | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ScrollRange |
+| `GetHorizontalScroll()` | offset | ✅ | ✅ | secret for aspect: 4194304 |
+| `GetHorizontalScrollRange()` | range | ✅ | ✅ | secret for aspect: 512 |
 | `GetScrollChild()` | scrollChild | ✅ | ✅ |  |
-| `GetVerticalScroll()` | offset | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ScrollOffset |
-| `GetVerticalScrollRange()` | range | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ScrollRange |
+| `GetVerticalScroll()` | offset | ✅ | ✅ | secret for aspect: 4194304 |
+| `GetVerticalScrollRange()` | range | ✅ | ✅ | secret for aspect: 512 |
 | `SetHorizontalScroll(offset)` |  | ✅ | ✅ | protected |
 | `SetScrollChild(scrollChild)` |  | ✅ | ✅ | protected |
 | `SetVerticalScroll(offset)` |  | ✅ | ✅ | protected |
@@ -25,13 +25,13 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 ```lua
 GetHorizontalScroll() -> offset: uiUnit
 ```
-Flags: secret for aspect: Enum.SecretAspect.ScrollOffset
+Flags: secret for aspect: 4194304
 
 #### GetHorizontalScrollRange
 ```lua
 GetHorizontalScrollRange() -> range: uiUnit
 ```
-Flags: secret for aspect: Enum.SecretAspect.ScrollRange
+Flags: secret for aspect: 512
 
 #### GetScrollChild
 ```lua
@@ -42,13 +42,13 @@ GetScrollChild() -> scrollChild: SimpleFrame
 ```lua
 GetVerticalScroll() -> offset: uiUnit
 ```
-Flags: secret for aspect: Enum.SecretAspect.ScrollOffset
+Flags: secret for aspect: 4194304
 
 #### GetVerticalScrollRange
 ```lua
 GetVerticalScrollRange() -> range: uiUnit
 ```
-Flags: secret for aspect: Enum.SecretAspect.ScrollRange
+Flags: secret for aspect: 512
 
 #### SetHorizontalScroll
 ```lua

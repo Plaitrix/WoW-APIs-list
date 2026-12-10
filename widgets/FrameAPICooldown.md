@@ -10,16 +10,16 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | Function | Returns | Retail | Forever | Flags |
 |---|---|---|---|---|
 | `Clear()` |  | ✅ | ✅ | protected |
-| `GetCooldownDisplayDuration()` | duration | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Cooldown |
-| `GetCooldownDuration()` | duration | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Cooldown |
-| `GetCooldownTimes()` | start, duration | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Cooldown |
+| `GetCooldownDisplayDuration()` | duration | ✅ | ✅ | secret for aspect: 32768 |
+| `GetCooldownDuration()` | duration | ✅ | ✅ | secret for aspect: 32768 |
+| `GetCooldownTimes()` | start, duration | ✅ | ✅ | secret for aspect: 32768 |
 | `GetCountdownAbbrevThreshold()` | seconds | ✅ | ✅ |  |
 | `GetCountdownFontString()` | countdownString | ✅ | ✅ |  |
 | `GetCountdownFormatter()` | formatter | ✅ | ✅ |  |
 | `GetCountdownMillisecondsThreshold()` | seconds | ✅ | ✅ |  |
-| `GetDrawBling()` | drawBling | ✅ | ✅ | secret for aspect: Enum.SecretAspect.CooldownStyle |
-| `GetDrawEdge()` | drawEdge | ✅ | ✅ | secret for aspect: Enum.SecretAspect.CooldownStyle |
-| `GetDrawSwipe()` | drawSwipe | ✅ | ✅ | secret for aspect: Enum.SecretAspect.CooldownStyle |
+| `GetDrawBling()` | drawBling | ✅ | ✅ | secret for aspect: 524288 |
+| `GetDrawEdge()` | drawEdge | ✅ | ✅ | secret for aspect: 524288 |
+| `GetDrawSwipe()` | drawSwipe | ✅ | ✅ | secret for aspect: 524288 |
 | `GetEdgeScale()` | edgeScale | ✅ | ✅ |  |
 | `GetHideCountdownNumbers()` | hideNumbers | ✅ | ✅ |  |
 | `GetMinimumCountdownDuration()` | milliseconds | ✅ | ✅ |  |
@@ -69,20 +69,20 @@ Flags: protected
 ```lua
 GetCooldownDisplayDuration() -> duration: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Cooldown
+Flags: secret for aspect: 32768
 
 #### GetCooldownDuration
 > The returned duration unit is milliseconds and is multiplied by the modRate.
 ```lua
 GetCooldownDuration() -> duration: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Cooldown
+Flags: secret for aspect: 32768
 
 #### GetCooldownTimes
 ```lua
 GetCooldownTimes() -> start: number, duration: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Cooldown
+Flags: secret for aspect: 32768
 
 #### GetCountdownAbbrevThreshold
 > Returns the threshold below which cooldown numbers are displayed as an abbreviated form without a unit suffix (eg. '1:31').
@@ -110,19 +110,19 @@ GetCountdownMillisecondsThreshold() -> seconds: Seconds
 ```lua
 GetDrawBling() -> drawBling: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.CooldownStyle
+Flags: secret for aspect: 524288
 
 #### GetDrawEdge
 ```lua
 GetDrawEdge() -> drawEdge: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.CooldownStyle
+Flags: secret for aspect: 524288
 
 #### GetDrawSwipe
 ```lua
 GetDrawSwipe() -> drawSwipe: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.CooldownStyle
+Flags: secret for aspect: 524288
 
 #### GetEdgeScale
 ```lua

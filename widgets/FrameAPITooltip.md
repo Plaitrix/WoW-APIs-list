@@ -12,8 +12,8 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `AddFontStrings(leftFontString, rightFontString)` |  | ✅ | ✅ |  |
 | `ClearPadding()` |  | ✅ | ✅ |  |
 | `GetLeftLine(line)` | leftFontString | ✅ | ✅ |  |
-| `GetMinimumWidth()` | width, forced | ✅ | ✅ | secret for aspect: Enum.SecretAspect.MinimumWidth |
-| `GetPadding()` | right, bottom, left, top | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Padding |
+| `GetMinimumWidth()` | width, forced | ✅ | ✅ | secret for aspect: 131072 |
+| `GetPadding()` | right, bottom, left, top | ✅ | ✅ | secret for aspect: 262144 |
 | `GetRightLine(line)` | rightFontString | ✅ | ✅ |  |
 | `SetMinimumWidth(width, force)` |  | ✅ | ✅ |  |
 | `SetPadding(right, bottom, [left], [top])` |  | ✅ | ✅ |  |
@@ -43,13 +43,13 @@ Flags: secret args only when untainted
 ```lua
 GetMinimumWidth() -> width: number, forced: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.MinimumWidth
+Flags: secret for aspect: 131072
 
 #### GetPadding
 ```lua
 GetPadding() -> right: number, bottom: number, left: number, top: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Padding
+Flags: secret for aspect: 262144
 
 #### GetRightLine
 ```lua

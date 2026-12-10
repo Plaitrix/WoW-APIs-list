@@ -9,12 +9,12 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 
 | Function | Returns | Retail | Forever | Flags |
 |---|---|---|---|---|
-| `CalculateScreenAreaFromCharacterSpan(leftIndex, rightIndex)` | areas | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `CalculateScreenAreaFromCharacterSpan(leftIndex, rightIndex)` | areas | ✅ | ✅ | secret for aspect: 8 |
 | `CanNonSpaceWrap()` | wrap | ✅ | ✅ |  |
 | `CanWordWrap()` | wrap | ✅ | ✅ |  |
 | `ClearAlphaGradient()` |  | ✅ | ✅ |  |
 | `ClearText()` |  | ✅ | ✅ |  |
-| `FindCharacterIndexAtCoordinate(x, y)` | characterIndex, inside | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `FindCharacterIndexAtCoordinate(x, y)` | characterIndex, inside | ✅ | ✅ | secret for aspect: 8 |
 | `GetAlphaGradient()` | start, length | ✅ | ✅ |  |
 | `GetFieldSize()` | fieldSize | ✅ | ✅ |  |
 | `GetFont()` | fontFile, fontHeight, flags | ✅ | ✅ |  |
@@ -34,8 +34,8 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `GetSpacing()` | spacing | ✅ | ✅ |  |
 | `GetStringHeight()` | height | ✅ | ✅ |  |
 | `GetStringWidth()` | width | ✅ | ✅ |  |
-| `GetText()` | text | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
-| `GetTextColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ | secret for aspect: Enum.SecretAspect.VertexColor, Enum.SecretAspect.Alpha |
+| `GetText()` | text | ✅ | ✅ | secret for aspect: 8 |
+| `GetTextColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ | secret for aspect: 2048, 128 |
 | `GetTextScale()` | textScale | ✅ | ✅ |  |
 | `GetUnboundedStringWidth()` | width | ✅ | ✅ |  |
 | `GetUnboundedStringWidthForText(text)` | width | ✅ | ✅ |  |
@@ -73,7 +73,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 ```lua
 CalculateScreenAreaFromCharacterSpan(leftIndex: luaIndex, rightIndex: luaIndex) -> areas: uiBoundsRect[]?
 ```
-Flags: secret for aspect: Enum.SecretAspect.Text, secret args only when untainted
+Flags: secret for aspect: 8, secret args only when untainted
 
 #### CanNonSpaceWrap
 ```lua
@@ -100,7 +100,7 @@ ClearText()
 ```lua
 FindCharacterIndexAtCoordinate(x: uiUnit, y: uiUnit) -> characterIndex: luaIndex, inside: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.Text, secret args only when untainted
+Flags: secret for aspect: 8, secret args only when untainted
 
 #### GetAlphaGradient
 ```lua
@@ -202,13 +202,13 @@ GetStringWidth() -> width: uiUnit
 ```lua
 GetText() -> text: cstring
 ```
-Flags: secret for aspect: Enum.SecretAspect.Text
+Flags: secret for aspect: 8
 
 #### GetTextColor
 ```lua
 GetTextColor() -> colorR: number, colorG: number, colorB: number, colorA: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.VertexColor, Enum.SecretAspect.Alpha
+Flags: secret for aspect: 2048, 128
 
 #### GetTextScale
 ```lua

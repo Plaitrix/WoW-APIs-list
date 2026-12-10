@@ -9,7 +9,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 
 | Function | Returns | Retail | Forever | Flags |
 |---|---|---|---|---|
-| `CanChangeProtectedState()` | canChange | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `CanChangeProtectedState()` | canChange | ✅ | ✅ | secret for aspect: 1 |
 | `CanPropagateMouseClicks()` | canPropagate | ✅ | ✅ |  |
 | `CanPropagateMouseMotion()` | canPropagate | ✅ | ✅ |  |
 | `ClearScripts()` |  | ✅ | ✅ |  |
@@ -29,15 +29,15 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `GetScaledRect()` | left, bottom, width, height | ✅ | ✅ |  |
 | `GetScript(scriptTypeName, bindingType)` | script | ✅ | ✅ |  |
 | `GetSize(ignoreRect)` | width, height | ✅ | ✅ |  |
-| `GetSourceLocation()` | location | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectDebug |
+| `GetSourceLocation()` | location | ✅ | ✅ | secret for aspect: 1 |
 | `GetTop()` | top | ✅ | ✅ |  |
 | `GetWidth(ignoreRect)` | width | ✅ | ✅ |  |
-| `HasScript(scriptName)` | hasScript | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectType |
+| `HasScript(scriptName)` | hasScript | ✅ | ✅ | secret for aspect: 1 |
 | `Hide()` |  | ✅ | ✅ |  |
 | `HookScript(scriptTypeName, script, bindingType)` | success | ✅ | ✅ |  |
 | `Intersects(region)` | intersects | ✅ | ✅ |  |
-| `IsAnchoringRestricted()` | isRestricted | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `IsAnchoringSecret()` | isSecret | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecrets |
+| `IsAnchoringRestricted()` | isRestricted | ✅ | ✅ | secret for aspect: 1 |
+| `IsAnchoringSecret()` | isSecret | ✅ | ✅ | secret for aspect: 1 |
 | `IsCollapsed()` | isCollapsed | ✅ | ✅ |  |
 | `IsDragging()` | isDragging | ✅ | ✅ |  |
 | `IsMouseClickEnabled()` | enabled | ✅ | ✅ |  |
@@ -46,10 +46,10 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `IsMouseMotionFocus()` | isMouseMotionFocus | ✅ | ✅ |  |
 | `IsMouseOver(offsetTop, offsetBottom, offsetLeft, offsetRight)` | isMouseOver | ✅ | ✅ |  |
 | `IsMouseWheelEnabled()` | enabled | ✅ | ✅ |  |
-| `IsProtected()` | isProtected, isProtectedExplicitly | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `IsProtected()` | isProtected, isProtectedExplicitly | ✅ | ✅ | secret for aspect: 1 |
 | `IsRectValid()` | isValid | ✅ | ✅ |  |
-| `IsShown()` | isShown | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Shown |
-| `IsVisible()` | isVisible | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Shown |
+| `IsShown()` | isShown | ✅ | ✅ | secret for aspect: 32 |
+| `IsVisible()` | isVisible | ✅ | ✅ | secret for aspect: 32 |
 | `MouseDown(button)` |  | ✅ | ✅ | no secret args, protected |
 | `MouseUp(button)` |  | ✅ | ✅ | no secret args, protected |
 | `SetCollapsesLayout(collapsesLayout)` |  | ✅ | ✅ | no secret args, protected |
@@ -71,7 +71,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 ```lua
 CanChangeProtectedState() -> canChange: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.ObjectSecurity
+Flags: secret for aspect: 1
 
 #### CanPropagateMouseClicks
 ```lua
@@ -181,7 +181,7 @@ Flags: secret args only when untainted
 ```lua
 GetSourceLocation() -> location: string
 ```
-Flags: secret for aspect: Enum.SecretAspect.ObjectDebug
+Flags: secret for aspect: 1
 
 #### GetTop
 ```lua
@@ -198,7 +198,7 @@ Flags: secret args only when untainted
 ```lua
 HasScript(scriptName: cstring) -> hasScript: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.ObjectType, secret args only when untainted
+Flags: secret for aspect: 1, secret args only when untainted
 
 #### Hide
 ```lua
@@ -221,13 +221,13 @@ Flags: secret args only when untainted
 ```lua
 IsAnchoringRestricted() -> isRestricted: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.ObjectSecurity
+Flags: secret for aspect: 1
 
 #### IsAnchoringSecret
 ```lua
 IsAnchoringSecret() -> isSecret: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.ObjectSecrets
+Flags: secret for aspect: 1
 
 #### IsCollapsed
 ```lua
@@ -274,7 +274,7 @@ IsMouseWheelEnabled() -> enabled: bool
 ```lua
 IsProtected() -> isProtected: bool, isProtectedExplicitly: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.ObjectSecurity
+Flags: secret for aspect: 1
 
 #### IsRectValid
 ```lua
@@ -285,13 +285,13 @@ IsRectValid() -> isValid: bool
 ```lua
 IsShown() -> isShown: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.Shown
+Flags: secret for aspect: 32
 
 #### IsVisible
 ```lua
 IsVisible() -> isVisible: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.Shown
+Flags: secret for aspect: 32
 
 #### MouseDown
 ```lua

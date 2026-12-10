@@ -10,8 +10,8 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | Function | Returns | Retail | Forever | Flags |
 |---|---|---|---|---|
 | `AddMaskTexture(mask)` |  | ✅ | ✅ |  |
-| `GetMaskTexture(index)` | mask | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
-| `GetNumMaskTextures()` | count | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
+| `GetMaskTexture(index)` | mask | ✅ | ✅ | secret for aspect: 1 |
+| `GetNumMaskTextures()` | count | ✅ | ✅ | secret for aspect: 1 |
 | `RemoveMaskTexture(mask)` |  | ✅ | ✅ |  |
 
 ### Signatures
@@ -26,13 +26,13 @@ Flags: secret args only when untainted
 ```lua
 GetMaskTexture(index: luaIndex) -> mask: SimpleMaskTexture
 ```
-Flags: secret for aspect: Enum.SecretAspect.Hierarchy, secret args only when untainted
+Flags: secret for aspect: 1, secret args only when untainted
 
 #### GetNumMaskTextures
 ```lua
 GetNumMaskTextures() -> count: size
 ```
-Flags: secret for aspect: Enum.SecretAspect.Hierarchy
+Flags: secret for aspect: 1
 
 #### RemoveMaskTexture
 ```lua

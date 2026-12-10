@@ -30,7 +30,7 @@ Every page in [systems/](systems/) has:
 
 | Client | Version | Interface | Source |
 |---|---|---|---|
-| Retail | 12.1.7 (build 71401) | 120107 | Blizzard's generated API docs, via [Gethe/wow-ui-source](https://github.com/Gethe/wow-ui-source) |
+| Retail | 12.1.7 (build 71401) | 120107 | Dumped in game with [tools/APIDump](tools/APIDump) (matches Blizzard's published docs) |
 | WoW Forever | 1.60.1 (build 71346) | 16001 | Dumped in game with [tools/APIDump](tools/APIDump) |
 
 Both clients are fully covered, so every system, function and event has a **Retail** and a **Forever** mark:

@@ -17,8 +17,8 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `Enable()` |  | ✅ | ✅ |  |
 | `GetAltArrowKeyMode()` | altMode | ✅ | ✅ |  |
 | `GetBlinkSpeed()` | cursorBlinkSpeedSec | ✅ | ✅ |  |
-| `GetCursorPosition()` | cursorPosition | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Cursor, Enum.SecretAspect.Text |
-| `GetDisplayText()` | displayText | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `GetCursorPosition()` | cursorPosition | ✅ | ✅ | secret for aspect: 1024, 8 |
+| `GetDisplayText()` | displayText | ✅ | ✅ | secret for aspect: 8 |
 | `GetFont()` | name, fontHeight, flags | ✅ | ✅ |  |
 | `GetFontObject()` | font | ✅ | ✅ |  |
 | `GetHighlightColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
@@ -31,14 +31,14 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `GetMaxLetters()` | maxLetters | ✅ | ✅ |  |
 | `GetNumLetters()` | numLetters | ✅ | ✅ |  |
 | `GetNumLines()` | lines | ✅ | ✅ |  |
-| `GetNumber()` | number | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `GetNumber()` | number | ✅ | ✅ | secret for aspect: 8 |
 | `GetShadowColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
 | `GetShadowOffset()` | offsetX, offsetY | ✅ | ✅ |  |
 | `GetSpacing()` | fontHeight | ✅ | ✅ |  |
-| `GetText()` | text | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `GetText()` | text | ✅ | ✅ | secret for aspect: 8 |
 | `GetTextColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
 | `GetTextInsets()` | left, right, top, bottom | ✅ | ✅ |  |
-| `GetUTF8CursorPosition()` | cursorPosition | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Cursor, Enum.SecretAspect.Text |
+| `GetUTF8CursorPosition()` | cursorPosition | ✅ | ✅ | secret for aspect: 1024, 8 |
 | `GetVisibleTextByteLimit()` | maxVisibleBytes | ✅ | ✅ |  |
 | `HasFocus()` | hasFocus | ✅ | ✅ |  |
 | `HasText()` | hasText | ✅ | ✅ |  |
@@ -53,7 +53,7 @@ Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payl
 | `IsNumeric()` | isNumeric | ✅ | ✅ |  |
 | `IsNumericFullRange()` | isNumeric | ✅ | ✅ |  |
 | `IsPassword()` | isPassword | ✅ | ✅ |  |
-| `IsSecureText()` | isSecure | ✅ | ✅ | secret for aspect: Enum.SecretAspect.SecureText |
+| `IsSecureText()` | isSecure | ✅ | ✅ | secret for aspect: 16 |
 | `ResetInputMode()` |  | ✅ | ✅ |  |
 | `SetAlphabeticOnly(enabled)` |  | ✅ | ✅ |  |
 | `SetAltArrowKeyMode(altMode)` |  | ✅ | ✅ |  |
@@ -136,13 +136,13 @@ GetBlinkSpeed() -> cursorBlinkSpeedSec: number
 ```lua
 GetCursorPosition() -> cursorPosition: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Cursor, Enum.SecretAspect.Text
+Flags: secret for aspect: 1024, 8
 
 #### GetDisplayText
 ```lua
 GetDisplayText() -> displayText: string
 ```
-Flags: secret for aspect: Enum.SecretAspect.Text
+Flags: secret for aspect: 8
 
 #### GetFont
 ```lua
@@ -208,7 +208,7 @@ GetNumLines() -> lines: number
 ```lua
 GetNumber() -> number: number?
 ```
-Flags: secret for aspect: Enum.SecretAspect.Text
+Flags: secret for aspect: 8
 
 #### GetShadowColor
 ```lua
@@ -229,7 +229,7 @@ GetSpacing() -> fontHeight: uiUnit
 ```lua
 GetText() -> text: cstring
 ```
-Flags: secret for aspect: Enum.SecretAspect.Text
+Flags: secret for aspect: 8
 
 #### GetTextColor
 ```lua
@@ -245,7 +245,7 @@ GetTextInsets() -> left: uiUnit, right: uiUnit, top: uiUnit, bottom: uiUnit
 ```lua
 GetUTF8CursorPosition() -> cursorPosition: number
 ```
-Flags: secret for aspect: Enum.SecretAspect.Cursor, Enum.SecretAspect.Text
+Flags: secret for aspect: 1024, 8
 
 #### GetVisibleTextByteLimit
 ```lua
@@ -323,7 +323,7 @@ IsPassword() -> isPassword: bool
 ```lua
 IsSecureText() -> isSecure: bool
 ```
-Flags: secret for aspect: Enum.SecretAspect.SecureText
+Flags: secret for aspect: 16
 
 #### ResetInputMode
 ```lua
