@@ -4,7 +4,7 @@ Source: Blizzard's generated API docs, Retail 12.1.7 (build 71401). Forever stat
 
 Legend: ✅ yes = listed by `/api` in Forever. ❌ no = confirmed missing. ⚠️ not seen = inside the range checked in game but not listed, so probably missing. ❔ unverified = not checked yet.
 
-Forever: 85 confirmed, 0 not seen, 2 missing, 247 unverified.
+Forever: 86 confirmed, 0 not seen, 2 missing, 246 unverified.
 
 Widget (frame/region) APIs are in [widgets/](widgets/).
 
@@ -194,7 +194,7 @@ Widget (frame/region) APIs are in [widgets/](widgets/).
 | [LuaStringExtensions](systems/LuaStringExtensions.md) | `string` | 6 | 0 | ❔ unverified |
 | [LuaTableExtensions](systems/LuaTableExtensions.md) | `table` | 12 | 0 | ❔ unverified |
 | [MacOptions](systems/MacOptions.md) | `C_MacOptions` | 10 | 0 | ❔ unverified |
-| [MailInfo](systems/MailInfo.md) | `C_Mail` | 6 | 14 | ❔ unverified |
+| [MailInfo](systems/MailInfo.md) | `C_Mail` | 6 | 14 | ✅ yes (full list checked) |
 | [MajorFactionsUI](systems/MajorFactionsUI.md) | `C_MajorFactions` | 14 | 4 | ❔ unverified |
 | [MapExplorationInfo](systems/MapExplorationInfo.md) | `C_MapExplorationInfo` | 2 | 1 | ❔ unverified |
 | [MapUI](systems/MapUI.md) | `C_Map` | 40 | 7 | ❔ unverified |

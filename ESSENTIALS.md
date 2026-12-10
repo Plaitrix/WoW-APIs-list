@@ -61,15 +61,15 @@ Links go to the full system page (Retail 12.1.7 (build 71401)).
 
 | API | Kind | System | Forever |
 |---|---|---|---|
-| `MAIL_SHOW` | event | [MailInfo](systems/MailInfo.md) | ❔ unverified |
-| `MAIL_CLOSED` | event | [MailInfo](systems/MailInfo.md) | ❔ unverified |
-| `MAIL_INBOX_UPDATE` | event | [MailInfo](systems/MailInfo.md) | ❔ unverified |
+| `MAIL_SHOW` | event | [MailInfo](systems/MailInfo.md) | ✅ yes |
+| `MAIL_CLOSED` | event | [MailInfo](systems/MailInfo.md) | ✅ yes |
+| `MAIL_INBOX_UPDATE` | event | [MailInfo](systems/MailInfo.md) | ✅ yes |
 | `GetInboxNumItems` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getinboxnumitems) | ❔ unverified |
 | `GetInboxHeaderInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getinboxheaderinfo) | ❔ unverified |
 | `GetInboxInvoiceInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getinboxinvoiceinfo) | ❔ unverified |
 | `TakeInboxMoney` | function | 📜 [legacy global](LEGACY_GLOBALS.md#takeinboxmoney) | ❔ unverified |
 | `TakeInboxItem` | function | 📜 [legacy global](LEGACY_GLOBALS.md#takeinboxitem) | ❔ unverified |
-| `C_Mail.HasInboxMoney` | function | [MailInfo](systems/MailInfo.md) | ❔ unverified |
+| `C_Mail.HasInboxMoney` | function | [MailInfo](systems/MailInfo.md) | ✅ yes |
 | `AUCTION_HOUSE_SHOW` | event | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
 | `AUCTION_HOUSE_CLOSED` | event | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
 | `C_AuctionHouse.GetOwnedAuctions` | function | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |

@@ -1,7 +1,8 @@
 # MailInfo (`C_Mail`)
 
 - **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Forever:** ✅ yes
+- **Forever full check (2026-12-10):** 6 functions, 14 events. Identical to Retail.
 
 ## Functions
 
