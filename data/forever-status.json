@@ -7,6 +7,7 @@
   "ZoneScript"
  ],
  "seen": [
+  "Container",
   "Loot",
   "LootFrame",
   "LootHistory",
@@ -225,6 +226,13 @@
    "functions": 2,
    "events": 1,
    "tables": 2,
+   "result": "Identical to Retail."
+  },
+  "Container": {
+   "date": "2026-12-10",
+   "functions": 47,
+   "events": 17,
+   "tables": 5,
    "result": "Identical to Retail."
   }
  }

@@ -4,7 +4,7 @@ Source: Blizzard's generated API docs, Retail 12.1.7 (build 71401). Forever stat
 
 Legend: ✅ yes = listed by `/api` in Forever. ❌ no = confirmed missing. ⚠️ not seen = inside the range checked in game but not listed, so probably missing. ❔ unverified = not checked yet.
 
-Forever: 89 confirmed, 0 not seen, 2 missing, 243 unverified.
+Forever: 90 confirmed, 0 not seen, 2 missing, 242 unverified.
 
 Widget (frame/region) APIs are in [widgets/](widgets/).
 
@@ -75,7 +75,7 @@ Widget (frame/region) APIs are in [widgets/](widgets/).
 | [ConnectionScript](systems/ConnectionScript.md) | _global_ | 13 | 0 | ❔ unverified |
 | [Console](systems/Console.md) | _global_ | 10 | 7 | ❔ unverified |
 | [ConsoleScriptCollection](systems/ConsoleScriptCollection.md) | `C_ConsoleScriptCollection` | 4 | 0 | ❔ unverified |
-| [Container](systems/Container.md) | `C_Container` | 47 | 17 | ❔ unverified |
+| [Container](systems/Container.md) | `C_Container` | 47 | 17 | ✅ yes (full list checked) |
 | [ContentTracking](systems/ContentTracking.md) | `C_ContentTracking` | 18 | 5 | ❔ unverified |
 | [ContributionCollector](systems/ContributionCollector.md) | `C_ContributionCollector` | 18 | 4 | ❔ unverified |
 | [CooldownViewer](systems/CooldownViewer.md) | `C_CooldownViewer` | 7 | 3 | ❔ unverified |

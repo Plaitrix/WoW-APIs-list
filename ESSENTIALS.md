@@ -51,11 +51,11 @@ Links go to the full system page (Retail 12.1.7 (build 71401)).
 
 | API | Kind | System | Forever |
 |---|---|---|---|
-| `C_Container.GetContainerNumSlots` | function | [Container](systems/Container.md) | ❔ unverified |
-| `C_Container.GetContainerItemInfo` | function | [Container](systems/Container.md) | ❔ unverified |
-| `C_Container.GetContainerItemLink` | function | [Container](systems/Container.md) | ❔ unverified |
-| `BAG_UPDATE` | event | [Container](systems/Container.md) | ❔ unverified |
-| `BAG_UPDATE_DELAYED` | event | [Container](systems/Container.md) | ❔ unverified |
+| `C_Container.GetContainerNumSlots` | function | [Container](systems/Container.md) | ✅ yes |
+| `C_Container.GetContainerItemInfo` | function | [Container](systems/Container.md) | ✅ yes |
+| `C_Container.GetContainerItemLink` | function | [Container](systems/Container.md) | ✅ yes |
+| `BAG_UPDATE` | event | [Container](systems/Container.md) | ✅ yes |
+| `BAG_UPDATE_DELAYED` | event | [Container](systems/Container.md) | ✅ yes |
 
 ## Mail and auction house
 
