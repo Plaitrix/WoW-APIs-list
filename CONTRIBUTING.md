@@ -1,0 +1,29 @@
+# Contributing
+
+Thanks for helping! The most valuable thing right now is **checking which systems exist in WoW Forever**.
+
+## 1. Verify Forever systems (no coding needed)
+1. Log in to WoW Forever and type `/api system list`.
+2. Compare what you see with the ❔ rows in [INDEX.md](INDEX.md).
+3. Open an issue with the **Forever verification** template and paste the names (or screenshots), or edit `data/forever-status.json` directly:
+   - add names you saw to `"seen"`,
+   - add names you confirmed are missing to `"absent"`,
+   - widen `"covered_range"` if you checked a full alphabetical range. Note `/api` sorts by plain ASCII, so uppercase comes first (`TTSSettings` before `TalkingHead`).
+4. Mention the client version (`/dump GetBuildInfo()`).
+
+To check a single function or global: `/dump type(C_Loot.GetLootRollDuration)` prints `function` if it exists.
+
+## 2. Fix hand-written pages
+These are written by people and PRs are welcome:
+- [LEGACY_GLOBALS.md](LEGACY_GLOBALS.md): mark a global ✅ when you've confirmed it in game, or fix a signature.
+- [thirdparty/](thirdparty/): TSM and Auctionator APIs. Check against the addon's own source.
+- [notes/](notes/): guides and gotchas.
+- `data/essentials.json`: the feature list behind [ESSENTIALS.md](ESSENTIALS.md).
+
+## 3. Don't hand-edit generated files
+`INDEX.md`, `FUNCTIONS.md`, `EVENTS.md`, `ESSENTIALS.md`, `systems/`, `widgets/` and `data/api.json` are rebuilt by `tools/build.py`. Change the inputs (`data/*.json` or the script), then rebuild as described in [tools/README.md](tools/README.md), and commit both.
+
+## Pull requests
+- One topic per PR.
+- Say how you checked it (in-game command, client version, source file).
+- Don't paste large chunks of Blizzard UI code. Names, signatures and short examples are fine.

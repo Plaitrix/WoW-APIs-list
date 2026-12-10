@@ -1,0 +1,43 @@
+# AssistedCombat (`C_AssistedCombat`)
+
+- **Retail:** ✅ in Retail 12.1.7 (build 71401)
+- **Forever:** ❔ unverified
+
+## Functions
+
+| Function | Returns | Flags |
+|---|---|---|
+| `C_AssistedCombat.GetActionSpell()` | spellID |  |
+| `C_AssistedCombat.GetNextCastSpell(checkForVisibleButton)` | spellID |  |
+| `C_AssistedCombat.GetRotationSpells()` | spellIDs |  |
+| `C_AssistedCombat.IsAvailable()` | isAvailable, failureReason |  |
+
+### Signatures
+
+#### C_AssistedCombat.GetActionSpell
+```lua
+C_AssistedCombat.GetActionSpell() -> spellID: number?
+```
+
+#### C_AssistedCombat.GetNextCastSpell
+```lua
+C_AssistedCombat.GetNextCastSpell(checkForVisibleButton: bool) -> spellID: number?
+```
+Flags: secret args only when untainted
+
+#### C_AssistedCombat.GetRotationSpells
+```lua
+C_AssistedCombat.GetRotationSpells() -> spellIDs: number[]
+```
+
+#### C_AssistedCombat.IsAvailable
+```lua
+C_AssistedCombat.IsAvailable() -> isAvailable: bool, failureReason: string
+```
+
+## Events
+
+| Event | Payload | Notes |
+|---|---|---|
+| `ASSISTED_COMBAT_ACTION_SPELL_CAST` |  |  |
+
