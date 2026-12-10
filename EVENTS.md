@@ -1022,9 +1022,9 @@
 | `MERCHANT_FILTER_ITEM_UPDATE` | [MerchantFrame](systems/MerchantFrame.md) | ❔ unverified |
 | `MERCHANT_SHOW` | [MerchantFrame](systems/MerchantFrame.md) | ❔ unverified |
 | `MERCHANT_UPDATE` | [MerchantFrame](systems/MerchantFrame.md) | ❔ unverified |
-| `MINIMAP_PING` | [Minimap](systems/Minimap.md) | ❔ unverified |
-| `MINIMAP_UPDATE_TRACKING` | [Minimap](systems/Minimap.md) | ❔ unverified |
-| `MINIMAP_UPDATE_ZOOM` | [Minimap](systems/Minimap.md) | ❔ unverified |
+| `MINIMAP_PING` | [Minimap](systems/Minimap.md) | ✅ yes |
+| `MINIMAP_UPDATE_TRACKING` | [Minimap](systems/Minimap.md) | ✅ yes |
+| `MINIMAP_UPDATE_ZOOM` | [Minimap](systems/Minimap.md) | ✅ yes |
 | `MIN_EXPANSION_LEVEL_UPDATED` | [Expansion](systems/Expansion.md) | ❔ unverified |
 | `MIRROR_TIMER_PAUSE` | [Unit](systems/Unit.md) | ✅ yes |
 | `MIRROR_TIMER_START` | [Unit](systems/Unit.md) | ✅ yes |
@@ -1201,7 +1201,7 @@
 | `PLAYER_GUILD_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
 | `PLAYER_HOUSE_LIST_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
 | `PLAYER_IMPULSE_APPLIED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_INSIDE_QUEST_BLOB_STATE_CHANGED` | [Minimap](systems/Minimap.md) | ❔ unverified |
+| `PLAYER_INSIDE_QUEST_BLOB_STATE_CHANGED` | [Minimap](systems/Minimap.md) | ✅ yes |
 | `PLAYER_INTERACTION_MANAGER_FRAME_HIDE` | [PlayerInteractionManager](systems/PlayerInteractionManager.md) | ❔ unverified |
 | `PLAYER_INTERACTION_MANAGER_FRAME_SHOW` | [PlayerInteractionManager](systems/PlayerInteractionManager.md) | ❔ unverified |
 | `PLAYER_IN_COMBAT_CHANGED` | [PlayerScript](systems/PlayerScript.md) | ❔ unverified |

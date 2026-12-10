@@ -1,7 +1,8 @@
 # Minimap (`C_Minimap`)
 
 - **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Forever:** ✅ yes
+- **Forever full check (2026-12-10):** 23 functions, 4 events, 2 tables. Identical to Retail.
 
 ## Functions
 

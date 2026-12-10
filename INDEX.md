@@ -4,7 +4,7 @@ Source: Blizzard's generated API docs, Retail 12.1.7 (build 71401). Forever stat
 
 Legend: ✅ yes = listed by `/api` in Forever. ❌ no = confirmed missing. ⚠️ not seen = inside the range checked in game but not listed, so probably missing. ❔ unverified = not checked yet.
 
-Forever: 86 confirmed, 0 not seen, 2 missing, 246 unverified.
+Forever: 87 confirmed, 0 not seen, 2 missing, 245 unverified.
 
 Widget (frame/region) APIs are in [widgets/](widgets/).
 
@@ -200,7 +200,7 @@ Widget (frame/region) APIs are in [widgets/](widgets/).
 | [MapUI](systems/MapUI.md) | `C_Map` | 40 | 7 | ❔ unverified |
 | [MawBuffs](systems/MawBuffs.md) | `C_MawBuffs` | 2 | 0 | ❔ unverified |
 | [MerchantFrame](systems/MerchantFrame.md) | `C_MerchantFrame` | 7 | 4 | ❔ unverified |
-| [Minimap](systems/Minimap.md) | `C_Minimap` | 23 | 4 | ❔ unverified |
+| [Minimap](systems/Minimap.md) | `C_Minimap` | 23 | 4 | ✅ yes (full list checked) |
 | [MirrorTimer](systems/MirrorTimer.md) | _global_ | 2 | 0 | ❔ unverified |
 | [ModelInfo](systems/ModelInfo.md) | `C_ModelInfo` | 8 | 1 | ❔ unverified |
 | [MountJournal](systems/MountJournal.md) | `C_MountJournal` | 50 | 4 | ❔ unverified |
