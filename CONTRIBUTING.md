@@ -5,7 +5,7 @@ Thanks for helping! The most valuable thing right now is **checking which system
 ## 1. Verify Forever systems (no coding needed)
 1. Log in to WoW Forever and type `/api system list`.
 2. Compare what you see with the ❔ rows in [INDEX.md](INDEX.md).
-3. For a single system, `/api <SystemName> list` shows every function and event. If it matches Retail, add it under `"systems_checked_in_full"`.
+3. For a single system, `/api <SystemName> list` shows every function, event and table. Paste the output into a text file and run `python tools/mark_checked.py dump.txt`: it compares it with Retail and records the result. Or just paste the output into an issue.
 4. Open an issue with the **Forever verification** template and paste the names (or screenshots), or edit `data/forever-status.json` directly:
    - add names you saw to `"seen"`,
    - add names you confirmed are missing to `"absent"`,

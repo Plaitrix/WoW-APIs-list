@@ -983,7 +983,7 @@
 | `LOOT_HISTORY_UPDATE_ENCOUNTER` | [LootHistory](systems/LootHistory.md) | ✅ yes |
 | `LOOT_ITEM_AVAILABLE` | [Loot](systems/Loot.md) | ✅ yes |
 | `LOOT_ITEM_ROLL_WON` | [Loot](systems/Loot.md) | ✅ yes |
-| `LOOT_JOURNAL_ITEM_UPDATE` | [LootJournal](systems/LootJournal.md) | ❔ unverified |
+| `LOOT_JOURNAL_ITEM_UPDATE` | [LootJournal](systems/LootJournal.md) | ✅ yes |
 | `LOOT_OPENED` | [Loot](systems/Loot.md) | ✅ yes |
 | `LOOT_READY` | [Loot](systems/Loot.md) | ✅ yes |
 | `LOOT_ROLLS_COMPLETE` | [Loot](systems/Loot.md) | ✅ yes |

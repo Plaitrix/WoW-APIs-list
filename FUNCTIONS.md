@@ -2509,8 +2509,8 @@
 | `C_LootHistory.GetLootHistoryTime` | [LootHistory](systems/LootHistory.md) | ✅ yes |
 | `C_LootHistory.GetSortedDropsForEncounter` | [LootHistory](systems/LootHistory.md) | ✅ yes |
 | `C_LootHistory.GetSortedInfoForDrop` | [LootHistory](systems/LootHistory.md) | ✅ yes |
-| `C_LootJournal.GetItemSetItems` | [LootJournal](systems/LootJournal.md) | ❔ unverified |
-| `C_LootJournal.GetItemSets` | [LootJournal](systems/LootJournal.md) | ❔ unverified |
+| `C_LootJournal.GetItemSetItems` | [LootJournal](systems/LootJournal.md) | ✅ yes |
+| `C_LootJournal.GetItemSets` | [LootJournal](systems/LootJournal.md) | ✅ yes |
 | `C_LoreText.RequestLoreTextForCampaignID` | [LoreText](systems/LoreText.md) | ❔ unverified |
 | `C_LossOfControl.GetActiveLossOfControlData` | [LossOfControl](systems/LossOfControl.md) | ❔ unverified |
 | `C_LossOfControl.GetActiveLossOfControlDataByUnit` | [LossOfControl](systems/LossOfControl.md) | ❔ unverified |

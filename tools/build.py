@@ -252,7 +252,8 @@ def main():
             f.write(render_system(t, a.label, st, kind, fs.get("systems_checked_in_full", {}).get(t["Name"])))
         nf, ne = len(t.get("Functions") or []), len(t.get("Events") or [])
         if kind == "systems":
-            mark = BADGE[st] + (" (full list checked)" if t["Name"] in fs.get("systems_checked_in_full", {}) else "")
+            full = fs.get("systems_checked_in_full", {}).get(t["Name"])
+            mark = BADGE[st] + ((" (full list checked)" if full["result"].startswith("Identical") else " (full list checked, differs)") if full else "")
             idx_rows.append(f"| [{t['Name']}]({path}) | {('`'+t['Namespace']+'`') if t.get('Namespace') else '_global_'} | {nf} | {ne} | {mark} |")
         ns = t.get("Namespace")
         for fn in t.get("Functions") or []:

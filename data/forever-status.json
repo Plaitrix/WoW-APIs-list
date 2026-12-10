@@ -10,6 +10,7 @@
   "Loot",
   "LootFrame",
   "LootHistory",
+  "LootJournal",
   "SecretUtil",
   "SecureTransfer",
   "SettingsUtil",
@@ -168,6 +169,13 @@
    "events": 5,
    "tables": 5,
    "result": "Identical to Retail 12.1.7."
+  },
+  "LootJournal": {
+   "date": "2026-12-10",
+   "functions": 2,
+   "events": 1,
+   "tables": 2,
+   "result": "Identical to Retail."
   }
  }
 }

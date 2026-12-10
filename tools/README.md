@@ -26,3 +26,4 @@ A Forever export would let us generate Forever pages directly instead of marking
 |---|---|
 | `data/forever-status.json` | Which systems were seen (or confirmed missing) in Forever via `/api` |
 | `data/essentials.json` | Feature groups for ESSENTIALS.md |
+| `tools/mark_checked.py` | Paste Forever `/api <System> list` output into a file, run this to compare it with Retail and record it, then rerun `build.py` |
