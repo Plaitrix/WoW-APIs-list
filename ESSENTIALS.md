@@ -9,10 +9,10 @@ Links go to the full system page (Retail 12.1.7 (build 71401)).
 
 | API | Kind | System | Forever |
 |---|---|---|---|
-| `LOOT_READY` | event | [Loot](systems/Loot.md) | ❔ unverified |
-| `LOOT_OPENED` | event | [Loot](systems/Loot.md) | ❔ unverified |
-| `LOOT_SLOT_CLEARED` | event | [Loot](systems/Loot.md) | ❔ unverified |
-| `LOOT_CLOSED` | event | [Loot](systems/Loot.md) | ❔ unverified |
+| `LOOT_READY` | event | [Loot](systems/Loot.md) | ✅ yes |
+| `LOOT_OPENED` | event | [Loot](systems/Loot.md) | ✅ yes |
+| `LOOT_SLOT_CLEARED` | event | [Loot](systems/Loot.md) | ✅ yes |
+| `LOOT_CLOSED` | event | [Loot](systems/Loot.md) | ✅ yes |
 | `GetNumLootItems` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getnumlootitems) | ❔ unverified |
 | `GetLootSlotInfo` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslotinfo) | ❔ unverified |
 | `GetLootSlotLink` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getlootslotlink) | ❔ unverified |
@@ -21,9 +21,9 @@ Links go to the full system page (Retail 12.1.7 (build 71401)).
 | `IsFishingLoot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#isfishingloot) | ❔ unverified |
 | `LootSlot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#lootslot) | ❔ unverified |
 | `CloseLoot` | function | 📜 [legacy global](LEGACY_GLOBALS.md#closeloot) | ❔ unverified |
-| `C_Loot.IsLegacyLootModeEnabled` | function | [Loot](systems/Loot.md) | ❔ unverified |
+| `C_Loot.IsLegacyLootModeEnabled` | function | [Loot](systems/Loot.md) | ✅ yes |
 | `CHAT_MSG_LOOT` | event | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `ENCOUNTER_LOOT_RECEIVED` | event | [Loot](systems/Loot.md) | ❔ unverified |
+| `ENCOUNTER_LOOT_RECEIVED` | event | [Loot](systems/Loot.md) | ✅ yes |
 
 ## Gold and money
 

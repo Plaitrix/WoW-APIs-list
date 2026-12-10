@@ -2501,8 +2501,8 @@
 | `C_Log.LogMessage` | [Log](systems/Log.md) | ❔ unverified |
 | `C_Log.LogMessageWithPriority` | [Log](systems/Log.md) | ❔ unverified |
 | `C_Log.LogWarningMessage` | [Log](systems/Log.md) | ❔ unverified |
-| `C_Loot.GetLootRollDuration` | [Loot](systems/Loot.md) | ❔ unverified |
-| `C_Loot.IsLegacyLootModeEnabled` | [Loot](systems/Loot.md) | ❔ unverified |
+| `C_Loot.GetLootRollDuration` | [Loot](systems/Loot.md) | ✅ yes |
+| `C_Loot.IsLegacyLootModeEnabled` | [Loot](systems/Loot.md) | ✅ yes |
 | `C_LootFrame.TryAutoLoot` | [LootFrame](systems/LootFrame.md) | ❔ unverified |
 | `C_LootHistory.GetAllEncounterInfos` | [LootHistory](systems/LootHistory.md) | ❔ unverified |
 | `C_LootHistory.GetInfoForEncounter` | [LootHistory](systems/LootHistory.md) | ❔ unverified |

@@ -7,6 +7,7 @@
   "ZoneScript"
  ],
  "seen": [
+  "Loot",
   "SecretUtil",
   "SecureTransfer",
   "SettingsUtil",
@@ -144,5 +145,13 @@
   "TSM_API.GetCustomPriceValue": "used by Ledger of Azeroth, TSM confirmed working in Forever",
   "TSM_API.ToItemString": "used by Ledger of Azeroth",
   "Auctionator.API.v1.GetAuctionPriceByItemLink": "used by Ledger of Azeroth, Auctionator confirmed working in Forever"
+ },
+ "systems_checked_in_full": {
+  "Loot": {
+   "date": "2026-12-10",
+   "functions": 2,
+   "events": 37,
+   "result": "Identical to Retail 12.1.7 (same functions, events and payloads)."
+  }
  }
 }

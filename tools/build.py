@@ -152,12 +152,14 @@ def render_fields(lines, fields):
         if f.get("Documentation"): note.append(" ".join(f["Documentation"]))
         lines.append(f"| `{f['Name']}` | {esc(type_str(f))} | {esc('; '.join(map(str, note)))} |")
 
-def render_system(t, label, fs_status, kind):
+def render_system(t, label, fs_status, kind, full=None):
     ns = t.get("Namespace")
     prefix = (ns + ".") if ns else ""
     L = [f"# {t['Name']}" + (f" (`{ns}`)" if ns else " (global functions)" if t.get("Functions") else ""), ""]
     L.append(f"- **Retail:** ✅ in {label}")
-    L.append(f"- **Forever:** {BADGE[fs_status]}" + (" (system listed by `/api` in Forever)" if fs_status == "yes" else ""))
+    L.append(f"- **Forever:** {BADGE[fs_status]}" + (" (system listed by `/api` in Forever)" if fs_status == "yes" and not full else ""))
+    if full:
+        L.append(f"- **Forever full check ({full['date']}):** {full['functions']} functions, {full['events']} events. {full['result']}")
     if t.get("Environment") and t["Environment"] != "All": L.append(f"- **Environment:** {t['Environment']}")
     L.append("")
     fns = t.get("Functions") or []
@@ -247,10 +249,11 @@ def main():
         fname = slug(t["Name"]) if names.count(t["Name"]) == 1 else f"{slug(t['Name'])}-{slug(t.get('Namespace') or 'global')}"
         path = f"{kind}/{fname}.md"
         with open(os.path.join(ROOT, path), "w", encoding="utf-8") as f:
-            f.write(render_system(t, a.label, st, kind))
+            f.write(render_system(t, a.label, st, kind, fs.get("systems_checked_in_full", {}).get(t["Name"])))
         nf, ne = len(t.get("Functions") or []), len(t.get("Events") or [])
         if kind == "systems":
-            idx_rows.append(f"| [{t['Name']}]({path}) | {('`'+t['Namespace']+'`') if t.get('Namespace') else '_global_'} | {nf} | {ne} | {BADGE[st]} |")
+            mark = BADGE[st] + (" (full list checked)" if t["Name"] in fs.get("systems_checked_in_full", {}) else "")
+            idx_rows.append(f"| [{t['Name']}]({path}) | {('`'+t['Namespace']+'`') if t.get('Namespace') else '_global_'} | {nf} | {ne} | {mark} |")
         ns = t.get("Namespace")
         for fn in t.get("Functions") or []:
             all_fns.append((f"{ns+'.' if ns else ''}{fn['Name']}", t["Name"], path, st))
