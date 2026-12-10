@@ -12,6 +12,8 @@
   "LootHistory",
   "LootJournal",
   "MailInfo",
+  "MapExplorationInfo",
+  "MapUI",
   "Minimap",
   "SecretUtil",
   "SecureTransfer",
@@ -199,6 +201,20 @@
    "date": "2026-12-10",
    "functions": 23,
    "events": 4,
+   "tables": 2,
+   "result": "Identical to Retail."
+  },
+  "MapUI": {
+   "date": "2026-12-10",
+   "functions": 40,
+   "events": 7,
+   "tables": 6,
+   "result": "Identical to Retail."
+  },
+  "MapExplorationInfo": {
+   "date": "2026-12-10",
+   "functions": 2,
+   "events": 1,
    "tables": 2,
    "result": "Identical to Retail."
   }

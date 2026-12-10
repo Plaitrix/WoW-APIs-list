@@ -1012,7 +1012,7 @@
 | `MAJOR_FACTION_INTERACTION_STARTED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ❔ unverified |
 | `MAJOR_FACTION_RENOWN_LEVEL_CHANGED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ❔ unverified |
 | `MAJOR_FACTION_UNLOCKED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ❔ unverified |
-| `MAP_EXPLORATION_UPDATED` | [MapExplorationInfo](systems/MapExplorationInfo.md) | ❔ unverified |
+| `MAP_EXPLORATION_UPDATED` | [MapExplorationInfo](systems/MapExplorationInfo.md) | ✅ yes |
 | `MASTERY_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
 | `MAX_EXPANSION_LEVEL_UPDATED` | [Expansion](systems/Expansion.md) | ❔ unverified |
 | `MAX_SPELL_START_RECOVERY_OFFSET_CHANGED` | [SpellBook](systems/SpellBook.md) | ✅ yes |
@@ -1063,7 +1063,7 @@
 | `NEW_RUNEFORGE_POWER_ADDED` | [LegendaryCrafting](systems/LegendaryCrafting.md) | ❔ unverified |
 | `NEW_TOY_ADDED` | [ToyBoxInfo](systems/ToyBoxInfo.md) | ✅ yes |
 | `NEW_WARBAND_SCENE_ADDED` | [WarbandSceneInfo](systems/WarbandSceneInfo.md) | ✅ yes |
-| `NEW_WMO_CHUNK` | [MapUI](systems/MapUI.md) | ❔ unverified |
+| `NEW_WMO_CHUNK` | [MapUI](systems/MapUI.md) | ✅ yes |
 | `NOTCHED_DISPLAY_MODE_CHANGED` | [UI](systems/UI.md) | ✅ yes |
 | `NOTIFY_CHAT_SUPPRESSED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
 | `NOTIFY_PVP_AFK_RESULT` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
@@ -1217,7 +1217,7 @@
 | `PLAYER_LOGOUT` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
 | `PLAYER_LOOT_SPEC_UPDATED` | [Loot](systems/Loot.md) | ✅ yes |
 | `PLAYER_LOSES_VEHICLE_DATA` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `PLAYER_MAP_CHANGED` | [MapUI](systems/MapUI.md) | ❔ unverified |
+| `PLAYER_MAP_CHANGED` | [MapUI](systems/MapUI.md) | ✅ yes |
 | `PLAYER_MAX_LEVEL_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
 | `PLAYER_MONEY` | [CurrencySystem](systems/CurrencySystem.md) | ❔ unverified |
 | `PLAYER_MOUNT_DISPLAY_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
@@ -1727,7 +1727,7 @@
 | `UPDATE_VEHICLE_ACTIONBAR` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
 | `UPDATE_WEB_TICKET` | [GMTicketInfo](systems/GMTicketInfo.md) | ❔ unverified |
 | `URL_TEXTURE_REQUEST_RESULT` | [TextureUtils](systems/TextureUtils.md) | ✅ yes |
-| `USER_WAYPOINT_UPDATED` | [MapUI](systems/MapUI.md) | ❔ unverified |
+| `USER_WAYPOINT_UPDATED` | [MapUI](systems/MapUI.md) | ✅ yes |
 | `USE_BIND_CONFIRM` | [Item](systems/Item.md) | ❔ unverified |
 | `USE_COMBINED_BAGS_CHANGED` | [Container](systems/Container.md) | ❔ unverified |
 | `USE_GLYPH` | [GlyphInfo](systems/GlyphInfo.md) | ❔ unverified |
@@ -1815,13 +1815,13 @@
 | `WHO_LIST_UPDATE` | [FriendList](systems/FriendList.md) | ❔ unverified |
 | `WORLD_CURSOR_TOOLTIP_UPDATE` | [Cursor](systems/Cursor.md) | ❔ unverified |
 | `WORLD_LOOT_OBJECT_INFO_UPDATED` | [WorldLootObject](systems/WorldLootObject.md) | ✅ yes |
-| `WORLD_MAP_OPEN` | [MapUI](systems/MapUI.md) | ❔ unverified |
+| `WORLD_MAP_OPEN` | [MapUI](systems/MapUI.md) | ✅ yes |
 | `WORLD_PVP_QUEUE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
 | `WORLD_QUEST_COMPLETED_BY_SPELL` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
 | `WORLD_STATE_TIMER_START` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ yes |
 | `WORLD_STATE_TIMER_STOP` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ yes |
 | `WOW_HACK_STAT_POINTS_CHANGED` | [WoWHackCharacterStats](systems/WoWHackCharacterStats.md) | ❌ no |
 | `WOW_MOUSE_NOT_FOUND` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `ZONE_CHANGED` | [MapUI](systems/MapUI.md) | ❔ unverified |
-| `ZONE_CHANGED_INDOORS` | [MapUI](systems/MapUI.md) | ❔ unverified |
-| `ZONE_CHANGED_NEW_AREA` | [MapUI](systems/MapUI.md) | ❔ unverified |
+| `ZONE_CHANGED` | [MapUI](systems/MapUI.md) | ✅ yes |
+| `ZONE_CHANGED_INDOORS` | [MapUI](systems/MapUI.md) | ✅ yes |
+| `ZONE_CHANGED_NEW_AREA` | [MapUI](systems/MapUI.md) | ✅ yes |

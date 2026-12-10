@@ -4,7 +4,7 @@ Source: Blizzard's generated API docs, Retail 12.1.7 (build 71401). Forever stat
 
 Legend: ✅ yes = listed by `/api` in Forever. ❌ no = confirmed missing. ⚠️ not seen = inside the range checked in game but not listed, so probably missing. ❔ unverified = not checked yet.
 
-Forever: 87 confirmed, 0 not seen, 2 missing, 245 unverified.
+Forever: 89 confirmed, 0 not seen, 2 missing, 243 unverified.
 
 Widget (frame/region) APIs are in [widgets/](widgets/).
 
@@ -196,8 +196,8 @@ Widget (frame/region) APIs are in [widgets/](widgets/).
 | [MacOptions](systems/MacOptions.md) | `C_MacOptions` | 10 | 0 | ❔ unverified |
 | [MailInfo](systems/MailInfo.md) | `C_Mail` | 6 | 14 | ✅ yes (full list checked) |
 | [MajorFactionsUI](systems/MajorFactionsUI.md) | `C_MajorFactions` | 14 | 4 | ❔ unverified |
-| [MapExplorationInfo](systems/MapExplorationInfo.md) | `C_MapExplorationInfo` | 2 | 1 | ❔ unverified |
-| [MapUI](systems/MapUI.md) | `C_Map` | 40 | 7 | ❔ unverified |
+| [MapExplorationInfo](systems/MapExplorationInfo.md) | `C_MapExplorationInfo` | 2 | 1 | ✅ yes (full list checked) |
+| [MapUI](systems/MapUI.md) | `C_Map` | 40 | 7 | ✅ yes (full list checked) |
 | [MawBuffs](systems/MawBuffs.md) | `C_MawBuffs` | 2 | 0 | ❔ unverified |
 | [MerchantFrame](systems/MerchantFrame.md) | `C_MerchantFrame` | 7 | 4 | ❔ unverified |
 | [Minimap](systems/Minimap.md) | `C_Minimap` | 23 | 4 | ✅ yes (full list checked) |

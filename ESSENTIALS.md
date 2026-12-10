@@ -114,10 +114,10 @@ Links go to the full system page (Retail 12.1.7 (build 71401)).
 | `GetRealZoneText` | function | [ZoneScript](systems/ZoneScript.md) | ✅ yes |
 | `GetZoneText` | function | [ZoneScript](systems/ZoneScript.md) | ✅ yes |
 | `GetSubZoneText` | function | [ZoneScript](systems/ZoneScript.md) | ✅ yes |
-| `ZONE_CHANGED_NEW_AREA` | event | [MapUI](systems/MapUI.md) | ❔ unverified |
-| `C_Map.GetBestMapForUnit` | function | [MapUI](systems/MapUI.md) | ❔ unverified |
-| `C_Map.GetPlayerMapPosition` | function | [MapUI](systems/MapUI.md) | ❔ unverified |
-| `C_Map.GetMapInfo` | function | [MapUI](systems/MapUI.md) | ❔ unverified |
+| `ZONE_CHANGED_NEW_AREA` | event | [MapUI](systems/MapUI.md) | ✅ yes |
+| `C_Map.GetBestMapForUnit` | function | [MapUI](systems/MapUI.md) | ✅ yes |
+| `C_Map.GetPlayerMapPosition` | function | [MapUI](systems/MapUI.md) | ✅ yes |
+| `C_Map.GetMapInfo` | function | [MapUI](systems/MapUI.md) | ✅ yes |
 | `GetInstanceInfo` | function | [Instance](systems/Instance.md) | ❔ unverified |
 | `C_VignetteInfo.GetVignettes` | function | [Vignette](systems/Vignette.md) | ✅ yes |
 | `C_VignetteInfo.GetVignetteInfo` | function | [Vignette](systems/Vignette.md) | ✅ yes |
