@@ -1,58 +1,60 @@
 # FrameAPICooldown (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `Clear()` |  | protected |
-| `GetCooldownDisplayDuration()` | duration | secret for aspect: Enum.SecretAspect.Cooldown |
-| `GetCooldownDuration()` | duration | secret for aspect: Enum.SecretAspect.Cooldown |
-| `GetCooldownTimes()` | start, duration | secret for aspect: Enum.SecretAspect.Cooldown |
-| `GetCountdownAbbrevThreshold()` | seconds |  |
-| `GetCountdownFontString()` | countdownString |  |
-| `GetCountdownFormatter()` | formatter |  |
-| `GetCountdownMillisecondsThreshold()` | seconds |  |
-| `GetDrawBling()` | drawBling | secret for aspect: Enum.SecretAspect.CooldownStyle |
-| `GetDrawEdge()` | drawEdge | secret for aspect: Enum.SecretAspect.CooldownStyle |
-| `GetDrawSwipe()` | drawSwipe | secret for aspect: Enum.SecretAspect.CooldownStyle |
-| `GetEdgeScale()` | edgeScale |  |
-| `GetHideCountdownNumbers()` | hideNumbers |  |
-| `GetMinimumCountdownDuration()` | milliseconds |  |
-| `GetReverse()` | reverse |  |
-| `GetRotation()` | rotationRadians |  |
-| `GetUseAuraDisplayTime()` | useAuraDisplayTime |  |
-| `IsPaused()` | isPaused |  |
-| `Pause()` |  |  |
-| `Resume()` |  |  |
-| `SetBlingTexture(texture, colorR, colorG, colorB, colorA)` |  |  |
-| `SetCooldown(start, duration, modRate)` |  | protected |
-| `SetCooldownDuration(duration, modRate)` |  | protected |
-| `SetCooldownFromDurationObject(duration, clearIfZero)` |  | protected |
-| `SetCooldownFromExpirationTime(expirationTime, duration, modRate)` |  | protected |
-| `SetCooldownUNIX(start, duration, modRate)` |  | protected |
-| `SetCountdownAbbrevThreshold(seconds)` |  |  |
-| `SetCountdownFont(fontName)` |  |  |
-| `SetCountdownFormatter([formatter])` |  |  |
-| `SetCountdownMillisecondsThreshold(seconds)` |  |  |
-| `SetDrawBling(drawBling)` |  | secret args ok |
-| `SetDrawEdge(drawEdge)` |  | secret args ok |
-| `SetDrawSwipe(drawSwipe)` |  | secret args ok |
-| `SetEdgeColor(colorR, colorG, colorB, [a])` |  | secret args ok |
-| `SetEdgeScale(scale)` |  |  |
-| `SetEdgeTexture(texture, colorR, colorG, colorB, colorA)` |  |  |
-| `SetHideCountdownNumbers(hideNumbers)` |  |  |
-| `SetMinimumCountdownDuration(milliseconds)` |  |  |
-| `SetPaused(paused)` |  |  |
-| `SetReverse(reverse)` |  |  |
-| `SetRotation(rotationRadians)` |  |  |
-| `SetSwipeColor(colorR, colorG, colorB, [a])` |  | secret args ok |
-| `SetSwipeTexture([texture], colorR, colorG, colorB, colorA)` |  |  |
-| `SetTexCoordRange(low, high)` |  |  |
-| `SetUseAuraDisplayTime(useAuraDisplayTime)` |  |  |
-| `SetUseCircularEdge(useCircularEdge)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `Clear()` |  | ✅ | ✅ | protected |
+| `GetCooldownDisplayDuration()` | duration | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Cooldown |
+| `GetCooldownDuration()` | duration | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Cooldown |
+| `GetCooldownTimes()` | start, duration | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Cooldown |
+| `GetCountdownAbbrevThreshold()` | seconds | ✅ | ✅ |  |
+| `GetCountdownFontString()` | countdownString | ✅ | ✅ |  |
+| `GetCountdownFormatter()` | formatter | ✅ | ✅ |  |
+| `GetCountdownMillisecondsThreshold()` | seconds | ✅ | ✅ |  |
+| `GetDrawBling()` | drawBling | ✅ | ✅ | secret for aspect: Enum.SecretAspect.CooldownStyle |
+| `GetDrawEdge()` | drawEdge | ✅ | ✅ | secret for aspect: Enum.SecretAspect.CooldownStyle |
+| `GetDrawSwipe()` | drawSwipe | ✅ | ✅ | secret for aspect: Enum.SecretAspect.CooldownStyle |
+| `GetEdgeScale()` | edgeScale | ✅ | ✅ |  |
+| `GetHideCountdownNumbers()` | hideNumbers | ✅ | ✅ |  |
+| `GetMinimumCountdownDuration()` | milliseconds | ✅ | ✅ |  |
+| `GetReverse()` | reverse | ✅ | ✅ |  |
+| `GetRotation()` | rotationRadians | ✅ | ✅ |  |
+| `GetUseAuraDisplayTime()` | useAuraDisplayTime | ✅ | ✅ |  |
+| `IsPaused()` | isPaused | ✅ | ✅ |  |
+| `Pause()` |  | ✅ | ✅ |  |
+| `Resume()` |  | ✅ | ✅ |  |
+| `SetBlingTexture(texture, colorR, colorG, colorB, colorA)` |  | ✅ | ✅ |  |
+| `SetCooldown(start, duration, modRate)` |  | ✅ | ✅ | protected |
+| `SetCooldownDuration(duration, modRate)` |  | ✅ | ✅ | protected |
+| `SetCooldownFromDurationObject(duration, clearIfZero)` |  | ✅ | ✅ | protected |
+| `SetCooldownFromExpirationTime(expirationTime, duration, modRate)` |  | ✅ | ✅ | protected |
+| `SetCooldownUNIX(start, duration, modRate)` |  | ✅ | ✅ | protected |
+| `SetCountdownAbbrevThreshold(seconds)` |  | ✅ | ✅ |  |
+| `SetCountdownFont(fontName)` |  | ✅ | ✅ |  |
+| `SetCountdownFormatter([formatter])` |  | ✅ | ✅ |  |
+| `SetCountdownMillisecondsThreshold(seconds)` |  | ✅ | ✅ |  |
+| `SetDrawBling(drawBling)` |  | ✅ | ✅ | secret args ok |
+| `SetDrawEdge(drawEdge)` |  | ✅ | ✅ | secret args ok |
+| `SetDrawSwipe(drawSwipe)` |  | ✅ | ✅ | secret args ok |
+| `SetEdgeColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ | secret args ok |
+| `SetEdgeScale(scale)` |  | ✅ | ✅ |  |
+| `SetEdgeTexture(texture, colorR, colorG, colorB, colorA)` |  | ✅ | ✅ |  |
+| `SetHideCountdownNumbers(hideNumbers)` |  | ✅ | ✅ |  |
+| `SetMinimumCountdownDuration(milliseconds)` |  | ✅ | ✅ |  |
+| `SetPaused(paused)` |  | ✅ | ✅ |  |
+| `SetReverse(reverse)` |  | ✅ | ✅ |  |
+| `SetRotation(rotationRadians)` |  | ✅ | ✅ |  |
+| `SetSwipeColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ | secret args ok |
+| `SetSwipeTexture([texture], colorR, colorG, colorB, colorA)` |  | ✅ | ✅ |  |
+| `SetTexCoordRange(low, high)` |  | ✅ | ✅ |  |
+| `SetUseAuraDisplayTime(useAuraDisplayTime)` |  | ✅ | ✅ |  |
+| `SetUseCircularEdge(useCircularEdge)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

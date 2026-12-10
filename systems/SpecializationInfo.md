@@ -1,43 +1,45 @@
 # SpecializationInfo (`C_SpecializationInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_SpecializationInfo.CanPlayerUsePVPTalentUI()` | canUse, failureReason |  |
-| `C_SpecializationInfo.CanPlayerUseTalentSpecUI()` | canUse, failureReason |  |
-| `C_SpecializationInfo.CanPlayerUseTalentUI()` | canUse, failureReason |  |
-| `C_SpecializationInfo.GetActiveSpecGroup([isInspect], [isPet])` | groupIndex |  |
-| `C_SpecializationInfo.GetAllClassIDs()` | allClassIDs |  |
-| `C_SpecializationInfo.GetAllSelectedPvpTalentIDs()` | selectedPvpTalentIDs |  |
-| `C_SpecializationInfo.GetClassIDFromSpecID(specID)` | classID |  |
-| `C_SpecializationInfo.GetCombatConfigIDForSpecGroup(groupIndex)` | configID |  |
-| `C_SpecializationInfo.GetInspectSelectedPvpTalent(inspectedUnit, talentIndex)` | selectedTalentID |  |
-| `C_SpecializationInfo.GetInspectSpecialization(unit)` | specializationID | secret when unit identity restricted |
-| `C_SpecializationInfo.GetNumSpecializationsForClassID(classID)` | specCount |  |
-| `C_SpecializationInfo.GetPvpTalentAlertStatus()` | hasUnspentSlot, hasNewTalent |  |
-| `C_SpecializationInfo.GetPvpTalentInfo(talentID)` | talentInfo |  |
-| `C_SpecializationInfo.GetPvpTalentSlotInfo(talentIndex)` | slotInfo |  |
-| `C_SpecializationInfo.GetPvpTalentSlotUnlockLevel(talentIndex)` | requiredLevel |  |
-| `C_SpecializationInfo.GetPvpTalentUnlockLevel(talentID)` | requiredLevel |  |
-| `C_SpecializationInfo.GetSpecIDs(specSetID)` | specIDs |  |
-| `C_SpecializationInfo.GetSpecialization([isInspect], [isPet], [specGroupIndex])` | specializationIndex |  |
-| `C_SpecializationInfo.GetSpecializationInfo(specializationIndex, isInspect, isPet, [inspectTarget], [sex], [groupIndex], [classID])` | specId, name, description, icon, role, primaryStat, pointsSpent, background, previewPointsSpent, isUnlocked |  |
-| `C_SpecializationInfo.GetSpecializationMasterySpells(specializationIndex, [isInspect], [isPet])` | spellIDs |  |
-| `C_SpecializationInfo.GetSpellsDisplay(specializationID)` | spellID |  |
-| `C_SpecializationInfo.GetTalentInfo(query)` | result |  |
-| `C_SpecializationInfo.HasPlayerEarnedATalentPoint()` | hasEarned |  |
-| `C_SpecializationInfo.IsInitialized()` | isSpecializationDataInitialized |  |
-| `C_SpecializationInfo.IsPvpTalentLocked(talentID)` | locked |  |
-| `C_SpecializationInfo.IsSpecSelectionEnabled(classID)` | enabled |  |
-| `C_SpecializationInfo.MatchesCurrentSpecSet(specSetID)` | matches |  |
-| `C_SpecializationInfo.SetActiveSpecGroup(groupIndex)` |  |  |
-| `C_SpecializationInfo.SetPetSpecialization(specIndex, [petNumber])` |  |  |
-| `C_SpecializationInfo.SetPvpTalentLocked(talentID, locked)` |  |  |
-| `C_SpecializationInfo.SetSpecialization(specIndex)` | success |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_SpecializationInfo.CanPlayerUsePVPTalentUI()` | canUse, failureReason | ✅ | ✅ |  |
+| `C_SpecializationInfo.CanPlayerUseTalentSpecUI()` | canUse, failureReason | ✅ | ✅ |  |
+| `C_SpecializationInfo.CanPlayerUseTalentUI()` | canUse, failureReason | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetActiveSpecGroup([isInspect], [isPet])` | groupIndex | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetAllClassIDs()` | allClassIDs | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetAllSelectedPvpTalentIDs()` | selectedPvpTalentIDs | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetClassIDFromSpecID(specID)` | classID | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetCombatConfigIDForSpecGroup(groupIndex)` | configID | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetInspectSelectedPvpTalent(inspectedUnit, talentIndex)` | selectedTalentID | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetInspectSpecialization(unit)` | specializationID | ✅ | ✅ | secret when unit identity restricted |
+| `C_SpecializationInfo.GetNumSpecializationsForClassID(classID)` | specCount | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetPvpTalentAlertStatus()` | hasUnspentSlot, hasNewTalent | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetPvpTalentInfo(talentID)` | talentInfo | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetPvpTalentSlotInfo(talentIndex)` | slotInfo | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetPvpTalentSlotUnlockLevel(talentIndex)` | requiredLevel | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetPvpTalentUnlockLevel(talentID)` | requiredLevel | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetSpecIDs(specSetID)` | specIDs | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetSpecialization([isInspect], [isPet], [specGroupIndex])` | specializationIndex | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetSpecializationInfo(specializationIndex, isInspect, isPet, [inspectTarget], [sex], [groupIndex], [classID])` | specId, name, description, icon, role, primaryStat, pointsSpent, background, previewPointsSpent, isUnlocked | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetSpecializationMasterySpells(specializationIndex, [isInspect], [isPet])` | spellIDs | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetSpellsDisplay(specializationID)` | spellID | ✅ | ✅ |  |
+| `C_SpecializationInfo.GetTalentInfo(query)` | result | ✅ | ✅ |  |
+| `C_SpecializationInfo.HasPlayerEarnedATalentPoint()` | hasEarned | ✅ | ✅ |  |
+| `C_SpecializationInfo.IsInitialized()` | isSpecializationDataInitialized | ✅ | ✅ |  |
+| `C_SpecializationInfo.IsPvpTalentLocked(talentID)` | locked | ✅ | ✅ |  |
+| `C_SpecializationInfo.IsSpecSelectionEnabled(classID)` | enabled | ✅ | ✅ |  |
+| `C_SpecializationInfo.MatchesCurrentSpecSet(specSetID)` | matches | ✅ | ✅ |  |
+| `C_SpecializationInfo.SetActiveSpecGroup(groupIndex)` |  | ✅ | ✅ |  |
+| `C_SpecializationInfo.SetPetSpecialization(specIndex, [petNumber])` |  | ✅ | ✅ |  |
+| `C_SpecializationInfo.SetPvpTalentLocked(talentID, locked)` |  | ✅ | ✅ |  |
+| `C_SpecializationInfo.SetSpecialization(specIndex)` | success | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -221,18 +223,18 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ACTIVE_TALENT_GROUP_CHANGED` | curr, prev |  |
-| `CONFIRM_PET_UNLEARN` | cost |  |
-| `CONFIRM_TALENT_WIPE` | cost, respecType |  |
-| `PET_SPECIALIZATION_CHANGED` |  |  |
-| `PLAYER_LEARN_PVP_TALENT_FAILED` |  |  |
-| `PLAYER_LEARN_TALENT_FAILED` |  |  |
-| `PLAYER_PVP_TALENT_UPDATE` |  |  |
-| `PLAYER_TALENT_UPDATE` |  |  |
-| `SPEC_INVOLUNTARILY_CHANGED` | isPet |  |
-| `TALENTS_INVOLUNTARILY_RESET` | isPetTalents |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ACTIVE_TALENT_GROUP_CHANGED` | curr, prev | ✅ | ✅ |  |
+| `CONFIRM_PET_UNLEARN` | cost | ✅ | ✅ |  |
+| `CONFIRM_TALENT_WIPE` | cost, respecType | ✅ | ✅ |  |
+| `PET_SPECIALIZATION_CHANGED` |  | ✅ | ✅ |  |
+| `PLAYER_LEARN_PVP_TALENT_FAILED` |  | ✅ | ✅ |  |
+| `PLAYER_LEARN_TALENT_FAILED` |  | ✅ | ✅ |  |
+| `PLAYER_PVP_TALENT_UPDATE` |  | ✅ | ✅ |  |
+| `PLAYER_TALENT_UPDATE` |  | ✅ | ✅ |  |
+| `SPEC_INVOLUNTARILY_CHANGED` | isPet | ✅ | ✅ |  |
+| `TALENTS_INVOLUNTARILY_RESET` | isPetTalents | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

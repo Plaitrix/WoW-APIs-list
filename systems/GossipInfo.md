@@ -1,32 +1,34 @@
 # GossipInfo (`C_GossipInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_GossipInfo.CloseGossip()` |  |  |
-| `C_GossipInfo.ForceGossip()` | forceGossip |  |
-| `C_GossipInfo.GetActiveQuests()` | info |  |
-| `C_GossipInfo.GetAvailableQuests()` | info |  |
-| `C_GossipInfo.GetCompletedOptionDescriptionString()` | description |  |
-| `C_GossipInfo.GetCustomGossipDescriptionString()` | description |  |
-| `C_GossipInfo.GetFriendshipReputation(friendshipFactionID)` | reputationInfo |  |
-| `C_GossipInfo.GetFriendshipReputationRanks(friendshipFactionID)` | rankInfo |  |
-| `C_GossipInfo.GetNumActiveQuests()` | numQuests |  |
-| `C_GossipInfo.GetNumAvailableQuests()` | numQuests |  |
-| `C_GossipInfo.GetOptionUIWidgetSetsAndTypesByOptionID(gossipOptionID)` | gossipOptionUIWidgetSetsAndTypes |  |
-| `C_GossipInfo.GetOptions()` | info |  |
-| `C_GossipInfo.GetPoiForUiMapID(uiMapID)` | gossipPoiID |  |
-| `C_GossipInfo.GetPoiInfo(uiMapID, gossipPoiID)` | gossipPoiInfo |  |
-| `C_GossipInfo.GetText()` | gossipText |  |
-| `C_GossipInfo.RefreshOptions()` |  |  |
-| `C_GossipInfo.SelectActiveQuest(optionID)` |  |  |
-| `C_GossipInfo.SelectAvailableQuest(optionID)` |  |  |
-| `C_GossipInfo.SelectOption(optionID, [text], [confirmed])` |  |  |
-| `C_GossipInfo.SelectOptionByIndex(optionID, [text], [confirmed])` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_GossipInfo.CloseGossip()` |  | ✅ | ✅ |  |
+| `C_GossipInfo.ForceGossip()` | forceGossip | ✅ | ✅ |  |
+| `C_GossipInfo.GetActiveQuests()` | info | ✅ | ✅ |  |
+| `C_GossipInfo.GetAvailableQuests()` | info | ✅ | ✅ |  |
+| `C_GossipInfo.GetCompletedOptionDescriptionString()` | description | ✅ | ✅ |  |
+| `C_GossipInfo.GetCustomGossipDescriptionString()` | description | ✅ | ✅ |  |
+| `C_GossipInfo.GetFriendshipReputation(friendshipFactionID)` | reputationInfo | ✅ | ✅ |  |
+| `C_GossipInfo.GetFriendshipReputationRanks(friendshipFactionID)` | rankInfo | ✅ | ✅ |  |
+| `C_GossipInfo.GetNumActiveQuests()` | numQuests | ✅ | ✅ |  |
+| `C_GossipInfo.GetNumAvailableQuests()` | numQuests | ✅ | ✅ |  |
+| `C_GossipInfo.GetOptionUIWidgetSetsAndTypesByOptionID(gossipOptionID)` | gossipOptionUIWidgetSetsAndTypes | ✅ | ✅ |  |
+| `C_GossipInfo.GetOptions()` | info | ✅ | ✅ |  |
+| `C_GossipInfo.GetPoiForUiMapID(uiMapID)` | gossipPoiID | ✅ | ✅ |  |
+| `C_GossipInfo.GetPoiInfo(uiMapID, gossipPoiID)` | gossipPoiInfo | ✅ | ✅ |  |
+| `C_GossipInfo.GetText()` | gossipText | ✅ | ✅ |  |
+| `C_GossipInfo.RefreshOptions()` |  | ✅ | ✅ |  |
+| `C_GossipInfo.SelectActiveQuest(optionID)` |  | ✅ | ✅ |  |
+| `C_GossipInfo.SelectAvailableQuest(optionID)` |  | ✅ | ✅ |  |
+| `C_GossipInfo.SelectOption(optionID, [text], [confirmed])` |  | ✅ | ✅ |  |
+| `C_GossipInfo.SelectOptionByIndex(optionID, [text], [confirmed])` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -141,15 +143,15 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `DYNAMIC_GOSSIP_POI_UPDATED` |  | unique |
-| `GOSSIP_CLOSED` | interactionIsContinuing |  |
-| `GOSSIP_CONFIRM` | gossipID, text, cost |  |
-| `GOSSIP_CONFIRM_CANCEL` |  |  |
-| `GOSSIP_ENTER_CODE` | gossipID |  |
-| `GOSSIP_OPTIONS_REFRESHED` |  |  |
-| `GOSSIP_SHOW` | uiTextureKit |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `DYNAMIC_GOSSIP_POI_UPDATED` |  | ✅ | ✅ | unique |
+| `GOSSIP_CLOSED` | interactionIsContinuing | ✅ | ✅ |  |
+| `GOSSIP_CONFIRM` | gossipID, text, cost | ✅ | ✅ |  |
+| `GOSSIP_CONFIRM_CANCEL` |  | ✅ | ✅ |  |
+| `GOSSIP_ENTER_CODE` | gossipID | ✅ | ✅ |  |
+| `GOSSIP_OPTIONS_REFRESHED` |  | ✅ | ✅ |  |
+| `GOSSIP_SHOW` | uiTextureKit | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

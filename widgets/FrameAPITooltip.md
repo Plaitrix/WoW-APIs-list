@@ -1,21 +1,23 @@
 # FrameAPITooltip (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AddFontStrings(leftFontString, rightFontString)` |  |  |
-| `ClearPadding()` |  |  |
-| `GetLeftLine(line)` | leftFontString |  |
-| `GetMinimumWidth()` | width, forced | secret for aspect: Enum.SecretAspect.MinimumWidth |
-| `GetPadding()` | right, bottom, left, top | secret for aspect: Enum.SecretAspect.Padding |
-| `GetRightLine(line)` | rightFontString |  |
-| `SetMinimumWidth(width, force)` |  |  |
-| `SetPadding(right, bottom, [left], [top])` |  |  |
-| `SetText(text, colorR, colorG, colorB, alpha, wrap)` |  | secret args ok |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AddFontStrings(leftFontString, rightFontString)` |  | ✅ | ✅ |  |
+| `ClearPadding()` |  | ✅ | ✅ |  |
+| `GetLeftLine(line)` | leftFontString | ✅ | ✅ |  |
+| `GetMinimumWidth()` | width, forced | ✅ | ✅ | secret for aspect: Enum.SecretAspect.MinimumWidth |
+| `GetPadding()` | right, bottom, left, top | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Padding |
+| `GetRightLine(line)` | rightFontString | ✅ | ✅ |  |
+| `SetMinimumWidth(width, force)` |  | ✅ | ✅ |  |
+| `SetPadding(right, bottom, [left], [top])` |  | ✅ | ✅ |  |
+| `SetText(text, colorR, colorG, colorB, alpha, wrap)` |  | ✅ | ✅ | secret args ok |
 
 ### Signatures
 

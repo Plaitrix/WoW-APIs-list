@@ -1,35 +1,37 @@
 # SimpleHTMLAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `GetContentHeight()` | height |  |
-| `GetFont(textType)` | fontFile, height, flags |  |
-| `GetFontObject(textType)` | font |  |
-| `GetHyperlinkFormat()` | format |  |
-| `GetIndentedWordWrap(textType)` | wordWrap |  |
-| `GetJustifyH(textType)` | justifyH |  |
-| `GetJustifyV(textType)` | justifyV |  |
-| `GetShadowColor(textType)` | colorR, colorG, colorB, colorA |  |
-| `GetShadowOffset(textType)` | offsetX, offsetY |  |
-| `GetSpacing(textType)` | spacing |  |
-| `GetTextColor(textType)` | colorR, colorG, colorB, colorA |  |
-| `GetTextData()` | content | secret for aspect: Enum.SecretAspect.Text |
-| `SetFont(textType, fontFile, height, flags)` |  |  |
-| `SetFontObject(textType, font)` |  |  |
-| `SetHyperlinkFormat(format)` |  |  |
-| `SetIndentedWordWrap(textType, wordWrap)` |  |  |
-| `SetJustifyH(textType, justifyH)` |  |  |
-| `SetJustifyV(textType, justifyV)` |  |  |
-| `SetShadowColor(textType, colorR, colorG, colorB, [a])` |  |  |
-| `SetShadowOffset(textType, offsetX, offsetY)` |  |  |
-| `SetSpacing(textType, spacing)` |  |  |
-| `SetText(text, ignoreMarkup)` |  |  |
-| `SetTextColor(textType, colorR, colorG, colorB, [a])` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `GetContentHeight()` | height | ✅ | ✅ |  |
+| `GetFont(textType)` | fontFile, height, flags | ✅ | ✅ |  |
+| `GetFontObject(textType)` | font | ✅ | ✅ |  |
+| `GetHyperlinkFormat()` | format | ✅ | ✅ |  |
+| `GetIndentedWordWrap(textType)` | wordWrap | ✅ | ✅ |  |
+| `GetJustifyH(textType)` | justifyH | ✅ | ✅ |  |
+| `GetJustifyV(textType)` | justifyV | ✅ | ✅ |  |
+| `GetShadowColor(textType)` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetShadowOffset(textType)` | offsetX, offsetY | ✅ | ✅ |  |
+| `GetSpacing(textType)` | spacing | ✅ | ✅ |  |
+| `GetTextColor(textType)` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetTextData()` | content | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `SetFont(textType, fontFile, height, flags)` |  | ✅ | ✅ |  |
+| `SetFontObject(textType, font)` |  | ✅ | ✅ |  |
+| `SetHyperlinkFormat(format)` |  | ✅ | ✅ |  |
+| `SetIndentedWordWrap(textType, wordWrap)` |  | ✅ | ✅ |  |
+| `SetJustifyH(textType, justifyH)` |  | ✅ | ✅ |  |
+| `SetJustifyV(textType, justifyV)` |  | ✅ | ✅ |  |
+| `SetShadowColor(textType, colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
+| `SetShadowOffset(textType, offsetX, offsetY)` |  | ✅ | ✅ |  |
+| `SetSpacing(textType, spacing)` |  | ✅ | ✅ |  |
+| `SetText(text, ignoreMarkup)` |  | ✅ | ✅ |  |
+| `SetTextColor(textType, colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
 
 ### Signatures
 

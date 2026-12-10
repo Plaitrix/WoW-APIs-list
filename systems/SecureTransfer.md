@@ -1,27 +1,29 @@
 # SecureTransfer (`C_SecureTransfer`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_SecureTransfer.AcceptTrade()` |  | restricted |
-| `C_SecureTransfer.Cancel()` |  | restricted |
-| `C_SecureTransfer.CompleteHousingPurchase()` |  | restricted |
-| `C_SecureTransfer.CompleteHousingVCPurchase()` |  | restricted |
-| `C_SecureTransfer.GetHousingPurchaseCost()` | totalCost | restricted |
-| `C_SecureTransfer.GetHousingPurchaseQuantity()` | quantity | restricted |
-| `C_SecureTransfer.GetHousingVCPurchaseProductID()` | productID | restricted |
-| `C_SecureTransfer.GetMailReceiveInfo()` | mailInfo | restricted |
-| `C_SecureTransfer.GetMailSendInfo()` | mailInfo | restricted |
-| `C_SecureTransfer.GetTradePartner()` | name | restricted |
-| `C_SecureTransfer.GetVCPurchaseProductID()` | productID | restricted |
-| `C_SecureTransfer.SendMail()` |  | restricted |
-| `C_SecureTransfer.ShouldShowTradeOfferWarning()` | shouldShow | restricted |
-| `C_SecureTransfer.ShouldShowTradeRMTWarning()` | shouldShow | restricted |
-| `C_SecureTransfer.TakeMailMoney()` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_SecureTransfer.AcceptTrade()` |  | ✅ | ✅ | restricted |
+| `C_SecureTransfer.Cancel()` |  | ✅ | ✅ | restricted |
+| `C_SecureTransfer.CompleteHousingPurchase()` |  | ✅ | ✅ | restricted |
+| `C_SecureTransfer.CompleteHousingVCPurchase()` |  | ✅ | ✅ | restricted |
+| `C_SecureTransfer.GetHousingPurchaseCost()` | totalCost | ✅ | ✅ | restricted |
+| `C_SecureTransfer.GetHousingPurchaseQuantity()` | quantity | ✅ | ✅ | restricted |
+| `C_SecureTransfer.GetHousingVCPurchaseProductID()` | productID | ✅ | ✅ | restricted |
+| `C_SecureTransfer.GetMailReceiveInfo()` | mailInfo | ✅ | ✅ | restricted |
+| `C_SecureTransfer.GetMailSendInfo()` | mailInfo | ✅ | ✅ | restricted |
+| `C_SecureTransfer.GetTradePartner()` | name | ✅ | ✅ | restricted |
+| `C_SecureTransfer.GetVCPurchaseProductID()` | productID | ✅ | ❌ | restricted |
+| `C_SecureTransfer.SendMail()` |  | ✅ | ✅ | restricted |
+| `C_SecureTransfer.ShouldShowTradeOfferWarning()` | shouldShow | ✅ | ✅ | restricted |
+| `C_SecureTransfer.ShouldShowTradeRMTWarning()` | shouldShow | ✅ | ✅ | restricted |
+| `C_SecureTransfer.TakeMailMoney()` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -89,6 +91,7 @@ Flags: restricted
 ```lua
 C_SecureTransfer.GetVCPurchaseProductID() -> productID: number
 ```
+Not in Forever.
 Flags: restricted
 
 #### C_SecureTransfer.SendMail
@@ -117,14 +120,15 @@ Flags: restricted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `SECURE_TRANSFER_CANCEL` |  |  |
-| `SECURE_TRANSFER_CONFIRM_SEND_MAIL` |  |  |
-| `SECURE_TRANSFER_CONFIRM_TAKE_MAIL_MONEY` |  |  |
-| `SECURE_TRANSFER_CONFIRM_TRADE_ACCEPT` |  |  |
-| `SECURE_TRANSFER_CONFIRM_VC_PRODUCT_PURCHASE` |  |  |
-| `SECURE_TRANSFER_HOUSING_CURRENCY_PURCHASE_CONFIRMATION` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `SECURE_TRANSFER_CANCEL` |  | ✅ | ✅ |  |
+| `SECURE_TRANSFER_CONFIRM_HOUSING_PURCHASE` |  | ❌ | ✅ |  |
+| `SECURE_TRANSFER_CONFIRM_SEND_MAIL` |  | ✅ | ✅ |  |
+| `SECURE_TRANSFER_CONFIRM_TAKE_MAIL_MONEY` |  | ✅ | ✅ |  |
+| `SECURE_TRANSFER_CONFIRM_TRADE_ACCEPT` |  | ✅ | ✅ |  |
+| `SECURE_TRANSFER_CONFIRM_VC_PRODUCT_PURCHASE` |  | ✅ | ❌ |  |
+| `SECURE_TRANSFER_HOUSING_CURRENCY_PURCHASE_CONFIRMATION` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

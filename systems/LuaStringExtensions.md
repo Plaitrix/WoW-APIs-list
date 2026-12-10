@@ -1,18 +1,20 @@
 # LuaStringExtensions (`string`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `string.contains(str, substring)` | contains |  |
-| `string.endswith(str, suffix)` | endsWith |  |
-| `string.ltrim(str, characters)` | trimmed |  |
-| `string.rtrim(str, characters)` | trimmed |  |
-| `string.startswith(str, prefix)` | startsWith |  |
-| `string.trim(str, characters)` | trimmed |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `string.contains(str, substring)` | contains | ✅ | ✅ |  |
+| `string.endswith(str, suffix)` | endsWith | ✅ | ✅ |  |
+| `string.ltrim(str, characters)` | trimmed | ✅ | ✅ |  |
+| `string.rtrim(str, characters)` | trimmed | ✅ | ✅ |  |
+| `string.startswith(str, prefix)` | startsWith | ✅ | ✅ |  |
+| `string.trim(str, characters)` | trimmed | ✅ | ✅ |  |
 
 ### Signatures
 

@@ -1,45 +1,47 @@
 # SimpleMessageFrameAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AddMessage(text, colorR, colorG, colorB, [a], [messageID])` |  |  |
-| `Clear()` |  |  |
-| `GetFadeDuration()` | fadeDurationSeconds |  |
-| `GetFadePower()` | fadePower |  |
-| `GetFading()` | isFading |  |
-| `GetFont()` | fontFile, height, flags |  |
-| `GetFontObject()` | font |  |
-| `GetFontStringByID(messageID)` | fontString |  |
-| `GetIndentedWordWrap()` | wordWrap |  |
-| `GetInsertMode()` | mode |  |
-| `GetJustifyH()` | justifyH |  |
-| `GetJustifyV()` | justifyV |  |
-| `GetShadowColor()` | colorR, colorG, colorB, colorA |  |
-| `GetShadowOffset()` | offsetX, offsetY |  |
-| `GetSpacing()` | spacing |  |
-| `GetTextColor()` | colorR, colorG, colorB, colorA |  |
-| `GetTimeVisible()` | timeVisibleSeconds |  |
-| `HasMessageByID(messageID)` | hasMessage |  |
-| `ResetMessageFadeByID(messageID)` |  |  |
-| `SetFadeDuration(fadeDurationSeconds)` |  |  |
-| `SetFadePower(fadePower)` |  |  |
-| `SetFading(fading)` |  |  |
-| `SetFont(fontFile, height, flags)` |  |  |
-| `SetFontObject(font)` |  |  |
-| `SetIndentedWordWrap(wordWrap)` |  |  |
-| `SetInsertMode(mode)` |  |  |
-| `SetJustifyH(justifyH)` |  |  |
-| `SetJustifyV(justifyV)` |  |  |
-| `SetShadowColor(colorR, colorG, colorB, [a])` |  |  |
-| `SetShadowOffset(offsetX, offsetY)` |  |  |
-| `SetSpacing(spacing)` |  |  |
-| `SetTextColor(colorR, colorG, colorB, [a])` |  |  |
-| `SetTimeVisible(timeVisibleSeconds)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AddMessage(text, colorR, colorG, colorB, [a], [messageID])` |  | ✅ | ✅ |  |
+| `Clear()` |  | ✅ | ✅ |  |
+| `GetFadeDuration()` | fadeDurationSeconds | ✅ | ✅ |  |
+| `GetFadePower()` | fadePower | ✅ | ✅ |  |
+| `GetFading()` | isFading | ✅ | ✅ |  |
+| `GetFont()` | fontFile, height, flags | ✅ | ✅ |  |
+| `GetFontObject()` | font | ✅ | ✅ |  |
+| `GetFontStringByID(messageID)` | fontString | ✅ | ✅ |  |
+| `GetIndentedWordWrap()` | wordWrap | ✅ | ✅ |  |
+| `GetInsertMode()` | mode | ✅ | ✅ |  |
+| `GetJustifyH()` | justifyH | ✅ | ✅ |  |
+| `GetJustifyV()` | justifyV | ✅ | ✅ |  |
+| `GetShadowColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetShadowOffset()` | offsetX, offsetY | ✅ | ✅ |  |
+| `GetSpacing()` | spacing | ✅ | ✅ |  |
+| `GetTextColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetTimeVisible()` | timeVisibleSeconds | ✅ | ✅ |  |
+| `HasMessageByID(messageID)` | hasMessage | ✅ | ✅ |  |
+| `ResetMessageFadeByID(messageID)` |  | ✅ | ✅ |  |
+| `SetFadeDuration(fadeDurationSeconds)` |  | ✅ | ✅ |  |
+| `SetFadePower(fadePower)` |  | ✅ | ✅ |  |
+| `SetFading(fading)` |  | ✅ | ✅ |  |
+| `SetFont(fontFile, height, flags)` |  | ✅ | ✅ |  |
+| `SetFontObject(font)` |  | ✅ | ✅ |  |
+| `SetIndentedWordWrap(wordWrap)` |  | ✅ | ✅ |  |
+| `SetInsertMode(mode)` |  | ✅ | ✅ |  |
+| `SetJustifyH(justifyH)` |  | ✅ | ✅ |  |
+| `SetJustifyV(justifyV)` |  | ✅ | ✅ |  |
+| `SetShadowColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
+| `SetShadowOffset(offsetX, offsetY)` |  | ✅ | ✅ |  |
+| `SetSpacing(spacing)` |  | ✅ | ✅ |  |
+| `SetTextColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
+| `SetTimeVisible(timeVisibleSeconds)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

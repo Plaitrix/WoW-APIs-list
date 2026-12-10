@@ -1,22 +1,24 @@
 # HouseEditorUI (`C_HouseEditor`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HouseEditor.ActivateHouseEditorMode(editMode)` | result |  |
-| `C_HouseEditor.EnterHouseEditor()` | result |  |
-| `C_HouseEditor.GetActiveHouseEditorMode()` | editMode |  |
-| `C_HouseEditor.GetHouseEditorAvailability()` | result |  |
-| `C_HouseEditor.GetHouseEditorModeAvailability(editMode)` | result |  |
-| `C_HouseEditor.GetHouseEditorPlayerType()` | playerType |  |
-| `C_HouseEditor.IsHouseEditorActive()` | isEditorActive |  |
-| `C_HouseEditor.IsHouseEditorModeActive(editMode)` | isModeActive |  |
-| `C_HouseEditor.IsHouseEditorStatusAvailable()` | editorStatusAvailable |  |
-| `C_HouseEditor.LeaveHouseEditor()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HouseEditor.ActivateHouseEditorMode(editMode)` | result | ✅ | ✅ |  |
+| `C_HouseEditor.EnterHouseEditor()` | result | ✅ | ✅ |  |
+| `C_HouseEditor.GetActiveHouseEditorMode()` | editMode | ✅ | ✅ |  |
+| `C_HouseEditor.GetHouseEditorAvailability()` | result | ✅ | ✅ |  |
+| `C_HouseEditor.GetHouseEditorModeAvailability(editMode)` | result | ✅ | ✅ |  |
+| `C_HouseEditor.GetHouseEditorPlayerType()` | playerType | ✅ | ✅ |  |
+| `C_HouseEditor.IsHouseEditorActive()` | isEditorActive | ✅ | ✅ |  |
+| `C_HouseEditor.IsHouseEditorModeActive(editMode)` | isModeActive | ✅ | ✅ |  |
+| `C_HouseEditor.IsHouseEditorStatusAvailable()` | editorStatusAvailable | ✅ | ✅ |  |
+| `C_HouseEditor.LeaveHouseEditor()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -82,11 +84,11 @@ C_HouseEditor.LeaveHouseEditor()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `HOUSE_EDITOR_AVAILABILITY_CHANGED` |  |  |
-| `HOUSE_EDITOR_MODE_CHANGED` | currentEditMode |  |
-| `HOUSE_EDITOR_MODE_CHANGE_FAILURE` | result |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `HOUSE_EDITOR_AVAILABILITY_CHANGED` |  | ✅ | ✅ |  |
+| `HOUSE_EDITOR_MODE_CHANGED` | currentEditMode | ✅ | ✅ |  |
+| `HOUSE_EDITOR_MODE_CHANGE_FAILURE` | result | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

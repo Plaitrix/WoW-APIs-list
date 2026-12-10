@@ -1,26 +1,28 @@
 # MajorFactionsUI (`C_MajorFactions`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_MajorFactions.GetCurrentRenownLevel(majorFactionID)` | level |  |
-| `C_MajorFactions.GetMajorFactionData(majorFactionID)` | data |  |
-| `C_MajorFactions.GetMajorFactionIDs([expansionID])` | majorFactionIDs |  |
-| `C_MajorFactions.GetMajorFactionProgressionInfo(majorFactionID)` | data |  |
-| `C_MajorFactions.GetMajorFactionRenownInfo(majorFactionID)` | data |  |
-| `C_MajorFactions.GetRenownLevels(majorFactionID)` | levels |  |
-| `C_MajorFactions.GetRenownNPCFactionID()` | renownNPCFactionID |  |
-| `C_MajorFactions.GetRenownRewardsForLevel(majorFactionID, renownLevel)` | rewards |  |
-| `C_MajorFactions.GetTotalReputationForRenownLevel(majorFactionID, renownLevel)` | totalReputation |  |
-| `C_MajorFactions.HasMaximumRenown(majorFactionID)` | hasMaxRenown |  |
-| `C_MajorFactions.IsMajorFactionHiddenFromExpansionPage(majorFactionID)` | isHidden |  |
-| `C_MajorFactions.IsWeeklyRenownCapped(majorFactionID)` | isWeeklyCapped |  |
-| `C_MajorFactions.ShouldDisplayMajorFactionAsJourney(majorFactionID)` | shouldDisplayMajorFactionAsJourney |  |
-| `C_MajorFactions.ShouldUseJourneyRewardTrack(majorFactionID)` | shouldUseJourneyRewardTrack |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_MajorFactions.GetCurrentRenownLevel(majorFactionID)` | level | ✅ | ✅ |  |
+| `C_MajorFactions.GetMajorFactionData(majorFactionID)` | data | ✅ | ✅ |  |
+| `C_MajorFactions.GetMajorFactionIDs([expansionID])` | majorFactionIDs | ✅ | ✅ |  |
+| `C_MajorFactions.GetMajorFactionProgressionInfo(majorFactionID)` | data | ✅ | ✅ |  |
+| `C_MajorFactions.GetMajorFactionRenownInfo(majorFactionID)` | data | ✅ | ✅ |  |
+| `C_MajorFactions.GetRenownLevels(majorFactionID)` | levels | ✅ | ✅ |  |
+| `C_MajorFactions.GetRenownNPCFactionID()` | renownNPCFactionID | ✅ | ✅ |  |
+| `C_MajorFactions.GetRenownRewardsForLevel(majorFactionID, renownLevel)` | rewards | ✅ | ✅ |  |
+| `C_MajorFactions.GetTotalReputationForRenownLevel(majorFactionID, renownLevel)` | totalReputation | ✅ | ✅ |  |
+| `C_MajorFactions.HasMaximumRenown(majorFactionID)` | hasMaxRenown | ✅ | ✅ |  |
+| `C_MajorFactions.IsMajorFactionHiddenFromExpansionPage(majorFactionID)` | isHidden | ✅ | ✅ |  |
+| `C_MajorFactions.IsWeeklyRenownCapped(majorFactionID)` | isWeeklyCapped | ✅ | ✅ |  |
+| `C_MajorFactions.ShouldDisplayMajorFactionAsJourney(majorFactionID)` | shouldDisplayMajorFactionAsJourney | ✅ | ✅ |  |
+| `C_MajorFactions.ShouldUseJourneyRewardTrack(majorFactionID)` | shouldUseJourneyRewardTrack | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -109,12 +111,12 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `MAJOR_FACTION_INTERACTION_ENDED` |  |  |
-| `MAJOR_FACTION_INTERACTION_STARTED` |  |  |
-| `MAJOR_FACTION_RENOWN_LEVEL_CHANGED` | majorFactionID, newRenownLevel, oldRenownLevel |  |
-| `MAJOR_FACTION_UNLOCKED` | majorFactionID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `MAJOR_FACTION_INTERACTION_ENDED` |  | ✅ | ✅ |  |
+| `MAJOR_FACTION_INTERACTION_STARTED` |  | ✅ | ✅ |  |
+| `MAJOR_FACTION_RENOWN_LEVEL_CHANGED` | majorFactionID, newRenownLevel, oldRenownLevel | ✅ | ✅ |  |
+| `MAJOR_FACTION_UNLOCKED` | majorFactionID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

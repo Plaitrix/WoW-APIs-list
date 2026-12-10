@@ -1,26 +1,28 @@
 # StringUtil (`C_StringUtil`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_StringUtil.CreateAbbreviatedNumberFormatter()` | formatter |  |
-| `C_StringUtil.CreateNumericRuleFormatter()` | formatter |  |
-| `C_StringUtil.CreateSecondsFormatter()` | formatter |  |
-| `C_StringUtil.EscapeDecimalNonPrintables(text)` | escapedText | secret args ok |
-| `C_StringUtil.EscapeLuaFormatString(text)` | escapedText | secret args ok |
-| `C_StringUtil.EscapeLuaPatterns(text)` | escapedText | secret args ok |
-| `C_StringUtil.EscapeQuotedCodes(text)` | escaped | secret args ok |
-| `C_StringUtil.FloorToNearestString(number)` | text | secret args ok |
-| `C_StringUtil.RemoveContiguousSpaces(text, maxAllowedSpaces)` | trimmedText | secret args ok |
-| `C_StringUtil.RoundToNearestString(number)` | text | secret args ok |
-| `C_StringUtil.StripHyperlinks(text, maintainColor, maintainBrackets, stripNewlines, maintainAtlases, maintainTextures)` | stripped | secret args ok |
-| `C_StringUtil.StripTextureMarkupForLooseFiles(text)` | stripped | secret args ok |
-| `C_StringUtil.TruncateWhenZero(number)` | text | secret args ok |
-| `C_StringUtil.WrapString(infix, [prefix], [suffix])` | text | secret args ok |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_StringUtil.CreateAbbreviatedNumberFormatter()` | formatter | ✅ | ✅ |  |
+| `C_StringUtil.CreateNumericRuleFormatter()` | formatter | ✅ | ✅ |  |
+| `C_StringUtil.CreateSecondsFormatter()` | formatter | ✅ | ✅ |  |
+| `C_StringUtil.EscapeDecimalNonPrintables(text)` | escapedText | ✅ | ✅ | secret args ok |
+| `C_StringUtil.EscapeLuaFormatString(text)` | escapedText | ✅ | ✅ | secret args ok |
+| `C_StringUtil.EscapeLuaPatterns(text)` | escapedText | ✅ | ✅ | secret args ok |
+| `C_StringUtil.EscapeQuotedCodes(text)` | escaped | ✅ | ✅ | secret args ok |
+| `C_StringUtil.FloorToNearestString(number)` | text | ✅ | ✅ | secret args ok |
+| `C_StringUtil.RemoveContiguousSpaces(text, maxAllowedSpaces)` | trimmedText | ✅ | ✅ | secret args ok |
+| `C_StringUtil.RoundToNearestString(number)` | text | ✅ | ✅ | secret args ok |
+| `C_StringUtil.StripHyperlinks(text, maintainColor, maintainBrackets, stripNewlines, maintainAtlases, maintainTextures)` | stripped | ✅ | ✅ | secret args ok |
+| `C_StringUtil.StripTextureMarkupForLooseFiles(text)` | stripped | ✅ | ✅ | secret args ok |
+| `C_StringUtil.TruncateWhenZero(number)` | text | ✅ | ✅ | secret args ok |
+| `C_StringUtil.WrapString(infix, [prefix], [suffix])` | text | ✅ | ✅ | secret args ok |
 
 ### Signatures
 

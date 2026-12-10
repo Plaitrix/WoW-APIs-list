@@ -1,57 +1,60 @@
 # CatalogShop (`C_CatalogShop`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_CatalogShop.BulkPurchaseProducts(productIDs)` | canPurchaseProducts | restricted |
-| `C_CatalogShop.BulkRefundDecors(decorGUIDs)` |  |  |
-| `C_CatalogShop.BypassAchievementRequirement()` | force |  |
-| `C_CatalogShop.CloseCatalogShopInteraction()` |  |  |
-| `C_CatalogShop.ConfirmVCProductPurchase(productIDs)` |  |  |
-| `C_CatalogShop.FindBestCurrencyProductForNeededAmount(vcCurrencyCode, amountNeeded)` | vcProductID |  |
-| `C_CatalogShop.GetAvailableCategoryIDs()` | categoryIDs |  |
-| `C_CatalogShop.GetAvailableTransmogRaceInfos()` | raceIDs |  |
-| `C_CatalogShop.GetCatalogShopProductDisplayInfo(catalogShopProductID)` | item |  |
-| `C_CatalogShop.GetCategoryInfo(categoryID)` | categoryInfo |  |
-| `C_CatalogShop.GetCategorySectionInfo(categoryID, sectionID)` | sectionInfo |  |
-| `C_CatalogShop.GetFailureInfo()` | errorResultEnum, errorResultRaw |  |
-| `C_CatalogShop.GetFirstCategoryByProductID(productID)` | categoryInfo |  |
-| `C_CatalogShop.GetNewProducts()` | newProducts |  |
-| `C_CatalogShop.GetProductAvailabilityTimeRemainingSecs(catalogShopProductID)` | timeRemainingSecs |  |
-| `C_CatalogShop.GetProductIDsForBundle(bundleProductID)` | childIDs |  |
-| `C_CatalogShop.GetProductIDsForCategory(categoryID)` | productIDs |  |
-| `C_CatalogShop.GetProductIDsForCategorySection(categoryID, sectionID)` | productIDs |  |
-| `C_CatalogShop.GetProductInfo(productID)` | productInfo | restricted |
-| `C_CatalogShop.GetProductSortOrder(categoryID, sectionID, productID)` | sortOrder |  |
-| `C_CatalogShop.GetRefundableDecors([productIdFilterOpt])` | refundableDecorInfos, minTimeRemainingSeconds |  |
-| `C_CatalogShop.GetSectionIDsForCategory(categoryID)` | sectionIDs |  |
-| `C_CatalogShop.GetSelectionGroupInfo(bundleProductID)` | selectionGroups |  |
-| `C_CatalogShop.GetSpellVisualInfoForMount(spellVisualID)` | spellVisualInfo |  |
-| `C_CatalogShop.GetVCProductInfos()` | vcProductInfos |  |
-| `C_CatalogShop.GetVirtualCurrencyBalance(currencyCode)` | balance |  |
-| `C_CatalogShop.HasNewProducts()` | hasNewProducts |  |
-| `C_CatalogShop.IsFinishedLoadingVirtualCurrencies()` | isDone |  |
-| `C_CatalogShop.IsProductIncludedInAnyBundle(productID)` | isIncludedInAnyBundle |  |
-| `C_CatalogShop.IsShop2Enabled()` | value |  |
-| `C_CatalogShop.OnLegalDisclaimerClicked(catalogShopProductID)` |  |  |
-| `C_CatalogShop.OnLegalPersonalizedOptOutClicked()` |  |  |
-| `C_CatalogShop.OpenCatalogShopInteractionFromHouse()` | shoppingSessionUUIDStr |  |
-| `C_CatalogShop.OpenCatalogShopInteractionFromRewards()` | shoppingSessionUUIDStr |  |
-| `C_CatalogShop.OpenCatalogShopInteractionFromShop()` | shoppingSessionUUIDStr |  |
-| `C_CatalogShop.ProductDisplayedTelemetry(categoryId, sectionId, catalogShopProductID)` |  | restricted |
-| `C_CatalogShop.ProductSelectedTelemetry(categoryId, sectionId, catalogShopProductID, wasCodeSelection)` |  | restricted |
-| `C_CatalogShop.PurchaseProduct(productID)` | canPurchase | restricted |
-| `C_CatalogShop.PurchaseProductWithSelectedProducts(productID, [selectedProductIDs])` | canPurchase | restricted |
-| `C_CatalogShop.RefreshRefundableDecors()` |  |  |
-| `C_CatalogShop.RefreshVirtualCurrencyBalance(currencyCode)` |  |  |
-| `C_CatalogShop.ShouldDisplayUsesTemporaryCharactersWarningText(catalogShopProductId)` | shouldShow |  |
-| `C_CatalogShop.ShouldShowHousingWarning()` | shouldShowHousingWarning |  |
-| `C_CatalogShop.StartHousingVCPurchaseConfirmation(productID)` |  |  |
-| `C_CatalogShop.ValidateOverrideShopInteraction([shoppingSessionUUIDStr])` | isValid |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_CatalogShop.BulkPurchaseProducts(productIDs)` | canPurchaseProducts | ✅ | ✅ | restricted |
+| `C_CatalogShop.BulkRefundDecors(decorGUIDs)` |  | ✅ | ✅ |  |
+| `C_CatalogShop.BypassAchievementRequirement()` | force | ✅ | ❌ |  |
+| `C_CatalogShop.CloseCatalogShopInteraction()` |  | ✅ | ✅ |  |
+| `C_CatalogShop.ConfirmHousingPurchase(productIDs)` |  | ❌ | ✅ |  |
+| `C_CatalogShop.ConfirmVCProductPurchase(productIDs)` |  | ✅ | ❌ |  |
+| `C_CatalogShop.FindBestCurrencyProductForNeededAmount(vcCurrencyCode, amountNeeded)` | vcProductID | ✅ | ✅ |  |
+| `C_CatalogShop.GetAvailableCategoryIDs()` | categoryIDs | ✅ | ✅ |  |
+| `C_CatalogShop.GetAvailableTransmogRaceInfos()` | raceIDs | ✅ | ✅ |  |
+| `C_CatalogShop.GetCatalogShopProductDisplayInfo(catalogShopProductID)` | item | ✅ | ✅ |  |
+| `C_CatalogShop.GetCategoryInfo(categoryID)` | categoryInfo | ✅ | ✅ |  |
+| `C_CatalogShop.GetCategorySectionInfo(categoryID, sectionID)` | sectionInfo | ✅ | ✅ |  |
+| `C_CatalogShop.GetFailureInfo()` | errorResultEnum, errorResultRaw | ✅ | ✅ |  |
+| `C_CatalogShop.GetFirstCategoryByProductID(productID)` | categoryInfo | ✅ | ✅ |  |
+| `C_CatalogShop.GetNewProducts()` | newProducts | ✅ | ✅ |  |
+| `C_CatalogShop.GetProductAvailabilityTimeRemainingSecs(catalogShopProductID)` | timeRemainingSecs | ✅ | ✅ |  |
+| `C_CatalogShop.GetProductIDsForBundle(bundleProductID)` | childIDs | ✅ | ✅ |  |
+| `C_CatalogShop.GetProductIDsForCategory(categoryID)` | productIDs | ✅ | ✅ |  |
+| `C_CatalogShop.GetProductIDsForCategorySection(categoryID, sectionID)` | productIDs | ✅ | ✅ |  |
+| `C_CatalogShop.GetProductInfo(productID)` | productInfo | ✅ | ✅ | restricted |
+| `C_CatalogShop.GetProductSortOrder(categoryID, sectionID, productID)` | sortOrder | ✅ | ✅ |  |
+| `C_CatalogShop.GetRefundableDecors([productIdFilterOpt])` | refundableDecorInfos, minTimeRemainingSeconds | ✅ | ✅ |  |
+| `C_CatalogShop.GetSectionIDsForCategory(categoryID)` | sectionIDs | ✅ | ✅ |  |
+| `C_CatalogShop.GetSelectionGroupInfo(bundleProductID)` | selectionGroups | ✅ | ❌ |  |
+| `C_CatalogShop.GetSpellVisualInfoForMount(spellVisualID)` | spellVisualInfo | ✅ | ✅ |  |
+| `C_CatalogShop.GetVCProductInfos()` | vcProductInfos | ✅ | ✅ |  |
+| `C_CatalogShop.GetVirtualCurrencyBalance(currencyCode)` | balance | ✅ | ✅ |  |
+| `C_CatalogShop.HasNewProducts()` | hasNewProducts | ✅ | ✅ |  |
+| `C_CatalogShop.IsFinishedLoadingVirtualCurrencies()` | isDone | ✅ | ❌ |  |
+| `C_CatalogShop.IsProductIncludedInAnyBundle(productID)` | isIncludedInAnyBundle | ✅ | ✅ |  |
+| `C_CatalogShop.IsShop2Enabled()` | value | ✅ | ✅ |  |
+| `C_CatalogShop.OnLegalDisclaimerClicked(catalogShopProductID)` |  | ✅ | ✅ |  |
+| `C_CatalogShop.OnLegalPersonalizedOptOutClicked()` |  | ✅ | ✅ |  |
+| `C_CatalogShop.OpenCatalogShopInteractionFromHouse()` | shoppingSessionUUIDStr | ✅ | ✅ |  |
+| `C_CatalogShop.OpenCatalogShopInteractionFromRewards()` | shoppingSessionUUIDStr | ✅ | ❌ |  |
+| `C_CatalogShop.OpenCatalogShopInteractionFromShop()` | shoppingSessionUUIDStr | ✅ | ✅ |  |
+| `C_CatalogShop.ProductDisplayedTelemetry(categoryId, sectionId, catalogShopProductID)` |  | ✅ | ✅ | restricted |
+| `C_CatalogShop.ProductSelectedTelemetry(categoryId, sectionId, catalogShopProductID, wasCodeSelection)` |  | ✅ | ✅ | restricted |
+| `C_CatalogShop.PurchaseProduct(productID)` | canPurchase | ✅ | ✅ | restricted |
+| `C_CatalogShop.PurchaseProductWithSelectedProducts(productID, [selectedProductIDs])` | canPurchase | ✅ | ❌ | restricted |
+| `C_CatalogShop.RefreshRefundableDecors()` |  | ✅ | ✅ |  |
+| `C_CatalogShop.RefreshVirtualCurrencyBalance(currencyCode)` |  | ✅ | ✅ |  |
+| `C_CatalogShop.ShouldDisplayUsesTemporaryCharactersWarningText(catalogShopProductId)` | shouldShow | ✅ | ❌ |  |
+| `C_CatalogShop.ShouldShowHousingWarning()` | shouldShowHousingWarning | ✅ | ✅ |  |
+| `C_CatalogShop.StartHousingVCPurchaseConfirmation(productID)` |  | ✅ | ✅ |  |
+| `C_CatalogShop.ValidateOverrideShopInteraction([shoppingSessionUUIDStr])` | isValid | ✅ | ❌ |  |
 
 ### Signatures
 
@@ -71,16 +74,25 @@ Flags: secret args only when untainted
 ```lua
 C_CatalogShop.BypassAchievementRequirement() -> force: bool
 ```
+Not in Forever.
 
 #### C_CatalogShop.CloseCatalogShopInteraction
 ```lua
 C_CatalogShop.CloseCatalogShopInteraction()
 ```
 
+#### C_CatalogShop.ConfirmHousingPurchase
+```lua
+C_CatalogShop.ConfirmHousingPurchase(productIDs: number[])
+```
+Forever only (not in Retail).
+Flags: secret args only when untainted
+
 #### C_CatalogShop.ConfirmVCProductPurchase
 ```lua
 C_CatalogShop.ConfirmVCProductPurchase(productIDs: number[])
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_CatalogShop.FindBestCurrencyProductForNeededAmount
@@ -185,6 +197,7 @@ Flags: secret args only when untainted
 ```lua
 C_CatalogShop.GetSelectionGroupInfo(bundleProductID: number) -> selectionGroups: CatalogShopSelectionGroupInfo[]
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_CatalogShop.GetSpellVisualInfoForMount
@@ -213,6 +226,7 @@ C_CatalogShop.HasNewProducts() -> hasNewProducts: bool
 ```lua
 C_CatalogShop.IsFinishedLoadingVirtualCurrencies() -> isDone: bool
 ```
+Not in Forever.
 
 #### C_CatalogShop.IsProductIncludedInAnyBundle
 ```lua
@@ -245,6 +259,7 @@ C_CatalogShop.OpenCatalogShopInteractionFromHouse() -> shoppingSessionUUIDStr: s
 ```lua
 C_CatalogShop.OpenCatalogShopInteractionFromRewards() -> shoppingSessionUUIDStr: string
 ```
+Not in Forever.
 
 #### C_CatalogShop.OpenCatalogShopInteractionFromShop
 ```lua
@@ -273,6 +288,7 @@ Flags: restricted, secret args only when untainted
 ```lua
 C_CatalogShop.PurchaseProductWithSelectedProducts(productID: number, selectedProductIDs: number[]?) -> canPurchase: bool
 ```
+Not in Forever.
 Flags: restricted, secret args only when untainted
 
 #### C_CatalogShop.RefreshRefundableDecors
@@ -290,6 +306,7 @@ Flags: secret args only when untainted
 ```lua
 C_CatalogShop.ShouldDisplayUsesTemporaryCharactersWarningText(catalogShopProductId: number) -> shouldShow: bool
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_CatalogShop.ShouldShowHousingWarning
@@ -307,30 +324,31 @@ Flags: secret args only when untainted
 ```lua
 C_CatalogShop.ValidateOverrideShopInteraction(shoppingSessionUUIDStr: string?) -> isValid: bool
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `BULK_PURCHASE_RESULT_RECEIVED` | result, productResults, bestTopUpProductID, totalCost |  |
-| `BULK_REFUND_RESULT_RECEIVED` | result |  |
-| `CATALOG_SHOP_ADD_PENDING_PRODUCT` | productID |  |
-| `CATALOG_SHOP_DATA_REFRESH` | shoppingSessionUUIDStr |  |
-| `CATALOG_SHOP_DISABLED` |  |  |
-| `CATALOG_SHOP_FETCH_FAILURE` | shoppingSessionUUIDStr |  |
-| `CATALOG_SHOP_FETCH_SUCCESS` | shoppingSessionUUIDStr |  |
-| `CATALOG_SHOP_OPEN_SIMPLE_CHECKOUT` | checkoutID |  |
-| `CATALOG_SHOP_PURCHASE_SUCCESS` | productID |  |
-| `CATALOG_SHOP_REBUILD_SCROLL_BOX` |  |  |
-| `CATALOG_SHOP_REFUNDABLE_DECORS_UPDATED` |  |  |
-| `CATALOG_SHOP_REMOVE_PENDING_PRODUCT` | productID |  |
-| `CATALOG_SHOP_RESULT_ERROR` |  |  |
-| `CATALOG_SHOP_SPECIFIC_PRODUCT_REFRESH` | productID |  |
-| `CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE` | currencyCode, balance |  |
-| `CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE_FAILURE` | currencyCode |  |
-| `SET_SEEN_PRODUCTS` | productIds |  |
-| `SHOW_NEW_PRODUCT_NOTIFICATION` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `BULK_PURCHASE_RESULT_RECEIVED` | result, productResults, bestTopUpProductID, totalCost | ✅ | ✅ |  |
+| `BULK_REFUND_RESULT_RECEIVED` | result | ✅ | ✅ |  |
+| `CATALOG_SHOP_ADD_PENDING_PRODUCT` | productID | ✅ | ✅ |  |
+| `CATALOG_SHOP_DATA_REFRESH` | shoppingSessionUUIDStr | ✅ | ✅ |  |
+| `CATALOG_SHOP_DISABLED` |  | ✅ | ✅ |  |
+| `CATALOG_SHOP_FETCH_FAILURE` | shoppingSessionUUIDStr | ✅ | ✅ |  |
+| `CATALOG_SHOP_FETCH_SUCCESS` | shoppingSessionUUIDStr | ✅ | ✅ |  |
+| `CATALOG_SHOP_OPEN_SIMPLE_CHECKOUT` | checkoutID | ✅ | ✅ |  |
+| `CATALOG_SHOP_PURCHASE_SUCCESS` | productID | ✅ | ✅ |  |
+| `CATALOG_SHOP_REBUILD_SCROLL_BOX` |  | ✅ | ✅ |  |
+| `CATALOG_SHOP_REFUNDABLE_DECORS_UPDATED` |  | ✅ | ✅ |  |
+| `CATALOG_SHOP_REMOVE_PENDING_PRODUCT` | productID | ✅ | ✅ |  |
+| `CATALOG_SHOP_RESULT_ERROR` |  | ✅ | ✅ |  |
+| `CATALOG_SHOP_SPECIFIC_PRODUCT_REFRESH` | productID | ✅ | ✅ |  |
+| `CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE` | currencyCode, balance | ✅ | ✅ |  |
+| `CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE_FAILURE` | currencyCode | ✅ | ✅ |  |
+| `SET_SEEN_PRODUCTS` | productIds | ✅ | ✅ |  |
+| `SHOW_NEW_PRODUCT_NOTIFICATION` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 
@@ -471,6 +489,7 @@ Flags: secret args only when untainted
 | `shouldShowRecommendationOptOutDisclaimer` | bool |  |
 
 ### CatalogShopSelectionGroupInfo (Structure)
+Retail ✅ · Forever ❌
 | Field | Type | Notes |
 |---|---|---|
 | `name` | string |  |

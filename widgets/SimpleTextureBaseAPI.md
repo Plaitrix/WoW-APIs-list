@@ -1,64 +1,66 @@
 # SimpleTextureBaseAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `ClearRadialProgressBar()` |  |  |
-| `ClearSVG()` |  |  |
-| `ClearTextureSlice()` |  |  |
-| `ClearVertexOffsets()` |  |  |
-| `GetAtlas()` | atlas |  |
-| `GetBlendMode()` | blendMode |  |
-| `GetDesaturation()` | desaturation | secret for aspect: Enum.SecretAspect.Desaturation |
-| `GetHorizTile()` | tiling |  |
-| `GetRadialProgressBarEndOffset()` | offset |  |
-| `GetRadialProgressBarFeather()` | feather |  |
-| `GetRadialProgressBarPercent()` | percent | secret for aspect: Enum.SecretAspect.RadialProgress |
-| `GetRadialProgressBarReverse()` | reverse |  |
-| `GetRadialProgressBarStartOffset()` | offset |  |
-| `GetRotation()` | radians, normalizedRotationPoint | secret for aspect: Enum.SecretAspect.Rotation |
-| `GetTexCoord()` | ulX, ulY, llX, llY, urX, urY, lrX, lrY | secret for aspect: Enum.SecretAspect.TexCoords |
-| `GetTexelSnappingBias()` | bias |  |
-| `GetTexture()` | textureFile |  |
-| `GetTextureFileID()` | textureFile |  |
-| `GetTextureFilePath()` | textureFile |  |
-| `GetTextureSliceMargins()` | left, top, right, bottom |  |
-| `GetTextureSliceMode()` | sliceMode |  |
-| `GetVertTile()` | tiling |  |
-| `GetVertexOffset(vertexIndex)` | offsetX, offsetY |  |
-| `IsBlockingLoadRequested()` | blocking |  |
-| `IsDesaturated()` | desaturated | secret for aspect: Enum.SecretAspect.Desaturation |
-| `IsSnappingToPixelGrid()` | snap |  |
-| `ResetTexCoord()` |  |  |
-| `SetAtlas(atlas, useAtlasSize, [filterMode], [resetTexCoords], [wrapModeHorizontal], [wrapModeVertical])` |  | secret args ok |
-| `SetBlendMode(blendMode)` |  |  |
-| `SetBlockingLoadsRequested(blocking)` |  |  |
-| `SetColorTexture(colorR, colorG, colorB, [a])` |  | secret args ok |
-| `SetDesaturated(desaturated)` |  | secret args ok |
-| `SetDesaturation(desaturation)` |  | secret args ok |
-| `SetGradient(orientation, minColor, maxColor)` |  |  |
-| `SetHorizTile(tiling)` |  |  |
-| `SetMask(file)` |  |  |
-| `SetRadialProgressBarEndOffset(offset)` |  |  |
-| `SetRadialProgressBarFeather(feather)` |  |  |
-| `SetRadialProgressBarPercent(percent)` |  | secret args ok |
-| `SetRadialProgressBarReverse(reverse)` |  |  |
-| `SetRadialProgressBarStartOffset(offset)` |  |  |
-| `SetRotation(radians, [normalizedRotationPoint])` |  | secret args ok |
-| `SetSVG(svgAsset)` | success | secret args ok |
-| `SetSnapToPixelGrid(snap)` |  |  |
-| `SetSpriteSheetCell(cell, numRows, numColumns, [cellWidth], [cellHeight])` |  | secret args ok |
-| `SetTexCoord(left, right, bottom, top)` |  | secret args ok |
-| `SetTexelSnappingBias(bias)` |  |  |
-| `SetTexture([textureAsset], [wrapModeHorizontal], [wrapModeVertical], [filterMode])` | success | secret args ok |
-| `SetTextureSliceMargins(left, top, right, bottom)` |  |  |
-| `SetTextureSliceMode(sliceMode)` |  |  |
-| `SetVertTile(tiling)` |  |  |
-| `SetVertexOffset(vertexIndex, offsetX, offsetY)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `ClearRadialProgressBar()` |  | ✅ | ✅ |  |
+| `ClearSVG()` |  | ✅ | ✅ |  |
+| `ClearTextureSlice()` |  | ✅ | ✅ |  |
+| `ClearVertexOffsets()` |  | ✅ | ✅ |  |
+| `GetAtlas()` | atlas | ✅ | ✅ |  |
+| `GetBlendMode()` | blendMode | ✅ | ✅ |  |
+| `GetDesaturation()` | desaturation | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Desaturation |
+| `GetHorizTile()` | tiling | ✅ | ✅ |  |
+| `GetRadialProgressBarEndOffset()` | offset | ✅ | ✅ |  |
+| `GetRadialProgressBarFeather()` | feather | ✅ | ✅ |  |
+| `GetRadialProgressBarPercent()` | percent | ✅ | ✅ | secret for aspect: Enum.SecretAspect.RadialProgress |
+| `GetRadialProgressBarReverse()` | reverse | ✅ | ✅ |  |
+| `GetRadialProgressBarStartOffset()` | offset | ✅ | ✅ |  |
+| `GetRotation()` | radians, normalizedRotationPoint | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Rotation |
+| `GetTexCoord()` | ulX, ulY, llX, llY, urX, urY, lrX, lrY | ✅ | ✅ | secret for aspect: Enum.SecretAspect.TexCoords |
+| `GetTexelSnappingBias()` | bias | ✅ | ✅ |  |
+| `GetTexture()` | textureFile | ✅ | ✅ |  |
+| `GetTextureFileID()` | textureFile | ✅ | ✅ |  |
+| `GetTextureFilePath()` | textureFile | ✅ | ✅ |  |
+| `GetTextureSliceMargins()` | left, top, right, bottom | ✅ | ✅ |  |
+| `GetTextureSliceMode()` | sliceMode | ✅ | ✅ |  |
+| `GetVertTile()` | tiling | ✅ | ✅ |  |
+| `GetVertexOffset(vertexIndex)` | offsetX, offsetY | ✅ | ✅ |  |
+| `IsBlockingLoadRequested()` | blocking | ✅ | ✅ |  |
+| `IsDesaturated()` | desaturated | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Desaturation |
+| `IsSnappingToPixelGrid()` | snap | ✅ | ✅ |  |
+| `ResetTexCoord()` |  | ✅ | ✅ |  |
+| `SetAtlas(atlas, useAtlasSize, [filterMode], [resetTexCoords], [wrapModeHorizontal], [wrapModeVertical])` |  | ✅ | ✅ | secret args ok |
+| `SetBlendMode(blendMode)` |  | ✅ | ✅ |  |
+| `SetBlockingLoadsRequested(blocking)` |  | ✅ | ✅ |  |
+| `SetColorTexture(colorR, colorG, colorB, [a])` |  | ✅ | ✅ | secret args ok |
+| `SetDesaturated(desaturated)` |  | ✅ | ✅ | secret args ok |
+| `SetDesaturation(desaturation)` |  | ✅ | ✅ | secret args ok |
+| `SetGradient(orientation, minColor, maxColor)` |  | ✅ | ✅ |  |
+| `SetHorizTile(tiling)` |  | ✅ | ✅ |  |
+| `SetMask(file)` |  | ✅ | ✅ |  |
+| `SetRadialProgressBarEndOffset(offset)` |  | ✅ | ✅ |  |
+| `SetRadialProgressBarFeather(feather)` |  | ✅ | ✅ |  |
+| `SetRadialProgressBarPercent(percent)` |  | ✅ | ✅ | secret args ok |
+| `SetRadialProgressBarReverse(reverse)` |  | ✅ | ✅ |  |
+| `SetRadialProgressBarStartOffset(offset)` |  | ✅ | ✅ |  |
+| `SetRotation(radians, [normalizedRotationPoint])` |  | ✅ | ✅ | secret args ok |
+| `SetSVG(svgAsset)` | success | ✅ | ✅ | secret args ok |
+| `SetSnapToPixelGrid(snap)` |  | ✅ | ✅ |  |
+| `SetSpriteSheetCell(cell, numRows, numColumns, [cellWidth], [cellHeight])` |  | ✅ | ✅ | secret args ok |
+| `SetTexCoord(left, right, bottom, top)` |  | ✅ | ✅ | secret args ok |
+| `SetTexelSnappingBias(bias)` |  | ✅ | ✅ |  |
+| `SetTexture([textureAsset], [wrapModeHorizontal], [wrapModeVertical], [filterMode])` | success | ✅ | ✅ | secret args ok |
+| `SetTextureSliceMargins(left, top, right, bottom)` |  | ✅ | ✅ |  |
+| `SetTextureSliceMode(sliceMode)` |  | ✅ | ✅ |  |
+| `SetVertTile(tiling)` |  | ✅ | ✅ |  |
+| `SetVertexOffset(vertexIndex, offsetX, offsetY)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

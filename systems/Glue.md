@@ -1,14 +1,16 @@
 # Glue (`C_Glue`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Glue.IsFirstLoadThisSession()` | IsFirstLoadThisSession |  |
-| `C_Glue.IsOnGlueScreen()` | isOnGlueScreen |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Glue.IsFirstLoadThisSession()` | IsFirstLoadThisSession | ✅ | ✅ |  |
+| `C_Glue.IsOnGlueScreen()` | isOnGlueScreen | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -24,7 +26,7 @@ C_Glue.IsOnGlueScreen() -> isOnGlueScreen: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ACCOUNT_CVARS_LOADED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ACCOUNT_CVARS_LOADED` |  | ✅ | ✅ |  |
 

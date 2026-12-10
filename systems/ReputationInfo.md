@@ -1,39 +1,41 @@
 # ReputationInfo (`C_Reputation`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Reputation.AreLegacyReputationsShown()` | areLegacyReputationsShown |  |
-| `C_Reputation.CollapseAllFactionHeaders()` |  |  |
-| `C_Reputation.CollapseFactionHeader(factionSortIndex)` |  |  |
-| `C_Reputation.ExpandAllFactionHeaders()` |  |  |
-| `C_Reputation.ExpandFactionHeader(factionSortIndex)` |  |  |
-| `C_Reputation.GetFactionDataByID(factionID)` | factionData |  |
-| `C_Reputation.GetFactionDataByIndex(factionSortIndex)` | factionData |  |
-| `C_Reputation.GetFactionParagonInfo(factionID)` | currentValue, threshold, rewardQuestID, hasRewardPending, tooLowLevelForParagon, paragonStorageLevel |  |
-| `C_Reputation.GetGuildFactionData()` | guildFactionData |  |
-| `C_Reputation.GetGuildRepExpirationTime()` | expirationTime |  |
-| `C_Reputation.GetNumFactions()` | numFactions |  |
-| `C_Reputation.GetReputationSortType()` | sortType |  |
-| `C_Reputation.GetSelectedFaction()` | selectedFactionSortIndex |  |
-| `C_Reputation.GetWatchedFactionData()` | watchedFactionData |  |
-| `C_Reputation.IsAccountWideReputation(factionID)` | isAccountWide |  |
-| `C_Reputation.IsFactionActive(factionSortIndex)` | isActive |  |
-| `C_Reputation.IsFactionParagon(factionID)` | factionIsParagon |  |
-| `C_Reputation.IsFactionParagonForCurrentPlayer(factionID)` | currentPlayerHasParagon |  |
-| `C_Reputation.IsMajorFaction(factionID)` | isMajorFaction |  |
-| `C_Reputation.RequestFactionParagonPreloadRewardData(factionID)` |  |  |
-| `C_Reputation.SetFactionActive(factionSortIndex, setActive)` |  |  |
-| `C_Reputation.SetLegacyReputationsShown(showLegacyReputations)` |  |  |
-| `C_Reputation.SetReputationSortType(sortType)` |  |  |
-| `C_Reputation.SetSelectedFaction(factionSortIndex)` |  |  |
-| `C_Reputation.SetWatchedFactionByID(factionID)` |  |  |
-| `C_Reputation.SetWatchedFactionByIndex(factionSortIndex)` |  |  |
-| `C_Reputation.ToggleFactionAtWar(factionSortIndex)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Reputation.AreLegacyReputationsShown()` | areLegacyReputationsShown | ✅ | ✅ |  |
+| `C_Reputation.CollapseAllFactionHeaders()` |  | ✅ | ✅ |  |
+| `C_Reputation.CollapseFactionHeader(factionSortIndex)` |  | ✅ | ✅ |  |
+| `C_Reputation.ExpandAllFactionHeaders()` |  | ✅ | ✅ |  |
+| `C_Reputation.ExpandFactionHeader(factionSortIndex)` |  | ✅ | ✅ |  |
+| `C_Reputation.GetFactionDataByID(factionID)` | factionData | ✅ | ✅ |  |
+| `C_Reputation.GetFactionDataByIndex(factionSortIndex)` | factionData | ✅ | ✅ |  |
+| `C_Reputation.GetFactionParagonInfo(factionID)` | currentValue, threshold, rewardQuestID, hasRewardPending, tooLowLevelForParagon, paragonStorageLevel | ✅ | ✅ |  |
+| `C_Reputation.GetGuildFactionData()` | guildFactionData | ✅ | ✅ |  |
+| `C_Reputation.GetGuildRepExpirationTime()` | expirationTime | ✅ | ✅ |  |
+| `C_Reputation.GetNumFactions()` | numFactions | ✅ | ✅ |  |
+| `C_Reputation.GetReputationSortType()` | sortType | ✅ | ✅ |  |
+| `C_Reputation.GetSelectedFaction()` | selectedFactionSortIndex | ✅ | ✅ |  |
+| `C_Reputation.GetWatchedFactionData()` | watchedFactionData | ✅ | ✅ |  |
+| `C_Reputation.IsAccountWideReputation(factionID)` | isAccountWide | ✅ | ✅ |  |
+| `C_Reputation.IsFactionActive(factionSortIndex)` | isActive | ✅ | ✅ |  |
+| `C_Reputation.IsFactionParagon(factionID)` | factionIsParagon | ✅ | ✅ |  |
+| `C_Reputation.IsFactionParagonForCurrentPlayer(factionID)` | currentPlayerHasParagon | ✅ | ✅ |  |
+| `C_Reputation.IsMajorFaction(factionID)` | isMajorFaction | ✅ | ✅ |  |
+| `C_Reputation.RequestFactionParagonPreloadRewardData(factionID)` |  | ✅ | ✅ |  |
+| `C_Reputation.SetFactionActive(factionSortIndex, setActive)` |  | ✅ | ✅ |  |
+| `C_Reputation.SetLegacyReputationsShown(showLegacyReputations)` |  | ✅ | ✅ |  |
+| `C_Reputation.SetReputationSortType(sortType)` |  | ✅ | ✅ |  |
+| `C_Reputation.SetSelectedFaction(factionSortIndex)` |  | ✅ | ✅ |  |
+| `C_Reputation.SetWatchedFactionByID(factionID)` |  | ✅ | ✅ |  |
+| `C_Reputation.SetWatchedFactionByIndex(factionSortIndex)` |  | ✅ | ✅ |  |
+| `C_Reputation.ToggleFactionAtWar(factionSortIndex)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -192,9 +194,9 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `FACTION_STANDING_CHANGED` | factionID, updatedStanding |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `FACTION_STANDING_CHANGED` | factionID, updatedStanding | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

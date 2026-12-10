@@ -1,98 +1,100 @@
 # AuctionHouse (`C_AuctionHouse`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AuctionHouse.CalculateCommodityDeposit(itemID, duration, quantity)` | depositCost |  |
-| `C_AuctionHouse.CalculateItemDeposit(item, duration, quantity)` | depositCost |  |
-| `C_AuctionHouse.CanCancelAuction(ownedAuctionID)` | canCancelAuction |  |
-| `C_AuctionHouse.CancelAuction(ownedAuctionID)` |  | restricted |
-| `C_AuctionHouse.CancelCommoditiesPurchase()` |  |  |
-| `C_AuctionHouse.CancelSell()` |  |  |
-| `C_AuctionHouse.CloseAuctionHouse()` |  |  |
-| `C_AuctionHouse.ConfirmCommoditiesPurchase(itemID, quantity)` |  |  |
-| `C_AuctionHouse.ConfirmPostCommodity(item, duration, quantity, unitPrice)` |  | restricted |
-| `C_AuctionHouse.ConfirmPostItem(item, duration, quantity, [bid], [buyout])` |  | restricted |
-| `C_AuctionHouse.FavoritesAreAvailable()` | favoritesAreAvailable |  |
-| `C_AuctionHouse.GetAuctionInfoByID(auctionID)` | priceInfo |  |
-| `C_AuctionHouse.GetAuctionItemSubClasses(classID)` | subClasses |  |
-| `C_AuctionHouse.GetAvailablePostCount(item)` | listCount |  |
-| `C_AuctionHouse.GetBidInfo(bidIndex)` | bid |  |
-| `C_AuctionHouse.GetBidType(bidTypeIndex)` | typeItemKey |  |
-| `C_AuctionHouse.GetBids()` | bids |  |
-| `C_AuctionHouse.GetBrowseResults()` | browseResults |  |
-| `C_AuctionHouse.GetCancelCost(ownedAuctionID)` | cancelCost |  |
-| `C_AuctionHouse.GetCommoditySearchResultInfo(itemID, commoditySearchResultIndex)` | result |  |
-| `C_AuctionHouse.GetCommoditySearchResultsQuantity(itemID)` | totalQuantity |  |
-| `C_AuctionHouse.GetExtraBrowseInfo(itemKey)` | extraInfo |  |
-| `C_AuctionHouse.GetFilterGroups()` | filterGroups |  |
-| `C_AuctionHouse.GetItemCommodityStatus(item)` | isCommodity |  |
-| `C_AuctionHouse.GetItemKeyFromItem(item)` | itemKey |  |
-| `C_AuctionHouse.GetItemKeyInfo(itemKey, restrictQualityToFilter)` | itemKeyInfo |  |
-| `C_AuctionHouse.GetItemKeyRequiredLevel(itemKey)` | requiredLevel |  |
-| `C_AuctionHouse.GetItemKeySampleLink(itemKey)` | sampleItemLink |  |
-| `C_AuctionHouse.GetItemSearchResultInfo(itemKey, itemSearchResultIndex)` | result |  |
-| `C_AuctionHouse.GetItemSearchResultsQuantity(itemKey)` | totalQuantity |  |
-| `C_AuctionHouse.GetMaxBidItemBid()` | maxBid |  |
-| `C_AuctionHouse.GetMaxBidItemBuyout()` | maxBuyout |  |
-| `C_AuctionHouse.GetMaxCommoditySearchResultPrice(itemID)` | maxUnitPrice |  |
-| `C_AuctionHouse.GetMaxItemSearchResultBid(itemKey)` | maxBid |  |
-| `C_AuctionHouse.GetMaxItemSearchResultBuyout(itemKey)` | maxBuyout |  |
-| `C_AuctionHouse.GetMaxOwnedAuctionBid()` | maxBid |  |
-| `C_AuctionHouse.GetMaxOwnedAuctionBuyout()` | maxBuyout |  |
-| `C_AuctionHouse.GetNumBidTypes()` | numBidTypes |  |
-| `C_AuctionHouse.GetNumBids()` | numBids |  |
-| `C_AuctionHouse.GetNumCommoditySearchResults(itemID)` | numSearchResults |  |
-| `C_AuctionHouse.GetNumItemSearchResults(itemKey)` | numItemSearchResults |  |
-| `C_AuctionHouse.GetNumOwnedAuctionTypes()` | numOwnedAuctionTypes |  |
-| `C_AuctionHouse.GetNumOwnedAuctions()` | numOwnedAuctions |  |
-| `C_AuctionHouse.GetNumReplicateItems()` | numReplicateItems |  |
-| `C_AuctionHouse.GetOwnedAuctionInfo(ownedAuctionIndex)` | ownedAuction |  |
-| `C_AuctionHouse.GetOwnedAuctionType(ownedAuctionTypeIndex)` | typeItemKey |  |
-| `C_AuctionHouse.GetOwnedAuctions()` | ownedAuctions |  |
-| `C_AuctionHouse.GetQuoteDurationRemaining()` | quoteDurationSeconds |  |
-| `C_AuctionHouse.GetReplicateItemBattlePetInfo(index)` | creatureID, displayID |  |
-| `C_AuctionHouse.GetReplicateItemInfo(index)` | name, texture, count, qualityID, usable, level, levelType, minBid, minIncrement, buyoutPrice, bidAmount, highBidder, bidderFullName, owner, ownerFullName, saleStatus, itemID, hasAllInfo |  |
-| `C_AuctionHouse.GetReplicateItemLink(index)` | itemLink |  |
-| `C_AuctionHouse.GetReplicateItemTimeLeft(index)` | timeLeft |  |
-| `C_AuctionHouse.GetTimeLeftBandInfo(timeLeftBand)` | timeLeftMinSeconds, timeLeftMaxSeconds |  |
-| `C_AuctionHouse.HasFavorites()` | hasFavorites |  |
-| `C_AuctionHouse.HasFullBidResults()` | hasFullBidResults |  |
-| `C_AuctionHouse.HasFullBrowseResults()` | hasFullBrowseResults |  |
-| `C_AuctionHouse.HasFullCommoditySearchResults(itemID)` | hasFullResults |  |
-| `C_AuctionHouse.HasFullItemSearchResults(itemKey)` | hasFullResults |  |
-| `C_AuctionHouse.HasFullOwnedAuctionResults()` | hasFullOwnedAuctionResults |  |
-| `C_AuctionHouse.HasMaxFavorites()` | hasMaxFavorites |  |
-| `C_AuctionHouse.HasSearchResults(itemKey)` | hasSearchResults |  |
-| `C_AuctionHouse.IsFavoriteItem(itemKey)` | isFavorite |  |
-| `C_AuctionHouse.IsSellItemValid(item, displayError)` | valid |  |
-| `C_AuctionHouse.IsThrottledMessageSystemReady()` | canSendThrottledMessage |  |
-| `C_AuctionHouse.MakeItemKey(itemID, itemLevel, itemSuffix, battlePetSpeciesID)` | itemKey |  |
-| `C_AuctionHouse.PlaceBid(auctionID, bidAmount)` |  | restricted |
-| `C_AuctionHouse.PostCommodity(item, duration, quantity, unitPrice)` | needsConfirmation | restricted |
-| `C_AuctionHouse.PostItem(item, duration, quantity, [bid], [buyout])` | needsConfirmation | restricted |
-| `C_AuctionHouse.QueryBids(sorts, auctionIDs)` |  |  |
-| `C_AuctionHouse.QueryOwnedAuctions(sorts)` |  |  |
-| `C_AuctionHouse.RefreshCommoditySearchResults(itemID)` |  |  |
-| `C_AuctionHouse.RefreshItemSearchResults(itemKey, [minLevelFilter], [maxLevelFilter])` |  |  |
-| `C_AuctionHouse.ReplicateItems()` |  |  |
-| `C_AuctionHouse.RequestMoreBrowseResults()` |  |  |
-| `C_AuctionHouse.RequestMoreCommoditySearchResults(itemID)` | hasFullResults |  |
-| `C_AuctionHouse.RequestMoreItemSearchResults(itemKey)` | hasFullResults |  |
-| `C_AuctionHouse.RequestOwnedAuctionBidderInfo(auctionID)` | bidderName |  |
-| `C_AuctionHouse.SearchForFavorites(sorts)` |  |  |
-| `C_AuctionHouse.SearchForItemKeys(itemKeys, sorts)` |  |  |
-| `C_AuctionHouse.SendBrowseQuery(query)` |  |  |
-| `C_AuctionHouse.SendSearchQuery(itemKey, sorts, separateOwnerItems, minLevelFilter, maxLevelFilter)` |  |  |
-| `C_AuctionHouse.SendSellSearchQuery(itemKey, sorts, separateOwnerItems)` |  |  |
-| `C_AuctionHouse.SetFavoriteItem(itemKey, setFavorite)` |  |  |
-| `C_AuctionHouse.ShouldAutoPopulatePrice()` | shouldAutoPopulatePrice |  |
-| `C_AuctionHouse.StartCommoditiesPurchase(itemID, quantity)` |  | restricted |
-| `C_AuctionHouse.SupportsCopperValues()` | supportsCopperValues |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AuctionHouse.CalculateCommodityDeposit(itemID, duration, quantity)` | depositCost | ✅ | ✅ |  |
+| `C_AuctionHouse.CalculateItemDeposit(item, duration, quantity)` | depositCost | ✅ | ✅ |  |
+| `C_AuctionHouse.CanCancelAuction(ownedAuctionID)` | canCancelAuction | ✅ | ✅ |  |
+| `C_AuctionHouse.CancelAuction(ownedAuctionID)` |  | ✅ | ✅ | restricted |
+| `C_AuctionHouse.CancelCommoditiesPurchase()` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.CancelSell()` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.CloseAuctionHouse()` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.ConfirmCommoditiesPurchase(itemID, quantity)` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.ConfirmPostCommodity(item, duration, quantity, unitPrice)` |  | ✅ | ✅ | restricted |
+| `C_AuctionHouse.ConfirmPostItem(item, duration, quantity, [bid], [buyout])` |  | ✅ | ✅ | restricted |
+| `C_AuctionHouse.FavoritesAreAvailable()` | favoritesAreAvailable | ✅ | ✅ |  |
+| `C_AuctionHouse.GetAuctionInfoByID(auctionID)` | priceInfo | ✅ | ✅ |  |
+| `C_AuctionHouse.GetAuctionItemSubClasses(classID)` | subClasses | ✅ | ✅ |  |
+| `C_AuctionHouse.GetAvailablePostCount(item)` | listCount | ✅ | ✅ |  |
+| `C_AuctionHouse.GetBidInfo(bidIndex)` | bid | ✅ | ✅ |  |
+| `C_AuctionHouse.GetBidType(bidTypeIndex)` | typeItemKey | ✅ | ✅ |  |
+| `C_AuctionHouse.GetBids()` | bids | ✅ | ✅ |  |
+| `C_AuctionHouse.GetBrowseResults()` | browseResults | ✅ | ✅ |  |
+| `C_AuctionHouse.GetCancelCost(ownedAuctionID)` | cancelCost | ✅ | ✅ |  |
+| `C_AuctionHouse.GetCommoditySearchResultInfo(itemID, commoditySearchResultIndex)` | result | ✅ | ✅ |  |
+| `C_AuctionHouse.GetCommoditySearchResultsQuantity(itemID)` | totalQuantity | ✅ | ✅ |  |
+| `C_AuctionHouse.GetExtraBrowseInfo(itemKey)` | extraInfo | ✅ | ✅ |  |
+| `C_AuctionHouse.GetFilterGroups()` | filterGroups | ✅ | ✅ |  |
+| `C_AuctionHouse.GetItemCommodityStatus(item)` | isCommodity | ✅ | ✅ |  |
+| `C_AuctionHouse.GetItemKeyFromItem(item)` | itemKey | ✅ | ✅ |  |
+| `C_AuctionHouse.GetItemKeyInfo(itemKey, restrictQualityToFilter)` | itemKeyInfo | ✅ | ✅ |  |
+| `C_AuctionHouse.GetItemKeyRequiredLevel(itemKey)` | requiredLevel | ✅ | ✅ |  |
+| `C_AuctionHouse.GetItemKeySampleLink(itemKey)` | sampleItemLink | ✅ | ✅ |  |
+| `C_AuctionHouse.GetItemSearchResultInfo(itemKey, itemSearchResultIndex)` | result | ✅ | ✅ |  |
+| `C_AuctionHouse.GetItemSearchResultsQuantity(itemKey)` | totalQuantity | ✅ | ✅ |  |
+| `C_AuctionHouse.GetMaxBidItemBid()` | maxBid | ✅ | ✅ |  |
+| `C_AuctionHouse.GetMaxBidItemBuyout()` | maxBuyout | ✅ | ✅ |  |
+| `C_AuctionHouse.GetMaxCommoditySearchResultPrice(itemID)` | maxUnitPrice | ✅ | ✅ |  |
+| `C_AuctionHouse.GetMaxItemSearchResultBid(itemKey)` | maxBid | ✅ | ✅ |  |
+| `C_AuctionHouse.GetMaxItemSearchResultBuyout(itemKey)` | maxBuyout | ✅ | ✅ |  |
+| `C_AuctionHouse.GetMaxOwnedAuctionBid()` | maxBid | ✅ | ✅ |  |
+| `C_AuctionHouse.GetMaxOwnedAuctionBuyout()` | maxBuyout | ✅ | ✅ |  |
+| `C_AuctionHouse.GetNumBidTypes()` | numBidTypes | ✅ | ✅ |  |
+| `C_AuctionHouse.GetNumBids()` | numBids | ✅ | ✅ |  |
+| `C_AuctionHouse.GetNumCommoditySearchResults(itemID)` | numSearchResults | ✅ | ✅ |  |
+| `C_AuctionHouse.GetNumItemSearchResults(itemKey)` | numItemSearchResults | ✅ | ✅ |  |
+| `C_AuctionHouse.GetNumOwnedAuctionTypes()` | numOwnedAuctionTypes | ✅ | ✅ |  |
+| `C_AuctionHouse.GetNumOwnedAuctions()` | numOwnedAuctions | ✅ | ✅ |  |
+| `C_AuctionHouse.GetNumReplicateItems()` | numReplicateItems | ✅ | ✅ |  |
+| `C_AuctionHouse.GetOwnedAuctionInfo(ownedAuctionIndex)` | ownedAuction | ✅ | ✅ |  |
+| `C_AuctionHouse.GetOwnedAuctionType(ownedAuctionTypeIndex)` | typeItemKey | ✅ | ✅ |  |
+| `C_AuctionHouse.GetOwnedAuctions()` | ownedAuctions | ✅ | ✅ |  |
+| `C_AuctionHouse.GetQuoteDurationRemaining()` | quoteDurationSeconds | ✅ | ✅ |  |
+| `C_AuctionHouse.GetReplicateItemBattlePetInfo(index)` | creatureID, displayID | ✅ | ✅ |  |
+| `C_AuctionHouse.GetReplicateItemInfo(index)` | name, texture, count, qualityID, usable, level, levelType, minBid, minIncrement, buyoutPrice, bidAmount, highBidder, bidderFullName, owner, ownerFullName, saleStatus, itemID, hasAllInfo | ✅ | ✅ |  |
+| `C_AuctionHouse.GetReplicateItemLink(index)` | itemLink | ✅ | ✅ |  |
+| `C_AuctionHouse.GetReplicateItemTimeLeft(index)` | timeLeft | ✅ | ✅ |  |
+| `C_AuctionHouse.GetTimeLeftBandInfo(timeLeftBand)` | timeLeftMinSeconds, timeLeftMaxSeconds | ✅ | ✅ |  |
+| `C_AuctionHouse.HasFavorites()` | hasFavorites | ✅ | ✅ |  |
+| `C_AuctionHouse.HasFullBidResults()` | hasFullBidResults | ✅ | ✅ |  |
+| `C_AuctionHouse.HasFullBrowseResults()` | hasFullBrowseResults | ✅ | ✅ |  |
+| `C_AuctionHouse.HasFullCommoditySearchResults(itemID)` | hasFullResults | ✅ | ✅ |  |
+| `C_AuctionHouse.HasFullItemSearchResults(itemKey)` | hasFullResults | ✅ | ✅ |  |
+| `C_AuctionHouse.HasFullOwnedAuctionResults()` | hasFullOwnedAuctionResults | ✅ | ✅ |  |
+| `C_AuctionHouse.HasMaxFavorites()` | hasMaxFavorites | ✅ | ✅ |  |
+| `C_AuctionHouse.HasSearchResults(itemKey)` | hasSearchResults | ✅ | ✅ |  |
+| `C_AuctionHouse.IsFavoriteItem(itemKey)` | isFavorite | ✅ | ✅ |  |
+| `C_AuctionHouse.IsSellItemValid(item, displayError)` | valid | ✅ | ✅ |  |
+| `C_AuctionHouse.IsThrottledMessageSystemReady()` | canSendThrottledMessage | ✅ | ✅ |  |
+| `C_AuctionHouse.MakeItemKey(itemID, itemLevel, itemSuffix, battlePetSpeciesID)` | itemKey | ✅ | ✅ |  |
+| `C_AuctionHouse.PlaceBid(auctionID, bidAmount)` |  | ✅ | ✅ | restricted |
+| `C_AuctionHouse.PostCommodity(item, duration, quantity, unitPrice)` | needsConfirmation | ✅ | ✅ | restricted |
+| `C_AuctionHouse.PostItem(item, duration, quantity, [bid], [buyout])` | needsConfirmation | ✅ | ✅ | restricted |
+| `C_AuctionHouse.QueryBids(sorts, auctionIDs)` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.QueryOwnedAuctions(sorts)` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.RefreshCommoditySearchResults(itemID)` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.RefreshItemSearchResults(itemKey, [minLevelFilter], [maxLevelFilter])` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.ReplicateItems()` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.RequestMoreBrowseResults()` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.RequestMoreCommoditySearchResults(itemID)` | hasFullResults | ✅ | ✅ |  |
+| `C_AuctionHouse.RequestMoreItemSearchResults(itemKey)` | hasFullResults | ✅ | ✅ |  |
+| `C_AuctionHouse.RequestOwnedAuctionBidderInfo(auctionID)` | bidderName | ✅ | ✅ |  |
+| `C_AuctionHouse.SearchForFavorites(sorts)` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.SearchForItemKeys(itemKeys, sorts)` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.SendBrowseQuery(query)` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.SendSearchQuery(itemKey, sorts, separateOwnerItems, minLevelFilter, maxLevelFilter)` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.SendSellSearchQuery(itemKey, sorts, separateOwnerItems)` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.SetFavoriteItem(itemKey, setFavorite)` |  | ✅ | ✅ |  |
+| `C_AuctionHouse.ShouldAutoPopulatePrice()` | shouldAutoPopulatePrice | ✅ | ✅ |  |
+| `C_AuctionHouse.StartCommoditiesPurchase(itemID, quantity)` |  | ✅ | ✅ | restricted |
+| `C_AuctionHouse.SupportsCopperValues()` | supportsCopperValues | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -590,56 +592,56 @@ C_AuctionHouse.SupportsCopperValues() -> supportsCopperValues: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `AUCTION_CANCELED` | auctionID |  |
-| `AUCTION_HOUSE_AUCTIONS_EXPIRED` | auctionID |  |
-| `AUCTION_HOUSE_AUCTION_CREATED` | auctionID |  |
-| `AUCTION_HOUSE_BROWSE_FAILURE` |  |  |
-| `AUCTION_HOUSE_BROWSE_RESULTS_ADDED` | addedBrowseResults |  |
-| `AUCTION_HOUSE_BROWSE_RESULTS_UPDATED` |  |  |
-| `AUCTION_HOUSE_CLOSED` |  |  |
-| `AUCTION_HOUSE_DISABLED` |  |  |
-| `AUCTION_HOUSE_FAVORITES_UPDATED` |  |  |
-| `AUCTION_HOUSE_ITEM_DELIVERY_DELAY_UPDATE` | purchasedItemDeliveryDelay, cancelledItemDeliveryDelay |  |
-| `AUCTION_HOUSE_NEW_BID_RECEIVED` | auctionID |  |
-| `AUCTION_HOUSE_NEW_RESULTS_RECEIVED` | itemKey |  |
-| `AUCTION_HOUSE_POST_ERROR` |  |  |
-| `AUCTION_HOUSE_POST_WARNING` |  |  |
-| `AUCTION_HOUSE_PURCHASE_COMPLETED` | auctionID |  |
-| `AUCTION_HOUSE_SCRIPT_DEPRECATED` |  |  |
-| `AUCTION_HOUSE_SHOW` |  |  |
-| `AUCTION_HOUSE_SHOW_COMMODITY_WON_NOTIFICATION` | commodityName, commodityQuantity |  |
-| `AUCTION_HOUSE_SHOW_ERROR` | error |  |
-| `AUCTION_HOUSE_SHOW_FORMATTED_NOTIFICATION` | notification, text, auctionID |  |
-| `AUCTION_HOUSE_SHOW_NOTIFICATION` | notification |  |
-| `AUCTION_HOUSE_THROTTLED_MESSAGE_DROPPED` |  |  |
-| `AUCTION_HOUSE_THROTTLED_MESSAGE_QUEUED` |  |  |
-| `AUCTION_HOUSE_THROTTLED_MESSAGE_RESPONSE_RECEIVED` |  |  |
-| `AUCTION_HOUSE_THROTTLED_MESSAGE_SENT` |  |  |
-| `AUCTION_HOUSE_THROTTLED_SYSTEM_READY` |  |  |
-| `AUCTION_MULTISELL_FAILURE` |  |  |
-| `AUCTION_MULTISELL_START` | numRepetitions |  |
-| `AUCTION_MULTISELL_UPDATE` | createdCount, totalToCreate |  |
-| `BIDS_UPDATED` |  |  |
-| `BID_ADDED` | bidID |  |
-| `COMMODITY_PRICE_UNAVAILABLE` |  |  |
-| `COMMODITY_PRICE_UNAVAILABLE_SELF_FOUND` |  |  |
-| `COMMODITY_PRICE_UPDATED` | updatedUnitPrice, updatedTotalPrice |  |
-| `COMMODITY_PURCHASED` | itemID, quantity |  |
-| `COMMODITY_PURCHASE_FAILED` |  |  |
-| `COMMODITY_PURCHASE_SUCCEEDED` |  |  |
-| `COMMODITY_SEARCH_RESULTS_ADDED` | itemID |  |
-| `COMMODITY_SEARCH_RESULTS_RECEIVED` |  | unique |
-| `COMMODITY_SEARCH_RESULTS_UPDATED` | itemID | unique |
-| `EXTRA_BROWSE_INFO_RECEIVED` | itemID |  |
-| `ITEM_KEY_ITEM_INFO_RECEIVED` | itemID |  |
-| `ITEM_PURCHASED` | itemID |  |
-| `ITEM_SEARCH_RESULTS_ADDED` | itemKey |  |
-| `ITEM_SEARCH_RESULTS_UPDATED` | itemKey, newAuctionID | unique |
-| `OWNED_AUCTIONS_UPDATED` |  |  |
-| `OWNED_AUCTION_BIDDER_INFO_RECEIVED` | auctionID, bidderName |  |
-| `REPLICATE_ITEM_LIST_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `AUCTION_CANCELED` | auctionID | ✅ | ✅ |  |
+| `AUCTION_HOUSE_AUCTIONS_EXPIRED` | auctionID | ✅ | ✅ |  |
+| `AUCTION_HOUSE_AUCTION_CREATED` | auctionID | ✅ | ✅ |  |
+| `AUCTION_HOUSE_BROWSE_FAILURE` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_BROWSE_RESULTS_ADDED` | addedBrowseResults | ✅ | ✅ |  |
+| `AUCTION_HOUSE_BROWSE_RESULTS_UPDATED` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_CLOSED` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_DISABLED` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_FAVORITES_UPDATED` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_ITEM_DELIVERY_DELAY_UPDATE` | purchasedItemDeliveryDelay, cancelledItemDeliveryDelay | ✅ | ✅ |  |
+| `AUCTION_HOUSE_NEW_BID_RECEIVED` | auctionID | ✅ | ✅ |  |
+| `AUCTION_HOUSE_NEW_RESULTS_RECEIVED` | itemKey | ✅ | ✅ |  |
+| `AUCTION_HOUSE_POST_ERROR` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_POST_WARNING` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_PURCHASE_COMPLETED` | auctionID | ✅ | ✅ |  |
+| `AUCTION_HOUSE_SCRIPT_DEPRECATED` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_SHOW` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_SHOW_COMMODITY_WON_NOTIFICATION` | commodityName, commodityQuantity | ✅ | ✅ |  |
+| `AUCTION_HOUSE_SHOW_ERROR` | error | ✅ | ✅ |  |
+| `AUCTION_HOUSE_SHOW_FORMATTED_NOTIFICATION` | notification, text, auctionID | ✅ | ✅ |  |
+| `AUCTION_HOUSE_SHOW_NOTIFICATION` | notification | ✅ | ✅ |  |
+| `AUCTION_HOUSE_THROTTLED_MESSAGE_DROPPED` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_THROTTLED_MESSAGE_QUEUED` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_THROTTLED_MESSAGE_RESPONSE_RECEIVED` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_THROTTLED_MESSAGE_SENT` |  | ✅ | ✅ |  |
+| `AUCTION_HOUSE_THROTTLED_SYSTEM_READY` |  | ✅ | ✅ |  |
+| `AUCTION_MULTISELL_FAILURE` |  | ✅ | ✅ |  |
+| `AUCTION_MULTISELL_START` | numRepetitions | ✅ | ✅ |  |
+| `AUCTION_MULTISELL_UPDATE` | createdCount, totalToCreate | ✅ | ✅ |  |
+| `BIDS_UPDATED` |  | ✅ | ✅ |  |
+| `BID_ADDED` | bidID | ✅ | ✅ |  |
+| `COMMODITY_PRICE_UNAVAILABLE` |  | ✅ | ✅ |  |
+| `COMMODITY_PRICE_UNAVAILABLE_SELF_FOUND` |  | ✅ | ❌ |  |
+| `COMMODITY_PRICE_UPDATED` | updatedUnitPrice, updatedTotalPrice | ✅ | ✅ |  |
+| `COMMODITY_PURCHASED` | itemID, quantity | ✅ | ✅ |  |
+| `COMMODITY_PURCHASE_FAILED` |  | ✅ | ✅ |  |
+| `COMMODITY_PURCHASE_SUCCEEDED` |  | ✅ | ✅ |  |
+| `COMMODITY_SEARCH_RESULTS_ADDED` | itemID | ✅ | ✅ |  |
+| `COMMODITY_SEARCH_RESULTS_RECEIVED` |  | ✅ | ✅ | unique |
+| `COMMODITY_SEARCH_RESULTS_UPDATED` | itemID | ✅ | ✅ | unique |
+| `EXTRA_BROWSE_INFO_RECEIVED` | itemID | ✅ | ✅ |  |
+| `ITEM_KEY_ITEM_INFO_RECEIVED` | itemID | ✅ | ✅ |  |
+| `ITEM_PURCHASED` | itemID | ✅ | ✅ |  |
+| `ITEM_SEARCH_RESULTS_ADDED` | itemKey | ✅ | ✅ |  |
+| `ITEM_SEARCH_RESULTS_UPDATED` | itemKey, newAuctionID | ✅ | ✅ | unique |
+| `OWNED_AUCTIONS_UPDATED` |  | ✅ | ✅ |  |
+| `OWNED_AUCTION_BIDDER_INFO_RECEIVED` | auctionID, bidderName | ✅ | ✅ |  |
+| `REPLICATE_ITEM_LIST_UPDATE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,84 +1,86 @@
 # Spell (`C_Spell`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Spell.CancelAutoRepeatSpell()` | wasCancelled | restricted |
-| `C_Spell.CancelItemTempEnchantment(weaponSlot, enchantmentType)` |  | restricted |
-| `C_Spell.CancelSpellByID(spellID)` |  | restricted |
-| `C_Spell.DoesSpellExist(spellIdentifier)` | spellExists |  |
-| `C_Spell.EnableSpellRangeCheck(spellIdentifier, enable)` |  |  |
-| `C_Spell.GetAuraStatChanges(spellID)` | healthChange, powerTypeChanges, statAuraChanges |  |
-| `C_Spell.GetBaseSpell(spellIdentifier, spec)` | baseSpellID | secret args ok |
-| `C_Spell.GetConfirmationPromptHideOnEscape(spellID)` | hideOnEscape |  |
-| `C_Spell.GetDeadlyDebuffInfo(spellIdentifier)` | deadlyDebuffInfo | secret args ok |
-| `C_Spell.GetItemCooldown(itemID)` | spellCooldownInfo | secret args ok |
-| `C_Spell.GetItemModifiedAppearancesApplied(spellID)` | itemModifiedAppearanceIDs |  |
-| `C_Spell.GetLastCategoryCooldownSource(spellCategory)` | spellID, itemID | secret args ok, secret when cooldowns restricted |
-| `C_Spell.GetMawPowerLinkBySpellID(spellID)` | link | secret args ok |
-| `C_Spell.GetMawPowerRarityInfoBySpellID(spellID)` | rarityID, rarityBorderAtlas | secret args ok |
-| `C_Spell.GetOverrideSpell(spellIdentifier, spec, onlyKnown, ignoreOverrideSpellID)` | overrideSpellID |  |
-| `C_Spell.GetSchoolString(schoolMask)` | result | secret args ok |
-| `C_Spell.GetSpellAutoCast(spellIdentifier)` | autoCastAllowed, autoCastEnabled | secret args ok |
-| `C_Spell.GetSpellCastCount(spellIdentifier)` | castCount | secret args ok, secret when cooldowns restricted |
-| `C_Spell.GetSpellChargeDuration(spellIdentifier)` | duration | secret args ok |
-| `C_Spell.GetSpellCharges(spellIdentifier)` | chargeInfo | secret args ok, secret when cooldowns restricted |
-| `C_Spell.GetSpellCooldown(spellIdentifier)` | spellCooldownInfo | secret args ok, secret when cooldowns restricted |
-| `C_Spell.GetSpellCooldownDuration(spellIdentifier, ignoreGCD)` | duration | secret args ok |
-| `C_Spell.GetSpellDescription(spellIdentifier)` | description | secret args ok |
-| `C_Spell.GetSpellDescriptionForItemLocation(spellIdentifier, itemLocation)` | description | secret args ok |
-| `C_Spell.GetSpellDisplayCount(spellIdentifier, maxDisplayCount, replacementString)` | displayCount | secret when cooldowns restricted |
-| `C_Spell.GetSpellIDForSpellIdentifier(spellIdentifier)` | spellID | secret args ok |
-| `C_Spell.GetSpellInfo(spellIdentifier)` | spellInfo | secret args ok |
-| `C_Spell.GetSpellLevelLearned(spellIdentifier)` | levelLearned | secret args ok |
-| `C_Spell.GetSpellLink(spellIdentifier, [glyphID])` | spellLink | secret args ok |
-| `C_Spell.GetSpellLossOfControlCooldownDuration(spellIdentifier)` | duration | secret args ok |
-| `C_Spell.GetSpellLossOfControlCooldownInfo(spellIdentifier)` | lossOfControlInfo | secret args ok, secret when cooldowns restricted |
-| `C_Spell.GetSpellMaxCumulativeAuraApplications(spellID)` | cumulativeAura | secret args ok, secret when aura restricted |
-| `C_Spell.GetSpellName(spellIdentifier)` | name | secret args ok |
-| `C_Spell.GetSpellPowerCost(spellIdentifier)` | powerCosts | secret args ok |
-| `C_Spell.GetSpellQueueWindow()` | result |  |
-| `C_Spell.GetSpellSkillLineAbilityRank(spellIdentifier)` | rank | secret args ok |
-| `C_Spell.GetSpellSubtext(spellIdentifier)` | subtext | secret args ok |
-| `C_Spell.GetSpellTexture(spellIdentifier)` | iconID, originalIconID, conditionalIconID | secret args ok |
-| `C_Spell.GetSpellTradeSkillLink(spellIdentifier)` | spellLink | secret args ok |
-| `C_Spell.GetTargetSpellID()` | spellID |  |
-| `C_Spell.GetVisibilityInfo(spellID, visibilityType)` | hasCustom, alwaysShowMine, showForMySpec |  |
-| `C_Spell.IsActiveSpell(spellIdentifier, [targetUnit])` | isActiveSpell | secret args ok, secret when unit identity restricted, secret when aura restricted |
-| `C_Spell.IsAutoAttackSpell(spellIdentifier)` | isAutoAttack | secret args ok |
-| `C_Spell.IsAutoRepeatSpell(spellIdentifier)` | isAutoRepeat | secret args ok |
-| `C_Spell.IsClassTalentSpell(spellIdentifier)` | isAutoRepeat | secret args ok |
-| `C_Spell.IsConsumableSpell(spellIdentifier)` | consumable | secret args ok |
-| `C_Spell.IsCurrentSpell(spellIdentifier)` | isCurrentSpell | secret args ok |
-| `C_Spell.IsExternalDefensive(spellID)` | isExternalDefensive |  |
-| `C_Spell.IsPressHoldReleaseSpell(spellIdentifier)` | isPressHoldRelease | secret args ok |
-| `C_Spell.IsPriorityAura(spellID)` | isHighPriority |  |
-| `C_Spell.IsPvPTalentSpell(spellIdentifier)` | isAutoRepeat | secret args ok |
-| `C_Spell.IsRangedAutoAttackSpell(spellIdentifier)` | isRangedAutoAttack | secret args ok |
-| `C_Spell.IsSelfBuff(spellID)` | hasSelfEffectsOnly |  |
-| `C_Spell.IsSpellCrowdControl(spellIdentifier)` | isCrowdControl |  |
-| `C_Spell.IsSpellDataCached(spellIdentifier)` | isCached |  |
-| `C_Spell.IsSpellDisabled(spellIdentifier)` | disabled | secret args ok |
-| `C_Spell.IsSpellHarmful(spellIdentifier)` | isHarmful | secret args ok |
-| `C_Spell.IsSpellHelpful(spellIdentifier)` | isHelpful | secret args ok |
-| `C_Spell.IsSpellImportant(spellIdentifier)` | isImportant | secret args ok |
-| `C_Spell.IsSpellInRange(spellIdentifier, [targetUnit])` | inRange | secret args ok |
-| `C_Spell.IsSpellPassive(spellIdentifier)` | isPassive | secret args ok |
-| `C_Spell.IsSpellUsable(spellIdentifier)` | isUsable, insufficientPower | secret args ok |
-| `C_Spell.PickupSpell(spellIdentifier)` |  |  |
-| `C_Spell.PlaceTargetingSpellAtCursor()` |  | restricted |
-| `C_Spell.RequestLoadSpellData(spellIdentifier)` |  |  |
-| `C_Spell.SetSpellAutoCastEnabled(spellIdentifier, enabled)` |  |  |
-| `C_Spell.SpellHasRange(spellIdentifier)` | hasRange | secret args ok |
-| `C_Spell.TargetSpellChecksItemCondition()` | result |  |
-| `C_Spell.TargetSpellIsEnchanting()` | isEnchanting |  |
-| `C_Spell.TargetSpellJumpsUpgradeTrack()` | jumpsUpgradeTrack |  |
-| `C_Spell.TargetSpellReplacesBonusTree()` | result |  |
-| `C_Spell.ToggleSpellAutoCast(spellIdentifier)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Spell.CancelAutoRepeatSpell()` | wasCancelled | ✅ | ✅ | restricted |
+| `C_Spell.CancelItemTempEnchantment(weaponSlot, enchantmentType)` |  | ✅ | ✅ | restricted |
+| `C_Spell.CancelSpellByID(spellID)` |  | ✅ | ✅ | restricted |
+| `C_Spell.DoesSpellExist(spellIdentifier)` | spellExists | ✅ | ✅ |  |
+| `C_Spell.EnableSpellRangeCheck(spellIdentifier, enable)` |  | ✅ | ✅ |  |
+| `C_Spell.GetAuraStatChanges(spellID)` | healthChange, powerTypeChanges, statAuraChanges | ✅ | ⚠️ differs |  |
+| `C_Spell.GetBaseSpell(spellIdentifier, spec)` | baseSpellID | ✅ | ✅ | secret args ok |
+| `C_Spell.GetConfirmationPromptHideOnEscape(spellID)` | hideOnEscape | ✅ | ❌ |  |
+| `C_Spell.GetDeadlyDebuffInfo(spellIdentifier)` | deadlyDebuffInfo | ✅ | ✅ | secret args ok |
+| `C_Spell.GetItemCooldown(itemID)` | spellCooldownInfo | ✅ | ✅ | secret args ok |
+| `C_Spell.GetItemModifiedAppearancesApplied(spellID)` | itemModifiedAppearanceIDs | ✅ | ✅ |  |
+| `C_Spell.GetLastCategoryCooldownSource(spellCategory)` | spellID, itemID | ✅ | ✅ | secret args ok, secret when cooldowns restricted |
+| `C_Spell.GetMawPowerLinkBySpellID(spellID)` | link | ✅ | ✅ | secret args ok |
+| `C_Spell.GetMawPowerRarityInfoBySpellID(spellID)` | rarityID, rarityBorderAtlas | ✅ | ✅ | secret args ok |
+| `C_Spell.GetOverrideSpell(spellIdentifier, spec, onlyKnown, ignoreOverrideSpellID)` | overrideSpellID | ✅ | ✅ |  |
+| `C_Spell.GetSchoolString(schoolMask)` | result | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellAutoCast(spellIdentifier)` | autoCastAllowed, autoCastEnabled | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellCastCount(spellIdentifier)` | castCount | ✅ | ✅ | secret args ok, secret when cooldowns restricted |
+| `C_Spell.GetSpellChargeDuration(spellIdentifier)` | duration | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellCharges(spellIdentifier)` | chargeInfo | ✅ | ✅ | secret args ok, secret when cooldowns restricted |
+| `C_Spell.GetSpellCooldown(spellIdentifier)` | spellCooldownInfo | ✅ | ✅ | secret args ok, secret when cooldowns restricted |
+| `C_Spell.GetSpellCooldownDuration(spellIdentifier, ignoreGCD)` | duration | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellDescription(spellIdentifier)` | description | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellDescriptionForItemLocation(spellIdentifier, itemLocation)` | description | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellDisplayCount(spellIdentifier, maxDisplayCount, replacementString)` | displayCount | ✅ | ✅ | secret when cooldowns restricted |
+| `C_Spell.GetSpellIDForSpellIdentifier(spellIdentifier)` | spellID | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellInfo(spellIdentifier)` | spellInfo | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellLevelLearned(spellIdentifier)` | levelLearned | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellLink(spellIdentifier, [glyphID])` | spellLink | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellLossOfControlCooldownDuration(spellIdentifier)` | duration | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellLossOfControlCooldownInfo(spellIdentifier)` | lossOfControlInfo | ✅ | ✅ | secret args ok, secret when cooldowns restricted |
+| `C_Spell.GetSpellMaxCumulativeAuraApplications(spellID)` | cumulativeAura | ✅ | ✅ | secret args ok, secret when aura restricted |
+| `C_Spell.GetSpellName(spellIdentifier)` | name | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellPowerCost(spellIdentifier)` | powerCosts | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellQueueWindow()` | result | ✅ | ✅ |  |
+| `C_Spell.GetSpellSkillLineAbilityRank(spellIdentifier)` | rank | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellSubtext(spellIdentifier)` | subtext | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellTexture(spellIdentifier)` | iconID, originalIconID, conditionalIconID | ✅ | ✅ | secret args ok |
+| `C_Spell.GetSpellTradeSkillLink(spellIdentifier)` | spellLink | ✅ | ✅ | secret args ok |
+| `C_Spell.GetTargetSpellID()` | spellID | ✅ | ✅ |  |
+| `C_Spell.GetVisibilityInfo(spellID, visibilityType)` | hasCustom, alwaysShowMine, showForMySpec | ✅ | ✅ |  |
+| `C_Spell.IsActiveSpell(spellIdentifier, [targetUnit])` | isActiveSpell | ✅ | ✅ | secret args ok, secret when unit identity restricted, secret when aura restricted |
+| `C_Spell.IsAutoAttackSpell(spellIdentifier)` | isAutoAttack | ✅ | ✅ | secret args ok |
+| `C_Spell.IsAutoRepeatSpell(spellIdentifier)` | isAutoRepeat | ✅ | ✅ | secret args ok |
+| `C_Spell.IsClassTalentSpell(spellIdentifier)` | isAutoRepeat | ✅ | ✅ | secret args ok |
+| `C_Spell.IsConsumableSpell(spellIdentifier)` | consumable | ✅ | ✅ | secret args ok |
+| `C_Spell.IsCurrentSpell(spellIdentifier)` | isCurrentSpell | ✅ | ✅ | secret args ok |
+| `C_Spell.IsExternalDefensive(spellID)` | isExternalDefensive | ✅ | ✅ |  |
+| `C_Spell.IsPressHoldReleaseSpell(spellIdentifier)` | isPressHoldRelease | ✅ | ✅ | secret args ok |
+| `C_Spell.IsPriorityAura(spellID)` | isHighPriority | ✅ | ✅ |  |
+| `C_Spell.IsPvPTalentSpell(spellIdentifier)` | isAutoRepeat | ✅ | ✅ | secret args ok |
+| `C_Spell.IsRangedAutoAttackSpell(spellIdentifier)` | isRangedAutoAttack | ✅ | ✅ | secret args ok |
+| `C_Spell.IsSelfBuff(spellID)` | hasSelfEffectsOnly | ✅ | ✅ |  |
+| `C_Spell.IsSpellCrowdControl(spellIdentifier)` | isCrowdControl | ✅ | ✅ |  |
+| `C_Spell.IsSpellDataCached(spellIdentifier)` | isCached | ✅ | ✅ |  |
+| `C_Spell.IsSpellDisabled(spellIdentifier)` | disabled | ✅ | ✅ | secret args ok |
+| `C_Spell.IsSpellHarmful(spellIdentifier)` | isHarmful | ✅ | ✅ | secret args ok |
+| `C_Spell.IsSpellHelpful(spellIdentifier)` | isHelpful | ✅ | ✅ | secret args ok |
+| `C_Spell.IsSpellImportant(spellIdentifier)` | isImportant | ✅ | ✅ | secret args ok |
+| `C_Spell.IsSpellInRange(spellIdentifier, [targetUnit])` | inRange | ✅ | ✅ | secret args ok |
+| `C_Spell.IsSpellPassive(spellIdentifier)` | isPassive | ✅ | ✅ | secret args ok |
+| `C_Spell.IsSpellUsable(spellIdentifier)` | isUsable, insufficientPower | ✅ | ✅ | secret args ok |
+| `C_Spell.PickupSpell(spellIdentifier)` |  | ✅ | ✅ |  |
+| `C_Spell.PlaceTargetingSpellAtCursor()` |  | ✅ | ✅ | restricted |
+| `C_Spell.RequestLoadSpellData(spellIdentifier)` |  | ✅ | ✅ |  |
+| `C_Spell.SetSpellAutoCastEnabled(spellIdentifier, enabled)` |  | ✅ | ✅ |  |
+| `C_Spell.SpellHasRange(spellIdentifier)` | hasRange | ✅ | ✅ | secret args ok |
+| `C_Spell.TargetSpellChecksItemCondition()` | result | ✅ | ✅ |  |
+| `C_Spell.TargetSpellIsEnchanting()` | isEnchanting | ✅ | ✅ |  |
+| `C_Spell.TargetSpellJumpsUpgradeTrack()` | jumpsUpgradeTrack | ✅ | ✅ |  |
+| `C_Spell.TargetSpellReplacesBonusTree()` | result | ✅ | ✅ |  |
+| `C_Spell.ToggleSpellAutoCast(spellIdentifier)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -120,6 +122,10 @@ Flags: secret args only when untainted
 ```lua
 C_Spell.GetAuraStatChanges(spellID: number) -> healthChange: number, powerTypeChanges: PowerTypeChange[], statAuraChanges: StatAuraChangeInfo?
 ```
+Forever signature differs:
+```lua
+C_Spell.GetAuraStatChanges(spellID: number) -> healthChange: number, powerTypeChanges: PowerTypeChange[]
+```
 Flags: secret args only when untainted
 
 #### C_Spell.GetBaseSpell
@@ -133,6 +139,7 @@ Flags: secret args ok
 ```lua
 C_Spell.GetConfirmationPromptHideOnEscape(spellID: number) -> hideOnEscape: bool
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_Spell.GetDeadlyDebuffInfo
@@ -559,14 +566,14 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ENCHANT_SPELL_COMPLETED` | successful, enchantedItem |  |
-| `ENCHANT_SPELL_SELECTED` |  |  |
-| `SPELL_DATA_LOAD_RESULT` | spellID, success |  |
-| `SPELL_RANGE_CHECK_UPDATE` | spellIdentifier, isInRange, checksRange |  |
-| `SPELL_TEXT_UPDATE` | spellID |  |
-| `UPDATE_SPELL_TARGET_ITEM_CONTEXT` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ENCHANT_SPELL_COMPLETED` | successful, enchantedItem | ✅ | ✅ |  |
+| `ENCHANT_SPELL_SELECTED` |  | ✅ | ✅ |  |
+| `SPELL_DATA_LOAD_RESULT` | spellID, success | ✅ | ✅ |  |
+| `SPELL_RANGE_CHECK_UPDATE` | spellIdentifier, isInRange, checksRange | ✅ | ✅ |  |
+| `SPELL_TEXT_UPDATE` | spellID | ✅ | ✅ |  |
+| `UPDATE_SPELL_TARGET_ITEM_CONTEXT` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 
@@ -597,6 +604,7 @@ Flags: secret args only when untainted
 | `spellID` | number |  |
 
 ### StatAuraChangeInfo (Structure)
+Retail ✅ · Forever ❌
 | Field | Type | Notes |
 |---|---|---|
 | `maxStatChange` | number |  |

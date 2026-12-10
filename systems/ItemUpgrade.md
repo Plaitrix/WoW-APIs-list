@@ -1,28 +1,30 @@
 # ItemUpgrade (`C_ItemUpgrade`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ItemUpgrade.CanUpgradeItem(baseItem)` | isValid |  |
-| `C_ItemUpgrade.ClearItemUpgrade()` |  |  |
-| `C_ItemUpgrade.CloseItemUpgrade()` |  |  |
-| `C_ItemUpgrade.GetHighWatermarkForItem(itemInfo)` | characterHighWatermark, accountHighWatermark |  |
-| `C_ItemUpgrade.GetHighWatermarkForSlot(itemRedundancySlot)` | characterHighWatermark, accountHighWatermark |  |
-| `C_ItemUpgrade.GetHighWatermarkSlotForItem(itemInfo)` | itemRedundancySlot |  |
-| `C_ItemUpgrade.GetItemHyperlink()` | link |  |
-| `C_ItemUpgrade.GetItemUpgradeCurrentLevel()` | itemLevel, isPvpItemLevel |  |
-| `C_ItemUpgrade.GetItemUpgradeEffect(effectIndex, [numUpgradeLevels])` | outBaseEffect, outUpgradedEffect |  |
-| `C_ItemUpgrade.GetItemUpgradeItemInfo()` | itemInfo |  |
-| `C_ItemUpgrade.GetItemUpgradePvpItemLevelDeltaValues(numUpgradeLevels)` | currentPvPItemLevel, upgradedPvPItemLevel |  |
-| `C_ItemUpgrade.GetNumItemUpgradeEffects()` | numItemUpgradeEffects |  |
-| `C_ItemUpgrade.IsItemBound()` | isBound |  |
-| `C_ItemUpgrade.SetItemUpgradeFromCursorItem()` |  |  |
-| `C_ItemUpgrade.SetItemUpgradeFromLocation(itemToSet)` |  |  |
-| `C_ItemUpgrade.UpgradeItem(numUpgrades)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ItemUpgrade.CanUpgradeItem(baseItem)` | isValid | ✅ | ✅ |  |
+| `C_ItemUpgrade.ClearItemUpgrade()` |  | ✅ | ✅ |  |
+| `C_ItemUpgrade.CloseItemUpgrade()` |  | ✅ | ✅ |  |
+| `C_ItemUpgrade.GetHighWatermarkForItem(itemInfo)` | characterHighWatermark, accountHighWatermark | ✅ | ✅ |  |
+| `C_ItemUpgrade.GetHighWatermarkForSlot(itemRedundancySlot)` | characterHighWatermark, accountHighWatermark | ✅ | ✅ |  |
+| `C_ItemUpgrade.GetHighWatermarkSlotForItem(itemInfo)` | itemRedundancySlot | ✅ | ✅ |  |
+| `C_ItemUpgrade.GetItemHyperlink()` | link | ✅ | ✅ |  |
+| `C_ItemUpgrade.GetItemUpgradeCurrentLevel()` | itemLevel, isPvpItemLevel | ✅ | ✅ |  |
+| `C_ItemUpgrade.GetItemUpgradeEffect(effectIndex, [numUpgradeLevels])` | outBaseEffect, outUpgradedEffect | ✅ | ✅ |  |
+| `C_ItemUpgrade.GetItemUpgradeItemInfo()` | itemInfo | ✅ | ✅ |  |
+| `C_ItemUpgrade.GetItemUpgradePvpItemLevelDeltaValues(numUpgradeLevels)` | currentPvPItemLevel, upgradedPvPItemLevel | ✅ | ✅ |  |
+| `C_ItemUpgrade.GetNumItemUpgradeEffects()` | numItemUpgradeEffects | ✅ | ✅ |  |
+| `C_ItemUpgrade.IsItemBound()` | isBound | ✅ | ✅ |  |
+| `C_ItemUpgrade.SetItemUpgradeFromCursorItem()` |  | ✅ | ✅ |  |
+| `C_ItemUpgrade.SetItemUpgradeFromLocation(itemToSet)` |  | ✅ | ✅ |  |
+| `C_ItemUpgrade.UpgradeItem(numUpgrades)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -116,11 +118,11 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ITEM_UPGRADE_FAILED` |  |  |
-| `ITEM_UPGRADE_MASTER_SET_ITEM` |  |  |
-| `ITEM_UPGRADE_MASTER_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ITEM_UPGRADE_FAILED` |  | ✅ | ✅ |  |
+| `ITEM_UPGRADE_MASTER_SET_ITEM` |  | ✅ | ✅ |  |
+| `ITEM_UPGRADE_MASTER_UPDATE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

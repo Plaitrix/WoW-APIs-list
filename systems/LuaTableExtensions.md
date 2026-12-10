@@ -1,24 +1,26 @@
 # LuaTableExtensions (`table`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `table.contains(table, [value])` | containsValue |  |
-| `table.count(table)` | count |  |
-| `table.create(arraySizeHint, nodeSizeHint)` | table |  |
-| `table.freeze(table)` | frozen |  |
-| `table.getcountinfo(table)` | numEntries, numPositiveIntegerKeys, maxPositiveIntegerKey |  |
-| `table.indexof(table, [value])` | index |  |
-| `table.isempty(table)` | empty |  |
-| `table.isfrozen(table)` | frozen |  |
-| `table.keys(table)` | keys |  |
-| `table.removeunordered(table, [index])` | value |  |
-| `table.removevalue(table, [value])` | removedCount |  |
-| `table.values(table)` | values |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `table.contains(table, [value])` | containsValue | ✅ | ✅ |  |
+| `table.count(table)` | count | ✅ | ✅ |  |
+| `table.create(arraySizeHint, nodeSizeHint)` | table | ✅ | ✅ |  |
+| `table.freeze(table)` | frozen | ✅ | ✅ |  |
+| `table.getcountinfo(table)` | numEntries, numPositiveIntegerKeys, maxPositiveIntegerKey | ✅ | ✅ |  |
+| `table.indexof(table, [value])` | index | ✅ | ✅ |  |
+| `table.isempty(table)` | empty | ✅ | ✅ |  |
+| `table.isfrozen(table)` | frozen | ✅ | ✅ |  |
+| `table.keys(table)` | keys | ✅ | ✅ |  |
+| `table.removeunordered(table, [index])` | value | ✅ | ✅ |  |
+| `table.removevalue(table, [value])` | removedCount | ✅ | ✅ |  |
+| `table.values(table)` | values | ✅ | ✅ |  |
 
 ### Signatures
 

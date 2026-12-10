@@ -2,7 +2,7 @@
 
 Some older functions still work in the modern client but are **not** in Blizzard's generated API docs, so `/api` won't show them and they aren't in [FUNCTIONS.md](FUNCTIONS.md). The signatures below come from community documentation ([warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft_API)) and common addon use.
 
-Each entry is marked ✅ when it's been confirmed to exist in Forever, otherwise ❔ unverified. Check one in game with `/run print(FunctionName ~= nil)`: it prints `true` if the function exists. (`/dump` can print nothing in Forever, so use `/run print`.) If you confirm one, please open a PR (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+Each entry is marked ✅ when it has been confirmed to exist in Forever, otherwise ❔ unverified. Check one in game with `/run print(FunctionName ~= nil)`: it prints `true` if the function exists. (`/dump` can print nothing in Forever, so use `/run print`.) If you confirm one, please open a PR (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Loot window
 

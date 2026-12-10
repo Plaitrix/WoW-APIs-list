@@ -1,36 +1,38 @@
 # LFGInfo (`C_LFGInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_LFGInfo.AreCrossFactionGroupQueuesAllowed(lfgDungeonID)` | areCrossFactionGroupQueuesAllowed |  |
-| `C_LFGInfo.CanPlayerUseGroupFinder()` | canUse, failureReason |  |
-| `C_LFGInfo.CanPlayerUseLFD()` | canUse, failureReason |  |
-| `C_LFGInfo.CanPlayerUseLFR()` | canUse, failureReason |  |
-| `C_LFGInfo.CanPlayerUsePVP()` | canUse, failureReason |  |
-| `C_LFGInfo.CanPlayerUsePremadeGroup()` | canUse, failureReason |  |
-| `C_LFGInfo.CanPlayerUseScenarioFinder()` | canUse, failureReason |  |
-| `C_LFGInfo.ConfirmLfgExpandSearch()` |  |  |
-| `C_LFGInfo.DoesActivePartyMeetPremadeLaunchCount(lfgDungeonID)` | doesActivePartyMeetPremadeLaunchCount |  |
-| `C_LFGInfo.DoesCrossFactionQueueRequireFullPremade(lfgDungeonID)` | doesCrossFactionQueueRequireFullPremade |  |
-| `C_LFGInfo.GetActiveLFGDungeonName()` | name |  |
-| `C_LFGInfo.GetAllEntriesForCategory(category)` | lfgDungeonIDs |  |
-| `C_LFGInfo.GetDungeonInfo(lfgDungeonID)` | dungeonInfo |  |
-| `C_LFGInfo.GetLFDLockStates()` | lockInfo |  |
-| `C_LFGInfo.GetLevelUpInstances(currPlayerLevel, isRaid)` | instances |  |
-| `C_LFGInfo.GetRoleCheckDifficultyDetails()` | maxLevel, isLevelReduced |  |
-| `C_LFGInfo.HideNameFromUI(dungeonID)` | shouldHide |  |
-| `C_LFGInfo.IsGroupFinderEnabled()` | enabled |  |
-| `C_LFGInfo.IsInLFGFollowerDungeon()` | result |  |
-| `C_LFGInfo.IsInMatchmadeRaidWithoutRoleRequirements()` | result |  |
-| `C_LFGInfo.IsLFDEnabled()` | enabled |  |
-| `C_LFGInfo.IsLFGFollowerDungeon(dungeonID)` | result |  |
-| `C_LFGInfo.IsLFREnabled()` | enabled |  |
-| `C_LFGInfo.LeaveInstanceBySpell()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_LFGInfo.AreCrossFactionGroupQueuesAllowed(lfgDungeonID)` | areCrossFactionGroupQueuesAllowed | ✅ | ✅ |  |
+| `C_LFGInfo.CanPlayerUseGroupFinder()` | canUse, failureReason | ✅ | ✅ |  |
+| `C_LFGInfo.CanPlayerUseLFD()` | canUse, failureReason | ✅ | ✅ |  |
+| `C_LFGInfo.CanPlayerUseLFR()` | canUse, failureReason | ✅ | ✅ |  |
+| `C_LFGInfo.CanPlayerUsePVP()` | canUse, failureReason | ✅ | ✅ |  |
+| `C_LFGInfo.CanPlayerUsePremadeGroup()` | canUse, failureReason | ✅ | ✅ |  |
+| `C_LFGInfo.CanPlayerUseScenarioFinder()` | canUse, failureReason | ✅ | ✅ |  |
+| `C_LFGInfo.ConfirmLfgExpandSearch()` |  | ✅ | ✅ |  |
+| `C_LFGInfo.DoesActivePartyMeetPremadeLaunchCount(lfgDungeonID)` | doesActivePartyMeetPremadeLaunchCount | ✅ | ✅ |  |
+| `C_LFGInfo.DoesCrossFactionQueueRequireFullPremade(lfgDungeonID)` | doesCrossFactionQueueRequireFullPremade | ✅ | ✅ |  |
+| `C_LFGInfo.GetActiveLFGDungeonName()` | name | ✅ | ✅ |  |
+| `C_LFGInfo.GetAllEntriesForCategory(category)` | lfgDungeonIDs | ✅ | ✅ |  |
+| `C_LFGInfo.GetDungeonInfo(lfgDungeonID)` | dungeonInfo | ✅ | ✅ |  |
+| `C_LFGInfo.GetLFDLockStates()` | lockInfo | ✅ | ✅ |  |
+| `C_LFGInfo.GetLevelUpInstances(currPlayerLevel, isRaid)` | instances | ✅ | ✅ |  |
+| `C_LFGInfo.GetRoleCheckDifficultyDetails()` | maxLevel, isLevelReduced | ✅ | ✅ |  |
+| `C_LFGInfo.HideNameFromUI(dungeonID)` | shouldHide | ✅ | ✅ |  |
+| `C_LFGInfo.IsGroupFinderEnabled()` | enabled | ✅ | ✅ |  |
+| `C_LFGInfo.IsInLFGFollowerDungeon()` | result | ✅ | ✅ |  |
+| `C_LFGInfo.IsInMatchmadeRaidWithoutRoleRequirements()` | result | ✅ | ✅ |  |
+| `C_LFGInfo.IsLFDEnabled()` | enabled | ✅ | ✅ |  |
+| `C_LFGInfo.IsLFGFollowerDungeon(dungeonID)` | result | ✅ | ✅ |  |
+| `C_LFGInfo.IsLFREnabled()` | enabled | ✅ | ✅ |  |
+| `C_LFGInfo.LeaveInstanceBySpell()` |  | ✅ | ❌ |  |
 
 ### Signatures
 
@@ -161,42 +163,43 @@ C_LFGInfo.IsLFREnabled() -> enabled: bool
 ```lua
 C_LFGInfo.LeaveInstanceBySpell()
 ```
+Not in Forever.
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ISLAND_COMPLETED` | mapID, winner |  |
-| `LFG_BOOT_PROPOSAL_UPDATE` |  |  |
-| `LFG_COMPLETION_REWARD` |  |  |
-| `LFG_COOLDOWNS_UPDATED` |  |  |
-| `LFG_ENABLED_STATE_CHANGED` |  |  |
-| `LFG_INVALID_ERROR_MESSAGE` | reason, subReason1, subReason2 |  |
-| `LFG_LOCK_INFO_RECEIVED` |  |  |
-| `LFG_OFFER_CONTINUE` | name, lfgDungeonsID, typeID |  |
-| `LFG_OPEN_FROM_GOSSIP` | dungeonID |  |
-| `LFG_PROPOSAL_DONE` |  |  |
-| `LFG_PROPOSAL_FAILED` |  |  |
-| `LFG_PROPOSAL_SHOW` |  |  |
-| `LFG_PROPOSAL_SUCCEEDED` |  |  |
-| `LFG_PROPOSAL_UPDATE` |  |  |
-| `LFG_QUEUE_STATUS_UPDATE` |  |  |
-| `LFG_READY_CHECK_DECLINED` | name |  |
-| `LFG_READY_CHECK_HIDE` |  |  |
-| `LFG_READY_CHECK_PLAYER_IS_READY` | name |  |
-| `LFG_READY_CHECK_SHOW` | isRequeue |  |
-| `LFG_READY_CHECK_UPDATE` |  |  |
-| `LFG_ROLE_CHECK_DECLINED` |  |  |
-| `LFG_ROLE_CHECK_HIDE` |  |  |
-| `LFG_ROLE_CHECK_ROLE_CHOSEN` | name, isTank, isHealer, isDamage |  |
-| `LFG_ROLE_CHECK_SHOW` | isRequeue |  |
-| `LFG_ROLE_CHECK_UPDATE` |  |  |
-| `LFG_ROLE_UPDATE` |  |  |
-| `LFG_UPDATE` |  |  |
-| `LFG_UPDATE_RANDOM_INFO` |  |  |
-| `SHOW_LFG_EXPAND_SEARCH_PROMPT` |  |  |
-| `UPDATE_LFG_LIST` |  |  |
-| `WARFRONT_COMPLETED` | mapID, winner |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ISLAND_COMPLETED` | mapID, winner | ✅ | ✅ |  |
+| `LFG_BOOT_PROPOSAL_UPDATE` |  | ✅ | ✅ |  |
+| `LFG_COMPLETION_REWARD` |  | ✅ | ✅ |  |
+| `LFG_COOLDOWNS_UPDATED` |  | ✅ | ✅ |  |
+| `LFG_ENABLED_STATE_CHANGED` |  | ✅ | ✅ |  |
+| `LFG_INVALID_ERROR_MESSAGE` | reason, subReason1, subReason2 | ✅ | ✅ |  |
+| `LFG_LOCK_INFO_RECEIVED` |  | ✅ | ✅ |  |
+| `LFG_OFFER_CONTINUE` | name, lfgDungeonsID, typeID | ✅ | ✅ |  |
+| `LFG_OPEN_FROM_GOSSIP` | dungeonID | ✅ | ✅ |  |
+| `LFG_PROPOSAL_DONE` |  | ✅ | ✅ |  |
+| `LFG_PROPOSAL_FAILED` |  | ✅ | ✅ |  |
+| `LFG_PROPOSAL_SHOW` |  | ✅ | ✅ |  |
+| `LFG_PROPOSAL_SUCCEEDED` |  | ✅ | ✅ |  |
+| `LFG_PROPOSAL_UPDATE` |  | ✅ | ✅ |  |
+| `LFG_QUEUE_STATUS_UPDATE` |  | ✅ | ✅ |  |
+| `LFG_READY_CHECK_DECLINED` | name | ✅ | ✅ |  |
+| `LFG_READY_CHECK_HIDE` |  | ✅ | ✅ |  |
+| `LFG_READY_CHECK_PLAYER_IS_READY` | name | ✅ | ✅ |  |
+| `LFG_READY_CHECK_SHOW` | isRequeue | ✅ | ✅ |  |
+| `LFG_READY_CHECK_UPDATE` |  | ✅ | ✅ |  |
+| `LFG_ROLE_CHECK_DECLINED` |  | ✅ | ✅ |  |
+| `LFG_ROLE_CHECK_HIDE` |  | ✅ | ✅ |  |
+| `LFG_ROLE_CHECK_ROLE_CHOSEN` | name, isTank, isHealer, isDamage | ✅ | ✅ |  |
+| `LFG_ROLE_CHECK_SHOW` | isRequeue | ✅ | ✅ |  |
+| `LFG_ROLE_CHECK_UPDATE` |  | ✅ | ✅ |  |
+| `LFG_ROLE_UPDATE` |  | ✅ | ✅ |  |
+| `LFG_UPDATE` |  | ✅ | ✅ |  |
+| `LFG_UPDATE_RANDOM_INFO` |  | ✅ | ✅ |  |
+| `SHOW_LFG_EXPAND_SEARCH_PROMPT` |  | ✅ | ✅ |  |
+| `UPDATE_LFG_LIST` |  | ✅ | ✅ |  |
+| `WARFRONT_COMPLETED` | mapID, winner | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

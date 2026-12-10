@@ -1,59 +1,61 @@
 # FrameAPIModelSceneFrame (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `ClearFog()` |  |  |
-| `CreateActor(name, template)` |  |  |
-| `GetActorAtIndex(index)` |  |  |
-| `GetAllowOverlappedModels()` | allowOverlappedModels |  |
-| `GetCameraFarClip()` | farClip |  |
-| `GetCameraFieldOfView()` | fov |  |
-| `GetCameraForward()` | forwardX, forwardY, forwardZ |  |
-| `GetCameraNearClip()` | nearClip |  |
-| `GetCameraPosition()` | positionX, positionY, positionZ |  |
-| `GetCameraRight()` | rightX, rightY, rightZ |  |
-| `GetCameraUp()` | upX, upY, upZ |  |
-| `GetDrawLayer()` | layer, sublevel |  |
-| `GetFogColor()` | colorR, colorG, colorB |  |
-| `GetFogFar()` | far |  |
-| `GetFogNear()` | near |  |
-| `GetLightAmbientColor()` | colorR, colorG, colorB |  |
-| `GetLightDiffuseColor()` | colorR, colorG, colorB |  |
-| `GetLightDirection()` | directionX, directionY, directionZ |  |
-| `GetLightPosition()` | positionX, positionY, positionZ |  |
-| `GetLightType()` | lightType |  |
-| `GetNumActors()` | numActors |  |
-| `GetViewInsets()` | insets |  |
-| `GetViewTranslation()` | translationX, translationY |  |
-| `IsLightVisible()` | isVisible |  |
-| `Project3DPointTo2D(pointX, pointY, pointZ)` | point2DX, point2DY, depth |  |
-| `SetAllowOverlappedModels(allowOverlappedModels)` |  |  |
-| `SetCameraFarClip(farClip)` |  |  |
-| `SetCameraFieldOfView(fov)` |  |  |
-| `SetCameraNearClip(nearClip)` |  |  |
-| `SetCameraOrientationByAxisVectors(forwardX, forwardY, forwardZ, rightX, rightY, rightZ, upX, upY, upZ)` |  |  |
-| `SetCameraOrientationByYawPitchRoll(yaw, pitch, roll)` |  |  |
-| `SetCameraPosition(positionX, positionY, positionZ)` |  |  |
-| `SetDesaturation(strength)` |  |  |
-| `SetDrawLayer(layer)` |  |  |
-| `SetFogColor(colorR, colorG, colorB)` |  |  |
-| `SetFogFar(far)` |  |  |
-| `SetFogNear(near)` |  |  |
-| `SetLightAmbientColor(colorR, colorG, colorB)` |  |  |
-| `SetLightDiffuseColor(colorR, colorG, colorB)` |  |  |
-| `SetLightDirection(directionX, directionY, directionZ)` |  |  |
-| `SetLightPosition(positionX, positionY, positionZ)` |  |  |
-| `SetLightType(lightType)` |  |  |
-| `SetLightVisible(visible)` |  |  |
-| `SetPaused(paused, affectsGlobalPause)` |  |  |
-| `SetViewInsets(insets)` |  |  |
-| `SetViewTranslation(translationX, translationY)` |  |  |
-| `TakeActor()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `ClearFog()` |  | ✅ | ✅ |  |
+| `CreateActor(name, template)` |  | ✅ | ✅ |  |
+| `GetActorAtIndex(index)` |  | ✅ | ✅ |  |
+| `GetAllowOverlappedModels()` | allowOverlappedModels | ✅ | ✅ |  |
+| `GetCameraFarClip()` | farClip | ✅ | ✅ |  |
+| `GetCameraFieldOfView()` | fov | ✅ | ✅ |  |
+| `GetCameraForward()` | forwardX, forwardY, forwardZ | ✅ | ✅ |  |
+| `GetCameraNearClip()` | nearClip | ✅ | ✅ |  |
+| `GetCameraPosition()` | positionX, positionY, positionZ | ✅ | ✅ |  |
+| `GetCameraRight()` | rightX, rightY, rightZ | ✅ | ✅ |  |
+| `GetCameraUp()` | upX, upY, upZ | ✅ | ✅ |  |
+| `GetDrawLayer()` | layer, sublevel | ✅ | ✅ |  |
+| `GetFogColor()` | colorR, colorG, colorB | ✅ | ✅ |  |
+| `GetFogFar()` | far | ✅ | ✅ |  |
+| `GetFogNear()` | near | ✅ | ✅ |  |
+| `GetLightAmbientColor()` | colorR, colorG, colorB | ✅ | ✅ |  |
+| `GetLightDiffuseColor()` | colorR, colorG, colorB | ✅ | ✅ |  |
+| `GetLightDirection()` | directionX, directionY, directionZ | ✅ | ✅ |  |
+| `GetLightPosition()` | positionX, positionY, positionZ | ✅ | ✅ |  |
+| `GetLightType()` | lightType | ✅ | ✅ |  |
+| `GetNumActors()` | numActors | ✅ | ✅ |  |
+| `GetViewInsets()` | insets | ✅ | ✅ |  |
+| `GetViewTranslation()` | translationX, translationY | ✅ | ✅ |  |
+| `IsLightVisible()` | isVisible | ✅ | ✅ |  |
+| `Project3DPointTo2D(pointX, pointY, pointZ)` | point2DX, point2DY, depth | ✅ | ✅ |  |
+| `SetAllowOverlappedModels(allowOverlappedModels)` |  | ✅ | ✅ |  |
+| `SetCameraFarClip(farClip)` |  | ✅ | ✅ |  |
+| `SetCameraFieldOfView(fov)` |  | ✅ | ✅ |  |
+| `SetCameraNearClip(nearClip)` |  | ✅ | ✅ |  |
+| `SetCameraOrientationByAxisVectors(forwardX, forwardY, forwardZ, rightX, rightY, rightZ, upX, upY, upZ)` |  | ✅ | ✅ |  |
+| `SetCameraOrientationByYawPitchRoll(yaw, pitch, roll)` |  | ✅ | ✅ |  |
+| `SetCameraPosition(positionX, positionY, positionZ)` |  | ✅ | ✅ |  |
+| `SetDesaturation(strength)` |  | ✅ | ✅ |  |
+| `SetDrawLayer(layer)` |  | ✅ | ✅ |  |
+| `SetFogColor(colorR, colorG, colorB)` |  | ✅ | ✅ |  |
+| `SetFogFar(far)` |  | ✅ | ✅ |  |
+| `SetFogNear(near)` |  | ✅ | ✅ |  |
+| `SetLightAmbientColor(colorR, colorG, colorB)` |  | ✅ | ✅ |  |
+| `SetLightDiffuseColor(colorR, colorG, colorB)` |  | ✅ | ✅ |  |
+| `SetLightDirection(directionX, directionY, directionZ)` |  | ✅ | ✅ |  |
+| `SetLightPosition(positionX, positionY, positionZ)` |  | ✅ | ✅ |  |
+| `SetLightType(lightType)` |  | ✅ | ✅ |  |
+| `SetLightVisible(visible)` |  | ✅ | ✅ |  |
+| `SetPaused(paused, affectsGlobalPause)` |  | ✅ | ✅ |  |
+| `SetViewInsets(insets)` |  | ✅ | ✅ |  |
+| `SetViewTranslation(translationX, translationY)` |  | ✅ | ✅ |  |
+| `TakeActor()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

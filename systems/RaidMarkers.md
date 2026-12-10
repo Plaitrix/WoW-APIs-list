@@ -1,21 +1,23 @@
 # RaidMarkers (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CanBeRaidTarget(target)` | result |  |
-| `ClearRaidMarker(raidMarkerIndex)` |  | restricted |
-| `GetNextAvailableRaidTargetMarkerIndex(startIndex, reverseSearch, wrapSearch, treatDeadNonFriendlyAsAvailable)` | nextAvailableRaidTargetMarkerIndex | secret in chat lockdown |
-| `GetRaidTargetIndex(target)` | result | secret returns |
-| `IsRaidMarkerActive(index)` | result | secret in chat lockdown |
-| `IsRaidMarkerSystemEnabled()` | enabled |  |
-| `PlaceRaidMarker(index, [token])` |  | restricted |
-| `RemoveRaidTargets()` |  | restricted |
-| `SetRaidTarget(target, userIndex)` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CanBeRaidTarget(target)` | result | ✅ | ✅ |  |
+| `ClearRaidMarker(raidMarkerIndex)` |  | ✅ | ✅ | restricted |
+| `GetNextAvailableRaidTargetMarkerIndex(startIndex, reverseSearch, wrapSearch, treatDeadNonFriendlyAsAvailable)` | nextAvailableRaidTargetMarkerIndex | ✅ | ✅ | secret in chat lockdown |
+| `GetRaidTargetIndex(target)` | result | ✅ | ✅ | secret returns |
+| `IsRaidMarkerActive(index)` | result | ✅ | ✅ | secret in chat lockdown |
+| `IsRaidMarkerSystemEnabled()` | enabled | ✅ | ✅ |  |
+| `PlaceRaidMarker(index, [token])` |  | ✅ | ✅ | restricted |
+| `RemoveRaidTargets()` |  | ✅ | ✅ | restricted |
+| `SetRaidTarget(target, userIndex)` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 

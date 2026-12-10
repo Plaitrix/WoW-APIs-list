@@ -1,20 +1,22 @@
 # SkillInfo (`C_SkillInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_SkillInfo.AbandonSkill(skillLineID)` |  |  |
-| `C_SkillInfo.CollapseSkillHeader(index)` |  |  |
-| `C_SkillInfo.ExpandSkillHeader(index)` |  |  |
-| `C_SkillInfo.GetNumSkillLines()` | numSkillLines |  |
-| `C_SkillInfo.GetSelectedSkill()` | index |  |
-| `C_SkillInfo.GetSkillLineInfo(index)` | skillLineAttributes |  |
-| `C_SkillInfo.GetSkillLineInfoByID(ID)` | skillLineAttributes |  |
-| `C_SkillInfo.SetSelectedSkill(index)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_SkillInfo.AbandonSkill(skillLineID)` |  | ✅ | ✅ |  |
+| `C_SkillInfo.CollapseSkillHeader(index)` |  | ✅ | ✅ |  |
+| `C_SkillInfo.ExpandSkillHeader(index)` |  | ✅ | ✅ |  |
+| `C_SkillInfo.GetNumSkillLines()` | numSkillLines | ✅ | ✅ |  |
+| `C_SkillInfo.GetSelectedSkill()` | index | ✅ | ✅ |  |
+| `C_SkillInfo.GetSkillLineInfo(index)` | skillLineAttributes | ✅ | ✅ |  |
+| `C_SkillInfo.GetSkillLineInfoByID(ID)` | skillLineAttributes | ✅ | ✅ |  |
+| `C_SkillInfo.SetSelectedSkill(index)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -66,9 +68,9 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `SKILL_LINES_CHANGED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `SKILL_LINES_CHANGED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

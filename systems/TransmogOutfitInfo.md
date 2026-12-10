@@ -1,79 +1,81 @@
 # TransmogOutfitInfo (`C_TransmogOutfitInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_TransmogOutfitInfo.AddNewOutfit(name, icon)` |  | restricted |
-| `C_TransmogOutfitInfo.CanPlayerTransmogSlot(slot)` | valid |  |
-| `C_TransmogOutfitInfo.ChangeDisplayedOutfit(outfitID, trigger, toggleLock, allowRemoveOutfit)` |  |  |
-| `C_TransmogOutfitInfo.ChangeToOutfit(playerFacingOutfitIndex, allowRemoveOutfit)` |  |  |
-| `C_TransmogOutfitInfo.ChangeViewedOutfit(outfitID)` |  |  |
-| `C_TransmogOutfitInfo.ClearAllPendingSituations()` |  |  |
-| `C_TransmogOutfitInfo.ClearAllPendingTransmogs()` |  |  |
-| `C_TransmogOutfitInfo.ClearDisplayedOutfit(trigger, toggleLock)` |  |  |
-| `C_TransmogOutfitInfo.ClearOutfit()` |  |  |
-| `C_TransmogOutfitInfo.CommitAndApplyAllPending(useAvailableDiscount)` |  |  |
-| `C_TransmogOutfitInfo.CommitOutfitInfo(outfitID, name, icon)` |  |  |
-| `C_TransmogOutfitInfo.CommitPendingSituations()` |  |  |
-| `C_TransmogOutfitInfo.GetActiveOutfitID()` | outfitID |  |
-| `C_TransmogOutfitInfo.GetAllSlotLocationInfo()` | appearanceSlotInfo, illusionSlotInfo |  |
-| `C_TransmogOutfitInfo.GetAllTransmogOutfitOptionSheatheCategoryInfo(imaID)` | categoryInfo |  |
-| `C_TransmogOutfitInfo.GetCollectionInfoForSlotAndOption(slot, option, collectionType)` | collectionInfo |  |
-| `C_TransmogOutfitInfo.GetCurrentlyViewedOutfitID()` | outfitID |  |
-| `C_TransmogOutfitInfo.GetEquippedSlotOptionFromTransmogSlot(slot)` | option |  |
-| `C_TransmogOutfitInfo.GetIllusionDefaultIMAIDForCollectionType(collectionType)` | imaID |  |
-| `C_TransmogOutfitInfo.GetItemModifiedAppearanceEffectiveCategory(imaID)` | categoryID |  |
-| `C_TransmogOutfitInfo.GetLinkedSlotInfo(slot)` | linkedSlotInfo |  |
-| `C_TransmogOutfitInfo.GetMaxNumberOfTotalOutfitsForSource(source)` | maxOutfitCount |  |
-| `C_TransmogOutfitInfo.GetMaxNumberOfUsableOutfits()` | maxOutfitCount |  |
-| `C_TransmogOutfitInfo.GetNextOutfitCost()` | outfitCost |  |
-| `C_TransmogOutfitInfo.GetNumberOfOutfitsUnlockedForSource(source)` | unlockedOutfitCount |  |
-| `C_TransmogOutfitInfo.GetOptionsForSlot(slot)` | options, artifactOptions |  |
-| `C_TransmogOutfitInfo.GetOutfitInfo(outfitID)` | outfitInfo |  |
-| `C_TransmogOutfitInfo.GetOutfitInfoByName(name)` | outfitInfo |  |
-| `C_TransmogOutfitInfo.GetOutfitInfoByPlayerFacingIndex(playerFacingOutfitIndex)` | outfitInfo |  |
-| `C_TransmogOutfitInfo.GetOutfitSituation(option)` | value |  |
-| `C_TransmogOutfitInfo.GetOutfitSituationsEnabled()` | enabled |  |
-| `C_TransmogOutfitInfo.GetOutfitsInfo()` | outfitsInfo |  |
-| `C_TransmogOutfitInfo.GetPendingTransmogCost()` | cost, modifierFlags |  |
-| `C_TransmogOutfitInfo.GetSecondarySlotState(slot, option)` | state |  |
-| `C_TransmogOutfitInfo.GetSetSourcesForSlot(transmogSetID, slot)` | sources |  |
-| `C_TransmogOutfitInfo.GetSlotGroupInfo()` | slotGroups |  |
-| `C_TransmogOutfitInfo.GetSourceIDsForSlot(transmogSetID, slot)` | sources |  |
-| `C_TransmogOutfitInfo.GetTransmogOutfitSlotForInventoryType(inventoryType)` | slot |  |
-| `C_TransmogOutfitInfo.GetTransmogOutfitSlotFromInventorySlot(inventorySlot)` | slot |  |
-| `C_TransmogOutfitInfo.GetUISituationCategoriesAndOptions()` | categoryData |  |
-| `C_TransmogOutfitInfo.GetUnassignedAtlasForSlot(slot)` | atlas |  |
-| `C_TransmogOutfitInfo.GetUnassignedDisplayAtlasForSlot(slot)` | atlas |  |
-| `C_TransmogOutfitInfo.GetViewedOutfitSlotInfo(slot, type, option)` | slotInfo |  |
-| `C_TransmogOutfitInfo.HasPendingOutfitSituations()` | hasPending |  |
-| `C_TransmogOutfitInfo.HasPendingOutfitTransmogs()` | hasPending |  |
-| `C_TransmogOutfitInfo.InTransmogEvent()` | inTransmogEvent |  |
-| `C_TransmogOutfitInfo.IsEquippedGearOutfitDisplayed()` | isDisplayed |  |
-| `C_TransmogOutfitInfo.IsEquippedGearOutfitLocked()` | isLocked |  |
-| `C_TransmogOutfitInfo.IsLockedOutfit(outfitID)` | isLocked |  |
-| `C_TransmogOutfitInfo.IsSlotWeaponSlot(slot)` | isWeaponSlot |  |
-| `C_TransmogOutfitInfo.IsTransmogEnabled()` | enabled |  |
-| `C_TransmogOutfitInfo.IsUsableDiscountAvailable()` | isAvailable |  |
-| `C_TransmogOutfitInfo.IsValidTransmogOutfitName(name)` | isApproved |  |
-| `C_TransmogOutfitInfo.PickupOutfit(outfitID)` |  |  |
-| `C_TransmogOutfitInfo.ResetOutfitSituations()` |  |  |
-| `C_TransmogOutfitInfo.RevertPendingTransmog(slot, type, option)` |  |  |
-| `C_TransmogOutfitInfo.SetOutfitSituationsEnabled(enabled)` |  |  |
-| `C_TransmogOutfitInfo.SetOutfitToCustomSet(transmogCustomSetID)` |  |  |
-| `C_TransmogOutfitInfo.SetOutfitToOutfit(outfitID)` |  |  |
-| `C_TransmogOutfitInfo.SetOutfitToSet(transmogSetID)` |  |  |
-| `C_TransmogOutfitInfo.SetPendingTransmog(slot, type, option, transmogID, displayType)` |  |  |
-| `C_TransmogOutfitInfo.SetPendingTransmogSheatheCategory(slot, option, category)` |  |  |
-| `C_TransmogOutfitInfo.SetSecondarySlotState(slot, option, state)` |  |  |
-| `C_TransmogOutfitInfo.SetViewedOptionForSlot(slot, option)` |  |  |
-| `C_TransmogOutfitInfo.SlotHasSecondary(slot)` | hasSecondary |  |
-| `C_TransmogOutfitInfo.TransmogEventActive()` | transmogEventActive |  |
-| `C_TransmogOutfitInfo.UpdatePendingSituation(option, value)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_TransmogOutfitInfo.AddNewOutfit(name, icon)` |  | ✅ | ✅ | restricted |
+| `C_TransmogOutfitInfo.CanPlayerTransmogSlot(slot)` | valid | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.ChangeDisplayedOutfit(outfitID, trigger, toggleLock, allowRemoveOutfit)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.ChangeToOutfit(playerFacingOutfitIndex, allowRemoveOutfit)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.ChangeViewedOutfit(outfitID)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.ClearAllPendingSituations()` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.ClearAllPendingTransmogs()` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.ClearDisplayedOutfit(trigger, toggleLock)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.ClearOutfit()` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.CommitAndApplyAllPending(useAvailableDiscount)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.CommitOutfitInfo(outfitID, name, icon)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.CommitPendingSituations()` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetActiveOutfitID()` | outfitID | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetAllSlotLocationInfo()` | appearanceSlotInfo, illusionSlotInfo | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetAllTransmogOutfitOptionSheatheCategoryInfo(imaID)` | categoryInfo | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetCollectionInfoForSlotAndOption(slot, option, collectionType)` | collectionInfo | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetCurrentlyViewedOutfitID()` | outfitID | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetEquippedSlotOptionFromTransmogSlot(slot)` | option | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetIllusionDefaultIMAIDForCollectionType(collectionType)` | imaID | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetItemModifiedAppearanceEffectiveCategory(imaID)` | categoryID | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetLinkedSlotInfo(slot)` | linkedSlotInfo | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetMaxNumberOfTotalOutfitsForSource(source)` | maxOutfitCount | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetMaxNumberOfUsableOutfits()` | maxOutfitCount | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetNextOutfitCost()` | outfitCost | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetNumberOfOutfitsUnlockedForSource(source)` | unlockedOutfitCount | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetOptionsForSlot(slot)` | options, artifactOptions | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetOutfitInfo(outfitID)` | outfitInfo | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetOutfitInfoByName(name)` | outfitInfo | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetOutfitInfoByPlayerFacingIndex(playerFacingOutfitIndex)` | outfitInfo | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetOutfitSituation(option)` | value | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetOutfitSituationsEnabled()` | enabled | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetOutfitsInfo()` | outfitsInfo | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetPendingTransmogCost()` | cost, modifierFlags | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetSecondarySlotState(slot, option)` | state | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetSetSourcesForSlot(transmogSetID, slot)` | sources | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetSlotGroupInfo()` | slotGroups | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetSourceIDsForSlot(transmogSetID, slot)` | sources | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetTransmogOutfitSlotForInventoryType(inventoryType)` | slot | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetTransmogOutfitSlotFromInventorySlot(inventorySlot)` | slot | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetUISituationCategoriesAndOptions()` | categoryData | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetUnassignedAtlasForSlot(slot)` | atlas | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetUnassignedDisplayAtlasForSlot(slot)` | atlas | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.GetViewedOutfitSlotInfo(slot, type, option)` | slotInfo | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.HasPendingOutfitSituations()` | hasPending | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.HasPendingOutfitTransmogs()` | hasPending | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.InTransmogEvent()` | inTransmogEvent | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.IsEquippedGearOutfitDisplayed()` | isDisplayed | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.IsEquippedGearOutfitLocked()` | isLocked | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.IsLockedOutfit(outfitID)` | isLocked | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.IsSlotWeaponSlot(slot)` | isWeaponSlot | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.IsTransmogEnabled()` | enabled | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.IsUsableDiscountAvailable()` | isAvailable | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.IsValidTransmogOutfitName(name)` | isApproved | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.PickupOutfit(outfitID)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.ResetOutfitSituations()` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.RevertPendingTransmog(slot, type, option)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.SetOutfitSituationsEnabled(enabled)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.SetOutfitToCustomSet(transmogCustomSetID)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.SetOutfitToOutfit(outfitID)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.SetOutfitToSet(transmogSetID)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.SetPendingTransmog(slot, type, option, transmogID, displayType)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.SetPendingTransmogSheatheCategory(slot, option, category)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.SetSecondarySlotState(slot, option, state)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.SetViewedOptionForSlot(slot, option)` |  | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.SlotHasSecondary(slot)` | hasSecondary | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.TransmogEventActive()` | transmogEventActive | ✅ | ✅ |  |
+| `C_TransmogOutfitInfo.UpdatePendingSituation(option, value)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -458,16 +460,16 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `TRANSMOG_DISPLAYED_OUTFIT_CHANGED` |  |  |
-| `TRANSMOG_OUTFITS_CHANGED` | newOutfitID |  |
-| `VIEWED_TRANSMOG_OUTFIT_CHANGED` |  |  |
-| `VIEWED_TRANSMOG_OUTFIT_SECONDARY_SLOTS_CHANGED` |  |  |
-| `VIEWED_TRANSMOG_OUTFIT_SITUATIONS_CHANGED` |  |  |
-| `VIEWED_TRANSMOG_OUTFIT_SLOT_OPTION_CHANGED` | slot, option |  |
-| `VIEWED_TRANSMOG_OUTFIT_SLOT_REFRESH` |  | unique |
-| `VIEWED_TRANSMOG_OUTFIT_SLOT_SAVE_SUCCESS` | slot, type, option |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `TRANSMOG_DISPLAYED_OUTFIT_CHANGED` |  | ✅ | ✅ |  |
+| `TRANSMOG_OUTFITS_CHANGED` | newOutfitID | ✅ | ✅ |  |
+| `VIEWED_TRANSMOG_OUTFIT_CHANGED` |  | ✅ | ✅ |  |
+| `VIEWED_TRANSMOG_OUTFIT_SECONDARY_SLOTS_CHANGED` |  | ✅ | ✅ |  |
+| `VIEWED_TRANSMOG_OUTFIT_SITUATIONS_CHANGED` |  | ✅ | ✅ |  |
+| `VIEWED_TRANSMOG_OUTFIT_SLOT_OPTION_CHANGED` | slot, option | ✅ | ✅ |  |
+| `VIEWED_TRANSMOG_OUTFIT_SLOT_REFRESH` |  | ✅ | ✅ | unique |
+| `VIEWED_TRANSMOG_OUTFIT_SLOT_SAVE_SUCCESS` | slot, type, option | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

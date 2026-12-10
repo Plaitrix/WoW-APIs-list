@@ -1,30 +1,32 @@
 # AzeriteEmpoweredItem (`C_AzeriteEmpoweredItem`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AzeriteEmpoweredItem.CanSelectPower(azeriteEmpoweredItemLocation, powerID)` | canSelect |  |
-| `C_AzeriteEmpoweredItem.ConfirmAzeriteEmpoweredItemRespec(azeriteEmpoweredItemLocation)` |  |  |
-| `C_AzeriteEmpoweredItem.GetAllTierInfo(azeriteEmpoweredItemLocation)` | tierInfo |  |
-| `C_AzeriteEmpoweredItem.GetAllTierInfoByItemID(itemInfo, [classID])` | tierInfo |  |
-| `C_AzeriteEmpoweredItem.GetAzeriteEmpoweredItemRespecCost()` | cost |  |
-| `C_AzeriteEmpoweredItem.GetPowerInfo(powerID)` | powerInfo |  |
-| `C_AzeriteEmpoweredItem.GetPowerText(azeriteEmpoweredItemLocation, powerID, level)` | powerText |  |
-| `C_AzeriteEmpoweredItem.GetSpecsForPower(powerID)` | specInfo |  |
-| `C_AzeriteEmpoweredItem.HasAnyUnselectedPowers(azeriteEmpoweredItemLocation)` | hasAnyUnselectedPowers |  |
-| `C_AzeriteEmpoweredItem.HasBeenViewed(azeriteEmpoweredItemLocation)` | hasBeenViewed |  |
-| `C_AzeriteEmpoweredItem.IsAzeriteEmpoweredItem(itemLocation)` | isAzeriteEmpoweredItem |  |
-| `C_AzeriteEmpoweredItem.IsAzeriteEmpoweredItemByID(itemInfo)` | isAzeriteEmpoweredItem |  |
-| `C_AzeriteEmpoweredItem.IsAzeritePreviewSourceDisplayable(itemInfo, [classID])` | isAzeritePreviewSourceDisplayable |  |
-| `C_AzeriteEmpoweredItem.IsHeartOfAzerothEquipped()` | isHeartOfAzerothEquipped |  |
-| `C_AzeriteEmpoweredItem.IsPowerAvailableForSpec(powerID, specID)` | isPowerAvailableForSpec |  |
-| `C_AzeriteEmpoweredItem.IsPowerSelected(azeriteEmpoweredItemLocation, powerID)` | isSelected |  |
-| `C_AzeriteEmpoweredItem.SelectPower(azeriteEmpoweredItemLocation, powerID)` | success |  |
-| `C_AzeriteEmpoweredItem.SetHasBeenViewed(azeriteEmpoweredItemLocation)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AzeriteEmpoweredItem.CanSelectPower(azeriteEmpoweredItemLocation, powerID)` | canSelect | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.ConfirmAzeriteEmpoweredItemRespec(azeriteEmpoweredItemLocation)` |  | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.GetAllTierInfo(azeriteEmpoweredItemLocation)` | tierInfo | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.GetAllTierInfoByItemID(itemInfo, [classID])` | tierInfo | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.GetAzeriteEmpoweredItemRespecCost()` | cost | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.GetPowerInfo(powerID)` | powerInfo | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.GetPowerText(azeriteEmpoweredItemLocation, powerID, level)` | powerText | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.GetSpecsForPower(powerID)` | specInfo | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.HasAnyUnselectedPowers(azeriteEmpoweredItemLocation)` | hasAnyUnselectedPowers | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.HasBeenViewed(azeriteEmpoweredItemLocation)` | hasBeenViewed | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.IsAzeriteEmpoweredItem(itemLocation)` | isAzeriteEmpoweredItem | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.IsAzeriteEmpoweredItemByID(itemInfo)` | isAzeriteEmpoweredItem | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.IsAzeritePreviewSourceDisplayable(itemInfo, [classID])` | isAzeritePreviewSourceDisplayable | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.IsHeartOfAzerothEquipped()` | isHeartOfAzerothEquipped | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.IsPowerAvailableForSpec(powerID, specID)` | isPowerAvailableForSpec | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.IsPowerSelected(azeriteEmpoweredItemLocation, powerID)` | isSelected | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.SelectPower(azeriteEmpoweredItemLocation, powerID)` | success | ✅ | ✅ |  |
+| `C_AzeriteEmpoweredItem.SetHasBeenViewed(azeriteEmpoweredItemLocation)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -136,10 +138,10 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `AZERITE_EMPOWERED_ITEM_EQUIPPED_STATUS_CHANGED` | isHeartEquipped |  |
-| `AZERITE_EMPOWERED_ITEM_SELECTION_UPDATED` | azeriteEmpoweredItemLocation |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `AZERITE_EMPOWERED_ITEM_EQUIPPED_STATUS_CHANGED` | isHeartEquipped | ✅ | ✅ |  |
+| `AZERITE_EMPOWERED_ITEM_SELECTION_UPDATED` | azeriteEmpoweredItemLocation | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

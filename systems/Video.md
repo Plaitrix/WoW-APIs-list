@@ -1,23 +1,25 @@
 # Video (`C_VideoOptions`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_VideoOptions.AreHighResTexturesAvailable()` | areAvailable |  |
-| `C_VideoOptions.GetCurrentGameWindowSize()` | size |  |
-| `C_VideoOptions.GetDefaultGameWindowSize(monitor)` | size |  |
-| `C_VideoOptions.GetGameWindowSizes(monitor, fullscreen)` | sizes |  |
-| `C_VideoOptions.GetGxAdapterInfo()` | adapters |  |
-| `C_VideoOptions.IsLinearEnabledOnStart()` | isEnabled |  |
-| `C_VideoOptions.IsOutlineModeSupported()` | isSupported |  |
-| `C_VideoOptions.IsPBRWaterSupported()` | isSupported |  |
-| `C_VideoOptions.IsSecondaryLightingSupported()` | isSupported |  |
-| `C_VideoOptions.IsSpellVisualDensitySystemSupported()` | isSupported |  |
-| `C_VideoOptions.SetGameWindowSize(x, y)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_VideoOptions.AreHighResTexturesAvailable()` | areAvailable | ✅ | ✅ |  |
+| `C_VideoOptions.GetCurrentGameWindowSize()` | size | ✅ | ✅ |  |
+| `C_VideoOptions.GetDefaultGameWindowSize(monitor)` | size | ✅ | ✅ |  |
+| `C_VideoOptions.GetGameWindowSizes(monitor, fullscreen)` | sizes | ✅ | ✅ |  |
+| `C_VideoOptions.GetGxAdapterInfo()` | adapters | ✅ | ✅ |  |
+| `C_VideoOptions.IsLinearEnabledOnStart()` | isEnabled | ✅ | ✅ |  |
+| `C_VideoOptions.IsOutlineModeSupported()` | isSupported | ✅ | ✅ |  |
+| `C_VideoOptions.IsPBRWaterSupported()` | isSupported | ✅ | ✅ |  |
+| `C_VideoOptions.IsSecondaryLightingSupported()` | isSupported | ✅ | ✅ |  |
+| `C_VideoOptions.IsSpellVisualDensitySystemSupported()` | isSupported | ✅ | ✅ |  |
+| `C_VideoOptions.SetGameWindowSize(x, y)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -81,17 +83,17 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ADAPTER_LIST_CHANGED` |  |  |
-| `DISPLAY_SIZE_CHANGED` |  |  |
-| `GLUE_SCREENSHOT_FAILED` |  |  |
-| `GLUE_SCREENSHOT_STARTED` |  |  |
-| `GLUE_SCREENSHOT_SUCCEEDED` |  |  |
-| `GX_RESTARTED` |  |  |
-| `SCREENSHOT_FAILED` |  |  |
-| `SCREENSHOT_STARTED` |  |  |
-| `SCREENSHOT_SUCCEEDED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ADAPTER_LIST_CHANGED` |  | ✅ | ✅ |  |
+| `DISPLAY_SIZE_CHANGED` |  | ✅ | ✅ |  |
+| `GLUE_SCREENSHOT_FAILED` |  | ✅ | ✅ |  |
+| `GLUE_SCREENSHOT_STARTED` |  | ✅ | ✅ |  |
+| `GLUE_SCREENSHOT_SUCCEEDED` |  | ✅ | ✅ |  |
+| `GX_RESTARTED` |  | ✅ | ✅ |  |
+| `SCREENSHOT_FAILED` |  | ✅ | ✅ |  |
+| `SCREENSHOT_STARTED` |  | ✅ | ✅ |  |
+| `SCREENSHOT_SUCCEEDED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

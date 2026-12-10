@@ -1,62 +1,64 @@
 # MountJournal (`C_MountJournal`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_MountJournal.ApplyMountEquipment(itemLocation)` | canContinue |  |
-| `C_MountJournal.AreMountEquipmentEffectsSuppressed()` | areEffectsSuppressed |  |
-| `C_MountJournal.ClearFanfare(mountID)` |  |  |
-| `C_MountJournal.ClearRecentFanfares()` |  |  |
-| `C_MountJournal.Dismiss()` |  |  |
-| `C_MountJournal.GetAllCreatureDisplayIDsForMountID(mountID)` | creatureDisplayIDs |  |
-| `C_MountJournal.GetAppliedMountEquipmentID()` | itemID |  |
-| `C_MountJournal.GetCollectedDragonridingMounts()` | mountIDs |  |
-| `C_MountJournal.GetCollectedFilterSetting(filterIndex)` | isChecked |  |
-| `C_MountJournal.GetDisplayedMountAllCreatureDisplayInfo(mountIndex)` | allDisplayInfo |  |
-| `C_MountJournal.GetDisplayedMountID(displayIndex)` | mountID |  |
-| `C_MountJournal.GetDisplayedMountInfo(displayIndex)` | name, spellID, icon, isActive, isUsable, sourceType, isFavorite, isFactionSpecific, faction, shouldHideOnChar, isCollected, mountID, isSteadyFlight |  |
-| `C_MountJournal.GetDisplayedMountInfoExtra(mountIndex)` | creatureDisplayInfoID, description, source, isSelfMount, mountTypeID, uiModelSceneID, animID, spellVisualKitID, disablePlayerMountPreview |  |
-| `C_MountJournal.GetDynamicFlightModeSpellID()` | spellID |  |
-| `C_MountJournal.GetIsFavorite(mountIndex)` | isFavorite, canSetFavorite |  |
-| `C_MountJournal.GetMountAllCreatureDisplayInfoByID(mountID)` | allDisplayInfo |  |
-| `C_MountJournal.GetMountEquipmentUnlockLevel()` | level |  |
-| `C_MountJournal.GetMountFromItem(itemID)` | mountID |  |
-| `C_MountJournal.GetMountFromSpell(spellID)` | mountID | secret args ok |
-| `C_MountJournal.GetMountIDs()` | mountIDs |  |
-| `C_MountJournal.GetMountInfoByID(mountID)` | name, spellID, icon, isActive, isUsable, sourceType, isFavorite, isFactionSpecific, faction, shouldHideOnChar, isCollected, mountID, isSteadyFlight |  |
-| `C_MountJournal.GetMountInfoExtraByID(mountID)` | creatureDisplayInfoID, description, source, isSelfMount, mountTypeID, uiModelSceneID, animID, spellVisualKitID, disablePlayerMountPreview |  |
-| `C_MountJournal.GetMountLink(spellID)` | mountCreatureDisplayInfoLink |  |
-| `C_MountJournal.GetMountUsabilityByID(mountID, checkIndoors)` | isUsable, useError |  |
-| `C_MountJournal.GetNumDisplayedMounts()` | numMounts |  |
-| `C_MountJournal.GetNumMounts()` | numMounts |  |
-| `C_MountJournal.GetNumMountsNeedingFanfare()` | numMountsNeedingFanfare |  |
-| `C_MountJournal.HasDisplayableMount()` | hasMount |  |
-| `C_MountJournal.IsDragonridingUnlocked()` | isUnlocked |  |
-| `C_MountJournal.IsItemMountEquipment(itemLocation)` | isMountEquipment |  |
-| `C_MountJournal.IsMountEquipmentApplied()` | isApplied |  |
-| `C_MountJournal.IsSourceChecked(filterIndex)` | isChecked |  |
-| `C_MountJournal.IsTypeChecked(filterIndex)` | isChecked |  |
-| `C_MountJournal.IsUsingDefaultFilters()` | isUsingDefaultFilters |  |
-| `C_MountJournal.IsValidSourceFilter(filterIndex)` | isValid |  |
-| `C_MountJournal.IsValidTypeFilter(filterIndex)` | isValid |  |
-| `C_MountJournal.MountEquipmentAvailable()` | isMountEquipmentAvailable |  |
-| `C_MountJournal.NeedsFanfare(mountID)` | needsFanfare |  |
-| `C_MountJournal.Pickup(displayIndex)` |  |  |
-| `C_MountJournal.PickupDynamicFlightMode()` |  |  |
-| `C_MountJournal.SetAllSourceFilters(isChecked)` |  |  |
-| `C_MountJournal.SetAllTypeFilters(isChecked)` |  |  |
-| `C_MountJournal.SetCollectedFilterSetting(filterIndex, isChecked)` |  |  |
-| `C_MountJournal.SetDefaultFilters()` |  |  |
-| `C_MountJournal.SetIsFavorite(mountIndex, isFavorite)` |  |  |
-| `C_MountJournal.SetSearch(searchValue)` |  |  |
-| `C_MountJournal.SetSourceFilter(filterIndex, isChecked)` |  |  |
-| `C_MountJournal.SetTypeFilter(filterIndex, isChecked)` |  |  |
-| `C_MountJournal.SummonByID(mountID)` |  |  |
-| `C_MountJournal.SwapDynamicFlightMode()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_MountJournal.ApplyMountEquipment(itemLocation)` | canContinue | ✅ | ✅ |  |
+| `C_MountJournal.AreMountEquipmentEffectsSuppressed()` | areEffectsSuppressed | ✅ | ✅ |  |
+| `C_MountJournal.ClearFanfare(mountID)` |  | ✅ | ✅ |  |
+| `C_MountJournal.ClearRecentFanfares()` |  | ✅ | ✅ |  |
+| `C_MountJournal.Dismiss()` |  | ✅ | ✅ |  |
+| `C_MountJournal.GetAllCreatureDisplayIDsForMountID(mountID)` | creatureDisplayIDs | ✅ | ✅ |  |
+| `C_MountJournal.GetAppliedMountEquipmentID()` | itemID | ✅ | ✅ |  |
+| `C_MountJournal.GetCollectedDragonridingMounts()` | mountIDs | ✅ | ✅ |  |
+| `C_MountJournal.GetCollectedFilterSetting(filterIndex)` | isChecked | ✅ | ✅ |  |
+| `C_MountJournal.GetDisplayedMountAllCreatureDisplayInfo(mountIndex)` | allDisplayInfo | ✅ | ✅ |  |
+| `C_MountJournal.GetDisplayedMountID(displayIndex)` | mountID | ✅ | ✅ |  |
+| `C_MountJournal.GetDisplayedMountInfo(displayIndex)` | name, spellID, icon, isActive, isUsable, sourceType, isFavorite, isFactionSpecific, faction, shouldHideOnChar, isCollected, mountID, isSteadyFlight | ✅ | ✅ |  |
+| `C_MountJournal.GetDisplayedMountInfoExtra(mountIndex)` | creatureDisplayInfoID, description, source, isSelfMount, mountTypeID, uiModelSceneID, animID, spellVisualKitID, disablePlayerMountPreview | ✅ | ✅ |  |
+| `C_MountJournal.GetDynamicFlightModeSpellID()` | spellID | ✅ | ✅ |  |
+| `C_MountJournal.GetIsFavorite(mountIndex)` | isFavorite, canSetFavorite | ✅ | ✅ |  |
+| `C_MountJournal.GetMountAllCreatureDisplayInfoByID(mountID)` | allDisplayInfo | ✅ | ✅ |  |
+| `C_MountJournal.GetMountEquipmentUnlockLevel()` | level | ✅ | ✅ |  |
+| `C_MountJournal.GetMountFromItem(itemID)` | mountID | ✅ | ✅ |  |
+| `C_MountJournal.GetMountFromSpell(spellID)` | mountID | ✅ | ✅ | secret args ok |
+| `C_MountJournal.GetMountIDs()` | mountIDs | ✅ | ✅ |  |
+| `C_MountJournal.GetMountInfoByID(mountID)` | name, spellID, icon, isActive, isUsable, sourceType, isFavorite, isFactionSpecific, faction, shouldHideOnChar, isCollected, mountID, isSteadyFlight | ✅ | ✅ |  |
+| `C_MountJournal.GetMountInfoExtraByID(mountID)` | creatureDisplayInfoID, description, source, isSelfMount, mountTypeID, uiModelSceneID, animID, spellVisualKitID, disablePlayerMountPreview | ✅ | ✅ |  |
+| `C_MountJournal.GetMountLink(spellID)` | mountCreatureDisplayInfoLink | ✅ | ✅ |  |
+| `C_MountJournal.GetMountUsabilityByID(mountID, checkIndoors)` | isUsable, useError | ✅ | ✅ |  |
+| `C_MountJournal.GetNumDisplayedMounts()` | numMounts | ✅ | ✅ |  |
+| `C_MountJournal.GetNumMounts()` | numMounts | ✅ | ✅ |  |
+| `C_MountJournal.GetNumMountsNeedingFanfare()` | numMountsNeedingFanfare | ✅ | ✅ |  |
+| `C_MountJournal.HasDisplayableMount()` | hasMount | ✅ | ✅ |  |
+| `C_MountJournal.IsDragonridingUnlocked()` | isUnlocked | ✅ | ✅ |  |
+| `C_MountJournal.IsItemMountEquipment(itemLocation)` | isMountEquipment | ✅ | ✅ |  |
+| `C_MountJournal.IsMountEquipmentApplied()` | isApplied | ✅ | ✅ |  |
+| `C_MountJournal.IsSourceChecked(filterIndex)` | isChecked | ✅ | ✅ |  |
+| `C_MountJournal.IsTypeChecked(filterIndex)` | isChecked | ✅ | ✅ |  |
+| `C_MountJournal.IsUsingDefaultFilters()` | isUsingDefaultFilters | ✅ | ✅ |  |
+| `C_MountJournal.IsValidSourceFilter(filterIndex)` | isValid | ✅ | ✅ |  |
+| `C_MountJournal.IsValidTypeFilter(filterIndex)` | isValid | ✅ | ✅ |  |
+| `C_MountJournal.MountEquipmentAvailable()` | isMountEquipmentAvailable | ✅ | ✅ |  |
+| `C_MountJournal.NeedsFanfare(mountID)` | needsFanfare | ✅ | ✅ |  |
+| `C_MountJournal.Pickup(displayIndex)` |  | ✅ | ✅ |  |
+| `C_MountJournal.PickupDynamicFlightMode()` |  | ✅ | ✅ |  |
+| `C_MountJournal.SetAllSourceFilters(isChecked)` |  | ✅ | ✅ |  |
+| `C_MountJournal.SetAllTypeFilters(isChecked)` |  | ✅ | ✅ |  |
+| `C_MountJournal.SetCollectedFilterSetting(filterIndex, isChecked)` |  | ✅ | ✅ |  |
+| `C_MountJournal.SetDefaultFilters()` |  | ✅ | ✅ |  |
+| `C_MountJournal.SetIsFavorite(mountIndex, isFavorite)` |  | ✅ | ✅ |  |
+| `C_MountJournal.SetSearch(searchValue)` |  | ✅ | ✅ |  |
+| `C_MountJournal.SetSourceFilter(filterIndex, isChecked)` |  | ✅ | ✅ |  |
+| `C_MountJournal.SetTypeFilter(filterIndex, isChecked)` |  | ✅ | ✅ |  |
+| `C_MountJournal.SummonByID(mountID)` |  | ✅ | ✅ |  |
+| `C_MountJournal.SwapDynamicFlightMode()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -345,12 +347,12 @@ C_MountJournal.SwapDynamicFlightMode()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `MOUNT_EQUIPMENT_APPLY_RESULT` | success |  |
-| `MOUNT_JOURNAL_SEARCH_UPDATED` |  |  |
-| `MOUNT_JOURNAL_USABILITY_CHANGED` |  |  |
-| `NEW_MOUNT_ADDED` | mountID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `MOUNT_EQUIPMENT_APPLY_RESULT` | success | ✅ | ✅ |  |
+| `MOUNT_JOURNAL_SEARCH_UPDATED` |  | ✅ | ✅ |  |
+| `MOUNT_JOURNAL_USABILITY_CHANGED` |  | ✅ | ✅ |  |
+| `NEW_MOUNT_ADDED` | mountID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

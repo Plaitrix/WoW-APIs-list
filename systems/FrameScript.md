@@ -1,50 +1,52 @@
 # FrameScript (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AddSourceLocationExclude(fileName)` |  |  |
-| `CreateFrameWithOptions(options)` | frame |  |
-| `CreateFromMixins(mixins)` | object |  |
-| `CreateSecureDelegate(luaFunction, [options])` | secureDelegateFunction | restricted |
-| `CreateWindow(popupStyle, topMost)` | window |  |
-| `GetCallstackHeight()` | height |  |
-| `GetCurrentEventID()` | eventID |  |
-| `GetErrorCallstackHeight()` | height |  |
-| `GetEventTime(eventProfileIndex)` | totalElapsedTime, numExecutedHandlers, slowestHandlerName, slowestHandlerTime |  |
-| `GetForbiddenObjectTable(object)` | forbiddenTable |  |
-| `GetScriptBucketThrottleLimits()` | limits |  |
-| `GetSourceLocation()` | location |  |
-| `Mixin(object, mixins)` | outObject |  |
-| `RegisterEventCallback(eventName, callback)` |  |  |
-| `RegisterUnitEventCallback(eventName, callback, unit)` |  |  |
-| `RunScript(text)` |  |  |
-| `SetErrorCallstackHeight([height])` |  |  |
-| `UnregisterEventCallback(eventName, callback)` |  |  |
-| `UnregisterUnitEventCallback(eventName, callback, unit)` |  |  |
-| `canaccessallvalues(values)` | canAccessAllValues |  |
-| `canaccesssecrets()` | canAccessSecrets |  |
-| `canaccesstable(table)` | canAccessTable |  |
-| `canaccessvalue(value)` | canAccessValue |  |
-| `debugprofilestart()` |  |  |
-| `debugprofilestop()` | elapsedMilliseconds |  |
-| `dropsecretaccess()` |  |  |
-| `dumpobject([value])` | result |  |
-| `hasanysecretvalues(values)` | isAnyValueSecret |  |
-| `issecrettable(table)` | isSecretOrContentsSecret |  |
-| `issecretvalue(value)` | isSecret |  |
-| `mapvalues(func, values)` | mapped |  |
-| `scrub(values)` | scrubbed |  |
-| `scrubsecretvalues(values)` | scrubbed |  |
-| `secretunwrap(values)` | unwrapped | restricted |
-| `secretwrap(values)` | wrapped |  |
-| `securecallmethod(object, method, arguments)` | results |  |
-| `securecopy([value], [options])` | copy |  |
-| `settablesecurity(table, option)` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AddSourceLocationExclude(fileName)` |  | ✅ | ✅ |  |
+| `CreateFrameWithOptions(options)` | frame | ✅ | ✅ |  |
+| `CreateFromMixins(mixins)` | object | ✅ | ✅ |  |
+| `CreateSecureDelegate(luaFunction, [options])` | secureDelegateFunction | ✅ | ✅ | restricted |
+| `CreateWindow(popupStyle, topMost)` | window | ✅ | ✅ |  |
+| `GetCallstackHeight()` | height | ✅ | ✅ |  |
+| `GetCurrentEventID()` | eventID | ✅ | ✅ |  |
+| `GetErrorCallstackHeight()` | height | ✅ | ✅ |  |
+| `GetEventTime(eventProfileIndex)` | totalElapsedTime, numExecutedHandlers, slowestHandlerName, slowestHandlerTime | ✅ | ✅ |  |
+| `GetForbiddenObjectTable(object)` | forbiddenTable | ✅ | ✅ |  |
+| `GetScriptBucketThrottleLimits()` | limits | ✅ | ✅ |  |
+| `GetSourceLocation()` | location | ✅ | ✅ |  |
+| `Mixin(object, mixins)` | outObject | ✅ | ✅ |  |
+| `RegisterEventCallback(eventName, callback)` |  | ✅ | ✅ |  |
+| `RegisterUnitEventCallback(eventName, callback, unit)` |  | ✅ | ✅ |  |
+| `RunScript(text)` |  | ✅ | ✅ |  |
+| `SetErrorCallstackHeight([height])` |  | ✅ | ✅ |  |
+| `UnregisterEventCallback(eventName, callback)` |  | ✅ | ✅ |  |
+| `UnregisterUnitEventCallback(eventName, callback, unit)` |  | ✅ | ✅ |  |
+| `canaccessallvalues(values)` | canAccessAllValues | ✅ | ✅ |  |
+| `canaccesssecrets()` | canAccessSecrets | ✅ | ✅ |  |
+| `canaccesstable(table)` | canAccessTable | ✅ | ✅ |  |
+| `canaccessvalue(value)` | canAccessValue | ✅ | ✅ |  |
+| `debugprofilestart()` |  | ✅ | ✅ |  |
+| `debugprofilestop()` | elapsedMilliseconds | ✅ | ✅ |  |
+| `dropsecretaccess()` |  | ✅ | ✅ |  |
+| `dumpobject([value])` | result | ✅ | ✅ |  |
+| `hasanysecretvalues(values)` | isAnyValueSecret | ✅ | ✅ |  |
+| `issecrettable(table)` | isSecretOrContentsSecret | ✅ | ✅ |  |
+| `issecretvalue(value)` | isSecret | ✅ | ✅ |  |
+| `mapvalues(func, values)` | mapped | ✅ | ✅ |  |
+| `scrub(values)` | scrubbed | ✅ | ✅ |  |
+| `scrubsecretvalues(values)` | scrubbed | ✅ | ✅ |  |
+| `secretunwrap(values)` | unwrapped | ✅ | ✅ | restricted |
+| `secretwrap(values)` | wrapped | ✅ | ✅ |  |
+| `securecallmethod(object, method, arguments)` | results | ✅ | ✅ |  |
+| `securecopy([value], [options])` | copy | ✅ | ✅ |  |
+| `settablesecurity(table, option)` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 

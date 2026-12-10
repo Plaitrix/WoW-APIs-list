@@ -1,27 +1,29 @@
 # RecentAllies (`C_RecentAllies`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_RecentAllies.CanSetRecentAllyNote(characterGUID)` | canSetNote |  |
-| `C_RecentAllies.GetRecentAllies()` | recentAlliesData |  |
-| `C_RecentAllies.GetRecentAllyByFullName(fullCharacterName)` | recentAllyData |  |
-| `C_RecentAllies.GetRecentAllyByGUID(characterGUID)` | recentAllyData |  |
-| `C_RecentAllies.IsInteractionCategoryFilterSupportedForCurrentGameType(interactionCategoryFilter)` | isInteractionCategoryFilterSupportedForCurrentGameType |  |
-| `C_RecentAllies.IsRecentAllyByFullName(fullCharacterName)` | isRecentAlly |  |
-| `C_RecentAllies.IsRecentAllyByGUID(characterGUID)` | isRecentAlly |  |
-| `C_RecentAllies.IsRecentAllyDataReady()` | isReady |  |
-| `C_RecentAllies.IsRecentAllyPinned(characterGUID)` | isPinned |  |
-| `C_RecentAllies.IsSystemEnabled()` | isRecentAllySystemEnabled |  |
-| `C_RecentAllies.IsSystemSupported()` | isRecentAllySystemSupported |  |
-| `C_RecentAllies.SearchRecentAllies(searchInfo)` | recentAlliesData |  |
-| `C_RecentAllies.SetRecentAllyNote(characterGUID, note)` |  |  |
-| `C_RecentAllies.SetRecentAllyPinned(characterGUID, isPinned)` |  |  |
-| `C_RecentAllies.TryRequestRecentAlliesData()` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_RecentAllies.CanSetRecentAllyNote(characterGUID)` | canSetNote | ✅ | ✅ |  |
+| `C_RecentAllies.GetRecentAllies()` | recentAlliesData | ✅ | ✅ |  |
+| `C_RecentAllies.GetRecentAllyByFullName(fullCharacterName)` | recentAllyData | ✅ | ✅ |  |
+| `C_RecentAllies.GetRecentAllyByGUID(characterGUID)` | recentAllyData | ✅ | ✅ |  |
+| `C_RecentAllies.IsInteractionCategoryFilterSupportedForCurrentGameType(interactionCategoryFilter)` | isInteractionCategoryFilterSupportedForCurrentGameType | ✅ | ✅ |  |
+| `C_RecentAllies.IsRecentAllyByFullName(fullCharacterName)` | isRecentAlly | ✅ | ✅ |  |
+| `C_RecentAllies.IsRecentAllyByGUID(characterGUID)` | isRecentAlly | ✅ | ✅ |  |
+| `C_RecentAllies.IsRecentAllyDataReady()` | isReady | ✅ | ✅ |  |
+| `C_RecentAllies.IsRecentAllyPinned(characterGUID)` | isPinned | ✅ | ✅ |  |
+| `C_RecentAllies.IsSystemEnabled()` | isRecentAllySystemEnabled | ✅ | ✅ |  |
+| `C_RecentAllies.IsSystemSupported()` | isRecentAllySystemSupported | ✅ | ✅ |  |
+| `C_RecentAllies.SearchRecentAllies(searchInfo)` | recentAlliesData | ✅ | ✅ |  |
+| `C_RecentAllies.SetRecentAllyNote(characterGUID, note)` |  | ✅ | ✅ |  |
+| `C_RecentAllies.SetRecentAllyPinned(characterGUID, isPinned)` |  | ✅ | ✅ |  |
+| `C_RecentAllies.TryRequestRecentAlliesData()` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -113,13 +115,13 @@ Flags: restricted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `LET_RECENT_ALLIES_SEE_LOCATION_SETTING_UPDATED` |  |  |
-| `RECENT_ALLIES_CACHE_UPDATE` |  | unique |
-| `RECENT_ALLIES_DATA_READY` |  |  |
-| `RECENT_ALLIES_SYSTEM_STATUS_UPDATED` |  |  |
-| `RECENT_ALLY_DATA_UPDATED` | characterGUID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `LET_RECENT_ALLIES_SEE_LOCATION_SETTING_UPDATED` |  | ✅ | ✅ |  |
+| `RECENT_ALLIES_CACHE_UPDATE` |  | ✅ | ✅ | unique |
+| `RECENT_ALLIES_DATA_READY` |  | ✅ | ✅ |  |
+| `RECENT_ALLIES_SYSTEM_STATUS_UPDATED` |  | ✅ | ✅ |  |
+| `RECENT_ALLY_DATA_UPDATED` | characterGUID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

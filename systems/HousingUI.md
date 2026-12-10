@@ -1,74 +1,76 @@
 # HousingUI (`C_Housing`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Housing.AcceptNeighborhoodOwnership()` |  |  |
-| `C_Housing.CanEditCharter()` | canEditCharter |  |
-| `C_Housing.CanTakeReportScreenshot(plotIndex)` | reason |  |
-| `C_Housing.CreateGuildNeighborhood(neighborhoodName)` |  |  |
-| `C_Housing.CreateNeighborhoodCharter(neighborhoodName)` |  |  |
-| `C_Housing.DeclineNeighborhoodOwnership()` |  |  |
-| `C_Housing.DoesFactionMatchNeighborhood(neighborhoodGUID)` | factionMatches |  |
-| `C_Housing.EditNeighborhoodCharter(neighborhoodName)` |  |  |
-| `C_Housing.GetCurrentHouseInfo()` | houseInfo |  |
-| `C_Housing.GetCurrentHouseLevelFavor(houseGuid)` |  |  |
-| `C_Housing.GetCurrentHouseRefundAmount()` | refundAmount |  |
-| `C_Housing.GetCurrentNeighborhoodGUID()` | neighborhoodGUID |  |
-| `C_Housing.GetHouseLevelFavorForLevel(level)` | houseFavor |  |
-| `C_Housing.GetHouseLevelRewardsForLevel(level)` |  |  |
-| `C_Housing.GetHousingAccessFlags()` | accessFlags |  |
-| `C_Housing.GetMaxHouseLevel()` | level |  |
-| `C_Housing.GetNeighborhoodTextureSuffix(neighborhoodGUID)` | neighborhoodTextureSuffix |  |
-| `C_Housing.GetOthersOwnedHouses([playerGUID], [bnetID], isInPlayersGuild)` |  |  |
-| `C_Housing.GetPlayerOwnedHouses()` |  |  |
-| `C_Housing.GetTrackedHouseGuid()` | trackedHouse |  |
-| `C_Housing.GetUIMapIDForNeighborhood(neighborhoodGuid)` | uiMapID |  |
-| `C_Housing.GetVisitCooldownInfo()` | spellCooldownInfo |  |
-| `C_Housing.HasHousingExpansionAccess()` | hasAccess |  |
-| `C_Housing.HouseFinderDeclineNeighborhoodInvitation()` |  |  |
-| `C_Housing.HouseFinderIgnoreNeighborhood(neighborhoodGuid)` |  |  |
-| `C_Housing.HouseFinderRequestNeighborhoods()` |  |  |
-| `C_Housing.HouseFinderRequestReservationAndPort(neighborhoodGuid, plotID)` |  |  |
-| `C_Housing.IsHousingMarketCartFullRemoveEnabled()` | isHousingMarketCartFullRemoveEnabled |  |
-| `C_Housing.IsHousingMarketEnabled()` | isHousingMarketEnabled |  |
-| `C_Housing.IsHousingMarketShopEnabled()` | isHousingMarketShopEnabled |  |
-| `C_Housing.IsHousingServiceEnabled()` | isAvailable |  |
-| `C_Housing.IsInsideHouse()` | isInside |  |
-| `C_Housing.IsInsideHouseOrPlot()` | isInside |  |
-| `C_Housing.IsInsideOwnedHouse()` | isInsideOwnedHouse |  |
-| `C_Housing.IsInsideOwnedHouseOrPlot()` | isInsideOwnedHouseOrPlot |  |
-| `C_Housing.IsInsideOwnedPlot()` | isInside |  |
-| `C_Housing.IsInsidePlot()` | isInside |  |
-| `C_Housing.IsOnNeighborhoodMap()` | isOnNeighborhoodMap |  |
-| `C_Housing.LeaveHouse()` |  |  |
-| `C_Housing.OnCharterConfirmationAccepted()` |  |  |
-| `C_Housing.OnCharterConfirmationClosed()` |  |  |
-| `C_Housing.OnCreateCharterNeighborhoodClosed()` |  |  |
-| `C_Housing.OnCreateGuildNeighborhoodClosed()` |  |  |
-| `C_Housing.OnHouseFinderClickPlot(plotID)` |  |  |
-| `C_Housing.OnRequestSignatureClicked()` |  |  |
-| `C_Housing.OnSignCharterClicked(charterOwnerGUID)` |  |  |
-| `C_Housing.RelinquishHouse(houseGuid)` |  |  |
-| `C_Housing.RequestCurrentHouseInfo()` |  |  |
-| `C_Housing.RequestHouseFinderNeighborhoodData(neighborhoodGuid, neighborhoodName)` |  |  |
-| `C_Housing.RequestPlayerCharacterList()` |  |  |
-| `C_Housing.ResetHouse(resetScope)` |  | restricted |
-| `C_Housing.ReturnAfterVisitingHouse()` |  | restricted |
-| `C_Housing.SaveHouseSettings(playerGUID, accessFlags)` |  |  |
-| `C_Housing.SearchBNetFriendNeighborhoods(bnetName)` | isValidBnetFriend |  |
-| `C_Housing.SearchBNetFriendNeighborhoodsByID(bnetID)` | isValidBnetFriend |  |
-| `C_Housing.SetTrackedHouseGuid([trackedHouse])` |  |  |
-| `C_Housing.StartTutorial()` |  |  |
-| `C_Housing.TeleportHome(neighborhoodGUID, houseGUID, plotID)` |  | restricted |
-| `C_Housing.TryRenameNeighborhood(neighborhoodName)` |  |  |
-| `C_Housing.ValidateCreateGuildNeighborhoodSize()` |  |  |
-| `C_Housing.ValidateNeighborhoodName(neighborhoodName)` |  |  |
-| `C_Housing.VisitHouse(neighborhoodGUID, houseGUID, plotID)` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Housing.AcceptNeighborhoodOwnership()` |  | ✅ | ✅ |  |
+| `C_Housing.CanEditCharter()` | canEditCharter | ✅ | ✅ |  |
+| `C_Housing.CanTakeReportScreenshot(plotIndex)` | reason | ✅ | ✅ |  |
+| `C_Housing.CreateGuildNeighborhood(neighborhoodName)` |  | ✅ | ✅ |  |
+| `C_Housing.CreateNeighborhoodCharter(neighborhoodName)` |  | ✅ | ✅ |  |
+| `C_Housing.DeclineNeighborhoodOwnership()` |  | ✅ | ✅ |  |
+| `C_Housing.DoesFactionMatchNeighborhood(neighborhoodGUID)` | factionMatches | ✅ | ✅ |  |
+| `C_Housing.EditNeighborhoodCharter(neighborhoodName)` |  | ✅ | ✅ |  |
+| `C_Housing.GetCurrentHouseInfo()` | houseInfo | ✅ | ✅ |  |
+| `C_Housing.GetCurrentHouseLevelFavor(houseGuid)` |  | ✅ | ✅ |  |
+| `C_Housing.GetCurrentHouseRefundAmount()` | refundAmount | ✅ | ✅ |  |
+| `C_Housing.GetCurrentNeighborhoodGUID()` | neighborhoodGUID | ✅ | ✅ |  |
+| `C_Housing.GetHouseLevelFavorForLevel(level)` | houseFavor | ✅ | ✅ |  |
+| `C_Housing.GetHouseLevelRewardsForLevel(level)` |  | ✅ | ✅ |  |
+| `C_Housing.GetHousingAccessFlags()` | accessFlags | ✅ | ✅ |  |
+| `C_Housing.GetMaxHouseLevel()` | level | ✅ | ✅ |  |
+| `C_Housing.GetNeighborhoodTextureSuffix(neighborhoodGUID)` | neighborhoodTextureSuffix | ✅ | ✅ |  |
+| `C_Housing.GetOthersOwnedHouses([playerGUID], [bnetID], isInPlayersGuild)` |  | ✅ | ✅ |  |
+| `C_Housing.GetPlayerOwnedHouses()` |  | ✅ | ✅ |  |
+| `C_Housing.GetTrackedHouseGuid()` | trackedHouse | ✅ | ✅ |  |
+| `C_Housing.GetUIMapIDForNeighborhood(neighborhoodGuid)` | uiMapID | ✅ | ✅ |  |
+| `C_Housing.GetVisitCooldownInfo()` | spellCooldownInfo | ✅ | ✅ |  |
+| `C_Housing.HasHousingExpansionAccess()` | hasAccess | ✅ | ✅ |  |
+| `C_Housing.HouseFinderDeclineNeighborhoodInvitation()` |  | ✅ | ✅ |  |
+| `C_Housing.HouseFinderIgnoreNeighborhood(neighborhoodGuid)` |  | ✅ | ✅ |  |
+| `C_Housing.HouseFinderRequestNeighborhoods()` |  | ✅ | ✅ |  |
+| `C_Housing.HouseFinderRequestReservationAndPort(neighborhoodGuid, plotID)` |  | ✅ | ✅ |  |
+| `C_Housing.IsHousingMarketCartFullRemoveEnabled()` | isHousingMarketCartFullRemoveEnabled | ✅ | ✅ |  |
+| `C_Housing.IsHousingMarketEnabled()` | isHousingMarketEnabled | ✅ | ✅ |  |
+| `C_Housing.IsHousingMarketShopEnabled()` | isHousingMarketShopEnabled | ✅ | ✅ |  |
+| `C_Housing.IsHousingServiceEnabled()` | isAvailable | ✅ | ✅ |  |
+| `C_Housing.IsInsideHouse()` | isInside | ✅ | ✅ |  |
+| `C_Housing.IsInsideHouseOrPlot()` | isInside | ✅ | ✅ |  |
+| `C_Housing.IsInsideOwnedHouse()` | isInsideOwnedHouse | ✅ | ✅ |  |
+| `C_Housing.IsInsideOwnedHouseOrPlot()` | isInsideOwnedHouseOrPlot | ✅ | ✅ |  |
+| `C_Housing.IsInsideOwnedPlot()` | isInside | ✅ | ✅ |  |
+| `C_Housing.IsInsidePlot()` | isInside | ✅ | ✅ |  |
+| `C_Housing.IsOnNeighborhoodMap()` | isOnNeighborhoodMap | ✅ | ✅ |  |
+| `C_Housing.LeaveHouse()` |  | ✅ | ✅ |  |
+| `C_Housing.OnCharterConfirmationAccepted()` |  | ✅ | ✅ |  |
+| `C_Housing.OnCharterConfirmationClosed()` |  | ✅ | ✅ |  |
+| `C_Housing.OnCreateCharterNeighborhoodClosed()` |  | ✅ | ✅ |  |
+| `C_Housing.OnCreateGuildNeighborhoodClosed()` |  | ✅ | ✅ |  |
+| `C_Housing.OnHouseFinderClickPlot(plotID)` |  | ✅ | ✅ |  |
+| `C_Housing.OnRequestSignatureClicked()` |  | ✅ | ✅ |  |
+| `C_Housing.OnSignCharterClicked(charterOwnerGUID)` |  | ✅ | ✅ |  |
+| `C_Housing.RelinquishHouse(houseGuid)` |  | ✅ | ✅ |  |
+| `C_Housing.RequestCurrentHouseInfo()` |  | ✅ | ✅ |  |
+| `C_Housing.RequestHouseFinderNeighborhoodData(neighborhoodGuid, neighborhoodName)` |  | ✅ | ✅ |  |
+| `C_Housing.RequestPlayerCharacterList()` |  | ✅ | ✅ |  |
+| `C_Housing.ResetHouse(resetScope)` |  | ✅ | ✅ | restricted |
+| `C_Housing.ReturnAfterVisitingHouse()` |  | ✅ | ✅ | restricted |
+| `C_Housing.SaveHouseSettings(playerGUID, accessFlags)` |  | ✅ | ✅ |  |
+| `C_Housing.SearchBNetFriendNeighborhoods(bnetName)` | isValidBnetFriend | ✅ | ✅ |  |
+| `C_Housing.SearchBNetFriendNeighborhoodsByID(bnetID)` | isValidBnetFriend | ✅ | ✅ |  |
+| `C_Housing.SetTrackedHouseGuid([trackedHouse])` |  | ✅ | ✅ |  |
+| `C_Housing.StartTutorial()` |  | ✅ | ✅ |  |
+| `C_Housing.TeleportHome(neighborhoodGUID, houseGUID, plotID)` |  | ✅ | ✅ | restricted |
+| `C_Housing.TryRenameNeighborhood(neighborhoodName)` |  | ✅ | ✅ |  |
+| `C_Housing.ValidateCreateGuildNeighborhoodSize()` |  | ✅ | ✅ |  |
+| `C_Housing.ValidateNeighborhoodName(neighborhoodName)` |  | ✅ | ✅ |  |
+| `C_Housing.VisitHouse(neighborhoodGUID, houseGUID, plotID)` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -412,47 +414,47 @@ Flags: restricted, secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ADD_NEIGHBORHOOD_CHARTER_SIGNATURE` | signature |  |
-| `B_NET_NEIGHBORHOOD_LIST_UPDATED` | result, neighborhoodInfos |  |
-| `CLOSE_CHARTER_CONFIRMATION_UI` |  |  |
-| `CLOSE_CREATE_CHARTER_NEIGHBORHOOD_UI` |  |  |
-| `CLOSE_CREATE_GUILD_NEIGHBORHOOD_UI` |  |  |
-| `CREATE_NEIGHBORHOOD_RESULT` | result, neighborhoodName |  |
-| `CURRENT_HOUSE_INFO_RECIEVED` | houseInfo |  |
-| `CURRENT_HOUSE_INFO_UPDATED` | houseInfo |  |
-| `DECLINE_NEIGHBORHOOD_INVITATION_RESPONSE` | success |  |
-| `FORCE_REFRESH_HOUSE_FINDER` |  |  |
-| `HOUSE_FINDER_NEIGHBORHOOD_DATA_RECIEVED` | neighborhoodPlots |  |
-| `HOUSE_INFO_UPDATED` |  |  |
-| `HOUSE_LEVEL_CHANGED` | newHouseLevelInfo |  |
-| `HOUSE_LEVEL_FAVOR_UPDATED` | houseLevelFavor |  |
-| `HOUSE_PLOT_ENTERED` |  |  |
-| `HOUSE_PLOT_EXITED` |  |  |
-| `HOUSE_RESERVATION_RESPONSE_RECIEVED` | result |  |
-| `HOUSE_RESET_COMPLETED` |  |  |
-| `HOUSE_RESET_FAILED` | result |  |
-| `HOUSING_MARKET_AVAILABILITY_UPDATED` |  |  |
-| `HOUSING_SERVICES_AVAILABILITY_UPDATED` |  |  |
-| `IGNORE_NEIGHBORHOOD_RESPONSE` | success, neighborhoodGuid |  |
-| `MOVE_OUT_RESERVATION_UPDATED` |  |  |
-| `NEIGHBORHOOD_GUILD_SIZE_VALIDATED` | approved |  |
-| `NEIGHBORHOOD_LIST_UPDATED` | result, neighborhoodInfos |  |
-| `NEIGHBORHOOD_NAME_VALIDATED` | approved |  |
-| `NEW_HOUSING_ITEM_ACQUIRED` | itemType, itemName, icon |  |
-| `OPEN_CHARTER_CONFIRMATION_UI` | neighborhoodName, locationName |  |
-| `OPEN_CREATE_CHARTER_NEIGHBORHOOD_UI` | locationName |  |
-| `OPEN_CREATE_GUILD_NEIGHBORHOOD_UI` | locationName |  |
-| `OPEN_NEIGHBORHOOD_CHARTER` | neighborhoodInfo, signatures, requiredSignatures |  |
-| `OPEN_NEIGHBORHOOD_CHARTER_SIGNATURE_REQUEST` | neighborhoodInfo |  |
-| `PLAYER_CHARACTER_LIST_UPDATED` | characterInfos, ownerListIndex |  |
-| `PLAYER_HOUSE_LIST_UPDATED` | houseInfos |  |
-| `RECEIVED_HOUSE_LEVEL_REWARDS` | level, rewards |  |
-| `REMOVE_NEIGHBORHOOD_CHARTER_SIGNATURE` | signature |  |
-| `SHOW_NEIGHBORHOOD_OWNERSHIP_TRANSFER_DIALOG` | neighborhoodName, cosmeticOwnerName |  |
-| `TRACKED_HOUSE_CHANGED` | trackedHouse |  |
-| `VIEW_HOUSES_LIST_RECIEVED` | houseInfos |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ADD_NEIGHBORHOOD_CHARTER_SIGNATURE` | signature | ✅ | ✅ |  |
+| `B_NET_NEIGHBORHOOD_LIST_UPDATED` | result, neighborhoodInfos | ✅ | ✅ |  |
+| `CLOSE_CHARTER_CONFIRMATION_UI` |  | ✅ | ✅ |  |
+| `CLOSE_CREATE_CHARTER_NEIGHBORHOOD_UI` |  | ✅ | ✅ |  |
+| `CLOSE_CREATE_GUILD_NEIGHBORHOOD_UI` |  | ✅ | ✅ |  |
+| `CREATE_NEIGHBORHOOD_RESULT` | result, neighborhoodName | ✅ | ✅ |  |
+| `CURRENT_HOUSE_INFO_RECIEVED` | houseInfo | ✅ | ✅ |  |
+| `CURRENT_HOUSE_INFO_UPDATED` | houseInfo | ✅ | ✅ |  |
+| `DECLINE_NEIGHBORHOOD_INVITATION_RESPONSE` | success | ✅ | ✅ |  |
+| `FORCE_REFRESH_HOUSE_FINDER` |  | ✅ | ✅ |  |
+| `HOUSE_FINDER_NEIGHBORHOOD_DATA_RECIEVED` | neighborhoodPlots | ✅ | ✅ |  |
+| `HOUSE_INFO_UPDATED` |  | ✅ | ✅ |  |
+| `HOUSE_LEVEL_CHANGED` | newHouseLevelInfo | ✅ | ✅ |  |
+| `HOUSE_LEVEL_FAVOR_UPDATED` | houseLevelFavor | ✅ | ✅ |  |
+| `HOUSE_PLOT_ENTERED` |  | ✅ | ✅ |  |
+| `HOUSE_PLOT_EXITED` |  | ✅ | ✅ |  |
+| `HOUSE_RESERVATION_RESPONSE_RECIEVED` | result | ✅ | ✅ |  |
+| `HOUSE_RESET_COMPLETED` |  | ✅ | ✅ |  |
+| `HOUSE_RESET_FAILED` | result | ✅ | ✅ |  |
+| `HOUSING_MARKET_AVAILABILITY_UPDATED` |  | ✅ | ✅ |  |
+| `HOUSING_SERVICES_AVAILABILITY_UPDATED` |  | ✅ | ✅ |  |
+| `IGNORE_NEIGHBORHOOD_RESPONSE` | success, neighborhoodGuid | ✅ | ✅ |  |
+| `MOVE_OUT_RESERVATION_UPDATED` |  | ✅ | ✅ |  |
+| `NEIGHBORHOOD_GUILD_SIZE_VALIDATED` | approved | ✅ | ✅ |  |
+| `NEIGHBORHOOD_LIST_UPDATED` | result, neighborhoodInfos | ✅ | ✅ |  |
+| `NEIGHBORHOOD_NAME_VALIDATED` | approved | ✅ | ✅ |  |
+| `NEW_HOUSING_ITEM_ACQUIRED` | itemType, itemName, icon | ✅ | ✅ |  |
+| `OPEN_CHARTER_CONFIRMATION_UI` | neighborhoodName, locationName | ✅ | ✅ |  |
+| `OPEN_CREATE_CHARTER_NEIGHBORHOOD_UI` | locationName | ✅ | ✅ |  |
+| `OPEN_CREATE_GUILD_NEIGHBORHOOD_UI` | locationName | ✅ | ✅ |  |
+| `OPEN_NEIGHBORHOOD_CHARTER` | neighborhoodInfo, signatures, requiredSignatures | ✅ | ✅ |  |
+| `OPEN_NEIGHBORHOOD_CHARTER_SIGNATURE_REQUEST` | neighborhoodInfo | ✅ | ✅ |  |
+| `PLAYER_CHARACTER_LIST_UPDATED` | characterInfos, ownerListIndex | ✅ | ✅ |  |
+| `PLAYER_HOUSE_LIST_UPDATED` | houseInfos | ✅ | ✅ |  |
+| `RECEIVED_HOUSE_LEVEL_REWARDS` | level, rewards | ✅ | ✅ |  |
+| `REMOVE_NEIGHBORHOOD_CHARTER_SIGNATURE` | signature | ✅ | ✅ |  |
+| `SHOW_NEIGHBORHOOD_OWNERSHIP_TRANSFER_DIALOG` | neighborhoodName, cosmeticOwnerName | ✅ | ✅ |  |
+| `TRACKED_HOUSE_CHANGED` | trackedHouse | ✅ | ✅ |  |
+| `VIEW_HOUSES_LIST_RECIEVED` | houseInfos | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

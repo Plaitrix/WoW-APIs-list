@@ -1,126 +1,128 @@
 # PvpInfo (`C_PvP`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PvP.ArePvpTalentsUnlocked()` | arePvpTalentsUnlocked |  |
-| `C_PvP.AreTrainingGroundsEnabled()` | areTrainingGroundsEnabled |  |
-| `C_PvP.CanDisplayDeaths()` | canDisplay |  |
-| `C_PvP.CanDisplayHonorableKills()` | canDisplay |  |
-| `C_PvP.CanPlayerUseRatedPVPUI()` | canUse, failureReason |  |
-| `C_PvP.CanPlayerUseTrainingGroundsUI()` | canUseTrainingGroundsUI, failureReason |  |
-| `C_PvP.CanSurrenderArena()` | CanSurrenderArena |  |
-| `C_PvP.CanToggleWarMode(toggle)` | canTogglePvP |  |
-| `C_PvP.CanToggleWarModeInArea()` | canTogglePvPInArea |  |
-| `C_PvP.DoesMatchOutcomeAffectRating()` | doesAffect |  |
-| `C_PvP.GetActiveBrawlInfo()` | brawlInfo |  |
-| `C_PvP.GetActiveMatchBracket()` | bracket |  |
-| `C_PvP.GetActiveMatchDuration()` | seconds |  |
-| `C_PvP.GetActiveMatchState()` | state |  |
-| `C_PvP.GetActiveMatchWinner()` | winner |  |
-| `C_PvP.GetArenaCrowdControlDuration(playerToken)` | duration |  |
-| `C_PvP.GetArenaCrowdControlInfo(playerToken)` | spellID, startTime, duration |  |
-| `C_PvP.GetArenaOpponentSpec(index)` | specializationID, gender | secret returns |
-| `C_PvP.GetArenaRewards(teamSize)` | honor, experience, itemRewards, currencyRewards, roleShortageBonus |  |
-| `C_PvP.GetArenaSkirmishRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus |  |
-| `C_PvP.GetAssignedSpecForBattlefieldQueue(queueID)` | specializationID |  |
-| `C_PvP.GetAvailableBrawlInfo()` | brawlInfo |  |
-| `C_PvP.GetBattlefieldFlagPosition(flagIndex, uiMapId)` | uiPosx, uiPosy, flagTexture |  |
-| `C_PvP.GetBattlefieldVehicleInfo(vehicleIndex, uiMapID)` | info |  |
-| `C_PvP.GetBattlefieldVehicles(uiMapID)` | vehicles |  |
-| `C_PvP.GetBattlegroundInfo(battlegroundIndex)` | battlegroundInfo |  |
-| `C_PvP.GetBrawlRewards(brawlType)` | honor, experience, itemRewards, currencyRewards, roleShortageBonus, hasWon |  |
-| `C_PvP.GetBrawlSoloRBGMinItemLevel()` | minItemLevel |  |
-| `C_PvP.GetCustomVictoryStatID()` | statID |  |
-| `C_PvP.GetGlobalPvpScalingInfoForSpecID(specializationID)` | pvpScalingData |  |
-| `C_PvP.GetHonorRewardInfo(honorLevel)` | info |  |
-| `C_PvP.GetLevelUpBattlegrounds(level)` | battlefields |  |
-| `C_PvP.GetMatchPVPStatColumn(pvpStatID)` | info |  |
-| `C_PvP.GetMatchPVPStatColumns()` | columns |  |
-| `C_PvP.GetNextHonorLevelForReward(honorLevel)` | nextHonorLevelWithReward |  |
-| `C_PvP.GetOutdoorPvPWaitTime(uiMapID)` | pvpWaitTime |  |
-| `C_PvP.GetPVPActiveMatchPersonalRatedInfo()` | info |  |
-| `C_PvP.GetPVPActiveRatedMatchDeserterPenalty()` | deserterPenalty |  |
-| `C_PvP.GetPVPSeasonRewardAchievementID()` | achievementID |  |
-| `C_PvP.GetPersonalRatedBGBlitzSpecStats()` | specStats |  |
-| `C_PvP.GetPersonalRatedSoloShuffleSpecStats()` | specStats |  |
-| `C_PvP.GetPostMatchCurrencyRewards()` | rewards |  |
-| `C_PvP.GetPostMatchItemRewards()` | rewards |  |
-| `C_PvP.GetPvpTalentsUnlockedLevel()` | unlockLevel |  |
-| `C_PvP.GetPvpTierID(tierEnum, bracketEnum)` | id |  |
-| `C_PvP.GetPvpTierInfo(tierID)` | pvpTierInfo |  |
-| `C_PvP.GetRandomBGInfo()` | info |  |
-| `C_PvP.GetRandomBGRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus |  |
-| `C_PvP.GetRandomEpicBGInfo()` | info |  |
-| `C_PvP.GetRandomEpicBGRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus |  |
-| `C_PvP.GetRandomTrainingGroundArenaRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus |  |
-| `C_PvP.GetRandomTrainingGroundBGRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus |  |
-| `C_PvP.GetRatedBGRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus |  |
-| `C_PvP.GetRatedSoloRBGMinItemLevel()` | minItemLevel |  |
-| `C_PvP.GetRatedSoloRBGRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus |  |
-| `C_PvP.GetRatedSoloShuffleMinItemLevel()` | minItemLevel |  |
-| `C_PvP.GetRatedSoloShuffleRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus |  |
-| `C_PvP.GetRewardItemLevelsByTierEnum(pvpTierEnum)` | activityItemLevel, weeklyItemLevel |  |
-| `C_PvP.GetScoreInfo(offsetIndex)` | info |  |
-| `C_PvP.GetScoreInfoByPlayerGuid(guid)` | info |  |
-| `C_PvP.GetSeasonBestInfo()` | tierID, nextTierID |  |
-| `C_PvP.GetSkirmishInfo(pvpBracket)` | battlemasterListInfo |  |
-| `C_PvP.GetSpecialEventBrawlInfo()` | brawlInfo |  |
-| `C_PvP.GetTeamInfo(factionIndex)` | info |  |
-| `C_PvP.GetTrainingGrounds()` | trainingGrounds |  |
-| `C_PvP.GetUIDisplaySeason()` | uiDisplaySeason |  |
-| `C_PvP.GetWarModeRewardBonus()` | rewardBonus |  |
-| `C_PvP.GetWarModeRewardBonusDefault()` | defaultBonus |  |
-| `C_PvP.GetWeeklyChestInfo()` | rewardAchieved, lastWeekRewardAchieved, lastWeekRewardClaimed, pvpTierMaxFromWins |  |
-| `C_PvP.GetZonePVPInfo()` | pvpType, isSubZonePvP, factionName |  |
-| `C_PvP.HasArenaSkirmishWinToday()` | hasArenaSkirmishWinToday |  |
-| `C_PvP.HasMatchStarted()` | hasStarted |  |
-| `C_PvP.HasRandomTrainingGroundArenaWinToday()` | hasRandomTrainingGroundArenaWinToday |  |
-| `C_PvP.HasRandomTrainingGroundBGWinToday()` | hasRandomTrainingGroundBGWinToday |  |
-| `C_PvP.IsActiveBattlefield()` | isActiveBattlefield |  |
-| `C_PvP.IsActiveMatchRegistered()` | registered |  |
-| `C_PvP.IsArena()` | isArena |  |
-| `C_PvP.IsBattleground()` | isBattleground |  |
-| `C_PvP.IsBattlegroundEnlistmentBonusActive()` | battlegroundActive, brawlActive |  |
-| `C_PvP.IsBrawlSoloRBG()` | isBrawlSoloRBG |  |
-| `C_PvP.IsBrawlSoloShuffle()` | isBrawlSoloShuffle |  |
-| `C_PvP.IsInBrawl()` | isInBrawl |  |
-| `C_PvP.IsInRatedMatchWithDeserterPenalty()` | isInRatedMatchWithDeserterPenalty |  |
-| `C_PvP.IsMatchActive()` | isActive |  |
-| `C_PvP.IsMatchComplete()` | isComplete |  |
-| `C_PvP.IsMatchConsideredArena()` | asArena |  |
-| `C_PvP.IsMatchFactional()` | isFactional |  |
-| `C_PvP.IsPVPMap()` | isPVPMap |  |
-| `C_PvP.IsRatedArena()` | isRatedArena |  |
-| `C_PvP.IsRatedBattleground()` | isRatedBattleground |  |
-| `C_PvP.IsRatedMap()` | isRatedMap |  |
-| `C_PvP.IsRatedSoloRBG()` | isRatedSoloRBG |  |
-| `C_PvP.IsRatedSoloShuffle()` | isRatedSoloShuffle |  |
-| `C_PvP.IsSoloRBG()` | isSoloRBG |  |
-| `C_PvP.IsSoloShuffle()` | isSoloShuffle |  |
-| `C_PvP.IsSubZonePVPPOI()` | result |  |
-| `C_PvP.IsTrainingGroundsArena(lfgDungeonsID)` | isTrainingGroundsArena |  |
-| `C_PvP.IsTrainingGroundsBG(lfgDungeonsID)` | isTrainingGroundsBG |  |
-| `C_PvP.IsWarModeActive()` | warModeActive |  |
-| `C_PvP.IsWarModeDesired()` | warModeDesired |  |
-| `C_PvP.IsWarModeFeatureEnabled()` | warModeEnabled |  |
-| `C_PvP.JoinBattlefield(battlemasterListId)` |  | restricted |
-| `C_PvP.JoinBrawl(isSpecialBrawl)` |  |  |
-| `C_PvP.JoinRandomTrainingGroundArena()` |  |  |
-| `C_PvP.JoinRandomTrainingGroundBG()` |  |  |
-| `C_PvP.JoinRatedBGBlitz()` |  |  |
-| `C_PvP.JoinTrainingGround(trainingGroundID)` |  |  |
-| `C_PvP.RequestCrowdControlSpell(playerToken)` |  |  |
-| `C_PvP.SetPVP(enablePVP)` |  | restricted |
-| `C_PvP.SetWarModeDesired(warModeDesired)` |  | restricted |
-| `C_PvP.StartSoloRBGWarGameByName(args)` | success |  |
-| `C_PvP.StartSpectatorSoloRBGWarGame(opaqueID1, opaqueID2, specifiedMap, tournamentRules)` | success |  |
-| `C_PvP.TogglePVP()` |  | restricted |
-| `C_PvP.ToggleWarMode()` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PvP.ArePvpTalentsUnlocked()` | arePvpTalentsUnlocked | ✅ | ✅ |  |
+| `C_PvP.AreTrainingGroundsEnabled()` | areTrainingGroundsEnabled | ✅ | ✅ |  |
+| `C_PvP.CanDisplayDeaths()` | canDisplay | ✅ | ✅ |  |
+| `C_PvP.CanDisplayHonorableKills()` | canDisplay | ✅ | ✅ |  |
+| `C_PvP.CanPlayerUseRatedPVPUI()` | canUse, failureReason | ✅ | ✅ |  |
+| `C_PvP.CanPlayerUseTrainingGroundsUI()` | canUseTrainingGroundsUI, failureReason | ✅ | ✅ |  |
+| `C_PvP.CanSurrenderArena()` | CanSurrenderArena | ✅ | ✅ |  |
+| `C_PvP.CanToggleWarMode(toggle)` | canTogglePvP | ✅ | ✅ |  |
+| `C_PvP.CanToggleWarModeInArea()` | canTogglePvPInArea | ✅ | ✅ |  |
+| `C_PvP.DoesMatchOutcomeAffectRating()` | doesAffect | ✅ | ✅ |  |
+| `C_PvP.GetActiveBrawlInfo()` | brawlInfo | ✅ | ✅ |  |
+| `C_PvP.GetActiveMatchBracket()` | bracket | ✅ | ✅ |  |
+| `C_PvP.GetActiveMatchDuration()` | seconds | ✅ | ✅ |  |
+| `C_PvP.GetActiveMatchState()` | state | ✅ | ✅ |  |
+| `C_PvP.GetActiveMatchWinner()` | winner | ✅ | ✅ |  |
+| `C_PvP.GetArenaCrowdControlDuration(playerToken)` | duration | ✅ | ✅ |  |
+| `C_PvP.GetArenaCrowdControlInfo(playerToken)` | spellID, startTime, duration | ✅ | ✅ |  |
+| `C_PvP.GetArenaOpponentSpec(index)` | specializationID, gender | ✅ | ✅ | secret returns |
+| `C_PvP.GetArenaRewards(teamSize)` | honor, experience, itemRewards, currencyRewards, roleShortageBonus | ✅ | ✅ |  |
+| `C_PvP.GetArenaSkirmishRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus | ✅ | ✅ |  |
+| `C_PvP.GetAssignedSpecForBattlefieldQueue(queueID)` | specializationID | ✅ | ✅ |  |
+| `C_PvP.GetAvailableBrawlInfo()` | brawlInfo | ✅ | ✅ |  |
+| `C_PvP.GetBattlefieldFlagPosition(flagIndex, uiMapId)` | uiPosx, uiPosy, flagTexture | ✅ | ✅ |  |
+| `C_PvP.GetBattlefieldVehicleInfo(vehicleIndex, uiMapID)` | info | ✅ | ✅ |  |
+| `C_PvP.GetBattlefieldVehicles(uiMapID)` | vehicles | ✅ | ✅ |  |
+| `C_PvP.GetBattlegroundInfo(battlegroundIndex)` | battlegroundInfo | ✅ | ✅ |  |
+| `C_PvP.GetBrawlRewards(brawlType)` | honor, experience, itemRewards, currencyRewards, roleShortageBonus, hasWon | ✅ | ✅ |  |
+| `C_PvP.GetBrawlSoloRBGMinItemLevel()` | minItemLevel | ✅ | ✅ |  |
+| `C_PvP.GetCustomVictoryStatID()` | statID | ✅ | ✅ |  |
+| `C_PvP.GetGlobalPvpScalingInfoForSpecID(specializationID)` | pvpScalingData | ✅ | ✅ |  |
+| `C_PvP.GetHonorRewardInfo(honorLevel)` | info | ✅ | ✅ |  |
+| `C_PvP.GetLevelUpBattlegrounds(level)` | battlefields | ✅ | ✅ |  |
+| `C_PvP.GetMatchPVPStatColumn(pvpStatID)` | info | ✅ | ✅ |  |
+| `C_PvP.GetMatchPVPStatColumns()` | columns | ✅ | ✅ |  |
+| `C_PvP.GetNextHonorLevelForReward(honorLevel)` | nextHonorLevelWithReward | ✅ | ✅ |  |
+| `C_PvP.GetOutdoorPvPWaitTime(uiMapID)` | pvpWaitTime | ✅ | ✅ |  |
+| `C_PvP.GetPVPActiveMatchPersonalRatedInfo()` | info | ✅ | ✅ |  |
+| `C_PvP.GetPVPActiveRatedMatchDeserterPenalty()` | deserterPenalty | ✅ | ✅ |  |
+| `C_PvP.GetPVPSeasonRewardAchievementID()` | achievementID | ✅ | ✅ |  |
+| `C_PvP.GetPersonalRatedBGBlitzSpecStats()` | specStats | ✅ | ✅ |  |
+| `C_PvP.GetPersonalRatedSoloShuffleSpecStats()` | specStats | ✅ | ✅ |  |
+| `C_PvP.GetPostMatchCurrencyRewards()` | rewards | ✅ | ✅ |  |
+| `C_PvP.GetPostMatchItemRewards()` | rewards | ✅ | ✅ |  |
+| `C_PvP.GetPvpTalentsUnlockedLevel()` | unlockLevel | ✅ | ✅ |  |
+| `C_PvP.GetPvpTierID(tierEnum, bracketEnum)` | id | ✅ | ✅ |  |
+| `C_PvP.GetPvpTierInfo(tierID)` | pvpTierInfo | ✅ | ✅ |  |
+| `C_PvP.GetRandomBGInfo()` | info | ✅ | ✅ |  |
+| `C_PvP.GetRandomBGRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus | ✅ | ✅ |  |
+| `C_PvP.GetRandomEpicBGInfo()` | info | ✅ | ✅ |  |
+| `C_PvP.GetRandomEpicBGRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus | ✅ | ✅ |  |
+| `C_PvP.GetRandomTrainingGroundArenaRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus | ✅ | ✅ |  |
+| `C_PvP.GetRandomTrainingGroundBGRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus | ✅ | ✅ |  |
+| `C_PvP.GetRatedBGRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus | ✅ | ✅ |  |
+| `C_PvP.GetRatedSoloRBGMinItemLevel()` | minItemLevel | ✅ | ✅ |  |
+| `C_PvP.GetRatedSoloRBGRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus | ✅ | ✅ |  |
+| `C_PvP.GetRatedSoloShuffleMinItemLevel()` | minItemLevel | ✅ | ✅ |  |
+| `C_PvP.GetRatedSoloShuffleRewards()` | honor, experience, itemRewards, currencyRewards, roleShortageBonus | ✅ | ✅ |  |
+| `C_PvP.GetRewardItemLevelsByTierEnum(pvpTierEnum)` | activityItemLevel, weeklyItemLevel | ✅ | ✅ |  |
+| `C_PvP.GetScoreInfo(offsetIndex)` | info | ✅ | ✅ |  |
+| `C_PvP.GetScoreInfoByPlayerGuid(guid)` | info | ✅ | ✅ |  |
+| `C_PvP.GetSeasonBestInfo()` | tierID, nextTierID | ✅ | ✅ |  |
+| `C_PvP.GetSkirmishInfo(pvpBracket)` | battlemasterListInfo | ✅ | ✅ |  |
+| `C_PvP.GetSpecialEventBrawlInfo()` | brawlInfo | ✅ | ✅ |  |
+| `C_PvP.GetTeamInfo(factionIndex)` | info | ✅ | ✅ |  |
+| `C_PvP.GetTrainingGrounds()` | trainingGrounds | ✅ | ✅ |  |
+| `C_PvP.GetUIDisplaySeason()` | uiDisplaySeason | ✅ | ✅ |  |
+| `C_PvP.GetWarModeRewardBonus()` | rewardBonus | ✅ | ✅ |  |
+| `C_PvP.GetWarModeRewardBonusDefault()` | defaultBonus | ✅ | ✅ |  |
+| `C_PvP.GetWeeklyChestInfo()` | rewardAchieved, lastWeekRewardAchieved, lastWeekRewardClaimed, pvpTierMaxFromWins | ✅ | ✅ |  |
+| `C_PvP.GetZonePVPInfo()` | pvpType, isSubZonePvP, factionName | ✅ | ✅ |  |
+| `C_PvP.HasArenaSkirmishWinToday()` | hasArenaSkirmishWinToday | ✅ | ✅ |  |
+| `C_PvP.HasMatchStarted()` | hasStarted | ✅ | ✅ |  |
+| `C_PvP.HasRandomTrainingGroundArenaWinToday()` | hasRandomTrainingGroundArenaWinToday | ✅ | ✅ |  |
+| `C_PvP.HasRandomTrainingGroundBGWinToday()` | hasRandomTrainingGroundBGWinToday | ✅ | ✅ |  |
+| `C_PvP.IsActiveBattlefield()` | isActiveBattlefield | ✅ | ✅ |  |
+| `C_PvP.IsActiveMatchRegistered()` | registered | ✅ | ✅ |  |
+| `C_PvP.IsArena()` | isArena | ✅ | ✅ |  |
+| `C_PvP.IsBattleground()` | isBattleground | ✅ | ✅ |  |
+| `C_PvP.IsBattlegroundEnlistmentBonusActive()` | battlegroundActive, brawlActive | ✅ | ✅ |  |
+| `C_PvP.IsBrawlSoloRBG()` | isBrawlSoloRBG | ✅ | ✅ |  |
+| `C_PvP.IsBrawlSoloShuffle()` | isBrawlSoloShuffle | ✅ | ✅ |  |
+| `C_PvP.IsInBrawl()` | isInBrawl | ✅ | ✅ |  |
+| `C_PvP.IsInRatedMatchWithDeserterPenalty()` | isInRatedMatchWithDeserterPenalty | ✅ | ✅ |  |
+| `C_PvP.IsMatchActive()` | isActive | ✅ | ✅ |  |
+| `C_PvP.IsMatchComplete()` | isComplete | ✅ | ✅ |  |
+| `C_PvP.IsMatchConsideredArena()` | asArena | ✅ | ✅ |  |
+| `C_PvP.IsMatchFactional()` | isFactional | ✅ | ✅ |  |
+| `C_PvP.IsPVPMap()` | isPVPMap | ✅ | ✅ |  |
+| `C_PvP.IsRatedArena()` | isRatedArena | ✅ | ✅ |  |
+| `C_PvP.IsRatedBattleground()` | isRatedBattleground | ✅ | ✅ |  |
+| `C_PvP.IsRatedMap()` | isRatedMap | ✅ | ✅ |  |
+| `C_PvP.IsRatedSoloRBG()` | isRatedSoloRBG | ✅ | ✅ |  |
+| `C_PvP.IsRatedSoloShuffle()` | isRatedSoloShuffle | ✅ | ✅ |  |
+| `C_PvP.IsSoloRBG()` | isSoloRBG | ✅ | ✅ |  |
+| `C_PvP.IsSoloShuffle()` | isSoloShuffle | ✅ | ✅ |  |
+| `C_PvP.IsSubZonePVPPOI()` | result | ✅ | ✅ |  |
+| `C_PvP.IsTrainingGroundsArena(lfgDungeonsID)` | isTrainingGroundsArena | ✅ | ✅ |  |
+| `C_PvP.IsTrainingGroundsBG(lfgDungeonsID)` | isTrainingGroundsBG | ✅ | ✅ |  |
+| `C_PvP.IsWarModeActive()` | warModeActive | ✅ | ✅ |  |
+| `C_PvP.IsWarModeDesired()` | warModeDesired | ✅ | ✅ |  |
+| `C_PvP.IsWarModeFeatureEnabled()` | warModeEnabled | ✅ | ✅ |  |
+| `C_PvP.JoinBattlefield(battlemasterListId)` |  | ✅ | ✅ | restricted |
+| `C_PvP.JoinBrawl(isSpecialBrawl)` |  | ✅ | ✅ |  |
+| `C_PvP.JoinRandomTrainingGroundArena()` |  | ✅ | ✅ |  |
+| `C_PvP.JoinRandomTrainingGroundBG()` |  | ✅ | ✅ |  |
+| `C_PvP.JoinRatedBGBlitz()` |  | ✅ | ✅ |  |
+| `C_PvP.JoinTrainingGround(trainingGroundID)` |  | ✅ | ✅ |  |
+| `C_PvP.RequestCrowdControlSpell(playerToken)` |  | ✅ | ✅ |  |
+| `C_PvP.SetPVP(enablePVP)` |  | ✅ | ✅ | restricted |
+| `C_PvP.SetWarModeDesired(warModeDesired)` |  | ✅ | ✅ | restricted |
+| `C_PvP.StartSoloRBGWarGameByName(args)` | success | ✅ | ✅ |  |
+| `C_PvP.StartSpectatorSoloRBGWarGame(opaqueID1, opaqueID2, specifiedMap, tournamentRules)` | success | ✅ | ✅ |  |
+| `C_PvP.TogglePVP()` |  | ✅ | ✅ | restricted |
+| `C_PvP.ToggleWarMode()` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -734,51 +736,51 @@ Flags: restricted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ARENA_OPPONENT_UPDATE` | unitToken, updateReason |  |
-| `ARENA_PREP_OPPONENT_SPECIALIZATIONS` |  |  |
-| `ARENA_SEASON_WORLD_STATE` |  |  |
-| `BATTLEFIELDS_CLOSED` |  |  |
-| `BATTLEFIELDS_SHOW` | isArena, battleMasterListID |  |
-| `BATTLEFIELD_AUTO_QUEUE` |  |  |
-| `BATTLEFIELD_AUTO_QUEUE_EJECT` |  |  |
-| `BATTLEFIELD_QUEUE_TIMEOUT` |  |  |
-| `BATTLEGROUND_OBJECTIVES_UPDATE` |  |  |
-| `BATTLEGROUND_POINTS_UPDATE` |  |  |
-| `GDF_SIM_COMPLETE` |  |  |
-| `HONOR_LEVEL_UPDATE` | isHigherLevel |  |
-| `NOTIFY_PVP_AFK_RESULT` | offender, numBlackMarksOnOffender, numPlayersIHaveReported |  |
-| `PLAYER_ENTERING_BATTLEGROUND` |  |  |
-| `PLAYER_JOINED_PVP_MATCH` |  |  |
-| `PLAYER_PVP_FLAG_CHANGED` | isPvpFlagged |  |
-| `POST_MATCH_CURRENCY_REWARD_UPDATE` | reward |  |
-| `POST_MATCH_ITEM_REWARD_UPDATE` |  |  |
-| `PVPQUEUE_ANYWHERE_SHOW` |  |  |
-| `PVPQUEUE_ANYWHERE_UPDATE_AVAILABLE` |  |  |
-| `PVP_BRAWL_INFO_UPDATED` |  |  |
-| `PVP_MATCH_ACTIVE` |  |  |
-| `PVP_MATCH_COMPLETE` | winner, duration |  |
-| `PVP_MATCH_INACTIVE` |  |  |
-| `PVP_MATCH_STATE_CHANGED` |  |  |
-| `PVP_RATED_STATS_UPDATE` |  |  |
-| `PVP_REWARDS_UPDATE` |  |  |
-| `PVP_ROLE_POPUP_HIDE` | readyCheckInfo |  |
-| `PVP_ROLE_POPUP_SHOW` | readyCheckInfo |  |
-| `PVP_ROLE_UPDATE` |  |  |
-| `PVP_SPECIAL_EVENT_INFO_UPDATED` |  |  |
-| `PVP_TYPES_ENABLED` | wargameBattlegrounds, ratedBattlegrounds, ratedArenas, ratedSoloShuffle, ratedBGBlitz |  |
-| `PVP_VEHICLE_INFO_UPDATED` |  | unique |
-| `PVP_WORLDSTATE_UPDATE` |  |  |
-| `TRAINING_GROUNDS_ENABLED_STATUS_UPDATED` |  |  |
-| `UPDATE_ACTIVE_BATTLEFIELD` |  |  |
-| `UPDATE_BATTLEFIELD_SCORE` |  |  |
-| `UPDATE_BATTLEFIELD_STATUS` | battleFieldIndex |  |
-| `WARGAME_INVITE_SENT` |  |  |
-| `WARGAME_REQUESTED` | opposingPartyMemberName, battlegroundName, timeoutSeconds, tournamentRules |  |
-| `WARGAME_REQUEST_RESPONSE` | responderGUID, responderName, accepted |  |
-| `WAR_MODE_STATUS_UPDATE` | warModeEnabled |  |
-| `WORLD_PVP_QUEUE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ARENA_OPPONENT_UPDATE` | unitToken, updateReason | ✅ | ✅ |  |
+| `ARENA_PREP_OPPONENT_SPECIALIZATIONS` |  | ✅ | ✅ |  |
+| `ARENA_SEASON_WORLD_STATE` |  | ✅ | ✅ |  |
+| `BATTLEFIELDS_CLOSED` |  | ✅ | ✅ |  |
+| `BATTLEFIELDS_SHOW` | isArena, battleMasterListID | ✅ | ✅ |  |
+| `BATTLEFIELD_AUTO_QUEUE` |  | ✅ | ✅ |  |
+| `BATTLEFIELD_AUTO_QUEUE_EJECT` |  | ✅ | ✅ |  |
+| `BATTLEFIELD_QUEUE_TIMEOUT` |  | ✅ | ✅ |  |
+| `BATTLEGROUND_OBJECTIVES_UPDATE` |  | ✅ | ✅ |  |
+| `BATTLEGROUND_POINTS_UPDATE` |  | ✅ | ✅ |  |
+| `GDF_SIM_COMPLETE` |  | ✅ | ✅ |  |
+| `HONOR_LEVEL_UPDATE` | isHigherLevel | ✅ | ✅ |  |
+| `NOTIFY_PVP_AFK_RESULT` | offender, numBlackMarksOnOffender, numPlayersIHaveReported | ✅ | ✅ |  |
+| `PLAYER_ENTERING_BATTLEGROUND` |  | ✅ | ✅ |  |
+| `PLAYER_JOINED_PVP_MATCH` |  | ✅ | ✅ |  |
+| `PLAYER_PVP_FLAG_CHANGED` | isPvpFlagged | ✅ | ✅ |  |
+| `POST_MATCH_CURRENCY_REWARD_UPDATE` | reward | ✅ | ✅ |  |
+| `POST_MATCH_ITEM_REWARD_UPDATE` |  | ✅ | ✅ |  |
+| `PVPQUEUE_ANYWHERE_SHOW` |  | ✅ | ✅ |  |
+| `PVPQUEUE_ANYWHERE_UPDATE_AVAILABLE` |  | ✅ | ✅ |  |
+| `PVP_BRAWL_INFO_UPDATED` |  | ✅ | ✅ |  |
+| `PVP_MATCH_ACTIVE` |  | ✅ | ✅ |  |
+| `PVP_MATCH_COMPLETE` | winner, duration | ✅ | ✅ |  |
+| `PVP_MATCH_INACTIVE` |  | ✅ | ✅ |  |
+| `PVP_MATCH_STATE_CHANGED` |  | ✅ | ✅ |  |
+| `PVP_RATED_STATS_UPDATE` |  | ✅ | ✅ |  |
+| `PVP_REWARDS_UPDATE` |  | ✅ | ✅ |  |
+| `PVP_ROLE_POPUP_HIDE` | readyCheckInfo | ✅ | ✅ |  |
+| `PVP_ROLE_POPUP_SHOW` | readyCheckInfo | ✅ | ✅ |  |
+| `PVP_ROLE_UPDATE` |  | ✅ | ✅ |  |
+| `PVP_SPECIAL_EVENT_INFO_UPDATED` |  | ✅ | ✅ |  |
+| `PVP_TYPES_ENABLED` | wargameBattlegrounds, ratedBattlegrounds, ratedArenas, ratedSoloShuffle, ratedBGBlitz | ✅ | ✅ |  |
+| `PVP_VEHICLE_INFO_UPDATED` |  | ✅ | ✅ | unique |
+| `PVP_WORLDSTATE_UPDATE` |  | ✅ | ✅ |  |
+| `TRAINING_GROUNDS_ENABLED_STATUS_UPDATED` |  | ✅ | ✅ |  |
+| `UPDATE_ACTIVE_BATTLEFIELD` |  | ✅ | ✅ |  |
+| `UPDATE_BATTLEFIELD_SCORE` |  | ✅ | ✅ |  |
+| `UPDATE_BATTLEFIELD_STATUS` | battleFieldIndex | ✅ | ✅ |  |
+| `WARGAME_INVITE_SENT` |  | ✅ | ✅ |  |
+| `WARGAME_REQUESTED` | opposingPartyMemberName, battlegroundName, timeoutSeconds, tournamentRules | ✅ | ✅ |  |
+| `WARGAME_REQUEST_RESPONSE` | responderGUID, responderName, accepted | ✅ | ✅ |  |
+| `WAR_MODE_STATUS_UPDATE` | warModeEnabled | ✅ | ✅ |  |
+| `WORLD_PVP_QUEUE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,36 +1,38 @@
 # SimpleFontAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CopyFontObject(sourceFont)` |  |  |
-| `GetAlpha()` | alpha |  |
-| `GetFont()` | fontFile, height, flags |  |
-| `GetFontHeight()` | height |  |
-| `GetFontObject()` | font |  |
-| `GetFontObjectForAlphabet(alphabet)` | font |  |
-| `GetIndentedWordWrap()` | wordWrap |  |
-| `GetJustifyH()` | justifyH |  |
-| `GetJustifyV()` | justifyV |  |
-| `GetShadowColor()` | colorR, colorG, colorB, colorA |  |
-| `GetShadowOffset()` | offsetX, offsetY |  |
-| `GetSpacing()` | spacing |  |
-| `GetTextColor()` | colorR, colorG, colorB, colorA |  |
-| `SetAlpha(alpha)` |  |  |
-| `SetFont(fontFile, height, flags)` |  |  |
-| `SetFontHeight(height)` |  |  |
-| `SetFontObject(font)` |  |  |
-| `SetIndentedWordWrap(wordWrap)` |  |  |
-| `SetJustifyH(justifyH)` |  |  |
-| `SetJustifyV(justifyV)` |  |  |
-| `SetShadowColor(colorR, colorG, colorB, [a])` |  |  |
-| `SetShadowOffset(offsetX, offsetY)` |  |  |
-| `SetSpacing(spacing)` |  |  |
-| `SetTextColor(colorR, colorG, colorB, [a])` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CopyFontObject(sourceFont)` |  | ✅ | ✅ |  |
+| `GetAlpha()` | alpha | ✅ | ✅ |  |
+| `GetFont()` | fontFile, height, flags | ✅ | ✅ |  |
+| `GetFontHeight()` | height | ✅ | ✅ |  |
+| `GetFontObject()` | font | ✅ | ✅ |  |
+| `GetFontObjectForAlphabet(alphabet)` | font | ✅ | ✅ |  |
+| `GetIndentedWordWrap()` | wordWrap | ✅ | ✅ |  |
+| `GetJustifyH()` | justifyH | ✅ | ✅ |  |
+| `GetJustifyV()` | justifyV | ✅ | ✅ |  |
+| `GetShadowColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetShadowOffset()` | offsetX, offsetY | ✅ | ✅ |  |
+| `GetSpacing()` | spacing | ✅ | ✅ |  |
+| `GetTextColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `SetAlpha(alpha)` |  | ✅ | ✅ |  |
+| `SetFont(fontFile, height, flags)` |  | ✅ | ✅ |  |
+| `SetFontHeight(height)` |  | ✅ | ✅ |  |
+| `SetFontObject(font)` |  | ✅ | ✅ |  |
+| `SetIndentedWordWrap(wordWrap)` |  | ✅ | ✅ |  |
+| `SetJustifyH(justifyH)` |  | ✅ | ✅ |  |
+| `SetJustifyV(justifyV)` |  | ✅ | ✅ |  |
+| `SetShadowColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
+| `SetShadowOffset(offsetX, offsetY)` |  | ✅ | ✅ |  |
+| `SetSpacing(spacing)` |  | ✅ | ✅ |  |
+| `SetTextColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
 
 ### Signatures
 

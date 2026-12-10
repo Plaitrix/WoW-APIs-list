@@ -1,63 +1,65 @@
 # SpellBook (`C_SpellBook`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_SpellBook.AbortSpellIntro(spellID)` |  |  |
-| `C_SpellBook.CastSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank, targetSelf)` |  |  |
-| `C_SpellBook.ContainsAnyDisenchantSpell()` | contains |  |
-| `C_SpellBook.FindBaseSpellByID(spellID)` | baseSpellID |  |
-| `C_SpellBook.FindFlyoutSlotBySpellID(spellID)` | flyoutSlot |  |
-| `C_SpellBook.FindSpellBookSlotForSpell(spellIdentifier, includeHidden, includeFlyouts, includeFutureSpells, includeOffSpec)` | spellBookItemSlotIndex, spellBookItemSpellBank |  |
-| `C_SpellBook.FindSpellOverrideByID(spellID)` | overrideSpellID |  |
-| `C_SpellBook.GetClassSkillLineInfo()` | skillLineInfo |  |
-| `C_SpellBook.GetCurrentLevelSpells(level)` | spellIDs |  |
-| `C_SpellBook.GetNumSpellBookSkillLines()` | numSpellBookSkillLines |  |
-| `C_SpellBook.GetSkillLineIndexByID(skillLineID)` | skillIndex |  |
-| `C_SpellBook.GetSpellBookItemAutoCast(spellBookItemSlotIndex, spellBookItemSpellBank)` | autoCastAllowed, autoCastEnabled |  |
-| `C_SpellBook.GetSpellBookItemCastCount(spellBookItemSlotIndex, spellBookItemSpellBank)` | castCount | secret when cooldowns restricted |
-| `C_SpellBook.GetSpellBookItemChargeDuration(spellBookItemSlotIndex, spellBookItemSpellBank)` | duration |  |
-| `C_SpellBook.GetSpellBookItemCharges(spellBookItemSlotIndex, spellBookItemSpellBank)` | chargeInfo | secret when cooldowns restricted |
-| `C_SpellBook.GetSpellBookItemCooldown(spellBookItemSlotIndex, spellBookItemSpellBank)` | spellCooldownInfo | secret when cooldowns restricted |
-| `C_SpellBook.GetSpellBookItemCooldownDuration(spellBookItemSlotIndex, spellBookItemSpellBank, ignoreGCD)` | duration |  |
-| `C_SpellBook.GetSpellBookItemDescription(spellBookItemSlotIndex, spellBookItemSpellBank)` | description |  |
-| `C_SpellBook.GetSpellBookItemInfo(spellBookItemSlotIndex, spellBookItemSpellBank)` | spellBookItemInfo |  |
-| `C_SpellBook.GetSpellBookItemLevelLearned(spellBookItemSlotIndex, spellBookItemSpellBank)` | levelLearned |  |
-| `C_SpellBook.GetSpellBookItemLink(spellBookItemSlotIndex, spellBookItemSpellBank, [glyphID])` | spellLink |  |
-| `C_SpellBook.GetSpellBookItemLossOfControlCooldownDuration(spellBookItemSlotIndex, spellBookItemSpellBank)` | duration |  |
-| `C_SpellBook.GetSpellBookItemLossOfControlCooldownInfo(spellBookItemSlotIndex, spellBookItemSpellBank)` | lossOfControlInfo | secret when cooldowns restricted |
-| `C_SpellBook.GetSpellBookItemName(spellBookItemSlotIndex, spellBookItemSpellBank)` | name, subName |  |
-| `C_SpellBook.GetSpellBookItemPowerCost(spellBookItemSlotIndex, spellBookItemSpellBank)` | powerCosts |  |
-| `C_SpellBook.GetSpellBookItemSkillLineIndex(spellBookItemSlotIndex, spellBookItemSpellBank)` | skillLineIndex |  |
-| `C_SpellBook.GetSpellBookItemTexture(spellBookItemSlotIndex, spellBookItemSpellBank)` | iconID |  |
-| `C_SpellBook.GetSpellBookItemTradeSkillLink(spellBookItemSlotIndex, spellBookItemSpellBank)` | spellLink |  |
-| `C_SpellBook.GetSpellBookItemType(spellBookItemSlotIndex, spellBookItemSpellBank)` | itemType, actionID, spellID |  |
-| `C_SpellBook.GetSpellBookSkillLineInfo(skillLineIndex)` | skillLineInfo |  |
-| `C_SpellBook.HasPetSpells()` | numPetSpells, petNameToken |  |
-| `C_SpellBook.IsAutoAttackSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)` | isAutoAttack |  |
-| `C_SpellBook.IsClassTalentSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)` | isClassTalent |  |
-| `C_SpellBook.IsPvPTalentSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)` | isPvPTalent |  |
-| `C_SpellBook.IsRangedAutoAttackSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)` | isRangedAutoAttack |  |
-| `C_SpellBook.IsSpellBookItemHarmful(spellBookItemSlotIndex, spellBookItemSpellBank)` | isHarmful |  |
-| `C_SpellBook.IsSpellBookItemHelpful(spellBookItemSlotIndex, spellBookItemSpellBank)` | isHelpful |  |
-| `C_SpellBook.IsSpellBookItemInRange(spellBookItemSlotIndex, spellBookItemSpellBank, [targetUnit])` | inRange |  |
-| `C_SpellBook.IsSpellBookItemLooseFlyoutMember(spellBookItemSlotIndex, spellBookItemSpellBank)` | isFlyoutMember |  |
-| `C_SpellBook.IsSpellBookItemLowRank(spellBookItemSlotIndex, spellBookItemSpellBank)` | isLowRank |  |
-| `C_SpellBook.IsSpellBookItemOffSpec(spellBookItemSlotIndex, spellBookItemSpellBank)` | isOffSpec |  |
-| `C_SpellBook.IsSpellBookItemPassive(spellBookItemSlotIndex, spellBookItemSpellBank)` | isPassive |  |
-| `C_SpellBook.IsSpellBookItemUsable(spellBookItemSlotIndex, spellBookItemSpellBank)` | isUsable, insufficientPower |  |
-| `C_SpellBook.IsSpellInSpellBook(spellID, spellBank, includeOverrides)` | isInSpellBook |  |
-| `C_SpellBook.IsSpellKnown(spellID, spellBank)` | isKnown |  |
-| `C_SpellBook.IsSpellKnownOrInSpellBook(spellID, spellBank, includeOverrides)` | isKnownOrInSpellBook |  |
-| `C_SpellBook.PickupSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)` |  |  |
-| `C_SpellBook.SetBarSlotFromIntro(spellID, slotIndex)` |  |  |
-| `C_SpellBook.SetSpellBookItemAutoCastEnabled(spellBookItemSlotIndex, spellBookItemSpellBank, enabled)` |  |  |
-| `C_SpellBook.SpellBookItemHasRange(spellBookItemSlotIndex, spellBookItemSpellBank)` | hasRange |  |
-| `C_SpellBook.ToggleSpellBookItemAutoCast(spellBookItemSlotIndex, spellBookItemSpellBank)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_SpellBook.AbortSpellIntro(spellID)` |  | ✅ | ✅ |  |
+| `C_SpellBook.CastSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank, targetSelf)` |  | ✅ | ✅ |  |
+| `C_SpellBook.ContainsAnyDisenchantSpell()` | contains | ✅ | ✅ |  |
+| `C_SpellBook.FindBaseSpellByID(spellID)` | baseSpellID | ✅ | ✅ |  |
+| `C_SpellBook.FindFlyoutSlotBySpellID(spellID)` | flyoutSlot | ✅ | ✅ |  |
+| `C_SpellBook.FindSpellBookSlotForSpell(spellIdentifier, includeHidden, includeFlyouts, includeFutureSpells, includeOffSpec)` | spellBookItemSlotIndex, spellBookItemSpellBank | ✅ | ✅ |  |
+| `C_SpellBook.FindSpellOverrideByID(spellID)` | overrideSpellID | ✅ | ✅ |  |
+| `C_SpellBook.GetClassSkillLineInfo()` | skillLineInfo | ✅ | ✅ |  |
+| `C_SpellBook.GetCurrentLevelSpells(level)` | spellIDs | ✅ | ✅ |  |
+| `C_SpellBook.GetNumSpellBookSkillLines()` | numSpellBookSkillLines | ✅ | ✅ |  |
+| `C_SpellBook.GetSkillLineIndexByID(skillLineID)` | skillIndex | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemAutoCast(spellBookItemSlotIndex, spellBookItemSpellBank)` | autoCastAllowed, autoCastEnabled | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemCastCount(spellBookItemSlotIndex, spellBookItemSpellBank)` | castCount | ✅ | ✅ | secret when cooldowns restricted |
+| `C_SpellBook.GetSpellBookItemChargeDuration(spellBookItemSlotIndex, spellBookItemSpellBank)` | duration | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemCharges(spellBookItemSlotIndex, spellBookItemSpellBank)` | chargeInfo | ✅ | ✅ | secret when cooldowns restricted |
+| `C_SpellBook.GetSpellBookItemCooldown(spellBookItemSlotIndex, spellBookItemSpellBank)` | spellCooldownInfo | ✅ | ✅ | secret when cooldowns restricted |
+| `C_SpellBook.GetSpellBookItemCooldownDuration(spellBookItemSlotIndex, spellBookItemSpellBank, ignoreGCD)` | duration | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemDescription(spellBookItemSlotIndex, spellBookItemSpellBank)` | description | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemInfo(spellBookItemSlotIndex, spellBookItemSpellBank)` | spellBookItemInfo | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemLevelLearned(spellBookItemSlotIndex, spellBookItemSpellBank)` | levelLearned | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemLink(spellBookItemSlotIndex, spellBookItemSpellBank, [glyphID])` | spellLink | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemLossOfControlCooldownDuration(spellBookItemSlotIndex, spellBookItemSpellBank)` | duration | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemLossOfControlCooldownInfo(spellBookItemSlotIndex, spellBookItemSpellBank)` | lossOfControlInfo | ✅ | ✅ | secret when cooldowns restricted |
+| `C_SpellBook.GetSpellBookItemName(spellBookItemSlotIndex, spellBookItemSpellBank)` | name, subName | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemPowerCost(spellBookItemSlotIndex, spellBookItemSpellBank)` | powerCosts | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemSkillLineIndex(spellBookItemSlotIndex, spellBookItemSpellBank)` | skillLineIndex | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemTexture(spellBookItemSlotIndex, spellBookItemSpellBank)` | iconID | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemTradeSkillLink(spellBookItemSlotIndex, spellBookItemSpellBank)` | spellLink | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookItemType(spellBookItemSlotIndex, spellBookItemSpellBank)` | itemType, actionID, spellID | ✅ | ✅ |  |
+| `C_SpellBook.GetSpellBookSkillLineInfo(skillLineIndex)` | skillLineInfo | ✅ | ✅ |  |
+| `C_SpellBook.HasPetSpells()` | numPetSpells, petNameToken | ✅ | ✅ |  |
+| `C_SpellBook.IsAutoAttackSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)` | isAutoAttack | ✅ | ✅ |  |
+| `C_SpellBook.IsClassTalentSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)` | isClassTalent | ✅ | ✅ |  |
+| `C_SpellBook.IsPvPTalentSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)` | isPvPTalent | ✅ | ✅ |  |
+| `C_SpellBook.IsRangedAutoAttackSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)` | isRangedAutoAttack | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellBookItemHarmful(spellBookItemSlotIndex, spellBookItemSpellBank)` | isHarmful | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellBookItemHelpful(spellBookItemSlotIndex, spellBookItemSpellBank)` | isHelpful | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellBookItemInRange(spellBookItemSlotIndex, spellBookItemSpellBank, [targetUnit])` | inRange | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellBookItemLooseFlyoutMember(spellBookItemSlotIndex, spellBookItemSpellBank)` | isFlyoutMember | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellBookItemLowRank(spellBookItemSlotIndex, spellBookItemSpellBank)` | isLowRank | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellBookItemOffSpec(spellBookItemSlotIndex, spellBookItemSpellBank)` | isOffSpec | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellBookItemPassive(spellBookItemSlotIndex, spellBookItemSpellBank)` | isPassive | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellBookItemUsable(spellBookItemSlotIndex, spellBookItemSpellBank)` | isUsable, insufficientPower | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellInSpellBook(spellID, spellBank, includeOverrides)` | isInSpellBook | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellKnown(spellID, spellBank)` | isKnown | ✅ | ✅ |  |
+| `C_SpellBook.IsSpellKnownOrInSpellBook(spellID, spellBank, includeOverrides)` | isKnownOrInSpellBook | ✅ | ✅ |  |
+| `C_SpellBook.PickupSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)` |  | ✅ | ✅ |  |
+| `C_SpellBook.SetBarSlotFromIntro(spellID, slotIndex)` |  | ✅ | ✅ |  |
+| `C_SpellBook.SetSpellBookItemAutoCastEnabled(spellBookItemSlotIndex, spellBookItemSpellBank, enabled)` |  | ✅ | ✅ |  |
+| `C_SpellBook.SpellBookItemHasRange(spellBookItemSlotIndex, spellBookItemSpellBank)` | hasRange | ✅ | ✅ |  |
+| `C_SpellBook.ToggleSpellBookItemAutoCast(spellBookItemSlotIndex, spellBookItemSpellBank)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -397,27 +399,27 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CURRENT_SPELL_CAST_CHANGED` | cancelledCast |  |
-| `LEARNED_SPELL_IN_SKILL_LINE` | spellID, skillLineIndex, isGuildPerkSpell |  |
-| `MAX_SPELL_START_RECOVERY_OFFSET_CHANGED` | clampedNewQueueWindowMs |  |
-| `PLAYER_TOTEM_UPDATE` | totemSlot |  |
-| `SPELLS_CHANGED` |  | unique |
-| `SPELL_FLYOUT_UPDATE` | flyoutID, spellID, isLearned | unique |
-| `SPELL_PUSHED_TO_ACTIONBAR` | spellID, slot, page |  |
-| `SPELL_PUSHED_TO_FLYOUT_ON_ACTIONBAR` | spellID, flyoutSlot, flyoutPage |  |
-| `SPELL_UPDATE_CHARGES` |  | unique |
-| `SPELL_UPDATE_COOLDOWN` | spellID, baseSpellID, category, startRecoveryCategory, itemID | unique |
-| `SPELL_UPDATE_ICON` | spellID | unique |
-| `SPELL_UPDATE_USABLE` |  | unique |
-| `SPELL_UPDATE_USES` | spellID, baseSpellID | unique |
-| `START_AUTOREPEAT_SPELL` |  |  |
-| `STOP_AUTOREPEAT_SPELL` |  |  |
-| `UPDATE_SHAPESHIFT_COOLDOWN` |  | unique |
-| `UPDATE_SHAPESHIFT_FORM` |  |  |
-| `UPDATE_SHAPESHIFT_FORMS` |  | unique |
-| `UPDATE_SHAPESHIFT_USABLE` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CURRENT_SPELL_CAST_CHANGED` | cancelledCast | ✅ | ✅ |  |
+| `LEARNED_SPELL_IN_SKILL_LINE` | spellID, skillLineIndex, isGuildPerkSpell | ✅ | ✅ |  |
+| `MAX_SPELL_START_RECOVERY_OFFSET_CHANGED` | clampedNewQueueWindowMs | ✅ | ✅ |  |
+| `PLAYER_TOTEM_UPDATE` | totemSlot | ✅ | ✅ |  |
+| `SPELLS_CHANGED` |  | ✅ | ✅ | unique |
+| `SPELL_FLYOUT_UPDATE` | flyoutID, spellID, isLearned | ✅ | ✅ | unique |
+| `SPELL_PUSHED_TO_ACTIONBAR` | spellID, slot, page | ✅ | ✅ |  |
+| `SPELL_PUSHED_TO_FLYOUT_ON_ACTIONBAR` | spellID, flyoutSlot, flyoutPage | ✅ | ✅ |  |
+| `SPELL_UPDATE_CHARGES` |  | ✅ | ✅ | unique |
+| `SPELL_UPDATE_COOLDOWN` | spellID, baseSpellID, category, startRecoveryCategory, itemID | ✅ | ✅ | unique |
+| `SPELL_UPDATE_ICON` | spellID | ✅ | ✅ | unique |
+| `SPELL_UPDATE_USABLE` |  | ✅ | ✅ | unique |
+| `SPELL_UPDATE_USES` | spellID, baseSpellID | ✅ | ✅ | unique |
+| `START_AUTOREPEAT_SPELL` |  | ✅ | ✅ |  |
+| `STOP_AUTOREPEAT_SPELL` |  | ✅ | ✅ |  |
+| `UPDATE_SHAPESHIFT_COOLDOWN` |  | ✅ | ✅ | unique |
+| `UPDATE_SHAPESHIFT_FORM` |  | ✅ | ✅ |  |
+| `UPDATE_SHAPESHIFT_FORMS` |  | ✅ | ✅ | unique |
+| `UPDATE_SHAPESHIFT_USABLE` |  | ✅ | ✅ | unique |
 
 ## Tables (enums and structures)
 

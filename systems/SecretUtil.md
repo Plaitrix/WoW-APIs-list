@@ -1,39 +1,41 @@
 # SecretUtil (`C_Secrets`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Secrets.CanCompareUnitTokens(unit1, unit2)` | isUnitComparisonPermitted |  |
-| `C_Secrets.GetPowerTypeSecrecy(powerType)` | secrecy |  |
-| `C_Secrets.GetSpellAuraSecrecy(spellIdentifier)` | secrecy |  |
-| `C_Secrets.GetSpellCastSecrecy(spellIdentifier)` | secrecy |  |
-| `C_Secrets.GetSpellCooldownSecrecy(spellIdentifier)` | secrecy |  |
-| `C_Secrets.HasSecretRestrictions()` | hasSecretRestrictions |  |
-| `C_Secrets.ShouldActionCooldownBeSecret(actionID)` | isCooldownSecret |  |
-| `C_Secrets.ShouldAurasBeSecret()` | hasSecretAuras |  |
-| `C_Secrets.ShouldCooldownsBeSecret()` | hasSecretCooldowns |  |
-| `C_Secrets.ShouldSpellAuraBeSecret(spellIdentifier)` | isAuraSecret |  |
-| `C_Secrets.ShouldSpellBookItemCooldownBeSecret(spellBookItemSlotIndex, spellBookItemSpellBank)` | isCooldownSecret |  |
-| `C_Secrets.ShouldSpellCooldownBeSecret(spellIdentifier)` | isCooldownSecret |  |
-| `C_Secrets.ShouldTotemSlotBeSecret(slot)` | isTotemSecret |  |
-| `C_Secrets.ShouldTotemSpellBeSecret(spellID)` | isTotemSecret |  |
-| `C_Secrets.ShouldUnitAuraIndexBeSecret(unit, index, [filter])` | isAuraSecret |  |
-| `C_Secrets.ShouldUnitAuraInstanceBeSecret(unit, auraInstanceID)` | isAuraSecret |  |
-| `C_Secrets.ShouldUnitAuraSlotBeSecret(unit, slot)` | isAuraSecret |  |
-| `C_Secrets.ShouldUnitComparisonBeSecret(unit1, unit2)` | isUnitComparisonSecret |  |
-| `C_Secrets.ShouldUnitHealthMaxBeSecret(unit)` | isUnitHealthMaxSecret |  |
-| `C_Secrets.ShouldUnitIdentityBeSecret(unit)` | isUnitIdentitySecret |  |
-| `C_Secrets.ShouldUnitPowerBeSecret(unit, [powerType])` | isUnitPowerSecret |  |
-| `C_Secrets.ShouldUnitPowerMaxBeSecret(unit, [powerType])` | isUnitPowerMaxSecret |  |
-| `C_Secrets.ShouldUnitSpellCastBeSecret(unit, spellIdentifier)` | isSpellCastSecret |  |
-| `C_Secrets.ShouldUnitSpellCastingBeSecret(unit)` | isSpellCastingSecret |  |
-| `C_Secrets.ShouldUnitStatsBeSecret()` | hasSecretStats |  |
-| `C_Secrets.ShouldUnitThreatStateBeSecret(unit, [mobUnit])` | isUnitThreatSecret |  |
-| `C_Secrets.ShouldUnitThreatValuesBeSecret(unit, mobUnit)` | isUnitThreatSecret |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Secrets.CanCompareUnitTokens(unit1, unit2)` | isUnitComparisonPermitted | ✅ | ✅ |  |
+| `C_Secrets.GetPowerTypeSecrecy(powerType)` | secrecy | ✅ | ✅ |  |
+| `C_Secrets.GetSpellAuraSecrecy(spellIdentifier)` | secrecy | ✅ | ✅ |  |
+| `C_Secrets.GetSpellCastSecrecy(spellIdentifier)` | secrecy | ✅ | ✅ |  |
+| `C_Secrets.GetSpellCooldownSecrecy(spellIdentifier)` | secrecy | ✅ | ✅ |  |
+| `C_Secrets.HasSecretRestrictions()` | hasSecretRestrictions | ✅ | ✅ |  |
+| `C_Secrets.ShouldActionCooldownBeSecret(actionID)` | isCooldownSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldAurasBeSecret()` | hasSecretAuras | ✅ | ✅ |  |
+| `C_Secrets.ShouldCooldownsBeSecret()` | hasSecretCooldowns | ✅ | ✅ |  |
+| `C_Secrets.ShouldSpellAuraBeSecret(spellIdentifier)` | isAuraSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldSpellBookItemCooldownBeSecret(spellBookItemSlotIndex, spellBookItemSpellBank)` | isCooldownSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldSpellCooldownBeSecret(spellIdentifier)` | isCooldownSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldTotemSlotBeSecret(slot)` | isTotemSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldTotemSpellBeSecret(spellID)` | isTotemSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitAuraIndexBeSecret(unit, index, [filter])` | isAuraSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitAuraInstanceBeSecret(unit, auraInstanceID)` | isAuraSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitAuraSlotBeSecret(unit, slot)` | isAuraSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitComparisonBeSecret(unit1, unit2)` | isUnitComparisonSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitHealthMaxBeSecret(unit)` | isUnitHealthMaxSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitIdentityBeSecret(unit)` | isUnitIdentitySecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitPowerBeSecret(unit, [powerType])` | isUnitPowerSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitPowerMaxBeSecret(unit, [powerType])` | isUnitPowerMaxSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitSpellCastBeSecret(unit, spellIdentifier)` | isSpellCastSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitSpellCastingBeSecret(unit)` | isSpellCastingSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitStatsBeSecret()` | hasSecretStats | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitThreatStateBeSecret(unit, [mobUnit])` | isUnitThreatSecret | ✅ | ✅ |  |
+| `C_Secrets.ShouldUnitThreatValuesBeSecret(unit, mobUnit)` | isUnitThreatSecret | ✅ | ✅ |  |
 
 ### Signatures
 

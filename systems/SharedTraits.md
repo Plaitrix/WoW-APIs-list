@@ -1,65 +1,67 @@
 # SharedTraits (`C_Traits`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Traits.CanEditConfig(configID)` | canEdit, errorMessage |  |
-| `C_Traits.CanPurchaseRank(configID, nodeID, nodeEntryID)` | canPurchase |  |
-| `C_Traits.CanRefundRank(configID, nodeID)` | canRefund |  |
-| `C_Traits.CascadeRepurchaseRanks(configID, nodeID, [entryID])` | success |  |
-| `C_Traits.ClearCascadeRepurchaseHistory(configID)` |  |  |
-| `C_Traits.CloseTraitSystemInteraction()` |  |  |
-| `C_Traits.CommitConfig(configID)` | success |  |
-| `C_Traits.ConfigHasStagedChanges(configID)` | hasChanges |  |
-| `C_Traits.GenerateImportString(configID)` | importString |  |
-| `C_Traits.GenerateInspectImportString(target)` | importString |  |
-| `C_Traits.GetConditionInfo(configID, condID)` | condInfo |  |
-| `C_Traits.GetConfigIDBySystemID(systemID)` | configID |  |
-| `C_Traits.GetConfigIDByTreeID(treeID)` | configID |  |
-| `C_Traits.GetConfigInfo(configID)` | configInfo |  |
-| `C_Traits.GetConfigVariationID(systemID)` | variationID |  |
-| `C_Traits.GetConfigsByType(configType)` | configIDs |  |
-| `C_Traits.GetDefinitionInfo(definitionID)` | definitionInfo |  |
-| `C_Traits.GetEntryInfo(configID, entryID)` | entryInfo |  |
-| `C_Traits.GetGroupCurrencyInfo(configID, groupIDs)` | groupCurrencyInfos |  |
-| `C_Traits.GetGroupDisplayInfoByTreeID(treeID)` | displayInfos |  |
-| `C_Traits.GetIncreasedTraitData(nodeID, entryID)` | itemName |  |
-| `C_Traits.GetLoadoutSerializationVersion()` | serializationVersion |  |
-| `C_Traits.GetMaxAvailableTraitCurrency(traitCurrencyID, limitBySourcedMax)` | maxAvailable |  |
-| `C_Traits.GetNodeCost(configID, nodeID)` | costs |  |
-| `C_Traits.GetNodeInfo(configID, nodeID)` | nodeInfo |  |
-| `C_Traits.GetStagedChanges(configID)` | nodeIDsWithPurchases, nodeIDsWithRefunds, nodeIDsWithSelectionSwaps |  |
-| `C_Traits.GetStagedChangesCost(configID)` | costs |  |
-| `C_Traits.GetSubTreeInfo(configID, subTreeID)` | subTreeInfo |  |
-| `C_Traits.GetSystemIDByTreeID(treeID)` | systemID |  |
-| `C_Traits.GetTraitCurrencyForAchievement(traitCurrencyID, achievementID)` | amount |  |
-| `C_Traits.GetTraitCurrencyInfo(traitCurrencyID)` | flags, type, currencyTypesID, icon |  |
-| `C_Traits.GetTraitDescription(entryID, rank)` | description |  |
-| `C_Traits.GetTraitSystemFlags(configID)` | flags |  |
-| `C_Traits.GetTraitSystemWidgetSetID(configID)` | uiWidgetSetID |  |
-| `C_Traits.GetTreeCurrencyInfo(configID, treeID, excludeStagedChanges)` | treeCurrencyInfo |  |
-| `C_Traits.GetTreeHash(treeID)` | result |  |
-| `C_Traits.GetTreeInfo(configID, treeID)` | treeInfo |  |
-| `C_Traits.GetTreeNodes(treeID)` | nodeIDs |  |
-| `C_Traits.HasValidInspectData()` | hasValidInspectData |  |
-| `C_Traits.IsReadyForCommit()` | isReadyForCommit |  |
-| `C_Traits.PurchaseAllRanks(configID, nodeID, ignoreCost)` | success |  |
-| `C_Traits.PurchaseRank(configID, nodeID)` | success |  |
-| `C_Traits.RefundAllRanks(configID, nodeID)` | success |  |
-| `C_Traits.RefundRank(configID, nodeID, [clearEdges])` | success |  |
-| `C_Traits.ResetTree(configID, treeID)` | success |  |
-| `C_Traits.ResetTreeByCurrency(configID, treeID, traitCurrencyID)` | success |  |
-| `C_Traits.RollbackConfig(configID)` | success |  |
-| `C_Traits.SetSelection(configID, nodeID, [nodeEntryID], [clearEdges])` | success |  |
-| `C_Traits.StageConfig(configID)` | success |  |
-| `C_Traits.TalentTestUnlearnSpells()` |  |  |
-| `C_Traits.TryPurchaseAllRanks(configID, nodeID)` | success |  |
-| `C_Traits.TryPurchaseToNode(configID, nodeID)` | success |  |
-| `C_Traits.TryRefundToNode(configID, nodeID, entryID)` | success |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Traits.CanEditConfig(configID)` | canEdit, errorMessage | ✅ | ✅ |  |
+| `C_Traits.CanPurchaseRank(configID, nodeID, nodeEntryID)` | canPurchase | ✅ | ✅ |  |
+| `C_Traits.CanRefundRank(configID, nodeID)` | canRefund | ✅ | ✅ |  |
+| `C_Traits.CascadeRepurchaseRanks(configID, nodeID, [entryID])` | success | ✅ | ✅ |  |
+| `C_Traits.ClearCascadeRepurchaseHistory(configID)` |  | ✅ | ✅ |  |
+| `C_Traits.CloseTraitSystemInteraction()` |  | ✅ | ✅ |  |
+| `C_Traits.CommitConfig(configID)` | success | ✅ | ✅ |  |
+| `C_Traits.ConfigHasStagedChanges(configID)` | hasChanges | ✅ | ✅ |  |
+| `C_Traits.GenerateImportString(configID)` | importString | ✅ | ✅ |  |
+| `C_Traits.GenerateInspectImportString(target)` | importString | ✅ | ✅ |  |
+| `C_Traits.GetConditionInfo(configID, condID)` | condInfo | ✅ | ✅ |  |
+| `C_Traits.GetConfigIDBySystemID(systemID)` | configID | ✅ | ✅ |  |
+| `C_Traits.GetConfigIDByTreeID(treeID)` | configID | ✅ | ✅ |  |
+| `C_Traits.GetConfigInfo(configID)` | configInfo | ✅ | ✅ |  |
+| `C_Traits.GetConfigVariationID(systemID)` | variationID | ✅ | ✅ |  |
+| `C_Traits.GetConfigsByType(configType)` | configIDs | ✅ | ✅ |  |
+| `C_Traits.GetDefinitionInfo(definitionID)` | definitionInfo | ✅ | ✅ |  |
+| `C_Traits.GetEntryInfo(configID, entryID)` | entryInfo | ✅ | ✅ |  |
+| `C_Traits.GetGroupCurrencyInfo(configID, groupIDs)` | groupCurrencyInfos | ✅ | ✅ |  |
+| `C_Traits.GetGroupDisplayInfoByTreeID(treeID)` | displayInfos | ✅ | ✅ |  |
+| `C_Traits.GetIncreasedTraitData(nodeID, entryID)` | itemName | ✅ | ✅ |  |
+| `C_Traits.GetLoadoutSerializationVersion()` | serializationVersion | ✅ | ✅ |  |
+| `C_Traits.GetMaxAvailableTraitCurrency(traitCurrencyID, limitBySourcedMax)` | maxAvailable | ✅ | ✅ |  |
+| `C_Traits.GetNodeCost(configID, nodeID)` | costs | ✅ | ✅ |  |
+| `C_Traits.GetNodeInfo(configID, nodeID)` | nodeInfo | ✅ | ✅ |  |
+| `C_Traits.GetStagedChanges(configID)` | nodeIDsWithPurchases, nodeIDsWithRefunds, nodeIDsWithSelectionSwaps | ✅ | ✅ |  |
+| `C_Traits.GetStagedChangesCost(configID)` | costs | ✅ | ✅ |  |
+| `C_Traits.GetSubTreeInfo(configID, subTreeID)` | subTreeInfo | ✅ | ✅ |  |
+| `C_Traits.GetSystemIDByTreeID(treeID)` | systemID | ✅ | ✅ |  |
+| `C_Traits.GetTraitCurrencyForAchievement(traitCurrencyID, achievementID)` | amount | ✅ | ✅ |  |
+| `C_Traits.GetTraitCurrencyInfo(traitCurrencyID)` | flags, type, currencyTypesID, icon | ✅ | ✅ |  |
+| `C_Traits.GetTraitDescription(entryID, rank)` | description | ✅ | ✅ |  |
+| `C_Traits.GetTraitSystemFlags(configID)` | flags | ✅ | ✅ |  |
+| `C_Traits.GetTraitSystemWidgetSetID(configID)` | uiWidgetSetID | ✅ | ✅ |  |
+| `C_Traits.GetTreeCurrencyInfo(configID, treeID, excludeStagedChanges)` | treeCurrencyInfo | ✅ | ✅ |  |
+| `C_Traits.GetTreeHash(treeID)` | result | ✅ | ✅ |  |
+| `C_Traits.GetTreeInfo(configID, treeID)` | treeInfo | ✅ | ✅ |  |
+| `C_Traits.GetTreeNodes(treeID)` | nodeIDs | ✅ | ✅ |  |
+| `C_Traits.HasValidInspectData()` | hasValidInspectData | ✅ | ✅ |  |
+| `C_Traits.IsReadyForCommit()` | isReadyForCommit | ✅ | ✅ |  |
+| `C_Traits.PurchaseAllRanks(configID, nodeID, ignoreCost)` | success | ✅ | ✅ |  |
+| `C_Traits.PurchaseRank(configID, nodeID)` | success | ✅ | ✅ |  |
+| `C_Traits.RefundAllRanks(configID, nodeID)` | success | ✅ | ✅ |  |
+| `C_Traits.RefundRank(configID, nodeID, [clearEdges])` | success | ✅ | ✅ |  |
+| `C_Traits.ResetTree(configID, treeID)` | success | ✅ | ✅ |  |
+| `C_Traits.ResetTreeByCurrency(configID, treeID, traitCurrencyID)` | success | ✅ | ✅ |  |
+| `C_Traits.RollbackConfig(configID)` | success | ✅ | ✅ |  |
+| `C_Traits.SetSelection(configID, nodeID, [nodeEntryID], [clearEdges])` | success | ✅ | ✅ |  |
+| `C_Traits.StageConfig(configID)` | success | ✅ | ✅ |  |
+| `C_Traits.TalentTestUnlearnSpells()` |  | ✅ | ✅ |  |
+| `C_Traits.TryPurchaseAllRanks(configID, nodeID)` | success | ✅ | ✅ |  |
+| `C_Traits.TryPurchaseToNode(configID, nodeID)` | success | ✅ | ✅ |  |
+| `C_Traits.TryRefundToNode(configID, nodeID, entryID)` | success | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -381,23 +383,23 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CONFIG_COMMIT_FAILED` | configID |  |
-| `TRAIT_COND_INFO_CHANGED` | condID |  |
-| `TRAIT_CONFIG_CREATED` | configInfo |  |
-| `TRAIT_CONFIG_DELETED` | configID |  |
-| `TRAIT_CONFIG_LIST_UPDATED` |  |  |
-| `TRAIT_CONFIG_UPDATED` | configID |  |
-| `TRAIT_NODE_CHANGED` | nodeID |  |
-| `TRAIT_NODE_CHANGED_PARTIAL` | ID, info |  |
-| `TRAIT_NODE_ENTRY_UPDATED` | nodeEntryID |  |
-| `TRAIT_SUB_TREE_CHANGED` | subTreeID |  |
-| `TRAIT_SYSTEM_INTERACTION_STARTED` | treeID |  |
-| `TRAIT_SYSTEM_NPC_CLOSED` |  |  |
-| `TRAIT_TREE_CHANGED` | treeID |  |
-| `TRAIT_TREE_CURRENCY_INFO_UPDATED` | treeID |  |
-| `TRY_PURCHASE_TO_NODE_PARTIAL_SUCCESS` | nodeFinishedOn |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CONFIG_COMMIT_FAILED` | configID | ✅ | ✅ |  |
+| `TRAIT_COND_INFO_CHANGED` | condID | ✅ | ✅ |  |
+| `TRAIT_CONFIG_CREATED` | configInfo | ✅ | ✅ |  |
+| `TRAIT_CONFIG_DELETED` | configID | ✅ | ✅ |  |
+| `TRAIT_CONFIG_LIST_UPDATED` |  | ✅ | ✅ |  |
+| `TRAIT_CONFIG_UPDATED` | configID | ✅ | ✅ |  |
+| `TRAIT_NODE_CHANGED` | nodeID | ✅ | ✅ |  |
+| `TRAIT_NODE_CHANGED_PARTIAL` | ID, info | ✅ | ✅ |  |
+| `TRAIT_NODE_ENTRY_UPDATED` | nodeEntryID | ✅ | ✅ |  |
+| `TRAIT_SUB_TREE_CHANGED` | subTreeID | ✅ | ✅ |  |
+| `TRAIT_SYSTEM_INTERACTION_STARTED` | treeID | ✅ | ✅ |  |
+| `TRAIT_SYSTEM_NPC_CLOSED` |  | ✅ | ✅ |  |
+| `TRAIT_TREE_CHANGED` | treeID | ✅ | ✅ |  |
+| `TRAIT_TREE_CURRENCY_INFO_UPDATED` | treeID | ✅ | ✅ |  |
+| `TRY_PURCHASE_TO_NODE_PARTIAL_SUCCESS` | nodeFinishedOn | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

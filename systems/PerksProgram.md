@@ -1,36 +1,38 @@
 # PerksProgram (`C_PerksProgram`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PerksProgram.ClearFrozenPerksVendorItem()` |  |  |
-| `C_PerksProgram.CloseInteraction()` |  |  |
-| `C_PerksProgram.GetAvailableCategoryIDs()` | categoryIDs |  |
-| `C_PerksProgram.GetAvailableVendorItemIDs()` | vendorItemIDs |  |
-| `C_PerksProgram.GetCategoryInfo(categoryID)` | categoryInfo |  |
-| `C_PerksProgram.GetCurrencyAmount()` | currencyAmount |  |
-| `C_PerksProgram.GetDraggedPerksVendorItem()` | perksVendorItemID |  |
-| `C_PerksProgram.GetFrozenPerksVendorItemInfo()` | vendorItemInfo |  |
-| `C_PerksProgram.GetPendingChestRewards()` | pendingRewards |  |
-| `C_PerksProgram.GetPerksProgramItemDisplayInfo(id)` | item |  |
-| `C_PerksProgram.GetTimeRemaining(vendorItemID)` | timeRemaining |  |
-| `C_PerksProgram.GetVendorItemInfo(vendorItemID)` | vendorItemInfo |  |
-| `C_PerksProgram.GetVendorItemInfoRefundTimeLeft(vendorItemID)` | refundTimeRemaining |  |
-| `C_PerksProgram.IsAttackAnimToggleEnabled()` | isAttackAnimToggleEnabled |  |
-| `C_PerksProgram.IsFrozenPerksVendorItem(perksVendorItemID)` | isFrozen |  |
-| `C_PerksProgram.IsMountSpecialAnimToggleEnabled()` | isMountSpecialAnimToggleEnabled |  |
-| `C_PerksProgram.ItemSelectedTelemetry(perksVendorItemID)` |  |  |
-| `C_PerksProgram.PickupPerksVendorItem(perksVendorItemID)` |  |  |
-| `C_PerksProgram.RequestCartCheckout(perksVendorItemIDs)` |  |  |
-| `C_PerksProgram.RequestPendingChestRewards()` |  |  |
-| `C_PerksProgram.RequestPurchase(perksVendorItemID)` |  |  |
-| `C_PerksProgram.RequestRefund(perksVendorItemID)` |  |  |
-| `C_PerksProgram.ResetHeldItemDragAndDrop()` |  |  |
-| `C_PerksProgram.SetFrozenPerksVendorItem()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PerksProgram.ClearFrozenPerksVendorItem()` |  | ✅ | ✅ |  |
+| `C_PerksProgram.CloseInteraction()` |  | ✅ | ✅ |  |
+| `C_PerksProgram.GetAvailableCategoryIDs()` | categoryIDs | ✅ | ✅ |  |
+| `C_PerksProgram.GetAvailableVendorItemIDs()` | vendorItemIDs | ✅ | ✅ |  |
+| `C_PerksProgram.GetCategoryInfo(categoryID)` | categoryInfo | ✅ | ✅ |  |
+| `C_PerksProgram.GetCurrencyAmount()` | currencyAmount | ✅ | ✅ |  |
+| `C_PerksProgram.GetDraggedPerksVendorItem()` | perksVendorItemID | ✅ | ✅ |  |
+| `C_PerksProgram.GetFrozenPerksVendorItemInfo()` | vendorItemInfo | ✅ | ✅ |  |
+| `C_PerksProgram.GetPendingChestRewards()` | pendingRewards | ✅ | ✅ |  |
+| `C_PerksProgram.GetPerksProgramItemDisplayInfo(id)` | item | ✅ | ✅ |  |
+| `C_PerksProgram.GetTimeRemaining(vendorItemID)` | timeRemaining | ✅ | ✅ |  |
+| `C_PerksProgram.GetVendorItemInfo(vendorItemID)` | vendorItemInfo | ✅ | ✅ |  |
+| `C_PerksProgram.GetVendorItemInfoRefundTimeLeft(vendorItemID)` | refundTimeRemaining | ✅ | ✅ |  |
+| `C_PerksProgram.IsAttackAnimToggleEnabled()` | isAttackAnimToggleEnabled | ✅ | ✅ |  |
+| `C_PerksProgram.IsFrozenPerksVendorItem(perksVendorItemID)` | isFrozen | ✅ | ✅ |  |
+| `C_PerksProgram.IsMountSpecialAnimToggleEnabled()` | isMountSpecialAnimToggleEnabled | ✅ | ✅ |  |
+| `C_PerksProgram.ItemSelectedTelemetry(perksVendorItemID)` |  | ✅ | ✅ |  |
+| `C_PerksProgram.PickupPerksVendorItem(perksVendorItemID)` |  | ✅ | ✅ |  |
+| `C_PerksProgram.RequestCartCheckout(perksVendorItemIDs)` |  | ✅ | ✅ |  |
+| `C_PerksProgram.RequestPendingChestRewards()` |  | ✅ | ✅ |  |
+| `C_PerksProgram.RequestPurchase(perksVendorItemID)` |  | ✅ | ✅ |  |
+| `C_PerksProgram.RequestRefund(perksVendorItemID)` |  | ✅ | ✅ |  |
+| `C_PerksProgram.ResetHeldItemDragAndDrop()` |  | ✅ | ✅ |  |
+| `C_PerksProgram.SetFrozenPerksVendorItem()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -167,23 +169,23 @@ C_PerksProgram.SetFrozenPerksVendorItem()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CHEST_REWARDS_UPDATED_FROM_SERVER` |  |  |
-| `PERKS_PROGRAM_ADD_PENDING_SHOP_ITEM` | vendorItemID |  |
-| `PERKS_PROGRAM_CLOSE` |  |  |
-| `PERKS_PROGRAM_CURRENCY_AWARDED` | value |  |
-| `PERKS_PROGRAM_CURRENCY_REFRESH` | oldValue, newValue |  |
-| `PERKS_PROGRAM_DATA_REFRESH` |  |  |
-| `PERKS_PROGRAM_DATA_SPECIFIC_ITEM_REFRESH` | vendorItemID |  |
-| `PERKS_PROGRAM_DISABLED` |  |  |
-| `PERKS_PROGRAM_OPEN` |  |  |
-| `PERKS_PROGRAM_PURCHASE_CART_SUCCESS` | vendorItemIDs |  |
-| `PERKS_PROGRAM_PURCHASE_SUCCESS` | vendorItemID |  |
-| `PERKS_PROGRAM_REFUND_SUCCESS` | vendorItemID |  |
-| `PERKS_PROGRAM_REMOVE_PENDING_SHOP_ITEM` | vendorItemID |  |
-| `PERKS_PROGRAM_RESULT_ERROR` |  |  |
-| `PERKS_PROGRAM_SET_FROZEN_ITEM` | vendorItemID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CHEST_REWARDS_UPDATED_FROM_SERVER` |  | ✅ | ✅ |  |
+| `PERKS_PROGRAM_ADD_PENDING_SHOP_ITEM` | vendorItemID | ✅ | ✅ |  |
+| `PERKS_PROGRAM_CLOSE` |  | ✅ | ✅ |  |
+| `PERKS_PROGRAM_CURRENCY_AWARDED` | value | ✅ | ✅ |  |
+| `PERKS_PROGRAM_CURRENCY_REFRESH` | oldValue, newValue | ✅ | ✅ |  |
+| `PERKS_PROGRAM_DATA_REFRESH` |  | ✅ | ✅ |  |
+| `PERKS_PROGRAM_DATA_SPECIFIC_ITEM_REFRESH` | vendorItemID | ✅ | ✅ |  |
+| `PERKS_PROGRAM_DISABLED` |  | ✅ | ✅ |  |
+| `PERKS_PROGRAM_OPEN` |  | ✅ | ✅ |  |
+| `PERKS_PROGRAM_PURCHASE_CART_SUCCESS` | vendorItemIDs | ✅ | ✅ |  |
+| `PERKS_PROGRAM_PURCHASE_SUCCESS` | vendorItemID | ✅ | ✅ |  |
+| `PERKS_PROGRAM_REFUND_SUCCESS` | vendorItemID | ✅ | ✅ |  |
+| `PERKS_PROGRAM_REMOVE_PENDING_SHOP_ITEM` | vendorItemID | ✅ | ✅ |  |
+| `PERKS_PROGRAM_RESULT_ERROR` |  | ✅ | ✅ |  |
+| `PERKS_PROGRAM_SET_FROZEN_ITEM` | vendorItemID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

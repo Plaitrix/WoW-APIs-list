@@ -1,30 +1,32 @@
 # ContributionCollector (`C_ContributionCollector`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ContributionCollector.Close()` |  |  |
-| `C_ContributionCollector.Contribute(contributionID)` |  |  |
-| `C_ContributionCollector.GetActive()` | contributionID |  |
-| `C_ContributionCollector.GetAtlases(contributionID)` | atlasName |  |
-| `C_ContributionCollector.GetBuffs(contributionID)` | spellID |  |
-| `C_ContributionCollector.GetContributionAppearance(contributionID, contributionState)` | appearance |  |
-| `C_ContributionCollector.GetContributionCollectorsForMap(uiMapID)` | contributionCollectors |  |
-| `C_ContributionCollector.GetContributionResult(contributionID)` | result |  |
-| `C_ContributionCollector.GetDescription(contributionID)` | description |  |
-| `C_ContributionCollector.GetManagedContributionsForCreatureID(creatureID)` | contributionID |  |
-| `C_ContributionCollector.GetName(contributionID)` | name |  |
-| `C_ContributionCollector.GetOrderIndex(contributionID)` | orderIndex |  |
-| `C_ContributionCollector.GetRequiredContributionCurrency(contributionID)` | currencyID, currencyAmount |  |
-| `C_ContributionCollector.GetRequiredContributionItem(contributionID)` | itemID, itemCount |  |
-| `C_ContributionCollector.GetRewardQuestID(contributionID)` | questID |  |
-| `C_ContributionCollector.GetState(contributionID)` | contributionState, contributionPercentageComplete, timeOfNextStateChange, startTime |  |
-| `C_ContributionCollector.HasPendingContribution(contributionID)` | hasPending |  |
-| `C_ContributionCollector.IsAwaitingRewardQuestData(contributionID)` | awaitingData |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ContributionCollector.Close()` |  | ✅ | ✅ |  |
+| `C_ContributionCollector.Contribute(contributionID)` |  | ✅ | ✅ |  |
+| `C_ContributionCollector.GetActive()` | contributionID | ✅ | ✅ |  |
+| `C_ContributionCollector.GetAtlases(contributionID)` | atlasName | ✅ | ✅ |  |
+| `C_ContributionCollector.GetBuffs(contributionID)` | spellID | ✅ | ✅ |  |
+| `C_ContributionCollector.GetContributionAppearance(contributionID, contributionState)` | appearance | ✅ | ✅ |  |
+| `C_ContributionCollector.GetContributionCollectorsForMap(uiMapID)` | contributionCollectors | ✅ | ✅ |  |
+| `C_ContributionCollector.GetContributionResult(contributionID)` | result | ✅ | ✅ |  |
+| `C_ContributionCollector.GetDescription(contributionID)` | description | ✅ | ✅ |  |
+| `C_ContributionCollector.GetManagedContributionsForCreatureID(creatureID)` | contributionID | ✅ | ✅ |  |
+| `C_ContributionCollector.GetName(contributionID)` | name | ✅ | ✅ |  |
+| `C_ContributionCollector.GetOrderIndex(contributionID)` | orderIndex | ✅ | ✅ |  |
+| `C_ContributionCollector.GetRequiredContributionCurrency(contributionID)` | currencyID, currencyAmount | ✅ | ✅ |  |
+| `C_ContributionCollector.GetRequiredContributionItem(contributionID)` | itemID, itemCount | ✅ | ✅ |  |
+| `C_ContributionCollector.GetRewardQuestID(contributionID)` | questID | ✅ | ✅ |  |
+| `C_ContributionCollector.GetState(contributionID)` | contributionState, contributionPercentageComplete, timeOfNextStateChange, startTime | ✅ | ✅ |  |
+| `C_ContributionCollector.HasPendingContribution(contributionID)` | hasPending | ✅ | ✅ |  |
+| `C_ContributionCollector.IsAwaitingRewardQuestData(contributionID)` | awaitingData | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -136,12 +138,12 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CONTRIBUTION_CHANGED` | state, result, name, contributionID |  |
-| `CONTRIBUTION_COLLECTOR_PENDING` | contributionID, isPending, result |  |
-| `CONTRIBUTION_COLLECTOR_UPDATE` |  | unique |
-| `CONTRIBUTION_COLLECTOR_UPDATE_SINGLE` | contributionID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CONTRIBUTION_CHANGED` | state, result, name, contributionID | ✅ | ✅ |  |
+| `CONTRIBUTION_COLLECTOR_PENDING` | contributionID, isPending, result | ✅ | ✅ |  |
+| `CONTRIBUTION_COLLECTOR_UPDATE` |  | ✅ | ✅ | unique |
+| `CONTRIBUTION_COLLECTOR_UPDATE_SINGLE` | contributionID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,20 +1,22 @@
 # HeirloomInfo (`C_HeirloomInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HeirloomInfo.AreAllCollectionFiltersChecked()` | areAllCollectionFiltersChecked |  |
-| `C_HeirloomInfo.AreAllSourceFiltersChecked()` | areAllSourceFiltersChecked |  |
-| `C_HeirloomInfo.HeirloomsAvailable()` | areHeirloomsAvailable |  |
-| `C_HeirloomInfo.IsHeirloomSourceValid(source)` | isHeirloomSourceValid |  |
-| `C_HeirloomInfo.IsUsingDefaultFilters()` | isUsingDefaultFilters |  |
-| `C_HeirloomInfo.SetAllCollectionFilters(checked)` |  |  |
-| `C_HeirloomInfo.SetAllSourceFilters(checked)` |  |  |
-| `C_HeirloomInfo.SetDefaultFilters()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HeirloomInfo.AreAllCollectionFiltersChecked()` | areAllCollectionFiltersChecked | ✅ | ✅ |  |
+| `C_HeirloomInfo.AreAllSourceFiltersChecked()` | areAllSourceFiltersChecked | ✅ | ✅ |  |
+| `C_HeirloomInfo.HeirloomsAvailable()` | areHeirloomsAvailable | ✅ | ✅ |  |
+| `C_HeirloomInfo.IsHeirloomSourceValid(source)` | isHeirloomSourceValid | ✅ | ✅ |  |
+| `C_HeirloomInfo.IsUsingDefaultFilters()` | isUsingDefaultFilters | ✅ | ✅ |  |
+| `C_HeirloomInfo.SetAllCollectionFilters(checked)` |  | ✅ | ✅ |  |
+| `C_HeirloomInfo.SetAllSourceFilters(checked)` |  | ✅ | ✅ |  |
+| `C_HeirloomInfo.SetDefaultFilters()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -63,8 +65,8 @@ C_HeirloomInfo.SetDefaultFilters()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `HEIRLOOMS_UPDATED` | itemID, updateReason, hideUntilLearned | unique |
-| `HEIRLOOM_UPGRADE_TARGETING_CHANGED` | pendingHeirloomUpgradeSpellcast |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `HEIRLOOMS_UPDATED` | itemID, updateReason, hideUntilLearned | ✅ | ✅ | unique |
+| `HEIRLOOM_UPGRADE_TARGETING_CHANGED` | pendingHeirloomUpgradeSpellcast | ✅ | ✅ |  |
 

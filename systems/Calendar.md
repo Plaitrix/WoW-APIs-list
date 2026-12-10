@@ -1,102 +1,104 @@
 # Calendar (`C_Calendar`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Calendar.AddEvent()` |  | restricted |
-| `C_Calendar.AreNamesReady()` | ready |  |
-| `C_Calendar.CanAddEvent()` | canAddEvent |  |
-| `C_Calendar.CanSendInvite()` | canSendInvite |  |
-| `C_Calendar.CloseEvent()` |  |  |
-| `C_Calendar.ContextMenuEventCanComplain(offsetMonths, monthDay, eventIndex)` | canComplain |  |
-| `C_Calendar.ContextMenuEventCanEdit(offsetMonths, monthDay, eventIndex)` | canEdit |  |
-| `C_Calendar.ContextMenuEventCanRemove(offsetMonths, monthDay, eventIndex)` | canRemove |  |
-| `C_Calendar.ContextMenuEventClipboard()` | exists |  |
-| `C_Calendar.ContextMenuEventCopy()` |  |  |
-| `C_Calendar.ContextMenuEventGetCalendarType()` | calendarType |  |
-| `C_Calendar.ContextMenuEventPaste(offsetMonths, monthDay)` |  |  |
-| `C_Calendar.ContextMenuEventRemove()` |  |  |
-| `C_Calendar.ContextMenuEventSignUp()` |  |  |
-| `C_Calendar.ContextMenuGetEventIndex()` | info |  |
-| `C_Calendar.ContextMenuInviteAvailable()` |  |  |
-| `C_Calendar.ContextMenuInviteDecline()` |  |  |
-| `C_Calendar.ContextMenuInviteRemove()` |  |  |
-| `C_Calendar.ContextMenuInviteTentative()` |  |  |
-| `C_Calendar.ContextMenuSelectEvent(offsetMonths, monthDay, eventIndex)` |  |  |
-| `C_Calendar.CreateCommunitySignUpEvent()` |  |  |
-| `C_Calendar.CreateGuildAnnouncementEvent()` |  |  |
-| `C_Calendar.CreateGuildSignUpEvent()` |  |  |
-| `C_Calendar.CreatePlayerEvent()` |  |  |
-| `C_Calendar.EventAvailable()` |  |  |
-| `C_Calendar.EventCanEdit()` | canEdit |  |
-| `C_Calendar.EventClearAutoApprove()` |  |  |
-| `C_Calendar.EventClearLocked()` |  |  |
-| `C_Calendar.EventClearModerator(inviteIndex)` |  |  |
-| `C_Calendar.EventDecline()` |  |  |
-| `C_Calendar.EventGetCalendarType()` | calendarType |  |
-| `C_Calendar.EventGetClubId()` | info |  |
-| `C_Calendar.EventGetInvite(eventIndex)` | info | secret in chat lockdown |
-| `C_Calendar.EventGetInviteResponseTime(eventIndex)` | time | secret in chat lockdown |
-| `C_Calendar.EventGetInviteSortCriterion()` | criterion, reverse |  |
-| `C_Calendar.EventGetSelectedInvite()` | inviteIndex |  |
-| `C_Calendar.EventGetStatusOptions(eventIndex)` | options |  |
-| `C_Calendar.EventGetTextures(eventType)` | textures |  |
-| `C_Calendar.EventGetTypes()` | types |  |
-| `C_Calendar.EventGetTypesDisplayOrdered()` | infos |  |
-| `C_Calendar.EventHasPendingInvite()` | hasPendingInvite |  |
-| `C_Calendar.EventHaveSettingsChanged()` | haveSettingsChanged |  |
-| `C_Calendar.EventInvite(name)` |  |  |
-| `C_Calendar.EventRemoveInvite(inviteIndex)` |  |  |
-| `C_Calendar.EventRemoveInviteByGuid(guid)` |  |  |
-| `C_Calendar.EventSelectInvite(inviteIndex)` |  |  |
-| `C_Calendar.EventSetAutoApprove()` |  |  |
-| `C_Calendar.EventSetClubId([clubId])` |  |  |
-| `C_Calendar.EventSetDate(month, monthDay, year)` |  |  |
-| `C_Calendar.EventSetDescription(description)` |  |  |
-| `C_Calendar.EventSetInviteStatus(eventIndex, status)` |  |  |
-| `C_Calendar.EventSetLocked()` |  |  |
-| `C_Calendar.EventSetModerator(inviteIndex)` |  |  |
-| `C_Calendar.EventSetTextureID(textureIndex)` |  |  |
-| `C_Calendar.EventSetTime(hour, minute)` |  |  |
-| `C_Calendar.EventSetTitle(title)` |  |  |
-| `C_Calendar.EventSetType(typeIndex)` |  |  |
-| `C_Calendar.EventSignUp()` |  |  |
-| `C_Calendar.EventSortInvites(criterion, reverse)` |  |  |
-| `C_Calendar.EventTentative()` |  |  |
-| `C_Calendar.GetClubCalendarEvents(clubId, startTime, endTime)` | events | secret in chat lockdown |
-| `C_Calendar.GetDayEvent(monthOffset, monthDay, index)` | event | secret in chat lockdown |
-| `C_Calendar.GetDefaultGuildFilter()` | info |  |
-| `C_Calendar.GetEventIndex()` | info |  |
-| `C_Calendar.GetEventIndexInfo(eventID, [monthOffset], [monthDay])` | eventIndexInfo |  |
-| `C_Calendar.GetEventInfo()` | info |  |
-| `C_Calendar.GetFirstPendingInvite(offsetMonths, monthDay)` | firstPendingInvite |  |
-| `C_Calendar.GetGuildEventInfo(index)` | info |  |
-| `C_Calendar.GetGuildEventSelectionInfo(index)` | info |  |
-| `C_Calendar.GetHolidayInfo(monthOffset, monthDay, index)` | event |  |
-| `C_Calendar.GetMaxCreateDate()` | maxCreateDate |  |
-| `C_Calendar.GetMinDate()` | minDate |  |
-| `C_Calendar.GetMonthInfo(offsetMonths)` | monthInfo |  |
-| `C_Calendar.GetNextClubId()` | clubId |  |
-| `C_Calendar.GetNumDayEvents(offsetMonths, monthDay)` | numDayEvents |  |
-| `C_Calendar.GetNumGuildEvents()` | numGuildEvents |  |
-| `C_Calendar.GetNumInvites()` | num |  |
-| `C_Calendar.GetNumPendingInvites()` | num |  |
-| `C_Calendar.GetRaidInfo(offsetMonths, monthDay, eventIndex)` | info |  |
-| `C_Calendar.IsActionPending()` | actionPending |  |
-| `C_Calendar.IsEventOpen()` | isOpen |  |
-| `C_Calendar.MassInviteCommunity(clubId, minLevel, maxLevel, [maxRankOrder])` |  |  |
-| `C_Calendar.MassInviteGuild(minLevel, maxLevel, maxRankOrder)` |  |  |
-| `C_Calendar.OpenCalendar()` |  |  |
-| `C_Calendar.OpenEvent(offsetMonths, monthDay, index)` | success |  |
-| `C_Calendar.RemoveEvent()` |  |  |
-| `C_Calendar.SetAbsMonth(month, year)` |  |  |
-| `C_Calendar.SetMonth(offsetMonths)` |  |  |
-| `C_Calendar.SetNextClubId([clubId])` |  |  |
-| `C_Calendar.UpdateEvent()` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Calendar.AddEvent()` |  | ✅ | ✅ | restricted |
+| `C_Calendar.AreNamesReady()` | ready | ✅ | ✅ |  |
+| `C_Calendar.CanAddEvent()` | canAddEvent | ✅ | ✅ |  |
+| `C_Calendar.CanSendInvite()` | canSendInvite | ✅ | ✅ |  |
+| `C_Calendar.CloseEvent()` |  | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuEventCanComplain(offsetMonths, monthDay, eventIndex)` | canComplain | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuEventCanEdit(offsetMonths, monthDay, eventIndex)` | canEdit | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuEventCanRemove(offsetMonths, monthDay, eventIndex)` | canRemove | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuEventClipboard()` | exists | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuEventCopy()` |  | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuEventGetCalendarType()` | calendarType | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuEventPaste(offsetMonths, monthDay)` |  | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuEventRemove()` |  | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuEventSignUp()` |  | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuGetEventIndex()` | info | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuInviteAvailable()` |  | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuInviteDecline()` |  | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuInviteRemove()` |  | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuInviteTentative()` |  | ✅ | ✅ |  |
+| `C_Calendar.ContextMenuSelectEvent(offsetMonths, monthDay, eventIndex)` |  | ✅ | ✅ |  |
+| `C_Calendar.CreateCommunitySignUpEvent()` |  | ✅ | ✅ |  |
+| `C_Calendar.CreateGuildAnnouncementEvent()` |  | ✅ | ✅ |  |
+| `C_Calendar.CreateGuildSignUpEvent()` |  | ✅ | ✅ |  |
+| `C_Calendar.CreatePlayerEvent()` |  | ✅ | ✅ |  |
+| `C_Calendar.EventAvailable()` |  | ✅ | ✅ |  |
+| `C_Calendar.EventCanEdit()` | canEdit | ✅ | ✅ |  |
+| `C_Calendar.EventClearAutoApprove()` |  | ✅ | ✅ |  |
+| `C_Calendar.EventClearLocked()` |  | ✅ | ✅ |  |
+| `C_Calendar.EventClearModerator(inviteIndex)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventDecline()` |  | ✅ | ✅ |  |
+| `C_Calendar.EventGetCalendarType()` | calendarType | ✅ | ✅ |  |
+| `C_Calendar.EventGetClubId()` | info | ✅ | ✅ |  |
+| `C_Calendar.EventGetInvite(eventIndex)` | info | ✅ | ✅ | secret in chat lockdown |
+| `C_Calendar.EventGetInviteResponseTime(eventIndex)` | time | ✅ | ✅ | secret in chat lockdown |
+| `C_Calendar.EventGetInviteSortCriterion()` | criterion, reverse | ✅ | ✅ |  |
+| `C_Calendar.EventGetSelectedInvite()` | inviteIndex | ✅ | ✅ |  |
+| `C_Calendar.EventGetStatusOptions(eventIndex)` | options | ✅ | ✅ |  |
+| `C_Calendar.EventGetTextures(eventType)` | textures | ✅ | ✅ |  |
+| `C_Calendar.EventGetTypes()` | types | ✅ | ✅ |  |
+| `C_Calendar.EventGetTypesDisplayOrdered()` | infos | ✅ | ✅ |  |
+| `C_Calendar.EventHasPendingInvite()` | hasPendingInvite | ✅ | ✅ |  |
+| `C_Calendar.EventHaveSettingsChanged()` | haveSettingsChanged | ✅ | ✅ |  |
+| `C_Calendar.EventInvite(name)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventRemoveInvite(inviteIndex)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventRemoveInviteByGuid(guid)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSelectInvite(inviteIndex)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetAutoApprove()` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetClubId([clubId])` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetDate(month, monthDay, year)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetDescription(description)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetInviteStatus(eventIndex, status)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetLocked()` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetModerator(inviteIndex)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetTextureID(textureIndex)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetTime(hour, minute)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetTitle(title)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSetType(typeIndex)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSignUp()` |  | ✅ | ✅ |  |
+| `C_Calendar.EventSortInvites(criterion, reverse)` |  | ✅ | ✅ |  |
+| `C_Calendar.EventTentative()` |  | ✅ | ✅ |  |
+| `C_Calendar.GetClubCalendarEvents(clubId, startTime, endTime)` | events | ✅ | ✅ | secret in chat lockdown |
+| `C_Calendar.GetDayEvent(monthOffset, monthDay, index)` | event | ✅ | ✅ | secret in chat lockdown |
+| `C_Calendar.GetDefaultGuildFilter()` | info | ✅ | ✅ |  |
+| `C_Calendar.GetEventIndex()` | info | ✅ | ✅ |  |
+| `C_Calendar.GetEventIndexInfo(eventID, [monthOffset], [monthDay])` | eventIndexInfo | ✅ | ✅ |  |
+| `C_Calendar.GetEventInfo()` | info | ✅ | ✅ |  |
+| `C_Calendar.GetFirstPendingInvite(offsetMonths, monthDay)` | firstPendingInvite | ✅ | ✅ |  |
+| `C_Calendar.GetGuildEventInfo(index)` | info | ✅ | ✅ |  |
+| `C_Calendar.GetGuildEventSelectionInfo(index)` | info | ✅ | ✅ |  |
+| `C_Calendar.GetHolidayInfo(monthOffset, monthDay, index)` | event | ✅ | ✅ |  |
+| `C_Calendar.GetMaxCreateDate()` | maxCreateDate | ✅ | ✅ |  |
+| `C_Calendar.GetMinDate()` | minDate | ✅ | ✅ |  |
+| `C_Calendar.GetMonthInfo(offsetMonths)` | monthInfo | ✅ | ✅ |  |
+| `C_Calendar.GetNextClubId()` | clubId | ✅ | ✅ |  |
+| `C_Calendar.GetNumDayEvents(offsetMonths, monthDay)` | numDayEvents | ✅ | ✅ |  |
+| `C_Calendar.GetNumGuildEvents()` | numGuildEvents | ✅ | ✅ |  |
+| `C_Calendar.GetNumInvites()` | num | ✅ | ✅ |  |
+| `C_Calendar.GetNumPendingInvites()` | num | ✅ | ✅ |  |
+| `C_Calendar.GetRaidInfo(offsetMonths, monthDay, eventIndex)` | info | ✅ | ✅ |  |
+| `C_Calendar.IsActionPending()` | actionPending | ✅ | ✅ |  |
+| `C_Calendar.IsEventOpen()` | isOpen | ✅ | ✅ |  |
+| `C_Calendar.MassInviteCommunity(clubId, minLevel, maxLevel, [maxRankOrder])` |  | ✅ | ✅ |  |
+| `C_Calendar.MassInviteGuild(minLevel, maxLevel, maxRankOrder)` |  | ✅ | ✅ |  |
+| `C_Calendar.OpenCalendar()` |  | ✅ | ✅ |  |
+| `C_Calendar.OpenEvent(offsetMonths, monthDay, index)` | success | ✅ | ✅ |  |
+| `C_Calendar.RemoveEvent()` |  | ✅ | ✅ |  |
+| `C_Calendar.SetAbsMonth(month, year)` |  | ✅ | ✅ |  |
+| `C_Calendar.SetMonth(offsetMonths)` |  | ✅ | ✅ |  |
+| `C_Calendar.SetNextClubId([clubId])` |  | ✅ | ✅ |  |
+| `C_Calendar.UpdateEvent()` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -594,21 +596,21 @@ Flags: restricted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CALENDAR_ACTION_PENDING` | pending |  |
-| `CALENDAR_CLOSE_EVENT` |  |  |
-| `CALENDAR_EVENT_ALARM` | title, hour, minute |  |
-| `CALENDAR_NEW_EVENT` | isCopy |  |
-| `CALENDAR_OPEN_EVENT` | calendarType |  |
-| `CALENDAR_UPDATE_ERROR` | errorReason |  |
-| `CALENDAR_UPDATE_ERROR_WITH_COUNT` | errorReason, count |  |
-| `CALENDAR_UPDATE_ERROR_WITH_PLAYER_NAME` | errorReason, playerName |  |
-| `CALENDAR_UPDATE_EVENT` |  |  |
-| `CALENDAR_UPDATE_EVENT_LIST` |  | unique |
-| `CALENDAR_UPDATE_GUILD_EVENTS` |  |  |
-| `CALENDAR_UPDATE_INVITE_LIST` | hasCompleteList |  |
-| `CALENDAR_UPDATE_PENDING_INVITES` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CALENDAR_ACTION_PENDING` | pending | ✅ | ✅ |  |
+| `CALENDAR_CLOSE_EVENT` |  | ✅ | ✅ |  |
+| `CALENDAR_EVENT_ALARM` | title, hour, minute | ✅ | ✅ |  |
+| `CALENDAR_NEW_EVENT` | isCopy | ✅ | ✅ |  |
+| `CALENDAR_OPEN_EVENT` | calendarType | ✅ | ✅ |  |
+| `CALENDAR_UPDATE_ERROR` | errorReason | ✅ | ✅ |  |
+| `CALENDAR_UPDATE_ERROR_WITH_COUNT` | errorReason, count | ✅ | ✅ |  |
+| `CALENDAR_UPDATE_ERROR_WITH_PLAYER_NAME` | errorReason, playerName | ✅ | ✅ |  |
+| `CALENDAR_UPDATE_EVENT` |  | ✅ | ✅ |  |
+| `CALENDAR_UPDATE_EVENT_LIST` |  | ✅ | ✅ | unique |
+| `CALENDAR_UPDATE_GUILD_EVENTS` |  | ✅ | ✅ |  |
+| `CALENDAR_UPDATE_INVITE_LIST` | hasCompleteList | ✅ | ✅ |  |
+| `CALENDAR_UPDATE_PENDING_INVITES` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

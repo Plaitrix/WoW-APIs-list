@@ -1,37 +1,39 @@
 # PetJournalInfo (`C_PetJournal`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PetJournal.ClearHoveredBattlePet()` |  |  |
-| `C_PetJournal.ClearSearchFilter()` |  |  |
-| `C_PetJournal.DismissSummonedPet(petID)` |  |  |
-| `C_PetJournal.GetDisplayIDByIndex(speciesID, index)` | displayID |  |
-| `C_PetJournal.GetDisplayProbabilityByIndex(speciesID, index)` | displayProbability |  |
-| `C_PetJournal.GetNonBattlePetLinkByIndex(index)` | link |  |
-| `C_PetJournal.GetNumDisplays(speciesID)` | numDisplays |  |
-| `C_PetJournal.GetNumPetsInJournal(creatureID)` | maxAllowed, numPets |  |
-| `C_PetJournal.GetOwnedPetIDs()` | ownedPetIDs |  |
-| `C_PetJournal.GetPetAbilityInfo(abilityID)` | name, icon, petType |  |
-| `C_PetJournal.GetPetAbilityListTable(speciesID)` | info |  |
-| `C_PetJournal.GetPetInfoTableByPetID(petID)` | info |  |
-| `C_PetJournal.GetPetInfoTableBySpeciesID(speciesID)` | petInfo |  |
-| `C_PetJournal.GetPetLoadOutInfo(slot)` | petID, ability1ID, ability2ID, ability3ID, locked |  |
-| `C_PetJournal.GetPetSummonInfo(battlePetGUID)` | isSummonable, error, errorText |  |
-| `C_PetJournal.GetSearchFilter()` | filterText |  |
-| `C_PetJournal.HasFavoritePets()` | hasFavorites |  |
-| `C_PetJournal.IsCurrentlySummoned(petID)` | isSummoned |  |
-| `C_PetJournal.IsUsingDefaultFilters()` | isUsingDefaultFilters |  |
-| `C_PetJournal.PetIsSummonable(battlePetGUID)` | isSummonable |  |
-| `C_PetJournal.PetUsesRandomDisplay(speciesID)` | usesRandomDisplay |  |
-| `C_PetJournal.SetDefaultFilters()` |  |  |
-| `C_PetJournal.SetHoveredBattlePet(battlePetGUID)` |  |  |
-| `C_PetJournal.SetSearchFilter(filterText)` |  |  |
-| `C_PetJournal.SpellTargetBattlePet(battlePetGUID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PetJournal.ClearHoveredBattlePet()` |  | ✅ | ✅ |  |
+| `C_PetJournal.ClearSearchFilter()` |  | ✅ | ✅ |  |
+| `C_PetJournal.DismissSummonedPet(petID)` |  | ✅ | ✅ |  |
+| `C_PetJournal.GetDisplayIDByIndex(speciesID, index)` | displayID | ✅ | ✅ |  |
+| `C_PetJournal.GetDisplayProbabilityByIndex(speciesID, index)` | displayProbability | ✅ | ✅ |  |
+| `C_PetJournal.GetNonBattlePetLinkByIndex(index)` | link | ✅ | ✅ |  |
+| `C_PetJournal.GetNumDisplays(speciesID)` | numDisplays | ✅ | ✅ |  |
+| `C_PetJournal.GetNumPetsInJournal(creatureID)` | maxAllowed, numPets | ✅ | ✅ |  |
+| `C_PetJournal.GetOwnedPetIDs()` | ownedPetIDs | ✅ | ✅ |  |
+| `C_PetJournal.GetPetAbilityInfo(abilityID)` | name, icon, petType | ✅ | ✅ |  |
+| `C_PetJournal.GetPetAbilityListTable(speciesID)` | info | ✅ | ✅ |  |
+| `C_PetJournal.GetPetInfoTableByPetID(petID)` | info | ✅ | ✅ |  |
+| `C_PetJournal.GetPetInfoTableBySpeciesID(speciesID)` | petInfo | ✅ | ✅ |  |
+| `C_PetJournal.GetPetLoadOutInfo(slot)` | petID, ability1ID, ability2ID, ability3ID, locked | ✅ | ✅ |  |
+| `C_PetJournal.GetPetSummonInfo(battlePetGUID)` | isSummonable, error, errorText | ✅ | ✅ |  |
+| `C_PetJournal.GetSearchFilter()` | filterText | ✅ | ✅ |  |
+| `C_PetJournal.HasFavoritePets()` | hasFavorites | ✅ | ✅ |  |
+| `C_PetJournal.IsCurrentlySummoned(petID)` | isSummoned | ✅ | ✅ |  |
+| `C_PetJournal.IsUsingDefaultFilters()` | isUsingDefaultFilters | ✅ | ✅ |  |
+| `C_PetJournal.PetIsSummonable(battlePetGUID)` | isSummonable | ✅ | ✅ |  |
+| `C_PetJournal.PetUsesRandomDisplay(speciesID)` | usesRandomDisplay | ✅ | ✅ |  |
+| `C_PetJournal.SetDefaultFilters()` |  | ✅ | ✅ |  |
+| `C_PetJournal.SetHoveredBattlePet(battlePetGUID)` |  | ✅ | ✅ |  |
+| `C_PetJournal.SetSearchFilter(filterText)` |  | ✅ | ✅ |  |
+| `C_PetJournal.SpellTargetBattlePet(battlePetGUID)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -180,23 +182,23 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `BATTLEPET_FORCE_NAME_DECLENSION` | name, battlePetGUID |  |
-| `COMPANION_LEARNED` |  |  |
-| `COMPANION_UNLEARNED` |  |  |
-| `COMPANION_UPDATE` | companionType |  |
-| `NEW_PET_ADDED` | battlePetGUID |  |
-| `PET_JOURNAL_AUTO_SLOTTED_PET` | slotIndex, battlePetGUID |  |
-| `PET_JOURNAL_CAGE_FAILED` |  |  |
-| `PET_JOURNAL_LIST_UPDATE` |  | unique |
-| `PET_JOURNAL_NEW_BATTLE_SLOT` |  |  |
-| `PET_JOURNAL_PETS_HEALED` |  |  |
-| `PET_JOURNAL_PET_DELETED` | battlePetGUID |  |
-| `PET_JOURNAL_PET_RESTORED` | battlePetGUID |  |
-| `PET_JOURNAL_PET_REVOKED` | battlePetGUID |  |
-| `PET_JOURNAL_TRAP_LEVEL_SET` | trapLevel |  |
-| `UPDATE_SUMMONPETS_ACTION` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `BATTLEPET_FORCE_NAME_DECLENSION` | name, battlePetGUID | ✅ | ✅ |  |
+| `COMPANION_LEARNED` |  | ✅ | ✅ |  |
+| `COMPANION_UNLEARNED` |  | ✅ | ✅ |  |
+| `COMPANION_UPDATE` | companionType | ✅ | ✅ |  |
+| `NEW_PET_ADDED` | battlePetGUID | ✅ | ✅ |  |
+| `PET_JOURNAL_AUTO_SLOTTED_PET` | slotIndex, battlePetGUID | ✅ | ✅ |  |
+| `PET_JOURNAL_CAGE_FAILED` |  | ✅ | ✅ |  |
+| `PET_JOURNAL_LIST_UPDATE` |  | ✅ | ✅ | unique |
+| `PET_JOURNAL_NEW_BATTLE_SLOT` |  | ✅ | ✅ |  |
+| `PET_JOURNAL_PETS_HEALED` |  | ✅ | ✅ |  |
+| `PET_JOURNAL_PET_DELETED` | battlePetGUID | ✅ | ✅ |  |
+| `PET_JOURNAL_PET_RESTORED` | battlePetGUID | ✅ | ✅ |  |
+| `PET_JOURNAL_PET_REVOKED` | battlePetGUID | ✅ | ✅ |  |
+| `PET_JOURNAL_TRAP_LEVEL_SET` | trapLevel | ✅ | ✅ |  |
+| `UPDATE_SUMMONPETS_ACTION` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

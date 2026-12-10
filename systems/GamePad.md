@@ -1,37 +1,39 @@
 # GamePad (`C_GamePad`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_GamePad.AddSDLMapping(platform, mapping)` | success | restricted |
-| `C_GamePad.ApplyConfigs()` |  | restricted |
-| `C_GamePad.AxisIndexToConfigName(axisIndex)` | configName |  |
-| `C_GamePad.ButtonBindingToIndex(bindingName)` | buttonIndex |  |
-| `C_GamePad.ButtonIndexToBinding(buttonIndex)` | bindingName |  |
-| `C_GamePad.ButtonIndexToConfigName(buttonIndex)` | configName |  |
-| `C_GamePad.ClearLedColor()` |  |  |
-| `C_GamePad.DeleteConfig(configID)` |  | restricted |
-| `C_GamePad.GetActiveDeviceID()` | deviceID |  |
-| `C_GamePad.GetAllConfigIDs()` | configIDs |  |
-| `C_GamePad.GetAllDeviceIDs()` | deviceIDs |  |
-| `C_GamePad.GetAllowHoverEventsWithFreeLook()` | enabled |  |
-| `C_GamePad.GetCombinedDeviceID()` | deviceID |  |
-| `C_GamePad.GetConfig(configID)` | config |  |
-| `C_GamePad.GetDeviceMappedState([deviceID])` | state |  |
-| `C_GamePad.GetDeviceRawState(deviceID)` | rawState |  |
-| `C_GamePad.GetLedColor()` | color |  |
-| `C_GamePad.GetPowerLevel([deviceID])` | powerLevel |  |
-| `C_GamePad.IsEnabled()` | enabled |  |
-| `C_GamePad.SetAllowHoverEventsWithFreeLook(enable)` |  |  |
-| `C_GamePad.SetConfig(config)` |  | restricted |
-| `C_GamePad.SetLedColor(color)` |  |  |
-| `C_GamePad.SetVibration(vibrationType, intensity)` |  |  |
-| `C_GamePad.StickIndexToConfigName(stickIndex)` | configName |  |
-| `C_GamePad.StopVibration()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_GamePad.AddSDLMapping(platform, mapping)` | success | ✅ | ✅ | restricted |
+| `C_GamePad.ApplyConfigs()` |  | ✅ | ✅ | restricted |
+| `C_GamePad.AxisIndexToConfigName(axisIndex)` | configName | ✅ | ✅ |  |
+| `C_GamePad.ButtonBindingToIndex(bindingName)` | buttonIndex | ✅ | ✅ |  |
+| `C_GamePad.ButtonIndexToBinding(buttonIndex)` | bindingName | ✅ | ✅ |  |
+| `C_GamePad.ButtonIndexToConfigName(buttonIndex)` | configName | ✅ | ✅ |  |
+| `C_GamePad.ClearLedColor()` |  | ✅ | ✅ |  |
+| `C_GamePad.DeleteConfig(configID)` |  | ✅ | ✅ | restricted |
+| `C_GamePad.GetActiveDeviceID()` | deviceID | ✅ | ✅ |  |
+| `C_GamePad.GetAllConfigIDs()` | configIDs | ✅ | ✅ |  |
+| `C_GamePad.GetAllDeviceIDs()` | deviceIDs | ✅ | ✅ |  |
+| `C_GamePad.GetAllowHoverEventsWithFreeLook()` | enabled | ✅ | ✅ |  |
+| `C_GamePad.GetCombinedDeviceID()` | deviceID | ✅ | ✅ |  |
+| `C_GamePad.GetConfig(configID)` | config | ✅ | ✅ |  |
+| `C_GamePad.GetDeviceMappedState([deviceID])` | state | ✅ | ✅ |  |
+| `C_GamePad.GetDeviceRawState(deviceID)` | rawState | ✅ | ✅ |  |
+| `C_GamePad.GetLedColor()` | color | ✅ | ✅ |  |
+| `C_GamePad.GetPowerLevel([deviceID])` | powerLevel | ✅ | ✅ |  |
+| `C_GamePad.IsEnabled()` | enabled | ✅ | ✅ |  |
+| `C_GamePad.SetAllowHoverEventsWithFreeLook(enable)` |  | ✅ | ✅ |  |
+| `C_GamePad.SetConfig(config)` |  | ✅ | ✅ | restricted |
+| `C_GamePad.SetLedColor(color)` |  | ✅ | ✅ |  |
+| `C_GamePad.SetVibration(vibrationType, intensity)` |  | ✅ | ✅ |  |
+| `C_GamePad.StickIndexToConfigName(stickIndex)` | configName | ✅ | ✅ |  |
+| `C_GamePad.StopVibration()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -178,14 +180,14 @@ C_GamePad.StopVibration()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `GAME_PAD_ACTIVE_CHANGED` | isActive |  |
-| `GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED` | enabled |  |
-| `GAME_PAD_CONFIGS_CHANGED` |  |  |
-| `GAME_PAD_CONNECTED` |  |  |
-| `GAME_PAD_DISCONNECTED` |  |  |
-| `GAME_PAD_POWER_CHANGED` | powerLevel |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `GAME_PAD_ACTIVE_CHANGED` | isActive | ✅ | ✅ |  |
+| `GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED` | enabled | ✅ | ✅ |  |
+| `GAME_PAD_CONFIGS_CHANGED` |  | ✅ | ✅ |  |
+| `GAME_PAD_CONNECTED` |  | ✅ | ✅ |  |
+| `GAME_PAD_DISCONNECTED` |  | ✅ | ✅ |  |
+| `GAME_PAD_POWER_CHANGED` | powerLevel | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

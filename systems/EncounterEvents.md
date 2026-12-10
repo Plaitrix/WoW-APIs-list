@@ -1,20 +1,22 @@
 # EncounterEvents (`C_EncounterEvents`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_EncounterEvents.GetEventColor(encounterEventID, trigger)` | color |  |
-| `C_EncounterEvents.GetEventInfo(encounterEventID)` | encounterEventInfo |  |
-| `C_EncounterEvents.GetEventList()` | encounterEventIDs |  |
-| `C_EncounterEvents.GetEventSound(encounterEventID, trigger)` | sound |  |
-| `C_EncounterEvents.HasEventInfo(encounterEventID)` | exists |  |
-| `C_EncounterEvents.PlayEventSound(encounterEventID, trigger)` | handle |  |
-| `C_EncounterEvents.SetEventColor(encounterEventID, trigger, [color])` |  | no secret args |
-| `C_EncounterEvents.SetEventSound(encounterEventID, trigger, [sound])` |  | no secret args |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_EncounterEvents.GetEventColor(encounterEventID, trigger)` | color | ✅ | ✅ |  |
+| `C_EncounterEvents.GetEventInfo(encounterEventID)` | encounterEventInfo | ✅ | ✅ |  |
+| `C_EncounterEvents.GetEventList()` | encounterEventIDs | ✅ | ✅ |  |
+| `C_EncounterEvents.GetEventSound(encounterEventID, trigger)` | sound | ✅ | ✅ |  |
+| `C_EncounterEvents.HasEventInfo(encounterEventID)` | exists | ✅ | ✅ |  |
+| `C_EncounterEvents.PlayEventSound(encounterEventID, trigger)` | handle | ✅ | ✅ |  |
+| `C_EncounterEvents.SetEventColor(encounterEventID, trigger, [color])` |  | ✅ | ✅ | no secret args |
+| `C_EncounterEvents.SetEventSound(encounterEventID, trigger, [sound])` |  | ✅ | ✅ | no secret args |
 
 ### Signatures
 

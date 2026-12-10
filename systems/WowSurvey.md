@@ -1,14 +1,16 @@
 # WowSurvey (`C_WowSurvey`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_WowSurvey.OpenSurvey()` |  | restricted |
-| `C_WowSurvey.TriggerSurveyServe(deliveryMoment)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_WowSurvey.OpenSurvey()` |  | ✅ | ✅ | restricted |
+| `C_WowSurvey.TriggerSurveyServe(deliveryMoment)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -26,7 +28,7 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `SURVEY_DELIVERED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `SURVEY_DELIVERED` |  | ✅ | ✅ |  |
 

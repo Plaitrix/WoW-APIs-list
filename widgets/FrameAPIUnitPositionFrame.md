@@ -1,24 +1,26 @@
 # FrameAPIUnitPositionFrame (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AddUnit(unitTokenString, asset, [width], [height], [r], [g], [b], [a], [sublayer], [showFacing])` |  |  |
-| `ClearUnits()` |  |  |
-| `FinalizeUnits()` |  |  |
-| `GetMouseOverUnits()` | units |  |
-| `GetPlayerPingScale()` | scale |  |
-| `GetUiMapID()` | mapID |  |
-| `SetPlayerPingScale(scale)` |  |  |
-| `SetPlayerPingTexture(textureType, asset, width, height)` |  |  |
-| `SetUiMapID(mapID)` |  |  |
-| `SetUnitColor(unit, colorR, colorG, colorB, colorA)` |  |  |
-| `StartPlayerPing(duration, fadeDuration)` |  |  |
-| `StopPlayerPing()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AddUnit(unitTokenString, asset, [width], [height], [r], [g], [b], [a], [sublayer], [showFacing])` |  | ✅ | ✅ |  |
+| `ClearUnits()` |  | ✅ | ✅ |  |
+| `FinalizeUnits()` |  | ✅ | ✅ |  |
+| `GetMouseOverUnits()` | units | ✅ | ✅ |  |
+| `GetPlayerPingScale()` | scale | ✅ | ✅ |  |
+| `GetUiMapID()` | mapID | ✅ | ✅ |  |
+| `SetPlayerPingScale(scale)` |  | ✅ | ✅ |  |
+| `SetPlayerPingTexture(textureType, asset, width, height)` |  | ✅ | ✅ |  |
+| `SetUiMapID(mapID)` |  | ✅ | ✅ |  |
+| `SetUnitColor(unit, colorR, colorG, colorB, colorA)` |  | ✅ | ✅ |  |
+| `StartPlayerPing(duration, fadeDuration)` |  | ✅ | ✅ |  |
+| `StopPlayerPing()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

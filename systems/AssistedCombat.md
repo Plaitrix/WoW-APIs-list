@@ -1,16 +1,18 @@
 # AssistedCombat (`C_AssistedCombat`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AssistedCombat.GetActionSpell()` | spellID |  |
-| `C_AssistedCombat.GetNextCastSpell(checkForVisibleButton)` | spellID |  |
-| `C_AssistedCombat.GetRotationSpells()` | spellIDs |  |
-| `C_AssistedCombat.IsAvailable()` | isAvailable, failureReason |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AssistedCombat.GetActionSpell()` | spellID | ✅ | ✅ |  |
+| `C_AssistedCombat.GetNextCastSpell(checkForVisibleButton)` | spellID | ✅ | ✅ |  |
+| `C_AssistedCombat.GetRotationSpells()` | spellIDs | ✅ | ✅ |  |
+| `C_AssistedCombat.IsAvailable()` | isAvailable, failureReason | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -37,7 +39,7 @@ C_AssistedCombat.IsAvailable() -> isAvailable: bool, failureReason: string
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ASSISTED_COMBAT_ACTION_SPELL_CAST` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ASSISTED_COMBAT_ACTION_SPELL_CAST` |  | ✅ | ✅ |  |
 

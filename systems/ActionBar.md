@@ -1,91 +1,93 @@
 # ActionBar (`C_ActionBar`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ActionBar.EnableActionCombatActionRangeCheck(actionID, enable)` |  |  |
-| `C_ActionBar.EnableActionRangeCheck(actionID, enable)` |  |  |
-| `C_ActionBar.EnterActionButton(actionID)` |  |  |
-| `C_ActionBar.FindAssistedCombatActionButtons(setToSearch)` | slots |  |
-| `C_ActionBar.FindFlyoutActionButtons(flyoutID, setToSearch)` | slots |  |
-| `C_ActionBar.FindPetActionButtons(petActionID, setToSearch)` | slots |  |
-| `C_ActionBar.FindSpellActionButtons(spellID, setToSearch)` | slots | secret args ok |
-| `C_ActionBar.ForceUpdateAction(slotID, suppressEvents)` |  |  |
-| `C_ActionBar.GetActionAutocast(actionID)` | autocastAllowed, autocastEnabled |  |
-| `C_ActionBar.GetActionBarPage()` | currentPage |  |
-| `C_ActionBar.GetActionChargeDuration(actionID)` | duration |  |
-| `C_ActionBar.GetActionCharges(actionID)` | chargeInfo | secret when cooldowns restricted |
-| `C_ActionBar.GetActionCooldown(actionID)` | cooldownInfo | secret when cooldowns restricted |
-| `C_ActionBar.GetActionCooldownDuration(actionID, ignoreGCD)` | duration |  |
-| `C_ActionBar.GetActionDisplayCount(actionID, maxDisplayCount, replacementString)` | displayCount | secret when cooldowns restricted |
-| `C_ActionBar.GetActionLossOfControlCooldownDuration(actionID)` | duration |  |
-| `C_ActionBar.GetActionLossOfControlCooldownInfo(actionID)` | lossOfControlInfo | secret when cooldowns restricted |
-| `C_ActionBar.GetActionText(actionID)` | text |  |
-| `C_ActionBar.GetActionTexture(actionID)` | textureFileID |  |
-| `C_ActionBar.GetActionUseCount(actionID)` | count | secret when cooldowns restricted |
-| `C_ActionBar.GetBonusBarIndex()` | bonusBarIndex |  |
-| `C_ActionBar.GetBonusBarIndexForSlot(slotID)` | bonusBarIndex |  |
-| `C_ActionBar.GetBonusBarOffset()` | bonusBarOffset |  |
-| `C_ActionBar.GetExtraBarIndex()` | extraBarIndex |  |
-| `C_ActionBar.GetItemActionOnEquipSpellID(actionID)` | onEquipSpellID |  |
-| `C_ActionBar.GetMultiCastBarIndex()` | multiCastBarIndex |  |
-| `C_ActionBar.GetOverrideBarIndex()` | overrideBarIndex |  |
-| `C_ActionBar.GetOverrideBarSkin()` | textureFileID |  |
-| `C_ActionBar.GetPetActionPetBarIndices(petActionID, setToSearch)` | slots |  |
-| `C_ActionBar.GetProfessionQuality(actionID)` | quality |  |
-| `C_ActionBar.GetProfessionQualityInfo(actionID)` | info |  |
-| `C_ActionBar.GetSpell(actionID)` | spellID |  |
-| `C_ActionBar.GetSpellTypeRestrictionForAction(actionID)` | restrictionType |  |
-| `C_ActionBar.GetTempShapeshiftBarIndex()` | tempShapeshiftBarIndex |  |
-| `C_ActionBar.GetVehicleBarIndex()` | vehicleBarIndex |  |
-| `C_ActionBar.GetWoWHackUltimateProgressPercent()` | percent |  |
-| `C_ActionBar.HasAction(actionID)` | hasAction |  |
-| `C_ActionBar.HasAssistedCombatActionButtons(setToSearch)` | hasButtons |  |
-| `C_ActionBar.HasBonusActionBar()` | hasBonusActionBar |  |
-| `C_ActionBar.HasExtraActionBar()` | hasExtraActionBar |  |
-| `C_ActionBar.HasFlyoutActionButtons(flyoutID, setToSearch)` | hasFlyoutActionButtons |  |
-| `C_ActionBar.HasOverrideActionBar()` | hasOverrideActionBar |  |
-| `C_ActionBar.HasPetActionButtons(petActionID, setToSearch)` | hasPetActionButtons |  |
-| `C_ActionBar.HasPetActionPetBarIndices(petActionID, setToSearch)` | hasPetActionPetBarIndices |  |
-| `C_ActionBar.HasRangeRequirements(actionID)` | hasRangeRequirements |  |
-| `C_ActionBar.HasSpellActionButtons(spellID, setToSearch)` | hasSpellActionButtons | secret args ok |
-| `C_ActionBar.HasTempShapeshiftActionBar()` | hasTempShapeshiftActionBar |  |
-| `C_ActionBar.HasVehicleActionBar()` | hasVehicleActionBar |  |
-| `C_ActionBar.IsActionInRange(actionID, [target])` | isInRange |  |
-| `C_ActionBar.IsAssistedCombatAction(slotID)` | isAssistedCombatAction |  |
-| `C_ActionBar.IsAttackAction(actionID)` | isAttackAction |  |
-| `C_ActionBar.IsAutoCastPetAction(slotID)` | isAutoCastPetAction |  |
-| `C_ActionBar.IsAutoRepeatAction(actionID)` | isAutoRepeatAction |  |
-| `C_ActionBar.IsConsumableAction(actionID)` | isConsumableAction |  |
-| `C_ActionBar.IsCurrentAction(actionID)` | isCurrentAction |  |
-| `C_ActionBar.IsEnabledAutoCastPetAction(slotID)` | isEnabledAutoCastPetAction |  |
-| `C_ActionBar.IsEquippedAction(actionID)` | isEquippedAction |  |
-| `C_ActionBar.IsEquippedGearOutfitAction(slotID)` | isEquippedGearOutfitAction |  |
-| `C_ActionBar.IsHarmfulAction(actionID, useNeutral)` | isHarmful |  |
-| `C_ActionBar.IsHelpfulAction(actionID, useNeutral)` | isHelpful |  |
-| `C_ActionBar.IsHighestSpellRank(spellID)` | isHighestRank |  |
-| `C_ActionBar.IsInterruptAction(slotID)` | isInterruptAction |  |
-| `C_ActionBar.IsItemAction(actionID)` | isItemAction |  |
-| `C_ActionBar.IsMacroActionWithShowTooltip(actionID)` | isMacroActionWithShowTooltip |  |
-| `C_ActionBar.IsOnBarOrSpecialBar(spellID, setToSearch)` | isOnBarOrSpecialBar | secret args ok |
-| `C_ActionBar.IsPossessBarVisible()` | isPossessBarVisible |  |
-| `C_ActionBar.IsStackableAction(actionID)` | isStackableAction |  |
-| `C_ActionBar.IsUsableAction(actionID)` | isUsable, isLackingResources |  |
-| `C_ActionBar.LeaveActionButton(actionID)` |  |  |
-| `C_ActionBar.PutActionInSlot(slotID)` |  |  |
-| `C_ActionBar.RegisterActionUIButton(checkboxFrame, actionID, cooldownFrame)` |  |  |
-| `C_ActionBar.SetActionBarPage(pageIndex)` |  |  |
-| `C_ActionBar.ShouldOverrideBarShowHealthBar()` | showHealthBar |  |
-| `C_ActionBar.ShouldOverrideBarShowManaBar()` | showManaBar |  |
-| `C_ActionBar.ShouldShowKeyring()` | isKeyringEnabled |  |
-| `C_ActionBar.SpellMatchesActionSpellTypeRestriction(spellID, actionID)` | actionMatchesSpellTypeRestriction |  |
-| `C_ActionBar.ToggleAutoCastPetAction(slotID)` |  |  |
-| `C_ActionBar.UnregisterActionUIButton(checkboxFrame)` |  |  |
-| `C_ActionBar.UsesActionText(actionID)` | usesActionText |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ActionBar.EnableActionCombatActionRangeCheck(actionID, enable)` |  | ✅ | ❌ |  |
+| `C_ActionBar.EnableActionRangeCheck(actionID, enable)` |  | ✅ | ✅ |  |
+| `C_ActionBar.EnterActionButton(actionID)` |  | ✅ | ❌ |  |
+| `C_ActionBar.FindAssistedCombatActionButtons(setToSearch)` | slots | ✅ | ✅ |  |
+| `C_ActionBar.FindFlyoutActionButtons(flyoutID, setToSearch)` | slots | ✅ | ✅ |  |
+| `C_ActionBar.FindPetActionButtons(petActionID, setToSearch)` | slots | ✅ | ✅ |  |
+| `C_ActionBar.FindSpellActionButtons(spellID, setToSearch)` | slots | ✅ | ✅ | secret args ok |
+| `C_ActionBar.ForceUpdateAction(slotID, suppressEvents)` |  | ✅ | ✅ |  |
+| `C_ActionBar.GetActionAutocast(actionID)` | autocastAllowed, autocastEnabled | ✅ | ✅ |  |
+| `C_ActionBar.GetActionBarPage()` | currentPage | ✅ | ✅ |  |
+| `C_ActionBar.GetActionChargeDuration(actionID)` | duration | ✅ | ✅ |  |
+| `C_ActionBar.GetActionCharges(actionID)` | chargeInfo | ✅ | ✅ | secret when cooldowns restricted |
+| `C_ActionBar.GetActionCooldown(actionID)` | cooldownInfo | ✅ | ✅ | secret when cooldowns restricted |
+| `C_ActionBar.GetActionCooldownDuration(actionID, ignoreGCD)` | duration | ✅ | ✅ |  |
+| `C_ActionBar.GetActionDisplayCount(actionID, maxDisplayCount, replacementString)` | displayCount | ✅ | ✅ | secret when cooldowns restricted |
+| `C_ActionBar.GetActionLossOfControlCooldownDuration(actionID)` | duration | ✅ | ✅ |  |
+| `C_ActionBar.GetActionLossOfControlCooldownInfo(actionID)` | lossOfControlInfo | ✅ | ✅ | secret when cooldowns restricted |
+| `C_ActionBar.GetActionText(actionID)` | text | ✅ | ✅ |  |
+| `C_ActionBar.GetActionTexture(actionID)` | textureFileID | ✅ | ✅ |  |
+| `C_ActionBar.GetActionUseCount(actionID)` | count | ✅ | ✅ | secret when cooldowns restricted |
+| `C_ActionBar.GetBonusBarIndex()` | bonusBarIndex | ✅ | ✅ |  |
+| `C_ActionBar.GetBonusBarIndexForSlot(slotID)` | bonusBarIndex | ✅ | ✅ |  |
+| `C_ActionBar.GetBonusBarOffset()` | bonusBarOffset | ✅ | ✅ |  |
+| `C_ActionBar.GetExtraBarIndex()` | extraBarIndex | ✅ | ✅ |  |
+| `C_ActionBar.GetItemActionOnEquipSpellID(actionID)` | onEquipSpellID | ✅ | ✅ |  |
+| `C_ActionBar.GetMultiCastBarIndex()` | multiCastBarIndex | ✅ | ✅ |  |
+| `C_ActionBar.GetOverrideBarIndex()` | overrideBarIndex | ✅ | ✅ |  |
+| `C_ActionBar.GetOverrideBarSkin()` | textureFileID | ✅ | ✅ |  |
+| `C_ActionBar.GetPetActionPetBarIndices(petActionID, setToSearch)` | slots | ✅ | ✅ |  |
+| `C_ActionBar.GetProfessionQuality(actionID)` | quality | ✅ | ✅ |  |
+| `C_ActionBar.GetProfessionQualityInfo(actionID)` | info | ✅ | ✅ |  |
+| `C_ActionBar.GetSpell(actionID)` | spellID | ✅ | ✅ |  |
+| `C_ActionBar.GetSpellTypeRestrictionForAction(actionID)` | restrictionType | ✅ | ❌ |  |
+| `C_ActionBar.GetTempShapeshiftBarIndex()` | tempShapeshiftBarIndex | ✅ | ✅ |  |
+| `C_ActionBar.GetVehicleBarIndex()` | vehicleBarIndex | ✅ | ✅ |  |
+| `C_ActionBar.GetWoWHackUltimateProgressPercent()` | percent | ✅ | ❌ |  |
+| `C_ActionBar.HasAction(actionID)` | hasAction | ✅ | ✅ |  |
+| `C_ActionBar.HasAssistedCombatActionButtons(setToSearch)` | hasButtons | ✅ | ✅ |  |
+| `C_ActionBar.HasBonusActionBar()` | hasBonusActionBar | ✅ | ✅ |  |
+| `C_ActionBar.HasExtraActionBar()` | hasExtraActionBar | ✅ | ✅ |  |
+| `C_ActionBar.HasFlyoutActionButtons(flyoutID, setToSearch)` | hasFlyoutActionButtons | ✅ | ✅ |  |
+| `C_ActionBar.HasOverrideActionBar()` | hasOverrideActionBar | ✅ | ✅ |  |
+| `C_ActionBar.HasPetActionButtons(petActionID, setToSearch)` | hasPetActionButtons | ✅ | ✅ |  |
+| `C_ActionBar.HasPetActionPetBarIndices(petActionID, setToSearch)` | hasPetActionPetBarIndices | ✅ | ✅ |  |
+| `C_ActionBar.HasRangeRequirements(actionID)` | hasRangeRequirements | ✅ | ✅ |  |
+| `C_ActionBar.HasSpellActionButtons(spellID, setToSearch)` | hasSpellActionButtons | ✅ | ✅ | secret args ok |
+| `C_ActionBar.HasTempShapeshiftActionBar()` | hasTempShapeshiftActionBar | ✅ | ✅ |  |
+| `C_ActionBar.HasVehicleActionBar()` | hasVehicleActionBar | ✅ | ✅ |  |
+| `C_ActionBar.IsActionInRange(actionID, [target])` | isInRange | ✅ | ✅ |  |
+| `C_ActionBar.IsAssistedCombatAction(slotID)` | isAssistedCombatAction | ✅ | ✅ |  |
+| `C_ActionBar.IsAttackAction(actionID)` | isAttackAction | ✅ | ✅ |  |
+| `C_ActionBar.IsAutoCastPetAction(slotID)` | isAutoCastPetAction | ✅ | ✅ |  |
+| `C_ActionBar.IsAutoRepeatAction(actionID)` | isAutoRepeatAction | ✅ | ✅ |  |
+| `C_ActionBar.IsConsumableAction(actionID)` | isConsumableAction | ✅ | ✅ |  |
+| `C_ActionBar.IsCurrentAction(actionID)` | isCurrentAction | ✅ | ✅ |  |
+| `C_ActionBar.IsEnabledAutoCastPetAction(slotID)` | isEnabledAutoCastPetAction | ✅ | ✅ |  |
+| `C_ActionBar.IsEquippedAction(actionID)` | isEquippedAction | ✅ | ✅ |  |
+| `C_ActionBar.IsEquippedGearOutfitAction(slotID)` | isEquippedGearOutfitAction | ✅ | ✅ |  |
+| `C_ActionBar.IsHarmfulAction(actionID, useNeutral)` | isHarmful | ✅ | ✅ |  |
+| `C_ActionBar.IsHelpfulAction(actionID, useNeutral)` | isHelpful | ✅ | ✅ |  |
+| `C_ActionBar.IsHighestSpellRank(spellID)` | isHighestRank | ✅ | ✅ |  |
+| `C_ActionBar.IsInterruptAction(slotID)` | isInterruptAction | ✅ | ✅ |  |
+| `C_ActionBar.IsItemAction(actionID)` | isItemAction | ✅ | ✅ |  |
+| `C_ActionBar.IsMacroActionWithShowTooltip(actionID)` | isMacroActionWithShowTooltip | ✅ | ✅ |  |
+| `C_ActionBar.IsOnBarOrSpecialBar(spellID, setToSearch)` | isOnBarOrSpecialBar | ✅ | ✅ | secret args ok |
+| `C_ActionBar.IsPossessBarVisible()` | isPossessBarVisible | ✅ | ✅ |  |
+| `C_ActionBar.IsStackableAction(actionID)` | isStackableAction | ✅ | ✅ |  |
+| `C_ActionBar.IsUsableAction(actionID)` | isUsable, isLackingResources | ✅ | ✅ |  |
+| `C_ActionBar.LeaveActionButton(actionID)` |  | ✅ | ❌ |  |
+| `C_ActionBar.PutActionInSlot(slotID)` |  | ✅ | ✅ |  |
+| `C_ActionBar.RegisterActionUIButton(checkboxFrame, actionID, cooldownFrame)` |  | ✅ | ✅ |  |
+| `C_ActionBar.SetActionBarPage(pageIndex)` |  | ✅ | ✅ |  |
+| `C_ActionBar.ShouldOverrideBarShowHealthBar()` | showHealthBar | ✅ | ✅ |  |
+| `C_ActionBar.ShouldOverrideBarShowManaBar()` | showManaBar | ✅ | ✅ |  |
+| `C_ActionBar.ShouldShowKeyring()` | isKeyringEnabled | ✅ | ✅ |  |
+| `C_ActionBar.SpellMatchesActionSpellTypeRestriction(spellID, actionID)` | actionMatchesSpellTypeRestriction | ✅ | ❌ |  |
+| `C_ActionBar.ToggleAutoCastPetAction(slotID)` |  | ✅ | ✅ |  |
+| `C_ActionBar.UnregisterActionUIButton(checkboxFrame)` |  | ✅ | ✅ |  |
+| `C_ActionBar.UsesActionText(actionID)` | usesActionText | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -94,6 +96,7 @@
 ```lua
 C_ActionBar.EnableActionCombatActionRangeCheck(actionID: luaIndex, enable: bool)
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_ActionBar.EnableActionRangeCheck
@@ -107,6 +110,7 @@ Flags: secret args only when untainted
 ```lua
 C_ActionBar.EnterActionButton(actionID: luaIndex)
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_ActionBar.FindAssistedCombatActionButtons
@@ -287,6 +291,7 @@ Flags: secret args only when untainted
 ```lua
 C_ActionBar.GetSpellTypeRestrictionForAction(actionID: luaIndex) -> restrictionType: ActionBarSpellTypeRestriction
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_ActionBar.GetTempShapeshiftBarIndex
@@ -304,6 +309,7 @@ C_ActionBar.GetVehicleBarIndex() -> vehicleBarIndex: luaIndex
 ```lua
 C_ActionBar.GetWoWHackUltimateProgressPercent() -> percent: number
 ```
+Not in Forever.
 
 #### C_ActionBar.HasAction
 > Returns true if an actionbar slot is populated with an action.
@@ -499,6 +505,7 @@ Flags: secret args only when untainted
 ```lua
 C_ActionBar.LeaveActionButton(actionID: luaIndex)
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_ActionBar.PutActionInSlot
@@ -538,6 +545,7 @@ C_ActionBar.ShouldShowKeyring() -> isKeyringEnabled: bool
 ```lua
 C_ActionBar.SpellMatchesActionSpellTypeRestriction(spellID: number, actionID: luaIndex) -> actionMatchesSpellTypeRestriction: bool
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_ActionBar.ToggleAutoCastPetAction
@@ -560,25 +568,25 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ACTIONBAR_HIDEGRID` |  |  |
-| `ACTIONBAR_PAGE_CHANGED` |  |  |
-| `ACTIONBAR_SHOWGRID` |  |  |
-| `ACTIONBAR_SHOW_BOTTOMLEFT` |  |  |
-| `ACTIONBAR_SLOT_CHANGED` | slot |  |
-| `ACTIONBAR_UPDATE_COOLDOWN` |  | unique |
-| `ACTIONBAR_UPDATE_STATE` |  | unique |
-| `ACTIONBAR_UPDATE_USABLE` |  | unique |
-| `ACTION_COMBAT_ACTION_RANGE_CHECK_UPDATE` | slot, isInRange, checksRange |  |
-| `ACTION_RANGE_CHECK_UPDATE` | slot, isInRange, checksRange |  |
-| `ACTION_USABLE_CHANGED` | changes |  |
-| `PET_BAR_UPDATE` |  |  |
-| `ULTIMATE_PROGRESS_CHANGED` |  |  |
-| `UPDATE_BONUS_ACTIONBAR` |  | unique |
-| `UPDATE_EXTRA_ACTIONBAR` |  | unique |
-| `UPDATE_MULTI_CAST_ACTIONBAR` |  | unique |
-| `UPDATE_OVERRIDE_ACTIONBAR` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ACTIONBAR_HIDEGRID` |  | ✅ | ✅ |  |
+| `ACTIONBAR_PAGE_CHANGED` |  | ✅ | ✅ |  |
+| `ACTIONBAR_SHOWGRID` |  | ✅ | ✅ |  |
+| `ACTIONBAR_SHOW_BOTTOMLEFT` |  | ✅ | ✅ |  |
+| `ACTIONBAR_SLOT_CHANGED` | slot | ✅ | ✅ |  |
+| `ACTIONBAR_UPDATE_COOLDOWN` |  | ✅ | ✅ | unique |
+| `ACTIONBAR_UPDATE_STATE` |  | ✅ | ✅ | unique |
+| `ACTIONBAR_UPDATE_USABLE` |  | ✅ | ✅ | unique |
+| `ACTION_COMBAT_ACTION_RANGE_CHECK_UPDATE` | slot, isInRange, checksRange | ✅ | ❌ |  |
+| `ACTION_RANGE_CHECK_UPDATE` | slot, isInRange, checksRange | ✅ | ✅ |  |
+| `ACTION_USABLE_CHANGED` | changes | ✅ | ✅ |  |
+| `PET_BAR_UPDATE` |  | ✅ | ✅ |  |
+| `ULTIMATE_PROGRESS_CHANGED` |  | ✅ | ❌ |  |
+| `UPDATE_BONUS_ACTIONBAR` |  | ✅ | ✅ | unique |
+| `UPDATE_EXTRA_ACTIONBAR` |  | ✅ | ✅ | unique |
+| `UPDATE_MULTI_CAST_ACTIONBAR` |  | ✅ | ✅ | unique |
+| `UPDATE_OVERRIDE_ACTIONBAR` |  | ✅ | ✅ | unique |
 
 ## Tables (enums and structures)
 
@@ -591,6 +599,7 @@ Flags: secret args only when untainted
 | `All` | ActionBarSet | = 3 |
 
 ### ActionBarSpellTypeRestriction (Enumeration)
+Retail ✅ · Forever ❌
 | Field | Type | Notes |
 |---|---|---|
 | `None` | ActionBarSpellTypeRestriction | = 0 |

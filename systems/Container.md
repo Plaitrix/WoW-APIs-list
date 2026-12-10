@@ -1,60 +1,61 @@
 # Container (`C_Container`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes
-- **Forever full check (2026-12-10):** 47 functions, 17 events, 5 tables. Identical to Retail.
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Container.CalculateTotalNumberOfFreeBagSlots()` | totalFreeSlots |  |
-| `C_Container.ContainerIDToInventoryID(containerID)` | inventoryID |  |
-| `C_Container.ContainerRefundItemPurchase(containerIndex, slotIndex, isEquipped)` |  |  |
-| `C_Container.GetBackpackAutosortDisabled()` | isDisabled |  |
-| `C_Container.GetBackpackSellJunkDisabled()` | isDisabled |  |
-| `C_Container.GetBagName(bagIndex)` | name |  |
-| `C_Container.GetBagSlotFlag(bagIndex, flag)` | isSet |  |
-| `C_Container.GetBankAutosortDisabled()` | isDisabled |  |
-| `C_Container.GetContainerFreeSlots(containerIndex)` | freeSlots |  |
-| `C_Container.GetContainerItemCooldown(containerIndex, slotIndex)` | startTime, duration, enable |  |
-| `C_Container.GetContainerItemDurability(containerIndex, slotIndex)` | durability, maxDurability |  |
-| `C_Container.GetContainerItemEquipmentSetInfo(containerIndex, slotIndex)` | inSet, setList |  |
-| `C_Container.GetContainerItemID(containerIndex, slotIndex)` | containerID |  |
-| `C_Container.GetContainerItemInfo(containerIndex, slotIndex)` | containerInfo |  |
-| `C_Container.GetContainerItemLink(containerIndex, slotIndex)` | itemLink |  |
-| `C_Container.GetContainerItemPurchaseCurrency(containerIndex, slotIndex, itemIndex, isEquipped)` | currencyInfo |  |
-| `C_Container.GetContainerItemPurchaseInfo(containerIndex, slotIndex, isEquipped)` | info |  |
-| `C_Container.GetContainerItemPurchaseItem(containerIndex, slotIndex, itemIndex, isEquipped)` | itemInfo |  |
-| `C_Container.GetContainerItemQuestInfo(containerIndex, slotIndex)` | questInfo |  |
-| `C_Container.GetContainerNumFreeSlots(bagIndex)` | numFreeSlots, bagFamily |  |
-| `C_Container.GetContainerNumSlots(containerIndex)` | numSlots |  |
-| `C_Container.GetInsertItemsLeftToRight()` | isEnabled |  |
-| `C_Container.GetItemCooldown(itemID)` | startTime, duration, enable |  |
-| `C_Container.GetMaxArenaCurrency()` | maxCurrency |  |
-| `C_Container.GetSortBagsRightToLeft()` | isEnabled |  |
-| `C_Container.HasContainerItem(containerIndex, slotIndex)` | hasItem |  |
-| `C_Container.IsBattlePayItem(containerIndex, slotIndex)` | isBattlePayItem |  |
-| `C_Container.IsContainerFiltered(containerIndex)` | isFiltered |  |
-| `C_Container.PickupContainerItem(containerIndex, slotIndex)` |  |  |
-| `C_Container.PlayerHasHearthstone()` | itemID |  |
-| `C_Container.SetBackpackAutosortDisabled(disable)` |  |  |
-| `C_Container.SetBackpackSellJunkDisabled(disable)` |  |  |
-| `C_Container.SetBagPortraitTexture(texture, bagIndex)` |  |  |
-| `C_Container.SetBagSlotFlag(bagIndex, flag, isSet)` |  |  |
-| `C_Container.SetBankAutosortDisabled(disable)` |  |  |
-| `C_Container.SetInsertItemsLeftToRight(enable)` |  |  |
-| `C_Container.SetItemSearch(searchString)` |  |  |
-| `C_Container.SetSortBagsRightToLeft(enable)` |  |  |
-| `C_Container.ShowContainerSellCursor(containerIndex, slotIndex)` |  |  |
-| `C_Container.SocketContainerItem(containerIndex, slotIndex)` | success |  |
-| `C_Container.SortAccountBankBags()` |  |  |
-| `C_Container.SortBags()` |  |  |
-| `C_Container.SortBank(bankType)` |  |  |
-| `C_Container.SortBankBags()` |  |  |
-| `C_Container.SplitContainerItem(containerIndex, slotIndex, amount)` |  |  |
-| `C_Container.UseContainerItem(containerIndex, slotIndex, [unitToken], [bankType], reagentBankOpen)` |  |  |
-| `C_Container.UseHearthstone()` | used |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Container.CalculateTotalNumberOfFreeBagSlots()` | totalFreeSlots | ✅ | ✅ |  |
+| `C_Container.ContainerIDToInventoryID(containerID)` | inventoryID | ✅ | ✅ |  |
+| `C_Container.ContainerRefundItemPurchase(containerIndex, slotIndex, isEquipped)` |  | ✅ | ✅ |  |
+| `C_Container.GetBackpackAutosortDisabled()` | isDisabled | ✅ | ✅ |  |
+| `C_Container.GetBackpackSellJunkDisabled()` | isDisabled | ✅ | ✅ |  |
+| `C_Container.GetBagName(bagIndex)` | name | ✅ | ✅ |  |
+| `C_Container.GetBagSlotFlag(bagIndex, flag)` | isSet | ✅ | ✅ |  |
+| `C_Container.GetBankAutosortDisabled()` | isDisabled | ✅ | ✅ |  |
+| `C_Container.GetContainerFreeSlots(containerIndex)` | freeSlots | ✅ | ✅ |  |
+| `C_Container.GetContainerItemCooldown(containerIndex, slotIndex)` | startTime, duration, enable | ✅ | ✅ |  |
+| `C_Container.GetContainerItemDurability(containerIndex, slotIndex)` | durability, maxDurability | ✅ | ✅ |  |
+| `C_Container.GetContainerItemEquipmentSetInfo(containerIndex, slotIndex)` | inSet, setList | ✅ | ✅ |  |
+| `C_Container.GetContainerItemID(containerIndex, slotIndex)` | containerID | ✅ | ✅ |  |
+| `C_Container.GetContainerItemInfo(containerIndex, slotIndex)` | containerInfo | ✅ | ✅ |  |
+| `C_Container.GetContainerItemLink(containerIndex, slotIndex)` | itemLink | ✅ | ✅ |  |
+| `C_Container.GetContainerItemPurchaseCurrency(containerIndex, slotIndex, itemIndex, isEquipped)` | currencyInfo | ✅ | ✅ |  |
+| `C_Container.GetContainerItemPurchaseInfo(containerIndex, slotIndex, isEquipped)` | info | ✅ | ✅ |  |
+| `C_Container.GetContainerItemPurchaseItem(containerIndex, slotIndex, itemIndex, isEquipped)` | itemInfo | ✅ | ✅ |  |
+| `C_Container.GetContainerItemQuestInfo(containerIndex, slotIndex)` | questInfo | ✅ | ✅ |  |
+| `C_Container.GetContainerNumFreeSlots(bagIndex)` | numFreeSlots, bagFamily | ✅ | ✅ |  |
+| `C_Container.GetContainerNumSlots(containerIndex)` | numSlots | ✅ | ✅ |  |
+| `C_Container.GetInsertItemsLeftToRight()` | isEnabled | ✅ | ✅ |  |
+| `C_Container.GetItemCooldown(itemID)` | startTime, duration, enable | ✅ | ✅ |  |
+| `C_Container.GetMaxArenaCurrency()` | maxCurrency | ✅ | ✅ |  |
+| `C_Container.GetSortBagsRightToLeft()` | isEnabled | ✅ | ✅ |  |
+| `C_Container.HasContainerItem(containerIndex, slotIndex)` | hasItem | ✅ | ✅ |  |
+| `C_Container.IsBattlePayItem(containerIndex, slotIndex)` | isBattlePayItem | ✅ | ✅ |  |
+| `C_Container.IsContainerFiltered(containerIndex)` | isFiltered | ✅ | ✅ |  |
+| `C_Container.PickupContainerItem(containerIndex, slotIndex)` |  | ✅ | ✅ |  |
+| `C_Container.PlayerHasHearthstone()` | itemID | ✅ | ✅ |  |
+| `C_Container.SetBackpackAutosortDisabled(disable)` |  | ✅ | ✅ |  |
+| `C_Container.SetBackpackSellJunkDisabled(disable)` |  | ✅ | ✅ |  |
+| `C_Container.SetBagPortraitTexture(texture, bagIndex)` |  | ✅ | ✅ |  |
+| `C_Container.SetBagSlotFlag(bagIndex, flag, isSet)` |  | ✅ | ✅ |  |
+| `C_Container.SetBankAutosortDisabled(disable)` |  | ✅ | ✅ |  |
+| `C_Container.SetInsertItemsLeftToRight(enable)` |  | ✅ | ✅ |  |
+| `C_Container.SetItemSearch(searchString)` |  | ✅ | ✅ |  |
+| `C_Container.SetSortBagsRightToLeft(enable)` |  | ✅ | ✅ |  |
+| `C_Container.ShowContainerSellCursor(containerIndex, slotIndex)` |  | ✅ | ✅ |  |
+| `C_Container.SocketContainerItem(containerIndex, slotIndex)` | success | ✅ | ✅ |  |
+| `C_Container.SortAccountBankBags()` |  | ✅ | ✅ |  |
+| `C_Container.SortBags()` |  | ✅ | ✅ |  |
+| `C_Container.SortBank(bankType)` |  | ✅ | ✅ |  |
+| `C_Container.SortBankBags()` |  | ✅ | ✅ |  |
+| `C_Container.SplitContainerItem(containerIndex, slotIndex, amount)` |  | ✅ | ✅ |  |
+| `C_Container.UseContainerItem(containerIndex, slotIndex, [unitToken], [bankType], reagentBankOpen)` |  | ✅ | ✅ |  |
+| `C_Container.UseHearthstone()` | used | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -330,25 +331,25 @@ C_Container.UseHearthstone() -> used: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `BAG_CLOSED` | bagID |  |
-| `BAG_CONTAINER_UPDATE` |  |  |
-| `BAG_NEW_ITEMS_UPDATED` |  |  |
-| `BAG_OPEN` | bagID |  |
-| `BAG_OVERFLOW_WITH_FULL_INVENTORY` |  |  |
-| `BAG_SLOT_FLAGS_UPDATED` | slot |  |
-| `BAG_UPDATE` | bagID |  |
-| `BAG_UPDATE_COOLDOWN` |  | unique |
-| `BAG_UPDATE_DELAYED` |  | unique |
-| `EQUIP_BIND_REFUNDABLE_CONFIRM` | slot, itemLocation |  |
-| `EQUIP_BIND_TRADEABLE_CONFIRM` | slot, itemLocation |  |
-| `EXPAND_BAG_BAR_CHANGED` | expandBagBar |  |
-| `INVENTORY_SEARCH_UPDATE` |  |  |
-| `ITEM_LOCKED` | bagOrSlotIndex, slotIndex |  |
-| `ITEM_LOCK_CHANGED` | bagOrSlotIndex, slotIndex |  |
-| `ITEM_UNLOCKED` | bagOrSlotIndex, slotIndex |  |
-| `USE_COMBINED_BAGS_CHANGED` | useCombinedBags |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `BAG_CLOSED` | bagID | ✅ | ✅ |  |
+| `BAG_CONTAINER_UPDATE` |  | ✅ | ✅ |  |
+| `BAG_NEW_ITEMS_UPDATED` |  | ✅ | ✅ |  |
+| `BAG_OPEN` | bagID | ✅ | ✅ |  |
+| `BAG_OVERFLOW_WITH_FULL_INVENTORY` |  | ✅ | ✅ |  |
+| `BAG_SLOT_FLAGS_UPDATED` | slot | ✅ | ✅ |  |
+| `BAG_UPDATE` | bagID | ✅ | ✅ |  |
+| `BAG_UPDATE_COOLDOWN` |  | ✅ | ✅ | unique |
+| `BAG_UPDATE_DELAYED` |  | ✅ | ✅ | unique |
+| `EQUIP_BIND_REFUNDABLE_CONFIRM` | slot, itemLocation | ✅ | ✅ |  |
+| `EQUIP_BIND_TRADEABLE_CONFIRM` | slot, itemLocation | ✅ | ✅ |  |
+| `EXPAND_BAG_BAR_CHANGED` | expandBagBar | ✅ | ✅ |  |
+| `INVENTORY_SEARCH_UPDATE` |  | ✅ | ✅ |  |
+| `ITEM_LOCKED` | bagOrSlotIndex, slotIndex | ✅ | ✅ |  |
+| `ITEM_LOCK_CHANGED` | bagOrSlotIndex, slotIndex | ✅ | ✅ |  |
+| `ITEM_UNLOCKED` | bagOrSlotIndex, slotIndex | ✅ | ✅ |  |
+| `USE_COMBINED_BAGS_CHANGED` | useCombinedBags | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

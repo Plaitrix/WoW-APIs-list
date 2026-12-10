@@ -1,36 +1,38 @@
 # FrameAPICharacterModelBase (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `ApplySpellVisualKit(spellVisualKitID, oneShot)` |  |  |
-| `CanSetUnit(unit)` |  |  |
-| `FreezeAnimation(anim, variation, frame)` |  |  |
-| `GetDisplayInfo()` | displayID |  |
-| `GetDoBlend()` | doBlend |  |
-| `GetKeepModelOnHide()` | keepModelOnHide |  |
-| `HasAnimation(anim)` | hasAnimation |  |
-| `PlayAnimKit(animKit, loop)` |  |  |
-| `RefreshCamera()` |  |  |
-| `RefreshUnit()` |  |  |
-| `SetAnimation(anim, [variation])` |  |  |
-| `SetBarberShopAlternateForm()` |  |  |
-| `SetCamDistanceScale(scale)` |  |  |
-| `SetCreature(creatureID, displayID)` |  |  |
-| `SetDisplayInfo(displayID, [mountDisplayID])` |  |  |
-| `SetDoBlend(doBlend)` |  |  |
-| `SetItem(itemID, [appearanceModID], [itemVisualID])` |  |  |
-| `SetItemAppearance(itemAppearanceID, [itemVisualID], [itemSubclass])` |  |  |
-| `SetKeepModelOnHide(keepModelOnHide)` |  |  |
-| `SetPortraitZoom(zoom)` |  |  |
-| `SetRotation(radians, animate)` |  |  |
-| `SetUnit(unit, blend, [useNativeForm])` | success |  |
-| `StopAnimKit()` |  |  |
-| `ZeroCachedCenterXY()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `ApplySpellVisualKit(spellVisualKitID, oneShot)` |  | ✅ | ✅ |  |
+| `CanSetUnit(unit)` |  | ✅ | ✅ |  |
+| `FreezeAnimation(anim, variation, frame)` |  | ✅ | ✅ |  |
+| `GetDisplayInfo()` | displayID | ✅ | ✅ |  |
+| `GetDoBlend()` | doBlend | ✅ | ✅ |  |
+| `GetKeepModelOnHide()` | keepModelOnHide | ✅ | ✅ |  |
+| `HasAnimation(anim)` | hasAnimation | ✅ | ✅ |  |
+| `PlayAnimKit(animKit, loop)` |  | ✅ | ✅ |  |
+| `RefreshCamera()` |  | ✅ | ✅ |  |
+| `RefreshUnit()` |  | ✅ | ✅ |  |
+| `SetAnimation(anim, [variation])` |  | ✅ | ✅ |  |
+| `SetBarberShopAlternateForm()` |  | ✅ | ✅ |  |
+| `SetCamDistanceScale(scale)` |  | ✅ | ✅ |  |
+| `SetCreature(creatureID, displayID)` |  | ✅ | ✅ |  |
+| `SetDisplayInfo(displayID, [mountDisplayID])` |  | ✅ | ✅ |  |
+| `SetDoBlend(doBlend)` |  | ✅ | ✅ |  |
+| `SetItem(itemID, [appearanceModID], [itemVisualID])` |  | ✅ | ✅ |  |
+| `SetItemAppearance(itemAppearanceID, [itemVisualID], [itemSubclass])` |  | ✅ | ✅ |  |
+| `SetKeepModelOnHide(keepModelOnHide)` |  | ✅ | ✅ |  |
+| `SetPortraitZoom(zoom)` |  | ✅ | ✅ |  |
+| `SetRotation(radians, animate)` |  | ✅ | ✅ |  |
+| `SetUnit(unit, blend, [useNativeForm])` | success | ✅ | ✅ |  |
+| `StopAnimKit()` |  | ✅ | ✅ |  |
+| `ZeroCachedCenterXY()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

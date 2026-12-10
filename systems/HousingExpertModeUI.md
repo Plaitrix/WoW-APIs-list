@@ -1,30 +1,32 @@
 # HousingExpertModeUI (`C_HousingExpertMode`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HousingExpertMode.CancelActiveEditing()` |  |  |
-| `C_HousingExpertMode.CommitDecorMovement()` |  |  |
-| `C_HousingExpertMode.CommitHouseExteriorPosition()` |  |  |
-| `C_HousingExpertMode.GetHoveredDecorInfo()` | info |  |
-| `C_HousingExpertMode.GetPrecisionSubmode()` | activeSubMode |  |
-| `C_HousingExpertMode.GetPrecisionSubmodeRestriction(subMode)` | restriction |  |
-| `C_HousingExpertMode.GetSelectedDecorInfo()` | info |  |
-| `C_HousingExpertMode.IsDecorSelected()` | hasSelectedDecor |  |
-| `C_HousingExpertMode.IsGridVisible()` | gridVisible |  |
-| `C_HousingExpertMode.IsHouseExteriorHovered()` | isHouseExteriorHovered |  |
-| `C_HousingExpertMode.IsHouseExteriorSelected()` | isHouseExteriorSelected |  |
-| `C_HousingExpertMode.IsHoveringDecor()` | isHoveringDecor |  |
-| `C_HousingExpertMode.RemoveSelectedDecor()` |  |  |
-| `C_HousingExpertMode.ResetPrecisionChanges(activeSubmodeOnly)` |  |  |
-| `C_HousingExpertMode.SelectNextRotationAxis()` |  |  |
-| `C_HousingExpertMode.SetGridVisible(gridVisible)` |  |  |
-| `C_HousingExpertMode.SetPrecisionIncrementingActive(incrementType, active)` |  |  |
-| `C_HousingExpertMode.SetPrecisionSubmode(subMode)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HousingExpertMode.CancelActiveEditing()` |  | ✅ | ✅ |  |
+| `C_HousingExpertMode.CommitDecorMovement()` |  | ✅ | ✅ |  |
+| `C_HousingExpertMode.CommitHouseExteriorPosition()` |  | ✅ | ✅ |  |
+| `C_HousingExpertMode.GetHoveredDecorInfo()` | info | ✅ | ✅ |  |
+| `C_HousingExpertMode.GetPrecisionSubmode()` | activeSubMode | ✅ | ✅ |  |
+| `C_HousingExpertMode.GetPrecisionSubmodeRestriction(subMode)` | restriction | ✅ | ✅ |  |
+| `C_HousingExpertMode.GetSelectedDecorInfo()` | info | ✅ | ✅ |  |
+| `C_HousingExpertMode.IsDecorSelected()` | hasSelectedDecor | ✅ | ✅ |  |
+| `C_HousingExpertMode.IsGridVisible()` | gridVisible | ✅ | ✅ |  |
+| `C_HousingExpertMode.IsHouseExteriorHovered()` | isHouseExteriorHovered | ✅ | ✅ |  |
+| `C_HousingExpertMode.IsHouseExteriorSelected()` | isHouseExteriorSelected | ✅ | ✅ |  |
+| `C_HousingExpertMode.IsHoveringDecor()` | isHoveringDecor | ✅ | ✅ |  |
+| `C_HousingExpertMode.RemoveSelectedDecor()` |  | ✅ | ✅ |  |
+| `C_HousingExpertMode.ResetPrecisionChanges(activeSubmodeOnly)` |  | ✅ | ✅ |  |
+| `C_HousingExpertMode.SelectNextRotationAxis()` |  | ✅ | ✅ |  |
+| `C_HousingExpertMode.SetGridVisible(gridVisible)` |  | ✅ | ✅ |  |
+| `C_HousingExpertMode.SetPrecisionIncrementingActive(incrementType, active)` |  | ✅ | ✅ |  |
+| `C_HousingExpertMode.SetPrecisionSubmode(subMode)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -141,14 +143,14 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `HOUSING_DECOR_PRECISION_MANIPULATION_EVENT` | event |  |
-| `HOUSING_DECOR_PRECISION_MANIPULATION_STATUS_CHANGED` | isManipulatingSelection |  |
-| `HOUSING_DECOR_PRECISION_SUBMODE_CHANGED` | activeSubmode |  |
-| `HOUSING_EXPERT_MODE_HOVERED_TARGET_CHANGED` | hasHoveredTarget, targetType |  |
-| `HOUSING_EXPERT_MODE_PLACEMENT_FLAGS_UPDATED` | targetType, activeFlags |  |
-| `HOUSING_EXPERT_MODE_SELECTED_TARGET_CHANGED` | hasSelectedTarget, targetType |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `HOUSING_DECOR_PRECISION_MANIPULATION_EVENT` | event | ✅ | ✅ |  |
+| `HOUSING_DECOR_PRECISION_MANIPULATION_STATUS_CHANGED` | isManipulatingSelection | ✅ | ✅ |  |
+| `HOUSING_DECOR_PRECISION_SUBMODE_CHANGED` | activeSubmode | ✅ | ✅ |  |
+| `HOUSING_EXPERT_MODE_HOVERED_TARGET_CHANGED` | hasHoveredTarget, targetType | ✅ | ✅ |  |
+| `HOUSING_EXPERT_MODE_PLACEMENT_FLAGS_UPDATED` | targetType, activeFlags | ✅ | ✅ |  |
+| `HOUSING_EXPERT_MODE_SELECTED_TARGET_CHANGED` | hasSelectedTarget, targetType | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

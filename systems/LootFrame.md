@@ -1,14 +1,15 @@
 # LootFrame (`C_LootFrame`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes
-- **Forever full check (2026-12-10):** 1 functions, 0 events. Identical to Retail 12.1.7.
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_LootFrame.TryAutoLoot()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_LootFrame.TryAutoLoot()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

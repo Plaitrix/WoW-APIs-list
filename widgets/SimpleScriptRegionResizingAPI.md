@@ -1,25 +1,27 @@
 # SimpleScriptRegionResizingAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AdjustPointsOffset(x, y)` |  | protected |
-| `ClearAllPoints()` |  | protected |
-| `ClearPoint(point)` |  | protected |
-| `ClearPointsOffset()` |  | protected |
-| `GetNumPoints()` | numPoints |  |
-| `GetPoint(anchorIndex, resolveCollapsed)` | point, relativeTo, relativePoint, offsetX, offsetY |  |
-| `GetPointByName(point, resolveCollapsed)` | point, relativeTo, relativePoint, offsetX, offsetY |  |
-| `SetAllPoints(relativeTo, doResize)` |  | protected |
-| `SetHeight(height)` |  | protected |
-| `SetPoint(point, relativeTo, relativePoint, offsetX, offsetY)` |  | protected |
-| `SetPointsOffset(x, y)` |  | protected |
-| `SetSize(x, y)` |  | protected |
-| `SetWidth(width)` |  | protected |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AdjustPointsOffset(x, y)` |  | ✅ | ✅ | protected |
+| `ClearAllPoints()` |  | ✅ | ✅ | protected |
+| `ClearPoint(point)` |  | ✅ | ✅ | protected |
+| `ClearPointsOffset()` |  | ✅ | ✅ | protected |
+| `GetNumPoints()` | numPoints | ✅ | ✅ |  |
+| `GetPoint(anchorIndex, resolveCollapsed)` | point, relativeTo, relativePoint, offsetX, offsetY | ✅ | ✅ |  |
+| `GetPointByName(point, resolveCollapsed)` | point, relativeTo, relativePoint, offsetX, offsetY | ✅ | ✅ |  |
+| `SetAllPoints(relativeTo, doResize)` |  | ✅ | ✅ | protected |
+| `SetHeight(height)` |  | ✅ | ✅ | protected |
+| `SetPoint(point, relativeTo, relativePoint, offsetX, offsetY)` |  | ✅ | ✅ | protected |
+| `SetPointsOffset(x, y)` |  | ✅ | ✅ | protected |
+| `SetSize(x, y)` |  | ✅ | ✅ | protected |
+| `SetWidth(width)` |  | ✅ | ✅ | protected |
 
 ### Signatures
 

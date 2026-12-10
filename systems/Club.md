@@ -1,96 +1,98 @@
 # Club (`C_Club`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Club.AcceptInvitation(clubId)` |  | restricted |
-| `C_Club.AddClubStreamChatChannel(clubId, streamId)` |  |  |
-| `C_Club.AdvanceStreamViewMarker(clubId, streamId)` |  |  |
-| `C_Club.AreMembersReady(clubId)` | membersReady |  |
-| `C_Club.AssignMemberRole(clubId, memberId, roleId)` |  | restricted |
-| `C_Club.CanResolvePlayerLocationFromClubMessageData(clubId, streamId, epoch, position)` | canResolve |  |
-| `C_Club.ClearAutoAdvanceStreamViewMarker()` |  |  |
-| `C_Club.ClearClubPresenceSubscription()` |  |  |
-| `C_Club.CompareBattleNetDisplayName(clubId, lhsMemberId, rhsMemberId)` | comparison |  |
-| `C_Club.CreateClub(name, [shortName], description, clubType, avatarId, [isCrossFaction])` |  | restricted |
-| `C_Club.CreateStream(clubId, name, subject, leadersAndModeratorsOnly)` |  | restricted |
-| `C_Club.CreateTicket(clubId, [allowedRedeemCount], [duration], [defaultStreamId], [isCrossFaction])` |  | restricted |
-| `C_Club.DeclineInvitation(clubId)` |  | restricted |
-| `C_Club.DestroyClub(clubId)` |  | restricted |
-| `C_Club.DestroyMessage(clubId, streamId, messageId)` |  | restricted |
-| `C_Club.DestroyStream(clubId, streamId)` |  | restricted |
-| `C_Club.DestroyTicket(clubId, ticketId)` |  | restricted |
-| `C_Club.DoesAnyCommunityHaveUnreadMessages()` | hasUnreadMessages |  |
-| `C_Club.DoesCommunityHaveMembersOfTheOppositeFaction(clubId)` | hasMembersOfOppositeFaction |  |
-| `C_Club.EditClub(clubId, [name], [shortName], [description], [avatarId], [broadcast], [crossFaction])` |  | restricted |
-| `C_Club.EditMessage(clubId, streamId, messageId, message)` |  | restricted |
-| `C_Club.EditStream(clubId, streamId, [name], [subject], [leadersAndModeratorsOnly])` |  | restricted |
-| `C_Club.Flush()` |  |  |
-| `C_Club.FocusCommunityStreams()` |  |  |
-| `C_Club.FocusMembers(clubId)` |  |  |
-| `C_Club.FocusStream(clubId, streamId)` | focused |  |
-| `C_Club.GetAssignableRoles(clubId, memberId)` | assignableRoles |  |
-| `C_Club.GetAvatarIdList(clubType)` | avatarIds |  |
-| `C_Club.GetClubCapacity()` | capacity |  |
-| `C_Club.GetClubInfo(clubId)` | info | secret in chat lockdown |
-| `C_Club.GetClubLimits(clubType)` | clubLimits |  |
-| `C_Club.GetClubMembers(clubId, [streamId])` | members | secret in chat lockdown |
-| `C_Club.GetClubPrivileges(clubId)` | privilegeInfo |  |
-| `C_Club.GetClubStreamNotificationSettings(clubId)` | settings |  |
-| `C_Club.GetCommunityNameResultText(result)` | errorCode |  |
-| `C_Club.GetGuildClubId()` | guildClubId |  |
-| `C_Club.GetInfoFromLastCommunityChatLine()` | messageInfo, clubId, streamId, clubType | secret in chat lockdown |
-| `C_Club.GetInvitationCandidates([filter], [maxResults], [cursorPosition], [allowFullMatch], clubId)` | candidates |  |
-| `C_Club.GetInvitationInfo(clubId)` | invitation |  |
-| `C_Club.GetInvitationsForClub(clubId)` | invitations |  |
-| `C_Club.GetInvitationsForSelf()` | invitations |  |
-| `C_Club.GetLastTicketResponse(ticket)` | error, info, showError | restricted |
-| `C_Club.GetMemberInfo(clubId, memberId)` | info | secret in chat lockdown |
-| `C_Club.GetMemberInfoForSelf(clubId)` | info |  |
-| `C_Club.GetMessageInfo(clubId, streamId, messageId)` | message | secret in chat lockdown |
-| `C_Club.GetMessageRanges(clubId, streamId)` | ranges | secret in chat lockdown |
-| `C_Club.GetMessagesBefore(clubId, streamId, newest, count)` | messages | secret in chat lockdown |
-| `C_Club.GetMessagesInRange(clubId, streamId, oldest, newest)` | messages | secret in chat lockdown |
-| `C_Club.GetStreamInfo(clubId, streamId)` | streamInfo | secret in chat lockdown |
-| `C_Club.GetStreamViewMarker(clubId, streamId)` | lastReadTime |  |
-| `C_Club.GetStreams(clubId)` | streams | secret in chat lockdown |
-| `C_Club.GetSubscribedClubs()` | clubs | secret in chat lockdown |
-| `C_Club.GetTickets(clubId)` | tickets |  |
-| `C_Club.IsAccountMuted(clubId)` | accountMuted |  |
-| `C_Club.IsBeginningOfStream(clubId, streamId, messageId)` | isBeginningOfStream | secret in chat lockdown |
-| `C_Club.IsEnabled()` | clubsEnabled |  |
-| `C_Club.IsRestricted()` | restrictionReason |  |
-| `C_Club.IsSubscribedToStream(clubId, streamId)` | subscribed |  |
-| `C_Club.KickMember(clubId, memberId)` |  | restricted |
-| `C_Club.LeaveClub(clubId)` |  | restricted |
-| `C_Club.RedeemTicket(ticketId)` |  | restricted |
-| `C_Club.RequestInvitationsForClub(clubId)` |  |  |
-| `C_Club.RequestMoreMessagesBefore(clubId, streamId, [messageId], [count])` | alreadyHasMessages | secret in chat lockdown |
-| `C_Club.RequestTicket(ticketId)` |  |  |
-| `C_Club.RequestTickets(clubId)` |  |  |
-| `C_Club.RevokeInvitation(clubId, memberId)` |  | restricted |
-| `C_Club.SendBattleTagFriendRequest(guildClubId, memberId)` |  |  |
-| `C_Club.SendCharacterInvitation(clubId, character)` |  | restricted |
-| `C_Club.SendInvitation(clubId, memberId)` |  | restricted |
-| `C_Club.SendMessage(clubId, streamId, message)` |  | restricted |
-| `C_Club.SendTitleFriendRequest(guildClubId, memberId)` |  | restricted |
-| `C_Club.SetAutoAdvanceStreamViewMarker(clubId, streamId)` |  |  |
-| `C_Club.SetAvatarTexture(texture, avatarId, clubType)` |  | restricted |
-| `C_Club.SetClubMemberNote(clubId, memberId, note)` |  | restricted |
-| `C_Club.SetClubPresenceSubscription(clubId)` |  |  |
-| `C_Club.SetClubStreamNotificationSettings(clubId, settings)` |  |  |
-| `C_Club.SetCommunityID(communityID)` |  |  |
-| `C_Club.SetFavorite(clubId, isFavorite)` |  |  |
-| `C_Club.SetSocialQueueingEnabled(clubId, enabled)` |  |  |
-| `C_Club.ShouldAllowClubType(clubType)` | clubTypeIsAllowed |  |
-| `C_Club.UnfocusAllStreams(unsubscribe)` |  |  |
-| `C_Club.UnfocusMembers(clubId)` |  |  |
-| `C_Club.UnfocusStream(clubId, streamId)` |  |  |
-| `C_Club.ValidateText(clubType, text, clubFieldType)` | result |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Club.AcceptInvitation(clubId)` |  | ✅ | ✅ | restricted |
+| `C_Club.AddClubStreamChatChannel(clubId, streamId)` |  | ✅ | ✅ |  |
+| `C_Club.AdvanceStreamViewMarker(clubId, streamId)` |  | ✅ | ✅ |  |
+| `C_Club.AreMembersReady(clubId)` | membersReady | ✅ | ✅ |  |
+| `C_Club.AssignMemberRole(clubId, memberId, roleId)` |  | ✅ | ✅ | restricted |
+| `C_Club.CanResolvePlayerLocationFromClubMessageData(clubId, streamId, epoch, position)` | canResolve | ✅ | ✅ |  |
+| `C_Club.ClearAutoAdvanceStreamViewMarker()` |  | ✅ | ✅ |  |
+| `C_Club.ClearClubPresenceSubscription()` |  | ✅ | ✅ |  |
+| `C_Club.CompareBattleNetDisplayName(clubId, lhsMemberId, rhsMemberId)` | comparison | ✅ | ✅ |  |
+| `C_Club.CreateClub(name, [shortName], description, clubType, avatarId, [isCrossFaction])` |  | ✅ | ✅ | restricted |
+| `C_Club.CreateStream(clubId, name, subject, leadersAndModeratorsOnly)` |  | ✅ | ✅ | restricted |
+| `C_Club.CreateTicket(clubId, [allowedRedeemCount], [duration], [defaultStreamId], [isCrossFaction])` |  | ✅ | ✅ | restricted |
+| `C_Club.DeclineInvitation(clubId)` |  | ✅ | ✅ | restricted |
+| `C_Club.DestroyClub(clubId)` |  | ✅ | ✅ | restricted |
+| `C_Club.DestroyMessage(clubId, streamId, messageId)` |  | ✅ | ✅ | restricted |
+| `C_Club.DestroyStream(clubId, streamId)` |  | ✅ | ✅ | restricted |
+| `C_Club.DestroyTicket(clubId, ticketId)` |  | ✅ | ✅ | restricted |
+| `C_Club.DoesAnyCommunityHaveUnreadMessages()` | hasUnreadMessages | ✅ | ✅ |  |
+| `C_Club.DoesCommunityHaveMembersOfTheOppositeFaction(clubId)` | hasMembersOfOppositeFaction | ✅ | ✅ |  |
+| `C_Club.EditClub(clubId, [name], [shortName], [description], [avatarId], [broadcast], [crossFaction])` |  | ✅ | ✅ | restricted |
+| `C_Club.EditMessage(clubId, streamId, messageId, message)` |  | ✅ | ✅ | restricted |
+| `C_Club.EditStream(clubId, streamId, [name], [subject], [leadersAndModeratorsOnly])` |  | ✅ | ✅ | restricted |
+| `C_Club.Flush()` |  | ✅ | ✅ |  |
+| `C_Club.FocusCommunityStreams()` |  | ✅ | ✅ |  |
+| `C_Club.FocusMembers(clubId)` |  | ✅ | ✅ |  |
+| `C_Club.FocusStream(clubId, streamId)` | focused | ✅ | ✅ |  |
+| `C_Club.GetAssignableRoles(clubId, memberId)` | assignableRoles | ✅ | ✅ |  |
+| `C_Club.GetAvatarIdList(clubType)` | avatarIds | ✅ | ✅ |  |
+| `C_Club.GetClubCapacity()` | capacity | ✅ | ✅ |  |
+| `C_Club.GetClubInfo(clubId)` | info | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetClubLimits(clubType)` | clubLimits | ✅ | ✅ |  |
+| `C_Club.GetClubMembers(clubId, [streamId])` | members | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetClubPrivileges(clubId)` | privilegeInfo | ✅ | ✅ |  |
+| `C_Club.GetClubStreamNotificationSettings(clubId)` | settings | ✅ | ✅ |  |
+| `C_Club.GetCommunityNameResultText(result)` | errorCode | ✅ | ✅ |  |
+| `C_Club.GetGuildClubId()` | guildClubId | ✅ | ✅ |  |
+| `C_Club.GetInfoFromLastCommunityChatLine()` | messageInfo, clubId, streamId, clubType | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetInvitationCandidates([filter], [maxResults], [cursorPosition], [allowFullMatch], clubId)` | candidates | ✅ | ✅ |  |
+| `C_Club.GetInvitationInfo(clubId)` | invitation | ✅ | ✅ |  |
+| `C_Club.GetInvitationsForClub(clubId)` | invitations | ✅ | ✅ |  |
+| `C_Club.GetInvitationsForSelf()` | invitations | ✅ | ✅ |  |
+| `C_Club.GetLastTicketResponse(ticket)` | error, info, showError | ✅ | ✅ | restricted |
+| `C_Club.GetMemberInfo(clubId, memberId)` | info | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetMemberInfoForSelf(clubId)` | info | ✅ | ✅ |  |
+| `C_Club.GetMessageInfo(clubId, streamId, messageId)` | message | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetMessageRanges(clubId, streamId)` | ranges | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetMessagesBefore(clubId, streamId, newest, count)` | messages | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetMessagesInRange(clubId, streamId, oldest, newest)` | messages | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetStreamInfo(clubId, streamId)` | streamInfo | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetStreamViewMarker(clubId, streamId)` | lastReadTime | ✅ | ✅ |  |
+| `C_Club.GetStreams(clubId)` | streams | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetSubscribedClubs()` | clubs | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.GetTickets(clubId)` | tickets | ✅ | ✅ |  |
+| `C_Club.IsAccountMuted(clubId)` | accountMuted | ✅ | ✅ |  |
+| `C_Club.IsBeginningOfStream(clubId, streamId, messageId)` | isBeginningOfStream | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.IsEnabled()` | clubsEnabled | ✅ | ✅ |  |
+| `C_Club.IsRestricted()` | restrictionReason | ✅ | ✅ |  |
+| `C_Club.IsSubscribedToStream(clubId, streamId)` | subscribed | ✅ | ✅ |  |
+| `C_Club.KickMember(clubId, memberId)` |  | ✅ | ✅ | restricted |
+| `C_Club.LeaveClub(clubId)` |  | ✅ | ✅ | restricted |
+| `C_Club.RedeemTicket(ticketId)` |  | ✅ | ✅ | restricted |
+| `C_Club.RequestInvitationsForClub(clubId)` |  | ✅ | ✅ |  |
+| `C_Club.RequestMoreMessagesBefore(clubId, streamId, [messageId], [count])` | alreadyHasMessages | ✅ | ✅ | secret in chat lockdown |
+| `C_Club.RequestTicket(ticketId)` |  | ✅ | ✅ |  |
+| `C_Club.RequestTickets(clubId)` |  | ✅ | ✅ |  |
+| `C_Club.RevokeInvitation(clubId, memberId)` |  | ✅ | ✅ | restricted |
+| `C_Club.SendBattleTagFriendRequest(guildClubId, memberId)` |  | ✅ | ✅ |  |
+| `C_Club.SendCharacterInvitation(clubId, character)` |  | ✅ | ✅ | restricted |
+| `C_Club.SendInvitation(clubId, memberId)` |  | ✅ | ✅ | restricted |
+| `C_Club.SendMessage(clubId, streamId, message)` |  | ✅ | ✅ | restricted |
+| `C_Club.SendTitleFriendRequest(guildClubId, memberId)` |  | ✅ | ✅ | restricted |
+| `C_Club.SetAutoAdvanceStreamViewMarker(clubId, streamId)` |  | ✅ | ✅ |  |
+| `C_Club.SetAvatarTexture(texture, avatarId, clubType)` |  | ✅ | ✅ | restricted |
+| `C_Club.SetClubMemberNote(clubId, memberId, note)` |  | ✅ | ✅ | restricted |
+| `C_Club.SetClubPresenceSubscription(clubId)` |  | ✅ | ✅ |  |
+| `C_Club.SetClubStreamNotificationSettings(clubId, settings)` |  | ✅ | ✅ |  |
+| `C_Club.SetCommunityID(communityID)` |  | ✅ | ✅ |  |
+| `C_Club.SetFavorite(clubId, isFavorite)` |  | ✅ | ✅ |  |
+| `C_Club.SetSocialQueueingEnabled(clubId, enabled)` |  | ✅ | ✅ |  |
+| `C_Club.ShouldAllowClubType(clubType)` | clubTypeIsAllowed | ✅ | ✅ |  |
+| `C_Club.UnfocusAllStreams(unsubscribe)` |  | ✅ | ✅ |  |
+| `C_Club.UnfocusMembers(clubId)` |  | ✅ | ✅ |  |
+| `C_Club.UnfocusStream(clubId, streamId)` |  | ✅ | ✅ |  |
+| `C_Club.ValidateText(clubType, text, clubFieldType)` | result | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -619,38 +621,38 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `AVATAR_LIST_UPDATED` | clubType |  |
-| `CLUB_ADDED` | clubId |  |
-| `CLUB_ERROR` | action, error, clubType |  |
-| `CLUB_INVITATIONS_RECEIVED_FOR_CLUB` | clubId |  |
-| `CLUB_INVITATION_ADDED_FOR_SELF` | invitation |  |
-| `CLUB_INVITATION_REMOVED_FOR_SELF` | invitationId |  |
-| `CLUB_MEMBERS_UPDATED` | clubId | unique |
-| `CLUB_MEMBER_ADDED` | clubId, memberId |  |
-| `CLUB_MEMBER_PRESENCE_UPDATED` | clubId, memberId, presence |  |
-| `CLUB_MEMBER_REMOVED` | clubId, memberId |  |
-| `CLUB_MEMBER_ROLE_UPDATED` | clubId, memberId, roleId |  |
-| `CLUB_MEMBER_UPDATED` | clubId, memberId |  |
-| `CLUB_MESSAGE_ADDED` | clubId, streamId, messageId |  |
-| `CLUB_MESSAGE_HISTORY_RECEIVED` | clubId, streamId, downloadedRange, contiguousRange |  |
-| `CLUB_MESSAGE_UPDATED` | clubId, streamId, messageId |  |
-| `CLUB_REMOVED` | clubId |  |
-| `CLUB_REMOVED_MESSAGE` | clubName, clubRemovedReason |  |
-| `CLUB_SELF_MEMBER_ROLE_UPDATED` | clubId, roleId |  |
-| `CLUB_STREAMS_LOADED` | clubId |  |
-| `CLUB_STREAM_ADDED` | clubId, streamId | unique |
-| `CLUB_STREAM_REMOVED` | clubId, streamId | unique |
-| `CLUB_STREAM_SUBSCRIBED` | clubId, streamId |  |
-| `CLUB_STREAM_UNSUBSCRIBED` | clubId, streamId |  |
-| `CLUB_STREAM_UPDATED` | clubId, streamId | unique |
-| `CLUB_TICKETS_RECEIVED` | clubId |  |
-| `CLUB_TICKET_CREATED` | clubId, ticketInfo |  |
-| `CLUB_TICKET_RECEIVED` | ticket |  |
-| `CLUB_UPDATED` | clubId |  |
-| `INITIAL_CLUBS_LOADED` |  |  |
-| `STREAM_VIEW_MARKER_UPDATED` | clubId, streamId, lastReadTime | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `AVATAR_LIST_UPDATED` | clubType | ✅ | ✅ |  |
+| `CLUB_ADDED` | clubId | ✅ | ✅ |  |
+| `CLUB_ERROR` | action, error, clubType | ✅ | ✅ |  |
+| `CLUB_INVITATIONS_RECEIVED_FOR_CLUB` | clubId | ✅ | ✅ |  |
+| `CLUB_INVITATION_ADDED_FOR_SELF` | invitation | ✅ | ✅ |  |
+| `CLUB_INVITATION_REMOVED_FOR_SELF` | invitationId | ✅ | ✅ |  |
+| `CLUB_MEMBERS_UPDATED` | clubId | ✅ | ✅ | unique |
+| `CLUB_MEMBER_ADDED` | clubId, memberId | ✅ | ✅ |  |
+| `CLUB_MEMBER_PRESENCE_UPDATED` | clubId, memberId, presence | ✅ | ✅ |  |
+| `CLUB_MEMBER_REMOVED` | clubId, memberId | ✅ | ✅ |  |
+| `CLUB_MEMBER_ROLE_UPDATED` | clubId, memberId, roleId | ✅ | ✅ |  |
+| `CLUB_MEMBER_UPDATED` | clubId, memberId | ✅ | ✅ |  |
+| `CLUB_MESSAGE_ADDED` | clubId, streamId, messageId | ✅ | ✅ |  |
+| `CLUB_MESSAGE_HISTORY_RECEIVED` | clubId, streamId, downloadedRange, contiguousRange | ✅ | ✅ |  |
+| `CLUB_MESSAGE_UPDATED` | clubId, streamId, messageId | ✅ | ✅ |  |
+| `CLUB_REMOVED` | clubId | ✅ | ✅ |  |
+| `CLUB_REMOVED_MESSAGE` | clubName, clubRemovedReason | ✅ | ✅ |  |
+| `CLUB_SELF_MEMBER_ROLE_UPDATED` | clubId, roleId | ✅ | ✅ |  |
+| `CLUB_STREAMS_LOADED` | clubId | ✅ | ✅ |  |
+| `CLUB_STREAM_ADDED` | clubId, streamId | ✅ | ✅ | unique |
+| `CLUB_STREAM_REMOVED` | clubId, streamId | ✅ | ✅ | unique |
+| `CLUB_STREAM_SUBSCRIBED` | clubId, streamId | ✅ | ✅ |  |
+| `CLUB_STREAM_UNSUBSCRIBED` | clubId, streamId | ✅ | ✅ |  |
+| `CLUB_STREAM_UPDATED` | clubId, streamId | ✅ | ✅ | unique |
+| `CLUB_TICKETS_RECEIVED` | clubId | ✅ | ✅ |  |
+| `CLUB_TICKET_CREATED` | clubId, ticketInfo | ✅ | ✅ |  |
+| `CLUB_TICKET_RECEIVED` | ticket | ✅ | ✅ |  |
+| `CLUB_UPDATED` | clubId | ✅ | ✅ |  |
+| `INITIAL_CLUBS_LOADED` |  | ✅ | ✅ |  |
+| `STREAM_VIEW_MARKER_UPDATED` | clubId, streamId, lastReadTime | ✅ | ✅ | unique |
 
 ## Tables (enums and structures)
 

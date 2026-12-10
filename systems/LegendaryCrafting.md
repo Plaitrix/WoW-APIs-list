@@ -1,32 +1,34 @@
 # LegendaryCrafting (`C_LegendaryCrafting`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_LegendaryCrafting.CloseRuneforgeInteraction()` |  |  |
-| `C_LegendaryCrafting.CraftRuneforgeLegendary(description)` |  |  |
-| `C_LegendaryCrafting.GetRuneforgeItemPreviewInfo(baseItem, [runeforgePowerID], [modifiers])` | info |  |
-| `C_LegendaryCrafting.GetRuneforgeLegendaryComponentInfo(runeforgeLegendary)` | componentInfo |  |
-| `C_LegendaryCrafting.GetRuneforgeLegendaryCost(baseItem)` | cost |  |
-| `C_LegendaryCrafting.GetRuneforgeLegendaryCraftSpellID()` | spellID |  |
-| `C_LegendaryCrafting.GetRuneforgeLegendaryCurrencies()` | currencies |  |
-| `C_LegendaryCrafting.GetRuneforgeLegendaryUpgradeCost(runeforgeLegendary, upgradeItem)` | cost |  |
-| `C_LegendaryCrafting.GetRuneforgeModifierInfo(baseItem, [powerID], addedModifierIndex, modifiers)` | name, description |  |
-| `C_LegendaryCrafting.GetRuneforgeModifiers()` | modifiedReagentItemIDs |  |
-| `C_LegendaryCrafting.GetRuneforgePowerInfo(runeforgePowerID)` | power |  |
-| `C_LegendaryCrafting.GetRuneforgePowerSlots(runeforgePowerID)` | slotNames |  |
-| `C_LegendaryCrafting.GetRuneforgePowers([baseItem], [filter])` | primaryRuneforgePowerIDs, otherRuneforgePowerIDs |  |
-| `C_LegendaryCrafting.GetRuneforgePowersByClassSpecAndCovenant([classID], [specID], [covenantID], [filter])` | runeforgePowerIDs |  |
-| `C_LegendaryCrafting.IsRuneforgeLegendary(item)` | isRuneforgeLegendary |  |
-| `C_LegendaryCrafting.IsRuneforgeLegendaryMaxLevel(runeforgeLegendary)` | isMaxLevel |  |
-| `C_LegendaryCrafting.IsUpgradeItemValidForRuneforgeLegendary(runeforgeLegendary, upgradeItem)` | isValid |  |
-| `C_LegendaryCrafting.IsValidRuneforgeBaseItem(baseItem)` | isValid |  |
-| `C_LegendaryCrafting.MakeRuneforgeCraftDescription(baseItem, runeforgePowerID, modifiers)` | description |  |
-| `C_LegendaryCrafting.UpgradeRuneforgeLegendary(runeforgeLegendary, upgradeItem)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_LegendaryCrafting.CloseRuneforgeInteraction()` |  | ✅ | ✅ |  |
+| `C_LegendaryCrafting.CraftRuneforgeLegendary(description)` |  | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgeItemPreviewInfo(baseItem, [runeforgePowerID], [modifiers])` | info | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgeLegendaryComponentInfo(runeforgeLegendary)` | componentInfo | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgeLegendaryCost(baseItem)` | cost | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgeLegendaryCraftSpellID()` | spellID | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgeLegendaryCurrencies()` | currencies | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgeLegendaryUpgradeCost(runeforgeLegendary, upgradeItem)` | cost | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgeModifierInfo(baseItem, [powerID], addedModifierIndex, modifiers)` | name, description | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgeModifiers()` | modifiedReagentItemIDs | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgePowerInfo(runeforgePowerID)` | power | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgePowerSlots(runeforgePowerID)` | slotNames | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgePowers([baseItem], [filter])` | primaryRuneforgePowerIDs, otherRuneforgePowerIDs | ✅ | ✅ |  |
+| `C_LegendaryCrafting.GetRuneforgePowersByClassSpecAndCovenant([classID], [specID], [covenantID], [filter])` | runeforgePowerIDs | ✅ | ✅ |  |
+| `C_LegendaryCrafting.IsRuneforgeLegendary(item)` | isRuneforgeLegendary | ✅ | ✅ |  |
+| `C_LegendaryCrafting.IsRuneforgeLegendaryMaxLevel(runeforgeLegendary)` | isMaxLevel | ✅ | ✅ |  |
+| `C_LegendaryCrafting.IsUpgradeItemValidForRuneforgeLegendary(runeforgeLegendary, upgradeItem)` | isValid | ✅ | ✅ |  |
+| `C_LegendaryCrafting.IsValidRuneforgeBaseItem(baseItem)` | isValid | ✅ | ✅ |  |
+| `C_LegendaryCrafting.MakeRuneforgeCraftDescription(baseItem, runeforgePowerID, modifiers)` | description | ✅ | ✅ |  |
+| `C_LegendaryCrafting.UpgradeRuneforgeLegendary(runeforgeLegendary, upgradeItem)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -148,10 +150,10 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `NEW_RUNEFORGE_POWER_ADDED` | powerID |  |
-| `RUNEFORGE_LEGENDARY_CRAFTING_CLOSED` |  |  |
-| `RUNEFORGE_LEGENDARY_CRAFTING_OPENED` | isUpgrade |  |
-| `RUNEFORGE_POWER_INFO_UPDATED` | powerID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `NEW_RUNEFORGE_POWER_ADDED` | powerID | ✅ | ✅ |  |
+| `RUNEFORGE_LEGENDARY_CRAFTING_CLOSED` |  | ✅ | ✅ |  |
+| `RUNEFORGE_LEGENDARY_CRAFTING_OPENED` | isUpgrade | ✅ | ✅ |  |
+| `RUNEFORGE_POWER_INFO_UPDATED` | powerID | ✅ | ✅ |  |
 

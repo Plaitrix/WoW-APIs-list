@@ -1,16 +1,18 @@
 # WoWHackCharacterStats (`C_WoWHackCharacterStats`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❌ no
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ❌ not in Forever
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_WoWHackCharacterStats.AddPendingStatPointsFromConfig(configID)` |  |  |
-| `C_WoWHackCharacterStats.ClearPendingStatPoints()` |  |  |
-| `C_WoWHackCharacterStats.GetStatPointsBySpellID(spellID)` | estimatedPoints |  |
-| `C_WoWHackCharacterStats.GetStatPointsChangeBySpellID(statSpellID, increaseSpellID)` | estimatedPointsChange |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_WoWHackCharacterStats.AddPendingStatPointsFromConfig(configID)` |  | ✅ | ❌ |  |
+| `C_WoWHackCharacterStats.ClearPendingStatPoints()` |  | ✅ | ❌ |  |
+| `C_WoWHackCharacterStats.GetStatPointsBySpellID(spellID)` | estimatedPoints | ✅ | ❌ |  |
+| `C_WoWHackCharacterStats.GetStatPointsChangeBySpellID(statSpellID, increaseSpellID)` | estimatedPointsChange | ✅ | ❌ |  |
 
 ### Signatures
 
@@ -19,6 +21,7 @@
 ```lua
 C_WoWHackCharacterStats.AddPendingStatPointsFromConfig(configID: number)
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_WoWHackCharacterStats.ClearPendingStatPoints
@@ -26,22 +29,25 @@ Flags: secret args only when untainted
 ```lua
 C_WoWHackCharacterStats.ClearPendingStatPoints()
 ```
+Not in Forever.
 
 #### C_WoWHackCharacterStats.GetStatPointsBySpellID
 ```lua
 C_WoWHackCharacterStats.GetStatPointsBySpellID(spellID: number) -> estimatedPoints: number
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_WoWHackCharacterStats.GetStatPointsChangeBySpellID
 ```lua
 C_WoWHackCharacterStats.GetStatPointsChangeBySpellID(statSpellID: number, increaseSpellID: number) -> estimatedPointsChange: number
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `WOW_HACK_STAT_POINTS_CHANGED` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `WOW_HACK_STAT_POINTS_CHANGED` |  | ✅ | ❌ | unique |
 

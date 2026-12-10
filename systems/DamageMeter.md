@@ -1,20 +1,22 @@
 # DamageMeter (`C_DamageMeter`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_DamageMeter.GetAvailableCombatSessions()` | availableSessions |  |
-| `C_DamageMeter.GetCombatSessionFromID(sessionID, type)` | session |  |
-| `C_DamageMeter.GetCombatSessionFromType(sessionType, type)` | session |  |
-| `C_DamageMeter.GetCombatSessionSourceFromID(sessionID, type, [sourceGUID], [sourceCreatureID])` | sessionSource |  |
-| `C_DamageMeter.GetCombatSessionSourceFromType(sessionType, type, [sourceGUID], [sourceCreatureID])` | sessionSource |  |
-| `C_DamageMeter.GetSessionDurationSeconds(sessionType)` | durationSeconds |  |
-| `C_DamageMeter.IsDamageMeterAvailable()` | isAvailable, failureReason |  |
-| `C_DamageMeter.ResetAllCombatSessions()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_DamageMeter.GetAvailableCombatSessions()` | availableSessions | ✅ | ✅ |  |
+| `C_DamageMeter.GetCombatSessionFromID(sessionID, type)` | session | ✅ | ✅ |  |
+| `C_DamageMeter.GetCombatSessionFromType(sessionType, type)` | session | ✅ | ✅ |  |
+| `C_DamageMeter.GetCombatSessionSourceFromID(sessionID, type, [sourceGUID], [sourceCreatureID])` | sessionSource | ✅ | ✅ |  |
+| `C_DamageMeter.GetCombatSessionSourceFromType(sessionType, type, [sourceGUID], [sourceCreatureID])` | sessionSource | ✅ | ✅ |  |
+| `C_DamageMeter.GetSessionDurationSeconds(sessionType)` | durationSeconds | ✅ | ✅ |  |
+| `C_DamageMeter.IsDamageMeterAvailable()` | isAvailable, failureReason | ✅ | ✅ |  |
+| `C_DamageMeter.ResetAllCombatSessions()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -73,11 +75,11 @@ C_DamageMeter.ResetAllCombatSessions()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `DAMAGE_METER_COMBAT_SESSION_UPDATED` | type, sessionID | unique |
-| `DAMAGE_METER_CURRENT_SESSION_UPDATED` |  | unique |
-| `DAMAGE_METER_RESET` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `DAMAGE_METER_COMBAT_SESSION_UPDATED` | type, sessionID | ✅ | ✅ | unique |
+| `DAMAGE_METER_CURRENT_SESSION_UPDATED` |  | ✅ | ✅ | unique |
+| `DAMAGE_METER_RESET` |  | ✅ | ✅ | unique |
 
 ## Tables (enums and structures)
 

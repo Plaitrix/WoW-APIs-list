@@ -1,19 +1,20 @@
 # MailInfo (`C_Mail`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes
-- **Forever full check (2026-12-10):** 6 functions, 14 events. Identical to Retail.
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Mail.CanCheckInbox()` | canCheckInbox, secondsUntilAllowed |  |
-| `C_Mail.GetCraftingOrderMailInfo(inboxIndex)` | info |  |
-| `C_Mail.HasInboxMoney(inboxIndex)` | inboxItemHasMoneyAttached |  |
-| `C_Mail.IsCODEnabled()` | isCODEnabled |  |
-| `C_Mail.IsCommandPending()` | isCommandPending |  |
-| `C_Mail.SetOpeningAll(openingAll)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Mail.CanCheckInbox()` | canCheckInbox, secondsUntilAllowed | ✅ | ✅ |  |
+| `C_Mail.GetCraftingOrderMailInfo(inboxIndex)` | info | ✅ | ✅ |  |
+| `C_Mail.HasInboxMoney(inboxIndex)` | inboxItemHasMoneyAttached | ✅ | ✅ |  |
+| `C_Mail.IsCODEnabled()` | isCODEnabled | ✅ | ✅ |  |
+| `C_Mail.IsCommandPending()` | isCommandPending | ✅ | ✅ |  |
+| `C_Mail.SetOpeningAll(openingAll)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -52,20 +53,20 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CLOSE_INBOX_ITEM` | mailIndex |  |
-| `MAIL_CLOSED` |  |  |
-| `MAIL_FAILED` | itemID |  |
-| `MAIL_INBOX_UPDATE` |  | unique |
-| `MAIL_LOCK_SEND_ITEMS` | attachSlot, itemLink |  |
-| `MAIL_OPEN_ALL_CANCELED` |  |  |
-| `MAIL_SEND_INFO_UPDATE` |  | unique |
-| `MAIL_SEND_SUCCESS` |  |  |
-| `MAIL_SHOW` |  |  |
-| `MAIL_SUCCESS` | itemID |  |
-| `MAIL_UNLOCK_SEND_ITEMS` |  |  |
-| `SEND_MAIL_COD_CHANGED` |  |  |
-| `SEND_MAIL_MONEY_CHANGED` |  |  |
-| `UPDATE_PENDING_MAIL` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CLOSE_INBOX_ITEM` | mailIndex | ✅ | ✅ |  |
+| `MAIL_CLOSED` |  | ✅ | ✅ |  |
+| `MAIL_FAILED` | itemID | ✅ | ✅ |  |
+| `MAIL_INBOX_UPDATE` |  | ✅ | ✅ | unique |
+| `MAIL_LOCK_SEND_ITEMS` | attachSlot, itemLink | ✅ | ✅ |  |
+| `MAIL_OPEN_ALL_CANCELED` |  | ✅ | ✅ |  |
+| `MAIL_SEND_INFO_UPDATE` |  | ✅ | ✅ | unique |
+| `MAIL_SEND_SUCCESS` |  | ✅ | ✅ |  |
+| `MAIL_SHOW` |  | ✅ | ✅ |  |
+| `MAIL_SUCCESS` | itemID | ✅ | ✅ |  |
+| `MAIL_UNLOCK_SEND_ITEMS` |  | ✅ | ✅ |  |
+| `SEND_MAIL_COD_CHANGED` |  | ✅ | ✅ |  |
+| `SEND_MAIL_MONEY_CHANGED` |  | ✅ | ✅ |  |
+| `UPDATE_PENDING_MAIL` |  | ✅ | ✅ |  |
 

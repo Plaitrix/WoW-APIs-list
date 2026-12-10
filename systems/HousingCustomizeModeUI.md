@@ -1,44 +1,46 @@
 # HousingCustomizeModeUI (`C_HousingCustomizeMode`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HousingCustomizeMode.ApplyDyeToSelectedDecor(dyeSlotID, [dyeColorID])` |  |  |
-| `C_HousingCustomizeMode.ApplyPetToSelectedDecor([petID], petBehavior)` |  |  |
-| `C_HousingCustomizeMode.ApplyThemeToRoom(themeSetID)` |  |  |
-| `C_HousingCustomizeMode.ApplyThemeToSelectedRoomComponent(themeSetID)` |  |  |
-| `C_HousingCustomizeMode.ApplyWallpaperToAllWalls(roomComponentTextureRecID)` |  |  |
-| `C_HousingCustomizeMode.ApplyWallpaperToSelectedRoomComponent(roomComponentTextureRecID)` |  |  |
-| `C_HousingCustomizeMode.CancelActiveEditing()` |  |  |
-| `C_HousingCustomizeMode.ClearDyesForSelectedDecor()` |  |  |
-| `C_HousingCustomizeMode.ClearTargetRoomComponent()` |  |  |
-| `C_HousingCustomizeMode.CommitDyesForSelectedDecor()` | hasChanges |  |
-| `C_HousingCustomizeMode.GetHoveredDecorInfo()` | info |  |
-| `C_HousingCustomizeMode.GetHoveredRoomComponentInfo()` | info |  |
-| `C_HousingCustomizeMode.GetNumDyesToRemoveOnSelectedDecor()` | numDyesToRemove |  |
-| `C_HousingCustomizeMode.GetNumDyesToSpendOnSelectedDecor()` | numDyesToSpend |  |
-| `C_HousingCustomizeMode.GetPreviewDyesOnSelectedDecor()` | previewDyes |  |
-| `C_HousingCustomizeMode.GetRecentlyUsedDyes()` | recentDyes |  |
-| `C_HousingCustomizeMode.GetRecentlyUsedThemeSets()` | recentThemeSets |  |
-| `C_HousingCustomizeMode.GetRecentlyUsedWallpapers()` | recentWallpapers |  |
-| `C_HousingCustomizeMode.GetSelectedDecorInfo()` | info |  |
-| `C_HousingCustomizeMode.GetSelectedDecorPetInfo()` | petID, petBehavior |  |
-| `C_HousingCustomizeMode.GetSelectedRoomComponentInfo()` | info |  |
-| `C_HousingCustomizeMode.GetThemeSetInfo(themeSetID)` | name |  |
-| `C_HousingCustomizeMode.GetWallpapersForRoomComponentType(type)` | availableWallpapers |  |
-| `C_HousingCustomizeMode.IsDecorSelected()` | hasSelectedDecor |  |
-| `C_HousingCustomizeMode.IsHouseExteriorDoorHovered()` | isHouseExteriorDoorHovered |  |
-| `C_HousingCustomizeMode.IsHoveringDecor()` | isHoveringDecor |  |
-| `C_HousingCustomizeMode.IsHoveringRoomComponent()` | isHovering |  |
-| `C_HousingCustomizeMode.IsRoomComponentSelected()` | hasSelectedComponent |  |
-| `C_HousingCustomizeMode.RoomComponentSupportsVariant(componentID, variant)` | variantSupported |  |
-| `C_HousingCustomizeMode.RoomConnectionSupportsDoorType(roomGUID, componentID, newDoortype)` | doorTypeSupported |  |
-| `C_HousingCustomizeMode.SetRoomComponentCeilingType(roomGUID, componentID, ceilingType)` |  |  |
-| `C_HousingCustomizeMode.SetRoomComponentDoorType(roomGUID, componentID, newDoortype)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HousingCustomizeMode.ApplyDyeToSelectedDecor(dyeSlotID, [dyeColorID])` |  | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.ApplyPetToSelectedDecor([petID], petBehavior)` |  | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.ApplyThemeToRoom(themeSetID)` |  | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.ApplyThemeToSelectedRoomComponent(themeSetID)` |  | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.ApplyWallpaperToAllWalls(roomComponentTextureRecID)` |  | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.ApplyWallpaperToSelectedRoomComponent(roomComponentTextureRecID)` |  | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.CancelActiveEditing()` |  | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.ClearDyesForSelectedDecor()` |  | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.ClearTargetRoomComponent()` |  | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.CommitDyesForSelectedDecor()` | hasChanges | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetHoveredDecorInfo()` | info | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetHoveredRoomComponentInfo()` | info | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetNumDyesToRemoveOnSelectedDecor()` | numDyesToRemove | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetNumDyesToSpendOnSelectedDecor()` | numDyesToSpend | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetPreviewDyesOnSelectedDecor()` | previewDyes | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetRecentlyUsedDyes()` | recentDyes | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetRecentlyUsedThemeSets()` | recentThemeSets | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetRecentlyUsedWallpapers()` | recentWallpapers | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetSelectedDecorInfo()` | info | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetSelectedDecorPetInfo()` | petID, petBehavior | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetSelectedRoomComponentInfo()` | info | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetThemeSetInfo(themeSetID)` | name | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.GetWallpapersForRoomComponentType(type)` | availableWallpapers | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.IsDecorSelected()` | hasSelectedDecor | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.IsHouseExteriorDoorHovered()` | isHouseExteriorDoorHovered | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.IsHoveringDecor()` | isHoveringDecor | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.IsHoveringRoomComponent()` | isHovering | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.IsRoomComponentSelected()` | hasSelectedComponent | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.RoomComponentSupportsVariant(componentID, variant)` | variantSupported | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.RoomConnectionSupportsDoorType(roomGUID, componentID, newDoortype)` | doorTypeSupported | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.SetRoomComponentCeilingType(roomGUID, componentID, ceilingType)` |  | ✅ | ✅ |  |
+| `C_HousingCustomizeMode.SetRoomComponentDoorType(roomGUID, componentID, newDoortype)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -248,14 +250,14 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `HOUSING_CUSTOMIZE_MODE_HOVERED_TARGET_CHANGED` | hasHoveredTarget, targetType |  |
-| `HOUSING_CUSTOMIZE_MODE_SELECTED_TARGET_CHANGED` | hasSelectedTarget, targetType |  |
-| `HOUSING_DECOR_CUSTOMIZATION_CHANGED` | decorGUID |  |
-| `HOUSING_DECOR_DYE_FAILURE` | decorGUID, housingResult |  |
-| `HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGED` | roomGUID, componentID |  |
-| `HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGE_FAILED` | roomGUID, componentID, housingResult |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `HOUSING_CUSTOMIZE_MODE_HOVERED_TARGET_CHANGED` | hasHoveredTarget, targetType | ✅ | ✅ |  |
+| `HOUSING_CUSTOMIZE_MODE_SELECTED_TARGET_CHANGED` | hasSelectedTarget, targetType | ✅ | ✅ |  |
+| `HOUSING_DECOR_CUSTOMIZATION_CHANGED` | decorGUID | ✅ | ✅ |  |
+| `HOUSING_DECOR_DYE_FAILURE` | decorGUID, housingResult | ✅ | ✅ |  |
+| `HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGED` | roomGUID, componentID | ✅ | ✅ |  |
+| `HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGE_FAILED` | roomGUID, componentID, housingResult | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

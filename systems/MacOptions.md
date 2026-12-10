@@ -1,22 +1,24 @@
 # MacOptions (`C_MacOptions`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_MacOptions.AreOSShortcutsDisabled()` | osShortcutsDisabledCVar, osShortcutsDisabled |  |
-| `C_MacOptions.GetGameBundleName()` | result |  |
-| `C_MacOptions.HasNewStyleInputMonitoring()` | result |  |
-| `C_MacOptions.IsInputMonitoringEnabled()` | result |  |
-| `C_MacOptions.IsMicrophoneEnabled()` | result |  |
-| `C_MacOptions.IsUniversalAccessEnabled()` | result |  |
-| `C_MacOptions.OpenInputMonitoring()` |  |  |
-| `C_MacOptions.OpenMicrophoneRequestDialogue()` |  |  |
-| `C_MacOptions.OpenUniversalAccess()` |  |  |
-| `C_MacOptions.SetOSShortcutsDisabled(disable)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_MacOptions.AreOSShortcutsDisabled()` | osShortcutsDisabledCVar, osShortcutsDisabled | ✅ | ✅ |  |
+| `C_MacOptions.GetGameBundleName()` | result | ✅ | ✅ |  |
+| `C_MacOptions.HasNewStyleInputMonitoring()` | result | ✅ | ✅ |  |
+| `C_MacOptions.IsInputMonitoringEnabled()` | result | ✅ | ✅ |  |
+| `C_MacOptions.IsMicrophoneEnabled()` | result | ✅ | ✅ |  |
+| `C_MacOptions.IsUniversalAccessEnabled()` | result | ✅ | ✅ |  |
+| `C_MacOptions.OpenInputMonitoring()` |  | ✅ | ✅ |  |
+| `C_MacOptions.OpenMicrophoneRequestDialogue()` |  | ✅ | ✅ |  |
+| `C_MacOptions.OpenUniversalAccess()` |  | ✅ | ✅ |  |
+| `C_MacOptions.SetOSShortcutsDisabled(disable)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

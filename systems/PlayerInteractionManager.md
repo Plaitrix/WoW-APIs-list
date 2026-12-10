@@ -1,20 +1,22 @@
 # PlayerInteractionManager (`C_PlayerInteractionManager`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PlayerInteractionManager.ClearInteraction([type])` |  |  |
-| `C_PlayerInteractionManager.ConfirmationInteraction([type])` |  |  |
-| `C_PlayerInteractionManager.InteractUnit(unit, exactMatch, looseTargeting)` | success | restricted |
-| `C_PlayerInteractionManager.IsInteractingWithNpcOfType(type)` | interacting |  |
-| `C_PlayerInteractionManager.IsReplacingUnit()` | replacing |  |
-| `C_PlayerInteractionManager.IsValidNPCInteraction(type)` | isValidInteraction |  |
-| `C_PlayerInteractionManager.ReopenInteraction()` |  | restricted |
-| `C_PlayerInteractionManager.ShardTransferConfirm()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PlayerInteractionManager.ClearInteraction([type])` |  | ✅ | ✅ |  |
+| `C_PlayerInteractionManager.ConfirmationInteraction([type])` |  | ✅ | ✅ |  |
+| `C_PlayerInteractionManager.InteractUnit(unit, exactMatch, looseTargeting)` | success | ✅ | ✅ | restricted |
+| `C_PlayerInteractionManager.IsInteractingWithNpcOfType(type)` | interacting | ✅ | ✅ |  |
+| `C_PlayerInteractionManager.IsReplacingUnit()` | replacing | ✅ | ✅ |  |
+| `C_PlayerInteractionManager.IsValidNPCInteraction(type)` | isValidInteraction | ✅ | ✅ |  |
+| `C_PlayerInteractionManager.ReopenInteraction()` |  | ✅ | ✅ | restricted |
+| `C_PlayerInteractionManager.ShardTransferConfirm()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -66,8 +68,8 @@ C_PlayerInteractionManager.ShardTransferConfirm()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `PLAYER_INTERACTION_MANAGER_FRAME_HIDE` | type |  |
-| `PLAYER_INTERACTION_MANAGER_FRAME_SHOW` | type |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `PLAYER_INTERACTION_MANAGER_FRAME_HIDE` | type | ✅ | ✅ |  |
+| `PLAYER_INTERACTION_MANAGER_FRAME_SHOW` | type | ✅ | ✅ |  |
 

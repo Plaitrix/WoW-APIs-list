@@ -1,35 +1,37 @@
 # EquipmentSet (`C_EquipmentSet`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_EquipmentSet.AssignSpecToEquipmentSet(equipmentSetID, specIndex)` |  |  |
-| `C_EquipmentSet.CanUseEquipmentSets()` | canUseEquipmentSets |  |
-| `C_EquipmentSet.ClearIgnoredSlotsForSave()` |  |  |
-| `C_EquipmentSet.CreateEquipmentSet(equipmentSetName, [icon])` |  |  |
-| `C_EquipmentSet.DeleteEquipmentSet(equipmentSetID)` |  |  |
-| `C_EquipmentSet.EquipmentSetContainsLockedItems(equipmentSetID)` | hasLockedItems |  |
-| `C_EquipmentSet.GetEquipmentSetAssignedSpec(equipmentSetID)` | specIndex |  |
-| `C_EquipmentSet.GetEquipmentSetForSpec(specIndex)` | equipmentSetID |  |
-| `C_EquipmentSet.GetEquipmentSetID(equipmentSetName)` | equipmentSetID |  |
-| `C_EquipmentSet.GetEquipmentSetIDs()` | equipmentSetIDs |  |
-| `C_EquipmentSet.GetEquipmentSetInfo(equipmentSetID)` | name, iconFileID, setID, isEquipped, numItems, numEquipped, numInInventory, numLost, numIgnored |  |
-| `C_EquipmentSet.GetIgnoredSlots(equipmentSetID)` | slotIgnored |  |
-| `C_EquipmentSet.GetItemIDs(equipmentSetID)` | itemIDs |  |
-| `C_EquipmentSet.GetItemLocations(equipmentSetID)` | locations |  |
-| `C_EquipmentSet.GetNumEquipmentSets()` | numEquipmentSets |  |
-| `C_EquipmentSet.IgnoreSlotForSave(slot)` |  |  |
-| `C_EquipmentSet.IsSlotIgnoredForSave(slot)` | isSlotIgnored |  |
-| `C_EquipmentSet.ModifyEquipmentSet(equipmentSetID, newName, [newIcon])` |  |  |
-| `C_EquipmentSet.PickupEquipmentSet(equipmentSetID)` |  |  |
-| `C_EquipmentSet.SaveEquipmentSet(equipmentSetID, [icon])` |  |  |
-| `C_EquipmentSet.UnassignEquipmentSetSpec(equipmentSetID)` |  |  |
-| `C_EquipmentSet.UnignoreSlotForSave(slot)` |  |  |
-| `C_EquipmentSet.UseEquipmentSet(equipmentSetID)` | setWasEquipped |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_EquipmentSet.AssignSpecToEquipmentSet(equipmentSetID, specIndex)` |  | ✅ | ✅ |  |
+| `C_EquipmentSet.CanUseEquipmentSets()` | canUseEquipmentSets | ✅ | ✅ |  |
+| `C_EquipmentSet.ClearIgnoredSlotsForSave()` |  | ✅ | ✅ |  |
+| `C_EquipmentSet.CreateEquipmentSet(equipmentSetName, [icon])` |  | ✅ | ✅ |  |
+| `C_EquipmentSet.DeleteEquipmentSet(equipmentSetID)` |  | ✅ | ✅ |  |
+| `C_EquipmentSet.EquipmentSetContainsLockedItems(equipmentSetID)` | hasLockedItems | ✅ | ✅ |  |
+| `C_EquipmentSet.GetEquipmentSetAssignedSpec(equipmentSetID)` | specIndex | ✅ | ✅ |  |
+| `C_EquipmentSet.GetEquipmentSetForSpec(specIndex)` | equipmentSetID | ✅ | ✅ |  |
+| `C_EquipmentSet.GetEquipmentSetID(equipmentSetName)` | equipmentSetID | ✅ | ✅ |  |
+| `C_EquipmentSet.GetEquipmentSetIDs()` | equipmentSetIDs | ✅ | ✅ |  |
+| `C_EquipmentSet.GetEquipmentSetInfo(equipmentSetID)` | name, iconFileID, setID, isEquipped, numItems, numEquipped, numInInventory, numLost, numIgnored | ✅ | ✅ |  |
+| `C_EquipmentSet.GetIgnoredSlots(equipmentSetID)` | slotIgnored | ✅ | ✅ |  |
+| `C_EquipmentSet.GetItemIDs(equipmentSetID)` | itemIDs | ✅ | ✅ |  |
+| `C_EquipmentSet.GetItemLocations(equipmentSetID)` | locations | ✅ | ✅ |  |
+| `C_EquipmentSet.GetNumEquipmentSets()` | numEquipmentSets | ✅ | ✅ |  |
+| `C_EquipmentSet.IgnoreSlotForSave(slot)` |  | ✅ | ✅ |  |
+| `C_EquipmentSet.IsSlotIgnoredForSave(slot)` | isSlotIgnored | ✅ | ✅ |  |
+| `C_EquipmentSet.ModifyEquipmentSet(equipmentSetID, newName, [newIcon])` |  | ✅ | ✅ |  |
+| `C_EquipmentSet.PickupEquipmentSet(equipmentSetID)` |  | ✅ | ✅ |  |
+| `C_EquipmentSet.SaveEquipmentSet(equipmentSetID, [icon])` |  | ✅ | ✅ |  |
+| `C_EquipmentSet.UnassignEquipmentSetSpec(equipmentSetID)` |  | ✅ | ✅ |  |
+| `C_EquipmentSet.UnignoreSlotForSave(slot)` |  | ✅ | ✅ |  |
+| `C_EquipmentSet.UseEquipmentSet(equipmentSetID)` | setWasEquipped | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -169,10 +171,10 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `EQUIPMENT_SETS_CHANGED` |  |  |
-| `EQUIPMENT_SWAP_FINISHED` | result, setID |  |
-| `EQUIPMENT_SWAP_PENDING` |  |  |
-| `TRANSMOG_CUSTOM_SETS_CHANGED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `EQUIPMENT_SETS_CHANGED` |  | ✅ | ✅ |  |
+| `EQUIPMENT_SWAP_FINISHED` | result, setID | ✅ | ✅ |  |
+| `EQUIPMENT_SWAP_PENDING` |  | ✅ | ✅ |  |
+| `TRANSMOG_CUSTOM_SETS_CHANGED` |  | ✅ | ✅ |  |
 

@@ -1,23 +1,25 @@
 # Localization (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AbbreviateLargeNumbers(number, [options])` | result | secret args ok |
-| `AbbreviateNumbers(number, [options])` | result | secret args ok |
-| `BreakUpLargeNumbers(largeNumber, natural)` | result | secret args ok |
-| `CaseAccentInsensitiveParse(name)` | result |  |
-| `CreateAbbreviateConfig(data)` | config | no secret args |
-| `DeclineName(name, [gender], declensionSet, [namePartType])` | declinedNames |  |
-| `GetDefaultAbbreviationBreakpoints([locale])` | breakpoints |  |
-| `GetNumDeclensionSets(name, [gender], [namePartType])` | numDeclensionSets |  |
-| `IsEuropeanNumbers()` | enabled |  |
-| `LocalizedClassList(isFemale)` | result |  |
-| `SetEuropeanNumbers(enabled)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AbbreviateLargeNumbers(number, [options])` | result | ✅ | ✅ | secret args ok |
+| `AbbreviateNumbers(number, [options])` | result | ✅ | ✅ | secret args ok |
+| `BreakUpLargeNumbers(largeNumber, natural)` | result | ✅ | ✅ | secret args ok |
+| `CaseAccentInsensitiveParse(name)` | result | ✅ | ✅ |  |
+| `CreateAbbreviateConfig(data)` | config | ✅ | ✅ | no secret args |
+| `DeclineName(name, [gender], declensionSet, [namePartType])` | declinedNames | ✅ | ✅ |  |
+| `GetDefaultAbbreviationBreakpoints([locale])` | breakpoints | ✅ | ✅ |  |
+| `GetNumDeclensionSets(name, [gender], [namePartType])` | numDeclensionSets | ✅ | ✅ |  |
+| `IsEuropeanNumbers()` | enabled | ✅ | ✅ |  |
+| `LocalizedClassList(isFemale)` | result | ✅ | ✅ |  |
+| `SetEuropeanNumbers(enabled)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

@@ -2,21 +2,12 @@
 
 Thanks for helping! The most valuable thing right now is **checking which systems exist in WoW Forever**.
 
-## 1. Verify Forever systems (no coding needed)
+## 1. Refresh the data after a game patch
+When Retail or Forever patches, the pages need new data:
+- **Forever (or any client):** install the [APIDump](tools/APIDump) addon, type `/apidump`, then `/reload`, and attach `WTF/Account/<ACCOUNT>/SavedVariables/APIDump.lua` to an issue (or add it to `data/dumps/` in a PR).
+- **Retail:** update the `wow-ui-source` checkout. See [tools/README.md](tools/README.md).
 
-**Easiest:** install the [APIDump](tools/APIDump) addon, type `/apidump` then `/reload`, and attach `WTF/Account/<ACCOUNT>/SavedVariables/APIDump.lua` to an issue. That covers every system at once.
-
-By hand:
-1. Log in to WoW Forever and type `/api system list`.
-2. Compare what you see with the ❔ rows in [INDEX.md](INDEX.md).
-3. For a single system, `/api <SystemName> list` shows every function, event and table. Paste the output into a text file and run `python tools/mark_checked.py dump.txt`: it compares it with Retail and records the result. Or just paste the output into an issue.
-4. Open an issue with the **Forever verification** template and paste the names (or screenshots), or edit `data/forever-status.json` directly:
-   - add names you saw to `"seen"`,
-   - add names you confirmed are missing to `"absent"`,
-   - widen `"covered_range"` if you checked a full alphabetical range. Note `/api` sorts by plain ASCII, so uppercase comes first (`TTSSettings` before `TalkingHead`).
-5. Mention the client version (`/run print(GetBuildInfo())`).
-
-To check a single function or global, use `/run print(...)`, not `/dump` (in Forever `/dump` can print nothing). Example: `/run print(C_Loot.GetLootRollDuration ~= nil, GetLootSlotInfo ~= nil)` prints `true true` if both exist.
+To check a single function or global in game, use `/run print(...)`, not `/dump` (in Forever `/dump` can print nothing). Example: `/run print(C_Loot.GetLootRollDuration ~= nil, GetLootSlotInfo ~= nil)` prints `true true` if both exist.
 
 ## 2. Fix hand-written pages
 These are written by people and PRs are welcome:
@@ -24,9 +15,10 @@ These are written by people and PRs are welcome:
 - [thirdparty/](thirdparty/): TSM and Auctionator APIs. Check against the addon's own source.
 - [notes/](notes/): guides and gotchas.
 - `data/essentials.json`: the feature list behind [ESSENTIALS.md](ESSENTIALS.md).
+- `data/forever-status.json`: old globals (from LEGACY_GLOBALS.md) confirmed in Forever. These aren't in the dump, so they're checked by hand.
 
 ## 3. Don't hand-edit generated files
-`INDEX.md`, `FUNCTIONS.md`, `EVENTS.md`, `ESSENTIALS.md`, `systems/`, `widgets/` and `data/api.json` are rebuilt by `tools/build.py`. Change the inputs (`data/*.json` or the script), then rebuild as described in [tools/README.md](tools/README.md), and commit both.
+`INDEX.md`, `DIFF.md`, `FUNCTIONS.md`, `EVENTS.md`, `ESSENTIALS.md`, `systems/`, `widgets/`, `data/retail.json` and `data/forever.json` are rebuilt by `tools/build.py`. Change the inputs (`data/*.json` or the script), then rebuild as described in [tools/README.md](tools/README.md), and commit both.
 
 ## Pull requests
 - One topic per PR.

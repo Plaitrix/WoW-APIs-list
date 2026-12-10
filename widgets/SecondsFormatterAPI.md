@@ -1,47 +1,49 @@
 # SecondsFormatterAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CanApproximate(seconds)` | canApproximate |  |
-| `CanRoundUpIntervals()` | canRound |  |
-| `CanRoundUpLastUnit()` | canRound |  |
-| `EvaluateDesiredUnitCount(seconds)` | count |  |
-| `EvaluateMaxInterval(seconds)` | interval |  |
-| `EvaluateMinInterval(seconds)` | interval |  |
-| `Format(seconds, [abbreviation])` | formattedSeconds |  |
-| `FormatZero([abbreviation])` | formattedSeconds |  |
-| `GetApproximationSeconds()` | approximationSeconds |  |
-| `GetConvertToLower()` | convert |  |
-| `GetDefaultAbbreviation()` | abbreviation |  |
-| `GetDesiredUnitCount()` | count |  |
-| `GetDesiredUnitCountCurve()` | curve |  |
-| `GetMaxInterval()` | interval |  |
-| `GetMaxIntervalCurve()` | curve |  |
-| `GetMillisecondsThreshold()` | threshold |  |
-| `GetMinInterval()` | interval |  |
-| `GetMinIntervalCurve()` | curve |  |
-| `GetRounding()` | rounding |  |
-| `GetStripIntervalWhitespace()` | strip |  |
-| `Reset()` |  |  |
-| `SetApproximationSeconds(seconds)` |  |  |
-| `SetCanRoundUpIntervals(canRound)` |  |  |
-| `SetCanRoundUpLastUnit(canRound)` |  |  |
-| `SetConvertToLower(convert)` |  |  |
-| `SetDefaultAbbreviation(abbreviation)` |  |  |
-| `SetDesiredUnitCount(count)` |  |  |
-| `SetDesiredUnitCountCurve(curve)` |  |  |
-| `SetMaxInterval(interval)` |  |  |
-| `SetMaxIntervalCurve(curve)` |  |  |
-| `SetMillisecondsThreshold(threshold)` |  |  |
-| `SetMinInterval(interval)` |  |  |
-| `SetMinIntervalCurve(curve)` |  |  |
-| `SetRounding(rounding)` |  |  |
-| `SetStripIntervalWhitespace(strip)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CanApproximate(seconds)` | canApproximate | ✅ | ✅ |  |
+| `CanRoundUpIntervals()` | canRound | ✅ | ✅ |  |
+| `CanRoundUpLastUnit()` | canRound | ✅ | ✅ |  |
+| `EvaluateDesiredUnitCount(seconds)` | count | ✅ | ✅ |  |
+| `EvaluateMaxInterval(seconds)` | interval | ✅ | ✅ |  |
+| `EvaluateMinInterval(seconds)` | interval | ✅ | ✅ |  |
+| `Format(seconds, [abbreviation])` | formattedSeconds | ✅ | ✅ |  |
+| `FormatZero([abbreviation])` | formattedSeconds | ✅ | ✅ |  |
+| `GetApproximationSeconds()` | approximationSeconds | ✅ | ✅ |  |
+| `GetConvertToLower()` | convert | ✅ | ✅ |  |
+| `GetDefaultAbbreviation()` | abbreviation | ✅ | ✅ |  |
+| `GetDesiredUnitCount()` | count | ✅ | ✅ |  |
+| `GetDesiredUnitCountCurve()` | curve | ✅ | ✅ |  |
+| `GetMaxInterval()` | interval | ✅ | ✅ |  |
+| `GetMaxIntervalCurve()` | curve | ✅ | ✅ |  |
+| `GetMillisecondsThreshold()` | threshold | ✅ | ✅ |  |
+| `GetMinInterval()` | interval | ✅ | ✅ |  |
+| `GetMinIntervalCurve()` | curve | ✅ | ✅ |  |
+| `GetRounding()` | rounding | ✅ | ✅ |  |
+| `GetStripIntervalWhitespace()` | strip | ✅ | ✅ |  |
+| `Reset()` |  | ✅ | ✅ |  |
+| `SetApproximationSeconds(seconds)` |  | ✅ | ✅ |  |
+| `SetCanRoundUpIntervals(canRound)` |  | ✅ | ✅ |  |
+| `SetCanRoundUpLastUnit(canRound)` |  | ✅ | ✅ |  |
+| `SetConvertToLower(convert)` |  | ✅ | ✅ |  |
+| `SetDefaultAbbreviation(abbreviation)` |  | ✅ | ✅ |  |
+| `SetDesiredUnitCount(count)` |  | ✅ | ✅ |  |
+| `SetDesiredUnitCountCurve(curve)` |  | ✅ | ✅ |  |
+| `SetMaxInterval(interval)` |  | ✅ | ✅ |  |
+| `SetMaxIntervalCurve(curve)` |  | ✅ | ✅ |  |
+| `SetMillisecondsThreshold(threshold)` |  | ✅ | ✅ |  |
+| `SetMinInterval(interval)` |  | ✅ | ✅ |  |
+| `SetMinIntervalCurve(curve)` |  | ✅ | ✅ |  |
+| `SetRounding(rounding)` |  | ✅ | ✅ |  |
+| `SetStripIntervalWhitespace(strip)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

@@ -1,22 +1,24 @@
 # WarCampaign (`C_CampaignInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_CampaignInfo.GetAvailableCampaigns()` | campaignIDs |  |
-| `C_CampaignInfo.GetCampaignChapterInfo(campaignChapterID)` | campaignChapterInfo |  |
-| `C_CampaignInfo.GetCampaignID(questID)` | campaignID |  |
-| `C_CampaignInfo.GetCampaignInfo(campaignID)` | campaignInfo |  |
-| `C_CampaignInfo.GetChapterIDs(campaignID)` | chapterIDs |  |
-| `C_CampaignInfo.GetCurrentChapterID(campaignID)` | currentChapterID |  |
-| `C_CampaignInfo.GetFailureReason(campaignID)` | failureReason |  |
-| `C_CampaignInfo.GetState(campaignID)` | state |  |
-| `C_CampaignInfo.IsCampaignQuest(questID)` | isCampaignQuest |  |
-| `C_CampaignInfo.SortAsNormalQuest(campaignID)` | sortAsNormalQuest |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_CampaignInfo.GetAvailableCampaigns()` | campaignIDs | ✅ | ✅ |  |
+| `C_CampaignInfo.GetCampaignChapterInfo(campaignChapterID)` | campaignChapterInfo | ✅ | ✅ |  |
+| `C_CampaignInfo.GetCampaignID(questID)` | campaignID | ✅ | ✅ |  |
+| `C_CampaignInfo.GetCampaignInfo(campaignID)` | campaignInfo | ✅ | ✅ |  |
+| `C_CampaignInfo.GetChapterIDs(campaignID)` | chapterIDs | ✅ | ✅ |  |
+| `C_CampaignInfo.GetCurrentChapterID(campaignID)` | currentChapterID | ✅ | ✅ |  |
+| `C_CampaignInfo.GetFailureReason(campaignID)` | failureReason | ✅ | ✅ |  |
+| `C_CampaignInfo.GetState(campaignID)` | state | ✅ | ✅ |  |
+| `C_CampaignInfo.IsCampaignQuest(questID)` | isCampaignQuest | ✅ | ✅ |  |
+| `C_CampaignInfo.SortAsNormalQuest(campaignID)` | sortAsNormalQuest | ✅ | ✅ |  |
 
 ### Signatures
 

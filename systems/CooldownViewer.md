@@ -1,19 +1,21 @@
 # CooldownViewer (`C_CooldownViewer`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_CooldownViewer.GetCooldownViewerCategorySet(category, allowUnlearned)` | cooldownIDs |  |
-| `C_CooldownViewer.GetCooldownViewerCooldownInfo(cooldownID)` | cooldownInfo |  |
-| `C_CooldownViewer.GetGroupBuffItems()` | groupBuffItems |  |
-| `C_CooldownViewer.GetLayoutData()` | data |  |
-| `C_CooldownViewer.GetValidAlertTypes(cooldownID)` | validAlertTypes |  |
-| `C_CooldownViewer.IsCooldownViewerAvailable()` | isAvailable, failureReason |  |
-| `C_CooldownViewer.SetLayoutData(data)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_CooldownViewer.GetCooldownViewerCategorySet(category, allowUnlearned)` | cooldownIDs | ✅ | ✅ |  |
+| `C_CooldownViewer.GetCooldownViewerCooldownInfo(cooldownID)` | cooldownInfo | ✅ | ✅ |  |
+| `C_CooldownViewer.GetGroupBuffItems()` | groupBuffItems | ✅ | ✅ |  |
+| `C_CooldownViewer.GetLayoutData()` | data | ✅ | ✅ |  |
+| `C_CooldownViewer.GetValidAlertTypes(cooldownID)` | validAlertTypes | ✅ | ✅ |  |
+| `C_CooldownViewer.IsCooldownViewerAvailable()` | isAvailable, failureReason | ✅ | ✅ |  |
+| `C_CooldownViewer.SetLayoutData(data)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -58,11 +60,11 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `COOLDOWN_VIEWER_DATA_LOADED` |  |  |
-| `COOLDOWN_VIEWER_SPELL_OVERRIDE_UPDATED` | baseSpellID, overrideSpellID |  |
-| `COOLDOWN_VIEWER_TABLE_HOTFIXED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `COOLDOWN_VIEWER_DATA_LOADED` |  | ✅ | ✅ |  |
+| `COOLDOWN_VIEWER_SPELL_OVERRIDE_UPDATED` | baseSpellID, overrideSpellID | ✅ | ✅ |  |
+| `COOLDOWN_VIEWER_TABLE_HOTFIXED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

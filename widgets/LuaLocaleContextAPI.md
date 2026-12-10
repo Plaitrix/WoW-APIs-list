@@ -1,34 +1,36 @@
 # LuaLocaleContextAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CompareStrings(left, right, strength)` | result |  |
-| `FindBreaks(text, breakType)` | byteOffsets |  |
-| `FindStringMatches(text, pattern, strength)` | byteOffsets |  |
-| `FoldCase(text)` | result | secret args ok |
-| `FormatCurrency(number, currencyCode)` | result |  |
-| `FormatDate(unixTimeSeconds, style, timeZone)` | result |  |
-| `FormatDateTime(unixTimeSeconds, dateStyle, timeStyle, timeZone)` | result |  |
-| `FormatNumber(number, style)` | result | secret args ok |
-| `FormatTime(unixTimeSeconds, style, timeZone)` | result |  |
-| `GetCurrencyName(currencyCode, style)` | result |  |
-| `GetDisplayName(displayLocale)` | result |  |
-| `GetLocale()` | result |  |
-| `GetSortKey(text, strength)` | result |  |
-| `Length(text)` | result |  |
-| `ParseCurrency(text)` | result |  |
-| `ParseNumber(text, style)` | result |  |
-| `SelectPlural(number, pluralType)` | result |  |
-| `SetLocale(locale)` | success |  |
-| `ToLower(text)` | result | secret args ok |
-| `ToTitle(text)` | result | secret args ok |
-| `ToUpper(text)` | result | secret args ok |
-| `TransformLocale(transform)` | result |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CompareStrings(left, right, strength)` | result | ✅ | ✅ |  |
+| `FindBreaks(text, breakType)` | byteOffsets | ✅ | ✅ |  |
+| `FindStringMatches(text, pattern, strength)` | byteOffsets | ✅ | ✅ |  |
+| `FoldCase(text)` | result | ✅ | ✅ | secret args ok |
+| `FormatCurrency(number, currencyCode)` | result | ✅ | ✅ |  |
+| `FormatDate(unixTimeSeconds, style, timeZone)` | result | ✅ | ✅ |  |
+| `FormatDateTime(unixTimeSeconds, dateStyle, timeStyle, timeZone)` | result | ✅ | ✅ |  |
+| `FormatNumber(number, style)` | result | ✅ | ✅ | secret args ok |
+| `FormatTime(unixTimeSeconds, style, timeZone)` | result | ✅ | ✅ |  |
+| `GetCurrencyName(currencyCode, style)` | result | ✅ | ✅ |  |
+| `GetDisplayName(displayLocale)` | result | ✅ | ✅ |  |
+| `GetLocale()` | result | ✅ | ✅ |  |
+| `GetSortKey(text, strength)` | result | ✅ | ✅ |  |
+| `Length(text)` | result | ✅ | ✅ |  |
+| `ParseCurrency(text)` | result | ✅ | ✅ |  |
+| `ParseNumber(text, style)` | result | ✅ | ✅ |  |
+| `SelectPlural(number, pluralType)` | result | ✅ | ✅ |  |
+| `SetLocale(locale)` | success | ✅ | ✅ |  |
+| `ToLower(text)` | result | ✅ | ✅ | secret args ok |
+| `ToTitle(text)` | result | ✅ | ✅ | secret args ok |
+| `ToUpper(text)` | result | ✅ | ✅ | secret args ok |
+| `TransformLocale(transform)` | result | ✅ | ✅ |  |
 
 ### Signatures
 

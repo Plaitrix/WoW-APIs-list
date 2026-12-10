@@ -1,51 +1,53 @@
 # GuildInfo (`C_GuildInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_GuildInfo.AreGuildEventsEnabled()` | enabled |  |
-| `C_GuildInfo.CanEditOfficerNote()` | canEditOfficerNote |  |
-| `C_GuildInfo.CanSpeakInGuildChat()` | canSpeakInGuildChat |  |
-| `C_GuildInfo.CanViewOfficerNote()` | canViewOfficerNote |  |
-| `C_GuildInfo.Demote(name)` |  |  |
-| `C_GuildInfo.Disband()` |  |  |
-| `C_GuildInfo.GetGuildNewsInfo(index)` | newsInfo |  |
-| `C_GuildInfo.GetGuildRankOrder(guid)` | rankOrder |  |
-| `C_GuildInfo.GetGuildTabardInfo([unit])` | tabardInfo |  |
-| `C_GuildInfo.GetInfoText()` | infoText | restricted |
-| `C_GuildInfo.GetMOTD()` | motd | restricted |
-| `C_GuildInfo.GetPreferredPlaySettings()` | loaded, preferredLocaleID, preferredDatacenterLocalityID, lastPreferredLocaleChangeDate, lastPreferredDatacenterLocalityChangeDate, changeCooldownDays |  |
-| `C_GuildInfo.GetPreferredPlaySettingsFeatures()` | canChangeLocale, canChangeDatacenterLocality |  |
-| `C_GuildInfo.GuildControlGetRankFlags(rankOrder)` | permissions |  |
-| `C_GuildInfo.GuildRoster()` |  |  |
-| `C_GuildInfo.Invite(name)` |  |  |
-| `C_GuildInfo.IsDiscordStreamSeparate()` | separateStream |  |
-| `C_GuildInfo.IsEncounterGuildNewsEnabled()` | enabled |  |
-| `C_GuildInfo.IsGuildOfficer()` | isOfficer |  |
-| `C_GuildInfo.IsGuildRankAssignmentAllowed(guid, rankOrder)` | isGuildRankAssignmentAllowed |  |
-| `C_GuildInfo.IsGuildReputationEnabled()` | enabled |  |
-| `C_GuildInfo.Leave()` |  |  |
-| `C_GuildInfo.MemberExistsByName(name)` | exists |  |
-| `C_GuildInfo.Promote(name)` |  |  |
-| `C_GuildInfo.QueryGuildMemberRecipes(guildMemberGUID, skillLineID)` |  |  |
-| `C_GuildInfo.QueryGuildMembersForRecipe(skillLineID, recipeSpellID, [recipeLevel])` | updatedRecipeSpellID |  |
-| `C_GuildInfo.RemoveFromGuild(guid)` |  | restricted |
-| `C_GuildInfo.RequestGuildRename(desiredName)` |  | restricted |
-| `C_GuildInfo.RequestGuildRenameRefund()` |  | restricted |
-| `C_GuildInfo.RequestPreferredPlaySettings()` | startedSuccessfully |  |
-| `C_GuildInfo.RequestRenameNameCheck(desiredName)` |  |  |
-| `C_GuildInfo.RequestRenameStatus()` | ableToRequest |  |
-| `C_GuildInfo.SetGuildRankOrder(guid, rankOrder)` |  | restricted |
-| `C_GuildInfo.SetInfoText(infoText)` |  | restricted |
-| `C_GuildInfo.SetLeader(name)` |  |  |
-| `C_GuildInfo.SetMOTD(motd)` |  | restricted |
-| `C_GuildInfo.SetNote(guid, note, isPublic)` |  | restricted |
-| `C_GuildInfo.SetPreferredPlaySettings(preferredLocaleID, preferredDatacenterLocalityID)` | startedSuccessfully |  |
-| `C_GuildInfo.Uninvite(name)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_GuildInfo.AreGuildEventsEnabled()` | enabled | ✅ | ✅ |  |
+| `C_GuildInfo.CanEditOfficerNote()` | canEditOfficerNote | ✅ | ✅ |  |
+| `C_GuildInfo.CanSpeakInGuildChat()` | canSpeakInGuildChat | ✅ | ✅ |  |
+| `C_GuildInfo.CanViewOfficerNote()` | canViewOfficerNote | ✅ | ✅ |  |
+| `C_GuildInfo.Demote(name)` |  | ✅ | ✅ |  |
+| `C_GuildInfo.Disband()` |  | ✅ | ✅ |  |
+| `C_GuildInfo.GetGuildNewsInfo(index)` | newsInfo | ✅ | ✅ |  |
+| `C_GuildInfo.GetGuildRankOrder(guid)` | rankOrder | ✅ | ✅ |  |
+| `C_GuildInfo.GetGuildTabardInfo([unit])` | tabardInfo | ✅ | ✅ |  |
+| `C_GuildInfo.GetInfoText()` | infoText | ✅ | ✅ | restricted |
+| `C_GuildInfo.GetMOTD()` | motd | ✅ | ✅ | restricted |
+| `C_GuildInfo.GetPreferredPlaySettings()` | loaded, preferredLocaleID, preferredDatacenterLocalityID, lastPreferredLocaleChangeDate, lastPreferredDatacenterLocalityChangeDate, changeCooldownDays | ✅ | ✅ |  |
+| `C_GuildInfo.GetPreferredPlaySettingsFeatures()` | canChangeLocale, canChangeDatacenterLocality | ✅ | ✅ |  |
+| `C_GuildInfo.GuildControlGetRankFlags(rankOrder)` | permissions | ✅ | ✅ |  |
+| `C_GuildInfo.GuildRoster()` |  | ✅ | ✅ |  |
+| `C_GuildInfo.Invite(name)` |  | ✅ | ✅ |  |
+| `C_GuildInfo.IsDiscordStreamSeparate()` | separateStream | ✅ | ✅ |  |
+| `C_GuildInfo.IsEncounterGuildNewsEnabled()` | enabled | ✅ | ✅ |  |
+| `C_GuildInfo.IsGuildOfficer()` | isOfficer | ✅ | ✅ |  |
+| `C_GuildInfo.IsGuildRankAssignmentAllowed(guid, rankOrder)` | isGuildRankAssignmentAllowed | ✅ | ✅ |  |
+| `C_GuildInfo.IsGuildReputationEnabled()` | enabled | ✅ | ✅ |  |
+| `C_GuildInfo.Leave()` |  | ✅ | ✅ |  |
+| `C_GuildInfo.MemberExistsByName(name)` | exists | ✅ | ✅ |  |
+| `C_GuildInfo.Promote(name)` |  | ✅ | ✅ |  |
+| `C_GuildInfo.QueryGuildMemberRecipes(guildMemberGUID, skillLineID)` |  | ✅ | ✅ |  |
+| `C_GuildInfo.QueryGuildMembersForRecipe(skillLineID, recipeSpellID, [recipeLevel])` | updatedRecipeSpellID | ✅ | ✅ |  |
+| `C_GuildInfo.RemoveFromGuild(guid)` |  | ✅ | ✅ | restricted |
+| `C_GuildInfo.RequestGuildRename(desiredName)` |  | ✅ | ✅ | restricted |
+| `C_GuildInfo.RequestGuildRenameRefund()` |  | ✅ | ✅ | restricted |
+| `C_GuildInfo.RequestPreferredPlaySettings()` | startedSuccessfully | ✅ | ✅ |  |
+| `C_GuildInfo.RequestRenameNameCheck(desiredName)` |  | ✅ | ✅ |  |
+| `C_GuildInfo.RequestRenameStatus()` | ableToRequest | ✅ | ✅ |  |
+| `C_GuildInfo.SetGuildRankOrder(guid, rankOrder)` |  | ✅ | ✅ | restricted |
+| `C_GuildInfo.SetInfoText(infoText)` |  | ✅ | ✅ | restricted |
+| `C_GuildInfo.SetLeader(name)` |  | ✅ | ✅ |  |
+| `C_GuildInfo.SetMOTD(motd)` |  | ✅ | ✅ | restricted |
+| `C_GuildInfo.SetNote(guid, note, isPublic)` |  | ✅ | ✅ | restricted |
+| `C_GuildInfo.SetPreferredPlaySettings(preferredLocaleID, preferredDatacenterLocalityID)` | startedSuccessfully | ✅ | ✅ |  |
+| `C_GuildInfo.Uninvite(name)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -270,41 +272,41 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CLOSE_TABARD_FRAME` |  |  |
-| `DISABLE_DECLINE_GUILD_INVITE` |  |  |
-| `ENABLE_DECLINE_GUILD_INVITE` |  |  |
-| `GUILDTABARD_UPDATE` |  |  |
-| `GUILD_CHALLENGE_COMPLETED` | challengeType, currentCount, maxCount, goldAwarded |  |
-| `GUILD_CHALLENGE_UPDATED` |  |  |
-| `GUILD_EVENT_LOG_UPDATE` |  |  |
-| `GUILD_INVITE_CANCEL` |  |  |
-| `GUILD_INVITE_REQUEST` | inviter, guildName, guildAchievementPoints, oldGuildName, isNewGuild, tabardInfo |  |
-| `GUILD_MOTD` | motdText | secret in chat lockdown |
-| `GUILD_NEWS_UPDATE` |  | unique |
-| `GUILD_PARTY_STATE_UPDATED` | inGuildParty |  |
-| `GUILD_PREFERRED_PLAY_SETTINGS_UPDATED` | status, preferredLocaleID, preferredDatacenterLocalityID, lastPreferredLocaleChangeDate, lastPreferredDatacenterLocalityChangeDate |  |
-| `GUILD_RANKS_UPDATE` |  |  |
-| `GUILD_RANKS_UPDATE_ACTIVE_PLAYER` |  |  |
-| `GUILD_RECIPE_KNOWN_BY_MEMBERS` |  |  |
-| `GUILD_REGISTRAR_CLOSED` |  |  |
-| `GUILD_REGISTRAR_SHOW` |  |  |
-| `GUILD_RENAME_NAME_CHECK` | desiredName, status, nameErrorToken |  |
-| `GUILD_RENAME_REFUND_RESULT` | guildName, status |  |
-| `GUILD_RENAME_REQUIRED` | flagSet |  |
-| `GUILD_RENAME_STATUS_UPDATE` | status |  |
-| `GUILD_REWARDS_LIST` |  |  |
-| `GUILD_REWARDS_LIST_UPDATE` |  | unique |
-| `GUILD_ROSTER_UPDATE` | canRequestRosterUpdate |  |
-| `GUILD_TRADESKILL_UPDATE` |  |  |
-| `OPEN_TABARD_FRAME` |  |  |
-| `PLAYER_GUILD_UPDATE` | unitTarget |  |
-| `REQUESTED_GUILD_RENAME_RESULT` | newName, status |  |
-| `REQUIRED_GUILD_RENAME_RESULT` | success |  |
-| `TABARD_CANSAVE_CHANGED` |  |  |
-| `TABARD_SAVE_PENDING` |  |  |
-| `UNIT_GUILD_LEVEL` | newLevel |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CLOSE_TABARD_FRAME` |  | ✅ | ✅ |  |
+| `DISABLE_DECLINE_GUILD_INVITE` |  | ✅ | ✅ |  |
+| `ENABLE_DECLINE_GUILD_INVITE` |  | ✅ | ✅ |  |
+| `GUILDTABARD_UPDATE` |  | ✅ | ✅ |  |
+| `GUILD_CHALLENGE_COMPLETED` | challengeType, currentCount, maxCount, goldAwarded | ✅ | ✅ |  |
+| `GUILD_CHALLENGE_UPDATED` |  | ✅ | ✅ |  |
+| `GUILD_EVENT_LOG_UPDATE` |  | ✅ | ✅ |  |
+| `GUILD_INVITE_CANCEL` |  | ✅ | ✅ |  |
+| `GUILD_INVITE_REQUEST` | inviter, guildName, guildAchievementPoints, oldGuildName, isNewGuild, tabardInfo | ✅ | ✅ |  |
+| `GUILD_MOTD` | motdText | ✅ | ✅ | secret in chat lockdown |
+| `GUILD_NEWS_UPDATE` |  | ✅ | ✅ | unique |
+| `GUILD_PARTY_STATE_UPDATED` | inGuildParty | ✅ | ✅ |  |
+| `GUILD_PREFERRED_PLAY_SETTINGS_UPDATED` | status, preferredLocaleID, preferredDatacenterLocalityID, lastPreferredLocaleChangeDate, lastPreferredDatacenterLocalityChangeDate | ✅ | ✅ |  |
+| `GUILD_RANKS_UPDATE` |  | ✅ | ✅ |  |
+| `GUILD_RANKS_UPDATE_ACTIVE_PLAYER` |  | ✅ | ✅ |  |
+| `GUILD_RECIPE_KNOWN_BY_MEMBERS` |  | ✅ | ✅ |  |
+| `GUILD_REGISTRAR_CLOSED` |  | ✅ | ✅ |  |
+| `GUILD_REGISTRAR_SHOW` |  | ✅ | ✅ |  |
+| `GUILD_RENAME_NAME_CHECK` | desiredName, status, nameErrorToken | ✅ | ✅ |  |
+| `GUILD_RENAME_REFUND_RESULT` | guildName, status | ✅ | ✅ |  |
+| `GUILD_RENAME_REQUIRED` | flagSet | ✅ | ✅ |  |
+| `GUILD_RENAME_STATUS_UPDATE` | status | ✅ | ✅ |  |
+| `GUILD_REWARDS_LIST` |  | ✅ | ✅ |  |
+| `GUILD_REWARDS_LIST_UPDATE` |  | ✅ | ✅ | unique |
+| `GUILD_ROSTER_UPDATE` | canRequestRosterUpdate | ✅ | ✅ |  |
+| `GUILD_TRADESKILL_UPDATE` |  | ✅ | ✅ |  |
+| `OPEN_TABARD_FRAME` |  | ✅ | ✅ |  |
+| `PLAYER_GUILD_UPDATE` | unitTarget | ✅ | ✅ |  |
+| `REQUESTED_GUILD_RENAME_RESULT` | newName, status | ✅ | ✅ |  |
+| `REQUIRED_GUILD_RENAME_RESULT` | success | ✅ | ✅ |  |
+| `TABARD_CANSAVE_CHANGED` |  | ✅ | ✅ |  |
+| `TABARD_SAVE_PENDING` |  | ✅ | ✅ |  |
+| `UNIT_GUILD_LEVEL` | newLevel | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

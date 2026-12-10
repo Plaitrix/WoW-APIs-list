@@ -1,102 +1,104 @@
 # TradeSkillUI (`C_TradeSkillUI`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_TradeSkillUI.CanStoreEnchantInItem(itemGUID)` | canStore |  |
-| `C_TradeSkillUI.CanTradeSkillShowCraftingUI(tradeSkillSpellID)` | canShow |  |
-| `C_TradeSkillUI.CancelProfessionRespec()` |  |  |
-| `C_TradeSkillUI.CheckRespecNPC()` | canInteract |  |
-| `C_TradeSkillUI.CloseTradeSkill()` |  |  |
-| `C_TradeSkillUI.ConfirmProfessionRespec()` |  |  |
-| `C_TradeSkillUI.CraftEnchant(recipeSpellID, numCasts, [craftingReagents], [itemTarget], [applyConcentration])` |  |  |
-| `C_TradeSkillUI.CraftRecipe(recipeSpellID, numCasts, [craftingReagents], [recipeLevel], [orderID], [applyConcentration])` |  |  |
-| `C_TradeSkillUI.CraftSalvage(recipeSpellID, numCasts, itemTarget, [craftingReagents], [applyConcentration])` |  |  |
-| `C_TradeSkillUI.DoesRecraftingRecipeAcceptItem(itemLocation, recipeID)` | result |  |
-| `C_TradeSkillUI.GetAllProfessionTradeSkillLines()` | skillLineID |  |
-| `C_TradeSkillUI.GetBaseProfessionInfo()` | info |  |
-| `C_TradeSkillUI.GetChildProfessionInfo()` | info |  |
-| `C_TradeSkillUI.GetChildProfessionInfos()` | infos |  |
-| `C_TradeSkillUI.GetConcentrationCurrencyID(skillLineID)` | currencyType |  |
-| `C_TradeSkillUI.GetCraftableCount(recipeSpellID, [recipeLevel])` | numAvailable |  |
-| `C_TradeSkillUI.GetCraftingOperationInfo(recipeID, craftingReagents, [allocationItemGUID], applyConcentration)` | info |  |
-| `C_TradeSkillUI.GetCraftingOperationInfoForOrder(recipeID, craftingReagents, orderID, applyConcentration)` | info |  |
-| `C_TradeSkillUI.GetCraftingReagentBonusText(recipeSpellID, craftingReagentIndex, craftingReagents, [allocationItemGUID])` | bonusText |  |
-| `C_TradeSkillUI.GetCraftingTargetItems(itemIDs)` | items |  |
-| `C_TradeSkillUI.GetDependentReagents(reagent)` | reagents |  |
-| `C_TradeSkillUI.GetEnchantItems(recipeID, [craftingReagents])` | items |  |
-| `C_TradeSkillUI.GetFactionSpecificOutputItem(recipeSpellID)` | itemID |  |
-| `C_TradeSkillUI.GetGatheringOperationInfo(recipeID)` | info |  |
-| `C_TradeSkillUI.GetHideUnownedFlags(recipeID)` | cannotModifyHideUnowned, alwaysShowUnowned |  |
-| `C_TradeSkillUI.GetItemCraftedQualityByItemInfo(itemInfo)` | quality |  |
-| `C_TradeSkillUI.GetItemCraftedQualityInfo(itemInfo)` | info |  |
-| `C_TradeSkillUI.GetItemReagentQualityByItemInfo(itemInfo)` | quality |  |
-| `C_TradeSkillUI.GetItemReagentQualityInfo(itemInfo)` | info |  |
-| `C_TradeSkillUI.GetItemSlotModifications(itemGUID)` | slotMods |  |
-| `C_TradeSkillUI.GetItemSlotModificationsForOrder(orderID)` | slotMods |  |
-| `C_TradeSkillUI.GetOriginalCraftRecipeID(itemGUID)` | recipeID, skillLineAbilityID |  |
-| `C_TradeSkillUI.GetProfessionByInventorySlot(slot)` | profession |  |
-| `C_TradeSkillUI.GetProfessionChildSkillLineID()` | skillLineID |  |
-| `C_TradeSkillUI.GetProfessionForCursorItem()` | profession |  |
-| `C_TradeSkillUI.GetProfessionInfoByRecipeID(recipeID)` | info |  |
-| `C_TradeSkillUI.GetProfessionInfoBySkillLineID(skillLineID)` | info |  |
-| `C_TradeSkillUI.GetProfessionInventorySlots()` | invSlots |  |
-| `C_TradeSkillUI.GetProfessionNameForSkillLineAbility(skillLineAbilityID)` | professionNmae |  |
-| `C_TradeSkillUI.GetProfessionSkillLineID(profession)` | skillLineID |  |
-| `C_TradeSkillUI.GetProfessionSlots(profession)` | slots |  |
-| `C_TradeSkillUI.GetProfessionSpells(professionID, [skillLineID])` | knownSpells |  |
-| `C_TradeSkillUI.GetQualitiesForRecipe(recipeID)` | qualityIDs |  |
-| `C_TradeSkillUI.GetReagentDifficultyText(craftingReagentIndex, craftingReagents)` | bonusText |  |
-| `C_TradeSkillUI.GetReagentSlotStatus(mcrSlotID, recipeSpellID, skillLineAbilityID)` | locked, lockedReason |  |
-| `C_TradeSkillUI.GetRecipeDescription(recipeID, craftingReagents, [allocationItemGUID])` | description |  |
-| `C_TradeSkillUI.GetRecipeInfo(recipeSpellID, [recipeLevel])` | recipeInfo |  |
-| `C_TradeSkillUI.GetRecipeInfoForSkillLineAbility(skillLineAbilityID, [recipeLevel])` | recipeInfo |  |
-| `C_TradeSkillUI.GetRecipeItemQualityInfo(recipeID, quality)` | info |  |
-| `C_TradeSkillUI.GetRecipeOutputItemData(recipeSpellID, [reagents], [allocationItemGUID], [overrideQualityID], [recraftOrderID])` | outputInfo |  |
-| `C_TradeSkillUI.GetRecipeQualityItemIDs(recipeSpellID)` | qualityItemIDs |  |
-| `C_TradeSkillUI.GetRecipeQualityReagentLink(recipeID, dataSlotIndex, qualityIndex)` | link |  |
-| `C_TradeSkillUI.GetRecipeRequirements(recipeID)` | requirements |  |
-| `C_TradeSkillUI.GetRecipeSchematic(recipeSpellID, isRecraft, [recipeLevel])` | schematic |  |
-| `C_TradeSkillUI.GetRecipesTracked(isRecraft)` | recipeIDs |  |
-| `C_TradeSkillUI.GetRecraftItems([recipeID])` | items |  |
-| `C_TradeSkillUI.GetRecraftRemovalWarnings(itemGUID, replacedReagents)` | warnings |  |
-| `C_TradeSkillUI.GetRemainingRecasts()` | remaining |  |
-| `C_TradeSkillUI.GetSalvagableItemIDs(recipeID)` | itemIDs |  |
-| `C_TradeSkillUI.GetShowLearned()` | flag |  |
-| `C_TradeSkillUI.GetShowUnlearned()` | flag |  |
-| `C_TradeSkillUI.GetSkillLineForGear(itemInfo)` | skillLineID |  |
-| `C_TradeSkillUI.GetSourceTypeFilter()` | sourceTypeFilter |  |
-| `C_TradeSkillUI.GetTradeSkillDisplayName(skillLineID)` | professionDisplayName |  |
-| `C_TradeSkillUI.HasFavoriteOrderRecipes()` | hasFavorites |  |
-| `C_TradeSkillUI.HasNoReagentCost(recipeID)` | hasNoReagentCost |  |
-| `C_TradeSkillUI.IsEnchantTargetValid(recipeID, itemGUID, [craftingReagents])` | valid |  |
-| `C_TradeSkillUI.IsGuildTradeSkillsEnabled()` | enabled |  |
-| `C_TradeSkillUI.IsNPCCrafting()` | result |  |
-| `C_TradeSkillUI.IsNearProfessionSpellFocus(profession)` | nearFocus |  |
-| `C_TradeSkillUI.IsOriginalCraftRecipeLearned(itemGUID)` | learned |  |
-| `C_TradeSkillUI.IsRecipeFirstCraft(recipeID)` | result |  |
-| `C_TradeSkillUI.IsRecipeInBaseSkillLine(recipeID)` | result |  |
-| `C_TradeSkillUI.IsRecipeInSkillLine(recipeID, skillLineID)` | result |  |
-| `C_TradeSkillUI.IsRecipeProfessionLearned(recipeID)` | recipeProfessionLearned |  |
-| `C_TradeSkillUI.IsRecipeTracked(recipeID, isRecraft)` | tracked |  |
-| `C_TradeSkillUI.IsRecraftItemEquipped(recraftItemGUID)` | isEquipped |  |
-| `C_TradeSkillUI.IsRecraftReagentValid(itemGUID, reagent)` | valid |  |
-| `C_TradeSkillUI.IsRuneforging()` | result |  |
-| `C_TradeSkillUI.OpenRecipe(recipeID)` |  |  |
-| `C_TradeSkillUI.OpenTradeSkill(skillLineID)` | opened |  |
-| `C_TradeSkillUI.RecraftLimitCategoryValid(reagent)` | recraftValid |  |
-| `C_TradeSkillUI.RecraftRecipe(itemGUID, [craftingReagents], [removedModifications], [applyConcentration])` | result |  |
-| `C_TradeSkillUI.RecraftRecipeForOrder(orderID, itemGUID, [craftingReagents], [removedModifications], [applyConcentration])` | result |  |
-| `C_TradeSkillUI.SetOnlyShowAvailableForOrders(flag)` |  |  |
-| `C_TradeSkillUI.SetProfessionChildSkillLineID(skillLineID)` |  |  |
-| `C_TradeSkillUI.SetRecipeTracked(recipeID, tracked, isRecraft)` |  |  |
-| `C_TradeSkillUI.SetShowLearned(flag)` |  |  |
-| `C_TradeSkillUI.SetShowUnlearned(flag)` |  |  |
-| `C_TradeSkillUI.SetSourceTypeFilter(sourceTypeFilter)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_TradeSkillUI.CanStoreEnchantInItem(itemGUID)` | canStore | ✅ | ✅ |  |
+| `C_TradeSkillUI.CanTradeSkillShowCraftingUI(tradeSkillSpellID)` | canShow | ✅ | ✅ |  |
+| `C_TradeSkillUI.CancelProfessionRespec()` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.CheckRespecNPC()` | canInteract | ✅ | ✅ |  |
+| `C_TradeSkillUI.CloseTradeSkill()` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.ConfirmProfessionRespec()` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.CraftEnchant(recipeSpellID, numCasts, [craftingReagents], [itemTarget], [applyConcentration])` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.CraftRecipe(recipeSpellID, numCasts, [craftingReagents], [recipeLevel], [orderID], [applyConcentration])` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.CraftSalvage(recipeSpellID, numCasts, itemTarget, [craftingReagents], [applyConcentration])` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.DoesRecraftingRecipeAcceptItem(itemLocation, recipeID)` | result | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetAllProfessionTradeSkillLines()` | skillLineID | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetBaseProfessionInfo()` | info | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetChildProfessionInfo()` | info | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetChildProfessionInfos()` | infos | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetConcentrationCurrencyID(skillLineID)` | currencyType | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetCraftableCount(recipeSpellID, [recipeLevel])` | numAvailable | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetCraftingOperationInfo(recipeID, craftingReagents, [allocationItemGUID], applyConcentration)` | info | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetCraftingOperationInfoForOrder(recipeID, craftingReagents, orderID, applyConcentration)` | info | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetCraftingReagentBonusText(recipeSpellID, craftingReagentIndex, craftingReagents, [allocationItemGUID])` | bonusText | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetCraftingTargetItems(itemIDs)` | items | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetDependentReagents(reagent)` | reagents | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetEnchantItems(recipeID, [craftingReagents])` | items | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetFactionSpecificOutputItem(recipeSpellID)` | itemID | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetGatheringOperationInfo(recipeID)` | info | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetHideUnownedFlags(recipeID)` | cannotModifyHideUnowned, alwaysShowUnowned | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetItemCraftedQualityByItemInfo(itemInfo)` | quality | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetItemCraftedQualityInfo(itemInfo)` | info | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetItemReagentQualityByItemInfo(itemInfo)` | quality | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetItemReagentQualityInfo(itemInfo)` | info | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetItemSlotModifications(itemGUID)` | slotMods | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetItemSlotModificationsForOrder(orderID)` | slotMods | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetOriginalCraftRecipeID(itemGUID)` | recipeID, skillLineAbilityID | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetProfessionByInventorySlot(slot)` | profession | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetProfessionChildSkillLineID()` | skillLineID | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetProfessionForCursorItem()` | profession | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetProfessionInfoByRecipeID(recipeID)` | info | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetProfessionInfoBySkillLineID(skillLineID)` | info | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetProfessionInventorySlots()` | invSlots | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetProfessionNameForSkillLineAbility(skillLineAbilityID)` | professionNmae | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetProfessionSkillLineID(profession)` | skillLineID | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetProfessionSlots(profession)` | slots | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetProfessionSpells(professionID, [skillLineID])` | knownSpells | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetQualitiesForRecipe(recipeID)` | qualityIDs | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetReagentDifficultyText(craftingReagentIndex, craftingReagents)` | bonusText | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetReagentSlotStatus(mcrSlotID, recipeSpellID, skillLineAbilityID)` | locked, lockedReason | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecipeDescription(recipeID, craftingReagents, [allocationItemGUID])` | description | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecipeInfo(recipeSpellID, [recipeLevel])` | recipeInfo | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecipeInfoForSkillLineAbility(skillLineAbilityID, [recipeLevel])` | recipeInfo | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecipeItemQualityInfo(recipeID, quality)` | info | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecipeOutputItemData(recipeSpellID, [reagents], [allocationItemGUID], [overrideQualityID], [recraftOrderID])` | outputInfo | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecipeQualityItemIDs(recipeSpellID)` | qualityItemIDs | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecipeQualityReagentLink(recipeID, dataSlotIndex, qualityIndex)` | link | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecipeRequirements(recipeID)` | requirements | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecipeSchematic(recipeSpellID, isRecraft, [recipeLevel])` | schematic | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecipesTracked(isRecraft)` | recipeIDs | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecraftItems([recipeID])` | items | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRecraftRemovalWarnings(itemGUID, replacedReagents)` | warnings | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetRemainingRecasts()` | remaining | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetSalvagableItemIDs(recipeID)` | itemIDs | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetShowLearned()` | flag | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetShowUnlearned()` | flag | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetSkillLineForGear(itemInfo)` | skillLineID | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetSourceTypeFilter()` | sourceTypeFilter | ✅ | ✅ |  |
+| `C_TradeSkillUI.GetTradeSkillDisplayName(skillLineID)` | professionDisplayName | ✅ | ✅ |  |
+| `C_TradeSkillUI.HasFavoriteOrderRecipes()` | hasFavorites | ✅ | ✅ |  |
+| `C_TradeSkillUI.HasNoReagentCost(recipeID)` | hasNoReagentCost | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsEnchantTargetValid(recipeID, itemGUID, [craftingReagents])` | valid | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsGuildTradeSkillsEnabled()` | enabled | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsNPCCrafting()` | result | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsNearProfessionSpellFocus(profession)` | nearFocus | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsOriginalCraftRecipeLearned(itemGUID)` | learned | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsRecipeFirstCraft(recipeID)` | result | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsRecipeInBaseSkillLine(recipeID)` | result | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsRecipeInSkillLine(recipeID, skillLineID)` | result | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsRecipeProfessionLearned(recipeID)` | recipeProfessionLearned | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsRecipeTracked(recipeID, isRecraft)` | tracked | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsRecraftItemEquipped(recraftItemGUID)` | isEquipped | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsRecraftReagentValid(itemGUID, reagent)` | valid | ✅ | ✅ |  |
+| `C_TradeSkillUI.IsRuneforging()` | result | ✅ | ✅ |  |
+| `C_TradeSkillUI.OpenRecipe(recipeID)` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.OpenTradeSkill(skillLineID)` | opened | ✅ | ✅ |  |
+| `C_TradeSkillUI.RecraftLimitCategoryValid(reagent)` | recraftValid | ✅ | ✅ |  |
+| `C_TradeSkillUI.RecraftRecipe(itemGUID, [craftingReagents], [removedModifications], [applyConcentration])` | result | ✅ | ✅ |  |
+| `C_TradeSkillUI.RecraftRecipeForOrder(orderID, itemGUID, [craftingReagents], [removedModifications], [applyConcentration])` | result | ✅ | ✅ |  |
+| `C_TradeSkillUI.SetOnlyShowAvailableForOrders(flag)` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.SetProfessionChildSkillLineID(skillLineID)` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.SetRecipeTracked(recipeID, tracked, isRecraft)` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.SetShowLearned(flag)` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.SetShowUnlearned(flag)` |  | ✅ | ✅ |  |
+| `C_TradeSkillUI.SetSourceTypeFilter(sourceTypeFilter)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -623,26 +625,26 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CRAFTING_DETAILS_UPDATE` |  |  |
-| `NEW_RECIPE_LEARNED` | recipeID, recipeLevel, baseRecipeID |  |
-| `OBLITERUM_FORGE_PENDING_ITEM_CHANGED` |  |  |
-| `OPEN_RECIPE_RESPONSE` | recipeID, skillLineID, expansionSkillLineID |  |
-| `PROFESSION_RESPEC_CONFIRMATION` | skillName |  |
-| `TRACKED_RECIPE_UPDATE` | recipeID, tracked |  |
-| `TRADE_SKILL_CLOSE` |  |  |
-| `TRADE_SKILL_CRAFTING_REAGENT_BONUS_TEXT_UPDATED` | itemID |  |
-| `TRADE_SKILL_CRAFT_BEGIN` | recipeSpellID |  |
-| `TRADE_SKILL_CURRENCY_REWARD_RESULT` | data |  |
-| `TRADE_SKILL_DATA_SOURCE_CHANGED` |  | unique |
-| `TRADE_SKILL_DATA_SOURCE_CHANGING` |  | unique |
-| `TRADE_SKILL_DETAILS_UPDATE` |  | unique |
-| `TRADE_SKILL_FAVORITES_CHANGED` | isFavorite, recipeSpellID | unique |
-| `TRADE_SKILL_ITEM_CRAFTED_RESULT` | data |  |
-| `TRADE_SKILL_ITEM_UPDATE` | itemGUID |  |
-| `TRADE_SKILL_LIST_UPDATE` |  | unique |
-| `TRADE_SKILL_NAME_UPDATE` |  |  |
-| `TRADE_SKILL_SHOW` |  |  |
-| `UPDATE_TRADESKILL_CAST_STOPPED` | isScrapping | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CRAFTING_DETAILS_UPDATE` |  | ✅ | ✅ |  |
+| `NEW_RECIPE_LEARNED` | recipeID, recipeLevel, baseRecipeID | ✅ | ✅ |  |
+| `OBLITERUM_FORGE_PENDING_ITEM_CHANGED` |  | ✅ | ✅ |  |
+| `OPEN_RECIPE_RESPONSE` | recipeID, skillLineID, expansionSkillLineID | ✅ | ✅ |  |
+| `PROFESSION_RESPEC_CONFIRMATION` | skillName | ✅ | ✅ |  |
+| `TRACKED_RECIPE_UPDATE` | recipeID, tracked | ✅ | ✅ |  |
+| `TRADE_SKILL_CLOSE` |  | ✅ | ✅ |  |
+| `TRADE_SKILL_CRAFTING_REAGENT_BONUS_TEXT_UPDATED` | itemID | ✅ | ✅ |  |
+| `TRADE_SKILL_CRAFT_BEGIN` | recipeSpellID | ✅ | ✅ |  |
+| `TRADE_SKILL_CURRENCY_REWARD_RESULT` | data | ✅ | ✅ |  |
+| `TRADE_SKILL_DATA_SOURCE_CHANGED` |  | ✅ | ✅ | unique |
+| `TRADE_SKILL_DATA_SOURCE_CHANGING` |  | ✅ | ✅ | unique |
+| `TRADE_SKILL_DETAILS_UPDATE` |  | ✅ | ✅ | unique |
+| `TRADE_SKILL_FAVORITES_CHANGED` | isFavorite, recipeSpellID | ✅ | ✅ | unique |
+| `TRADE_SKILL_ITEM_CRAFTED_RESULT` | data | ✅ | ✅ |  |
+| `TRADE_SKILL_ITEM_UPDATE` | itemGUID | ✅ | ✅ |  |
+| `TRADE_SKILL_LIST_UPDATE` |  | ✅ | ✅ | unique |
+| `TRADE_SKILL_NAME_UPDATE` |  | ✅ | ✅ |  |
+| `TRADE_SKILL_SHOW` |  | ✅ | ✅ |  |
+| `UPDATE_TRADESKILL_CAST_STOPPED` | isScrapping | ✅ | ✅ | unique |
 

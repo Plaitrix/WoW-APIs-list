@@ -1,43 +1,45 @@
 # FrameAPIModelSceneFrameActor (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AttachToMount(rider, animation, [spellKitVisualID])` | success |  |
-| `CalculateMountScale(rider)` | scale |  |
-| `DetachFromMount(rider)` | success |  |
-| `Dress()` |  |  |
-| `DressPlayerSlot(invSlot)` |  |  |
-| `GetAutoDress()` | autoDress |  |
-| `GetItemTransmogInfo(inventorySlots)` | itemTransmogInfo |  |
-| `GetItemTransmogInfoList()` | infoList |  |
-| `GetObeyHideInTransmogFlag()` | obey |  |
-| `GetPaused()` | paused, globalPaused |  |
-| `GetSheathed()` | sheathed |  |
-| `GetUseTransmogChoices()` | use |  |
-| `GetUseTransmogSkin()` | use |  |
-| `IsGeoReady()` | isReady |  |
-| `IsSlotAllowed(inventorySlots)` | allowed |  |
-| `IsSlotVisible(inventorySlots)` | visible |  |
-| `ReleaseFrontEndCharacterDisplays()` | success |  |
-| `ResetNextHandSlot()` |  |  |
-| `SetAutoDress(autoDress)` |  |  |
-| `SetFrontEndLobbyModelFromDefaultCharacterDisplay(characterIndex)` | success |  |
-| `SetItemTransmogInfo(transmogInfo, [inventorySlots], ignoreChildItems)` | result |  |
-| `SetModelByHyperlink(link)` | success |  |
-| `SetObeyHideInTransmogFlag(obey)` |  |  |
-| `SetPaused(paused, affectsGlobalPause)` |  |  |
-| `SetSheathed(sheathed, hidden)` |  |  |
-| `SetSheathedCategory(inventorySlots, category)` |  |  |
-| `SetUseTransmogChoices(use)` |  |  |
-| `SetUseTransmogSkin(use)` |  |  |
-| `Undress(includeWeapons)` |  |  |
-| `UndressSlot(inventorySlots)` |  |  |
-| `UseUnitSheatheCategory(useCategory)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AttachToMount(rider, animation, [spellKitVisualID])` | success | ✅ | ✅ |  |
+| `CalculateMountScale(rider)` | scale | ✅ | ✅ |  |
+| `DetachFromMount(rider)` | success | ✅ | ✅ |  |
+| `Dress()` |  | ✅ | ✅ |  |
+| `DressPlayerSlot(invSlot)` |  | ✅ | ✅ |  |
+| `GetAutoDress()` | autoDress | ✅ | ✅ |  |
+| `GetItemTransmogInfo(inventorySlots)` | itemTransmogInfo | ✅ | ✅ |  |
+| `GetItemTransmogInfoList()` | infoList | ✅ | ✅ |  |
+| `GetObeyHideInTransmogFlag()` | obey | ✅ | ✅ |  |
+| `GetPaused()` | paused, globalPaused | ✅ | ✅ |  |
+| `GetSheathed()` | sheathed | ✅ | ✅ |  |
+| `GetUseTransmogChoices()` | use | ✅ | ✅ |  |
+| `GetUseTransmogSkin()` | use | ✅ | ✅ |  |
+| `IsGeoReady()` | isReady | ✅ | ✅ |  |
+| `IsSlotAllowed(inventorySlots)` | allowed | ✅ | ✅ |  |
+| `IsSlotVisible(inventorySlots)` | visible | ✅ | ✅ |  |
+| `ReleaseFrontEndCharacterDisplays()` | success | ✅ | ✅ |  |
+| `ResetNextHandSlot()` |  | ✅ | ✅ |  |
+| `SetAutoDress(autoDress)` |  | ✅ | ✅ |  |
+| `SetFrontEndLobbyModelFromDefaultCharacterDisplay(characterIndex)` | success | ✅ | ✅ |  |
+| `SetItemTransmogInfo(transmogInfo, [inventorySlots], ignoreChildItems)` | result | ✅ | ✅ |  |
+| `SetModelByHyperlink(link)` | success | ✅ | ✅ |  |
+| `SetObeyHideInTransmogFlag(obey)` |  | ✅ | ✅ |  |
+| `SetPaused(paused, affectsGlobalPause)` |  | ✅ | ✅ |  |
+| `SetSheathed(sheathed, hidden)` |  | ✅ | ✅ |  |
+| `SetSheathedCategory(inventorySlots, category)` |  | ✅ | ✅ |  |
+| `SetUseTransmogChoices(use)` |  | ✅ | ✅ |  |
+| `SetUseTransmogSkin(use)` |  | ✅ | ✅ |  |
+| `Undress(includeWeapons)` |  | ✅ | ✅ |  |
+| `UndressSlot(inventorySlots)` |  | ✅ | ✅ |  |
+| `UseUnitSheatheCategory(useCategory)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

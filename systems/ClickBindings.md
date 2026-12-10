@@ -1,21 +1,23 @@
 # ClickBindings (`C_ClickBindings`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ClickBindings.CanSpellBeClickBound(spellID)` | canBeBound | secret args ok |
-| `C_ClickBindings.ExecuteBinding(targetToken, button, modifiers)` |  | restricted |
-| `C_ClickBindings.GetBindingType(button, modifiers)` | type |  |
-| `C_ClickBindings.GetEffectiveInteractionButton(button, modifiers)` | effectiveButton |  |
-| `C_ClickBindings.GetProfileInfo()` | infoVec |  |
-| `C_ClickBindings.GetTutorialShown()` | tutorialShown |  |
-| `C_ClickBindings.ResetCurrentProfile()` |  | restricted |
-| `C_ClickBindings.SetProfileByInfo(infoVec)` |  | restricted |
-| `C_ClickBindings.SetTutorialShown()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ClickBindings.CanSpellBeClickBound(spellID)` | canBeBound | ✅ | ✅ | secret args ok |
+| `C_ClickBindings.ExecuteBinding(targetToken, button, modifiers)` |  | ✅ | ✅ | restricted |
+| `C_ClickBindings.GetBindingType(button, modifiers)` | type | ✅ | ✅ |  |
+| `C_ClickBindings.GetEffectiveInteractionButton(button, modifiers)` | effectiveButton | ✅ | ✅ |  |
+| `C_ClickBindings.GetProfileInfo()` | infoVec | ✅ | ✅ |  |
+| `C_ClickBindings.GetTutorialShown()` | tutorialShown | ✅ | ✅ |  |
+| `C_ClickBindings.ResetCurrentProfile()` |  | ✅ | ✅ | restricted |
+| `C_ClickBindings.SetProfileByInfo(infoVec)` |  | ✅ | ✅ | restricted |
+| `C_ClickBindings.SetTutorialShown()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -72,7 +74,7 @@ C_ClickBindings.SetTutorialShown()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CLICKBINDINGS_SET_HIGHLIGHTS_SHOWN` | showHighlights |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CLICKBINDINGS_SET_HIGHLIGHTS_SHOWN` | showHighlights | ✅ | ✅ |  |
 

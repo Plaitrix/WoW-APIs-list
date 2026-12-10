@@ -1,24 +1,26 @@
 # TextureUtils (`C_Texture`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Texture.ClearTitleIconTexture(texture)` |  |  |
-| `C_Texture.GetAtlasElementID(atlas)` | elementID |  |
-| `C_Texture.GetAtlasElements()` | atlases |  |
-| `C_Texture.GetAtlasExists(atlas)` | atlasExists |  |
-| `C_Texture.GetAtlasID(atlas)` | atlasID |  |
-| `C_Texture.GetAtlasInfo(atlas)` | info |  |
-| `C_Texture.GetBestTitleIconVersion(texture)` | version |  |
-| `C_Texture.GetFilenameFromFileDataID(fileDataID)` | filename |  |
-| `C_Texture.GetTitleIconTexture(titleID, version, callback, [subIcon])` |  |  |
-| `C_Texture.IsTitleIconTextureReady(titleID, version, [subIcon])` | ready |  |
-| `C_Texture.SetTitleIconTexture(texture, titleID, [version], [subIcon])` |  |  |
-| `C_Texture.SetURLTexture(texture, url)` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Texture.ClearTitleIconTexture(texture)` |  | ✅ | ✅ |  |
+| `C_Texture.GetAtlasElementID(atlas)` | elementID | ✅ | ✅ |  |
+| `C_Texture.GetAtlasElements()` | atlases | ✅ | ✅ |  |
+| `C_Texture.GetAtlasExists(atlas)` | atlasExists | ✅ | ✅ |  |
+| `C_Texture.GetAtlasID(atlas)` | atlasID | ✅ | ✅ |  |
+| `C_Texture.GetAtlasInfo(atlas)` | info | ✅ | ✅ |  |
+| `C_Texture.GetBestTitleIconVersion(texture)` | version | ✅ | ❌ |  |
+| `C_Texture.GetFilenameFromFileDataID(fileDataID)` | filename | ✅ | ✅ |  |
+| `C_Texture.GetTitleIconTexture(titleID, version, callback, [subIcon])` |  | ✅ | ✅ |  |
+| `C_Texture.IsTitleIconTextureReady(titleID, version, [subIcon])` | ready | ✅ | ✅ |  |
+| `C_Texture.SetTitleIconTexture(texture, titleID, [version], [subIcon])` |  | ✅ | ⚠️ differs |  |
+| `C_Texture.SetURLTexture(texture, url)` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -61,6 +63,7 @@ Flags: secret args only when untainted
 ```lua
 C_Texture.GetBestTitleIconVersion(texture: SimpleTexture) -> version: TitleIconVersion
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_Texture.GetFilenameFromFileDataID
@@ -85,6 +88,10 @@ Flags: secret args only when untainted
 ```lua
 C_Texture.SetTitleIconTexture(texture: SimpleTexture, titleID: string, version: TitleIconVersion?, subIcon: string?)
 ```
+Forever signature differs:
+```lua
+C_Texture.SetTitleIconTexture(texture: SimpleTexture, titleID: string, version: TitleIconVersion, subIcon: string?)
+```
 Flags: secret args only when untainted
 
 #### C_Texture.SetURLTexture
@@ -95,9 +102,9 @@ Flags: restricted, secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `URL_TEXTURE_REQUEST_RESULT` | texture, result |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `URL_TEXTURE_REQUEST_RESULT` | texture, result | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

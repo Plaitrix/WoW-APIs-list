@@ -1,49 +1,51 @@
 # BattleNet (`C_BattleNet`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_BattleNet.AreFriendTagsEnabled()` | areFriendTagsEnabled |  |
-| `C_BattleNet.AreHighResTexturesInstalled()` | installed |  |
-| `C_BattleNet.AreRealIDFriendsEnabled()` | areRealIDFriendsEnabled |  |
-| `C_BattleNet.AreTitleFriendCustomNamesEnabled()` | areTitleFriendCustomNamesEnabled |  |
-| `C_BattleNet.AreTitleFriendsEnabled()` | areTitleFriendsEnabled |  |
-| `C_BattleNet.BNCheckBattleTagInviteToRecentAlly(recentAllyGUID)` |  |  |
-| `C_BattleNet.BNCheckTitleFriendInviteToUnit(unit)` |  |  |
-| `C_BattleNet.CanToggleHighResTexturesWithoutClientReload()` | canToggle |  |
-| `C_BattleNet.GetAccountInfoByGUID(guid)` | accountInfo |  |
-| `C_BattleNet.GetAccountInfoByID(id, [wowAccountGUID])` | accountInfo |  |
-| `C_BattleNet.GetCustomTitleFriendName(id)` | customName |  |
-| `C_BattleNet.GetDefaultTitleWhisperTarget(id)` | whisperTarget |  |
-| `C_BattleNet.GetFriendAccountInfo(friendIndex, [wowAccountGUID])` | accountInfo |  |
-| `C_BattleNet.GetFriendGameAccountInfo(friendIndex, accountIndex)` | gameAccountInfo |  |
-| `C_BattleNet.GetFriendInviteInfo(inviteIndex)` | inviteInfo |  |
-| `C_BattleNet.GetFriendLevelFromInviteText(inviteText)` | friendLevel |  |
-| `C_BattleNet.GetFriendNumGameAccounts(friendIndex)` | numGameAccounts |  |
-| `C_BattleNet.GetGameAccountInfoByGUID(guid)` | gameAccountInfo |  |
-| `C_BattleNet.GetGameAccountInfoByID(id)` | gameAccountInfo |  |
-| `C_BattleNet.InstallHighResTextures()` |  | restricted |
-| `C_BattleNet.InviteFriend(gameAccountID)` |  |  |
-| `C_BattleNet.IsBattleNetFriendsListEnabled()` | isBattleNetFriendsListEnabled |  |
-| `C_BattleNet.IsBattleNetFriendsListSupported()` | isBattleNetFriendsListSupported |  |
-| `C_BattleNet.IsFriendTagSupportedForCurrentGameType(friendTag)` | isFriendTagSupportedForCurrentGameType |  |
-| `C_BattleNet.IsGameAccountOnSameRealm(id)` | isOnSameRealm |  |
-| `C_BattleNet.SearchFriends(searchInfo)` | friendsData | restricted |
-| `C_BattleNet.SendGameData(gameAccountID, prefix, data)` | result |  |
-| `C_BattleNet.SendTitleFriendInviteByName(name)` |  | restricted |
-| `C_BattleNet.SendVerifiedBattleNetFriendInvite()` |  |  |
-| `C_BattleNet.SendWhisper(bnetAccountID, text)` | success | restricted |
-| `C_BattleNet.SetAFK(isAFK)` |  | restricted |
-| `C_BattleNet.SetAppearOffline(isAppearOffline)` |  | restricted |
-| `C_BattleNet.SetBlocked(bnetAccountID, block)` |  | restricted |
-| `C_BattleNet.SetCustomMessage(text)` | success | restricted |
-| `C_BattleNet.SetCustomTitleFriendName(id, customName)` |  |  |
-| `C_BattleNet.SetDND(isDND)` |  | restricted |
-| `C_BattleNet.SetFriendTags(id, friendTags)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_BattleNet.AreFriendTagsEnabled()` | areFriendTagsEnabled | ✅ | ✅ |  |
+| `C_BattleNet.AreHighResTexturesInstalled()` | installed | ✅ | ✅ |  |
+| `C_BattleNet.AreRealIDFriendsEnabled()` | areRealIDFriendsEnabled | ✅ | ✅ |  |
+| `C_BattleNet.AreTitleFriendCustomNamesEnabled()` | areTitleFriendCustomNamesEnabled | ✅ | ✅ |  |
+| `C_BattleNet.AreTitleFriendsEnabled()` | areTitleFriendsEnabled | ✅ | ✅ |  |
+| `C_BattleNet.BNCheckBattleTagInviteToRecentAlly(recentAllyGUID)` |  | ✅ | ✅ |  |
+| `C_BattleNet.BNCheckTitleFriendInviteToUnit(unit)` |  | ✅ | ✅ |  |
+| `C_BattleNet.CanToggleHighResTexturesWithoutClientReload()` | canToggle | ✅ | ✅ |  |
+| `C_BattleNet.GetAccountInfoByGUID(guid)` | accountInfo | ✅ | ✅ |  |
+| `C_BattleNet.GetAccountInfoByID(id, [wowAccountGUID])` | accountInfo | ✅ | ✅ |  |
+| `C_BattleNet.GetCustomTitleFriendName(id)` | customName | ✅ | ✅ |  |
+| `C_BattleNet.GetDefaultTitleWhisperTarget(id)` | whisperTarget | ✅ | ✅ |  |
+| `C_BattleNet.GetFriendAccountInfo(friendIndex, [wowAccountGUID])` | accountInfo | ✅ | ✅ |  |
+| `C_BattleNet.GetFriendGameAccountInfo(friendIndex, accountIndex)` | gameAccountInfo | ✅ | ✅ |  |
+| `C_BattleNet.GetFriendInviteInfo(inviteIndex)` | inviteInfo | ✅ | ✅ |  |
+| `C_BattleNet.GetFriendLevelFromInviteText(inviteText)` | friendLevel | ✅ | ✅ |  |
+| `C_BattleNet.GetFriendNumGameAccounts(friendIndex)` | numGameAccounts | ✅ | ✅ |  |
+| `C_BattleNet.GetGameAccountInfoByGUID(guid)` | gameAccountInfo | ✅ | ✅ |  |
+| `C_BattleNet.GetGameAccountInfoByID(id)` | gameAccountInfo | ✅ | ✅ |  |
+| `C_BattleNet.InstallHighResTextures()` |  | ✅ | ✅ | restricted |
+| `C_BattleNet.InviteFriend(gameAccountID)` |  | ✅ | ✅ |  |
+| `C_BattleNet.IsBattleNetFriendsListEnabled()` | isBattleNetFriendsListEnabled | ✅ | ✅ |  |
+| `C_BattleNet.IsBattleNetFriendsListSupported()` | isBattleNetFriendsListSupported | ✅ | ✅ |  |
+| `C_BattleNet.IsFriendTagSupportedForCurrentGameType(friendTag)` | isFriendTagSupportedForCurrentGameType | ✅ | ✅ |  |
+| `C_BattleNet.IsGameAccountOnSameRealm(id)` | isOnSameRealm | ✅ | ✅ |  |
+| `C_BattleNet.SearchFriends(searchInfo)` | friendsData | ✅ | ✅ | restricted |
+| `C_BattleNet.SendGameData(gameAccountID, prefix, data)` | result | ✅ | ✅ |  |
+| `C_BattleNet.SendTitleFriendInviteByName(name)` |  | ✅ | ✅ | restricted |
+| `C_BattleNet.SendVerifiedBattleNetFriendInvite()` |  | ✅ | ✅ |  |
+| `C_BattleNet.SendWhisper(bnetAccountID, text)` | success | ✅ | ✅ | restricted |
+| `C_BattleNet.SetAFK(isAFK)` |  | ✅ | ✅ | restricted |
+| `C_BattleNet.SetAppearOffline(isAppearOffline)` |  | ✅ | ✅ | restricted |
+| `C_BattleNet.SetBlocked(bnetAccountID, block)` |  | ✅ | ✅ | restricted |
+| `C_BattleNet.SetCustomMessage(text)` | success | ✅ | ✅ | restricted |
+| `C_BattleNet.SetCustomTitleFriendName(id, customName)` |  | ✅ | ✅ |  |
+| `C_BattleNet.SetDND(isDND)` |  | ✅ | ✅ | restricted |
+| `C_BattleNet.SetFriendTags(id, friendTags)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

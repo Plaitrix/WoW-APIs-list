@@ -1,20 +1,22 @@
 # LobbyMatchmakerInfo (`C_LobbyMatchmakerInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_LobbyMatchmakerInfo.AbandonQueue()` |  |  |
-| `C_LobbyMatchmakerInfo.EnterQueue(playlistEntry)` |  |  |
-| `C_LobbyMatchmakerInfo.GetCurrQueuePlaylistEntry()` | playlistEntry |  |
-| `C_LobbyMatchmakerInfo.GetCurrQueueState()` | queueState |  |
-| `C_LobbyMatchmakerInfo.GetQueueFromMainlineEnabled()` | queueFromMainlineEnabled |  |
-| `C_LobbyMatchmakerInfo.GetQueueStartTime()` | queueStartTime |  |
-| `C_LobbyMatchmakerInfo.IsInQueue()` | isInQueue |  |
-| `C_LobbyMatchmakerInfo.RespondToQueuePop(acceptQueue)` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_LobbyMatchmakerInfo.AbandonQueue()` |  | ✅ | ✅ |  |
+| `C_LobbyMatchmakerInfo.EnterQueue(playlistEntry)` |  | ✅ | ✅ |  |
+| `C_LobbyMatchmakerInfo.GetCurrQueuePlaylistEntry()` | playlistEntry | ✅ | ✅ |  |
+| `C_LobbyMatchmakerInfo.GetCurrQueueState()` | queueState | ✅ | ✅ |  |
+| `C_LobbyMatchmakerInfo.GetQueueFromMainlineEnabled()` | queueFromMainlineEnabled | ✅ | ✅ |  |
+| `C_LobbyMatchmakerInfo.GetQueueStartTime()` | queueStartTime | ✅ | ✅ |  |
+| `C_LobbyMatchmakerInfo.IsInQueue()` | isInQueue | ✅ | ✅ |  |
+| `C_LobbyMatchmakerInfo.RespondToQueuePop(acceptQueue)` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -62,13 +64,13 @@ Flags: restricted, secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `LOBBY_MATCHMAKER_QUEUE_ABANDONED` |  |  |
-| `LOBBY_MATCHMAKER_QUEUE_ERROR` |  |  |
-| `LOBBY_MATCHMAKER_QUEUE_EXPIRED` |  |  |
-| `LOBBY_MATCHMAKER_QUEUE_POPPED` |  |  |
-| `LOBBY_MATCHMAKER_QUEUE_STATUS_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `LOBBY_MATCHMAKER_QUEUE_ABANDONED` |  | ✅ | ✅ |  |
+| `LOBBY_MATCHMAKER_QUEUE_ERROR` |  | ✅ | ✅ |  |
+| `LOBBY_MATCHMAKER_QUEUE_EXPIRED` |  | ✅ | ✅ |  |
+| `LOBBY_MATCHMAKER_QUEUE_POPPED` |  | ✅ | ✅ |  |
+| `LOBBY_MATCHMAKER_QUEUE_STATUS_UPDATE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

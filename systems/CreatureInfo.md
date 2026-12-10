@@ -1,20 +1,22 @@
 # CreatureInfo (`C_CreatureInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_CreatureInfo.GetClassInfo(classID)` | classInfo |  |
-| `C_CreatureInfo.GetCreatureFamilyIDs()` | creatureFamilyIDs |  |
-| `C_CreatureInfo.GetCreatureFamilyInfo(creatureFamilyID)` | creatureFamilyInfo |  |
-| `C_CreatureInfo.GetCreatureID(creatureGUID)` | creatureID |  |
-| `C_CreatureInfo.GetCreatureTypeIDs()` | creatureTypeIDs |  |
-| `C_CreatureInfo.GetCreatureTypeInfo(creatureTypeID)` | creatureTypeInfo |  |
-| `C_CreatureInfo.GetFactionInfo(raceID)` | factionInfo |  |
-| `C_CreatureInfo.GetRaceInfo(raceID)` | raceInfo |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_CreatureInfo.GetClassInfo(classID)` | classInfo | ✅ | ✅ |  |
+| `C_CreatureInfo.GetCreatureFamilyIDs()` | creatureFamilyIDs | ✅ | ✅ |  |
+| `C_CreatureInfo.GetCreatureFamilyInfo(creatureFamilyID)` | creatureFamilyInfo | ✅ | ✅ |  |
+| `C_CreatureInfo.GetCreatureID(creatureGUID)` | creatureID | ✅ | ✅ |  |
+| `C_CreatureInfo.GetCreatureTypeIDs()` | creatureTypeIDs | ✅ | ✅ |  |
+| `C_CreatureInfo.GetCreatureTypeInfo(creatureTypeID)` | creatureTypeInfo | ✅ | ✅ |  |
+| `C_CreatureInfo.GetFactionInfo(raceID)` | factionInfo | ✅ | ✅ |  |
+| `C_CreatureInfo.GetRaceInfo(raceID)` | raceInfo | ✅ | ✅ |  |
 
 ### Signatures
 

@@ -1,18 +1,20 @@
 # Sound (`C_Sound`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Sound.GetSoundScaledVolume(soundHandle)` | scaledVolume |  |
-| `C_Sound.IsPlaying(soundHandle)` | isPlaying |  |
-| `C_Sound.PlayItemSound(soundType, itemLocation)` |  |  |
-| `C_Sound.PlaySound(soundKitID, uiSoundSubType, forceNoDuplicates, runFinishCallback, [overridePriority], [volumeOverride])` | success, soundHandle |  |
-| `C_Sound.PlaySoundWithOptions(params)` | success, soundHandle |  |
-| `C_Sound.PlayVocalErrorSound(vocalErrorSoundID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Sound.GetSoundScaledVolume(soundHandle)` | scaledVolume | ✅ | ✅ |  |
+| `C_Sound.IsPlaying(soundHandle)` | isPlaying | ✅ | ✅ |  |
+| `C_Sound.PlayItemSound(soundType, itemLocation)` |  | ✅ | ✅ |  |
+| `C_Sound.PlaySound(soundKitID, uiSoundSubType, forceNoDuplicates, runFinishCallback, [overridePriority], [volumeOverride])` | success, soundHandle | ✅ | ✅ |  |
+| `C_Sound.PlaySoundWithOptions(params)` | success, soundHandle | ✅ | ✅ |  |
+| `C_Sound.PlayVocalErrorSound(vocalErrorSoundID)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -54,10 +56,10 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `SOUNDKIT_FINISHED` | soundHandle |  |
-| `SOUND_DEVICE_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `SOUNDKIT_FINISHED` | soundHandle | ✅ | ✅ |  |
+| `SOUND_DEVICE_UPDATE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

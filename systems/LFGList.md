@@ -1,64 +1,66 @@
 # LFGList (`C_LFGList`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_LFGList.CanActiveEntryUseAutoAccept()` | canUseAutoAccept |  |
-| `C_LFGList.CanCreateQuestGroup(questID)` | canCreate |  |
-| `C_LFGList.CanCreateScenarioGroup(scenarioID)` | canCreate |  |
-| `C_LFGList.ClearApplicationTextFields()` |  |  |
-| `C_LFGList.ClearCreationTextFields()` |  |  |
-| `C_LFGList.ClearSearchTextFields()` |  |  |
-| `C_LFGList.ConfirmCensoredActiveEntry()` |  |  |
-| `C_LFGList.CopyActiveEntryInfoToCreationFields()` |  |  |
-| `C_LFGList.CreateListing(createData)` | success | restricted |
-| `C_LFGList.CreateScenarioListing(activityID, itemLevel, autoAccept, privateGroup, scenarioID)` | canCreate |  |
-| `C_LFGList.DoesCensoredTextMatch(name, comment)` | isMatch |  |
-| `C_LFGList.DoesEntryTitleMatchPrebuiltTitle(activityID, groupID, [playstyle], [generalPlaystyle])` | matches |  |
-| `C_LFGList.GetActiveEntryInfo()` | entryData | secret in chat lockdown |
-| `C_LFGList.GetActivityFullName(activityID, [questID], [showWarmode])` | fullName |  |
-| `C_LFGList.GetActivityGroupInfo(groupID)` | name, orderIndex |  |
-| `C_LFGList.GetActivityInfoTable(activityID, [questID], [showWarmode])` | activityInfo |  |
-| `C_LFGList.GetAdvancedFilter()` | options |  |
-| `C_LFGList.GetApplicantBestDungeonScore(localID, applicantIndex)` | bestDungeonScoreForListing |  |
-| `C_LFGList.GetApplicantDungeonScoreForListing(localID, applicantIndex, activityID)` | bestDungeonScoreForListing |  |
-| `C_LFGList.GetApplicantInfo(applicantID)` | applicantData | secret in chat lockdown |
-| `C_LFGList.GetApplicantPvpRatingInfoForListing(localID, applicantIndex, activityID)` | pvpRatingInfo |  |
-| `C_LFGList.GetAvailableActivityGroups(categoryID, filter)` | activityIDs |  |
-| `C_LFGList.GetFilteredSearchResults()` | totalResultsFound, filteredResults |  |
-| `C_LFGList.GetGroupLeaverCountsByRole()` | tankLeavers, healerLeavers, damageLeavers |  |
-| `C_LFGList.GetKeystoneForActivity(activityID)` | level |  |
-| `C_LFGList.GetLfgCategoryInfo(categoryID)` | categoryData |  |
-| `C_LFGList.GetOwnedKeystoneActivityAndGroupAndLevel(getTimewalking)` | activityID, groupID, keystoneLevel |  |
-| `C_LFGList.GetPlaystyleString(playstyle, generalPlaystyle, activityInfo)` | playstyleString |  |
-| `C_LFGList.GetPremadeGroupFinderStyle()` | style |  |
-| `C_LFGList.GetSearchResultInfo(searchResultID)` | searchResultData | secret in chat lockdown |
-| `C_LFGList.GetSearchResultLeaderInfo(searchResultID)` | leaderInfo | secret in chat lockdown |
-| `C_LFGList.GetSearchResultPlayerInfo(searchResultID, memberIndex)` | playerInfo | secret in chat lockdown |
-| `C_LFGList.GetSearchResults()` | totalResultsFound, results |  |
-| `C_LFGList.HasActiveEntryInfo()` | hasActiveEntryInfo |  |
-| `C_LFGList.HasSearchResultInfo(searchResultID)` | hasSearchResultInfo |  |
-| `C_LFGList.IsCensoredActiveEntryUnresolved()` | isUnresolved |  |
-| `C_LFGList.IsPlayerAuthenticatedForLFG([activityCategoryID])` | isAuthenticated |  |
-| `C_LFGList.IsPlayerValidForEndgameFieldEdits()` | isValid |  |
-| `C_LFGList.IsPremadeGroupFinderEnabled()` | enabled |  |
-| `C_LFGList.ListingUsesEndgameEditRestrictions(activityID)` | isEndgameListing |  |
-| `C_LFGList.ReportGroupAsAdvertisement(searchResultID)` |  | restricted |
-| `C_LFGList.RevealCensoredActiveEntry()` |  |  |
-| `C_LFGList.RevealCensoredSearchResult(searchResultID)` |  |  |
-| `C_LFGList.SaveAdvancedFilter(options)` |  |  |
-| `C_LFGList.Search(categoryID, filter, preferredFilters, [languageFilter], [searchCrossFactionListings], [advancedFilter], [activityIDsFilter])` |  | restricted |
-| `C_LFGList.SetEntryTitle(activityID, groupID, [playstyle], [generalPlaystyle])` |  | restricted |
-| `C_LFGList.SetSearchToActivity(activityID)` |  |  |
-| `C_LFGList.SetSearchToQuestID(questID)` |  |  |
-| `C_LFGList.SetSearchToScenarioID(scenarioID)` |  |  |
-| `C_LFGList.UpdateListing(createData)` | success | restricted |
-| `C_LFGList.ValidateRequiredDungeonScore(dungeonScore)` | passes |  |
-| `C_LFGList.ValidateRequiredPvpRatingForActivity(activityID, rating)` | passes |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_LFGList.CanActiveEntryUseAutoAccept()` | canUseAutoAccept | ✅ | ✅ |  |
+| `C_LFGList.CanCreateQuestGroup(questID)` | canCreate | ✅ | ✅ |  |
+| `C_LFGList.CanCreateScenarioGroup(scenarioID)` | canCreate | ✅ | ✅ |  |
+| `C_LFGList.ClearApplicationTextFields()` |  | ✅ | ✅ |  |
+| `C_LFGList.ClearCreationTextFields()` |  | ✅ | ✅ |  |
+| `C_LFGList.ClearSearchTextFields()` |  | ✅ | ✅ |  |
+| `C_LFGList.ConfirmCensoredActiveEntry()` |  | ✅ | ✅ |  |
+| `C_LFGList.CopyActiveEntryInfoToCreationFields()` |  | ✅ | ✅ |  |
+| `C_LFGList.CreateListing(createData)` | success | ✅ | ✅ | restricted |
+| `C_LFGList.CreateScenarioListing(activityID, itemLevel, autoAccept, privateGroup, scenarioID)` | canCreate | ✅ | ✅ |  |
+| `C_LFGList.DoesCensoredTextMatch(name, comment)` | isMatch | ✅ | ✅ |  |
+| `C_LFGList.DoesEntryTitleMatchPrebuiltTitle(activityID, groupID, [playstyle], [generalPlaystyle])` | matches | ✅ | ✅ |  |
+| `C_LFGList.GetActiveEntryInfo()` | entryData | ✅ | ✅ | secret in chat lockdown |
+| `C_LFGList.GetActivityFullName(activityID, [questID], [showWarmode])` | fullName | ✅ | ✅ |  |
+| `C_LFGList.GetActivityGroupInfo(groupID)` | name, orderIndex | ✅ | ✅ |  |
+| `C_LFGList.GetActivityInfoTable(activityID, [questID], [showWarmode])` | activityInfo | ✅ | ✅ |  |
+| `C_LFGList.GetAdvancedFilter()` | options | ✅ | ✅ |  |
+| `C_LFGList.GetApplicantBestDungeonScore(localID, applicantIndex)` | bestDungeonScoreForListing | ✅ | ✅ |  |
+| `C_LFGList.GetApplicantDungeonScoreForListing(localID, applicantIndex, activityID)` | bestDungeonScoreForListing | ✅ | ✅ |  |
+| `C_LFGList.GetApplicantInfo(applicantID)` | applicantData | ✅ | ✅ | secret in chat lockdown |
+| `C_LFGList.GetApplicantPvpRatingInfoForListing(localID, applicantIndex, activityID)` | pvpRatingInfo | ✅ | ✅ |  |
+| `C_LFGList.GetAvailableActivityGroups(categoryID, filter)` | activityIDs | ✅ | ✅ |  |
+| `C_LFGList.GetFilteredSearchResults()` | totalResultsFound, filteredResults | ✅ | ✅ |  |
+| `C_LFGList.GetGroupLeaverCountsByRole()` | tankLeavers, healerLeavers, damageLeavers | ✅ | ✅ |  |
+| `C_LFGList.GetKeystoneForActivity(activityID)` | level | ✅ | ✅ |  |
+| `C_LFGList.GetLfgCategoryInfo(categoryID)` | categoryData | ✅ | ✅ |  |
+| `C_LFGList.GetOwnedKeystoneActivityAndGroupAndLevel(getTimewalking)` | activityID, groupID, keystoneLevel | ✅ | ✅ |  |
+| `C_LFGList.GetPlaystyleString(playstyle, generalPlaystyle, activityInfo)` | playstyleString | ✅ | ✅ |  |
+| `C_LFGList.GetPremadeGroupFinderStyle()` | style | ✅ | ✅ |  |
+| `C_LFGList.GetSearchResultInfo(searchResultID)` | searchResultData | ✅ | ✅ | secret in chat lockdown |
+| `C_LFGList.GetSearchResultLeaderInfo(searchResultID)` | leaderInfo | ✅ | ✅ | secret in chat lockdown |
+| `C_LFGList.GetSearchResultPlayerInfo(searchResultID, memberIndex)` | playerInfo | ✅ | ✅ | secret in chat lockdown |
+| `C_LFGList.GetSearchResults()` | totalResultsFound, results | ✅ | ✅ |  |
+| `C_LFGList.HasActiveEntryInfo()` | hasActiveEntryInfo | ✅ | ✅ |  |
+| `C_LFGList.HasSearchResultInfo(searchResultID)` | hasSearchResultInfo | ✅ | ✅ |  |
+| `C_LFGList.IsCensoredActiveEntryUnresolved()` | isUnresolved | ✅ | ✅ |  |
+| `C_LFGList.IsPlayerAuthenticatedForLFG([activityCategoryID])` | isAuthenticated | ✅ | ✅ |  |
+| `C_LFGList.IsPlayerValidForEndgameFieldEdits()` | isValid | ✅ | ✅ |  |
+| `C_LFGList.IsPremadeGroupFinderEnabled()` | enabled | ✅ | ✅ |  |
+| `C_LFGList.ListingUsesEndgameEditRestrictions(activityID)` | isEndgameListing | ✅ | ✅ |  |
+| `C_LFGList.ReportGroupAsAdvertisement(searchResultID)` |  | ✅ | ✅ | restricted |
+| `C_LFGList.RevealCensoredActiveEntry()` |  | ✅ | ✅ |  |
+| `C_LFGList.RevealCensoredSearchResult(searchResultID)` |  | ✅ | ✅ |  |
+| `C_LFGList.SaveAdvancedFilter(options)` |  | ✅ | ✅ |  |
+| `C_LFGList.Search(categoryID, filter, preferredFilters, [languageFilter], [searchCrossFactionListings], [advancedFilter], [activityIDsFilter])` |  | ✅ | ✅ | restricted |
+| `C_LFGList.SetEntryTitle(activityID, groupID, [playstyle], [generalPlaystyle])` |  | ✅ | ✅ | restricted |
+| `C_LFGList.SetSearchToActivity(activityID)` |  | ✅ | ✅ |  |
+| `C_LFGList.SetSearchToQuestID(questID)` |  | ✅ | ✅ |  |
+| `C_LFGList.SetSearchToScenarioID(scenarioID)` |  | ✅ | ✅ |  |
+| `C_LFGList.UpdateListing(createData)` | success | ✅ | ✅ | restricted |
+| `C_LFGList.ValidateRequiredDungeonScore(dungeonScore)` | passes | ✅ | ✅ |  |
+| `C_LFGList.ValidateRequiredPvpRatingForActivity(activityID, rating)` | passes | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -360,25 +362,25 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `LFG_GROUP_DELISTED_LEADERSHIP_CHANGE` | listingName, automaticDelistTimeRemaining |  |
-| `LFG_LIST_ACTIVE_ENTRY_UPDATE` | created |  |
-| `LFG_LIST_APPLICANT_LIST_UPDATED` | newPendingEntry, newPendingEntryWithData |  |
-| `LFG_LIST_APPLICANT_UPDATED` | applicantID |  |
-| `LFG_LIST_APPLICATION_STATUS_UPDATED` | searchResultID, newStatus, oldStatus, groupName |  |
-| `LFG_LIST_AVAILABILITY_UPDATE` |  |  |
-| `LFG_LIST_CENSORED_ACTIVE_ENTRY_UPDATE` | isCensored |  |
-| `LFG_LIST_ENTRY_CREATION_FAILED` |  |  |
-| `LFG_LIST_ENTRY_EXPIRED_TIMEOUT` |  |  |
-| `LFG_LIST_ENTRY_EXPIRED_TOO_MANY_PLAYERS` |  |  |
-| `LFG_LIST_JOINED_GROUP` | searchResultID, groupName |  |
-| `LFG_LIST_REVEALED_CENSORED_ACTIVE_ENTRY` |  |  |
-| `LFG_LIST_SEARCH_FAILED` | reason |  |
-| `LFG_LIST_SEARCH_RESULTS_RECEIVED` |  |  |
-| `LFG_LIST_SEARCH_RESULT_UPDATED` | searchResultID |  |
-| `LFG_LIST_SHOW_SEARCH` | activityIDsFilter, showAllLevelRanges |  |
-| `LFG_LIST_UPDATE_SEARCH_RESULTS` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `LFG_GROUP_DELISTED_LEADERSHIP_CHANGE` | listingName, automaticDelistTimeRemaining | ✅ | ✅ |  |
+| `LFG_LIST_ACTIVE_ENTRY_UPDATE` | created | ✅ | ✅ |  |
+| `LFG_LIST_APPLICANT_LIST_UPDATED` | newPendingEntry, newPendingEntryWithData | ✅ | ✅ |  |
+| `LFG_LIST_APPLICANT_UPDATED` | applicantID | ✅ | ✅ |  |
+| `LFG_LIST_APPLICATION_STATUS_UPDATED` | searchResultID, newStatus, oldStatus, groupName | ✅ | ✅ |  |
+| `LFG_LIST_AVAILABILITY_UPDATE` |  | ✅ | ✅ |  |
+| `LFG_LIST_CENSORED_ACTIVE_ENTRY_UPDATE` | isCensored | ✅ | ✅ |  |
+| `LFG_LIST_ENTRY_CREATION_FAILED` |  | ✅ | ✅ |  |
+| `LFG_LIST_ENTRY_EXPIRED_TIMEOUT` |  | ✅ | ✅ |  |
+| `LFG_LIST_ENTRY_EXPIRED_TOO_MANY_PLAYERS` |  | ✅ | ✅ |  |
+| `LFG_LIST_JOINED_GROUP` | searchResultID, groupName | ✅ | ✅ |  |
+| `LFG_LIST_REVEALED_CENSORED_ACTIVE_ENTRY` |  | ✅ | ✅ |  |
+| `LFG_LIST_SEARCH_FAILED` | reason | ✅ | ✅ |  |
+| `LFG_LIST_SEARCH_RESULTS_RECEIVED` |  | ✅ | ✅ |  |
+| `LFG_LIST_SEARCH_RESULT_UPDATED` | searchResultID | ✅ | ✅ |  |
+| `LFG_LIST_SHOW_SEARCH` | activityIDsFilter, showAllLevelRanges | ✅ | ✅ |  |
+| `LFG_LIST_UPDATE_SEARCH_RESULTS` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

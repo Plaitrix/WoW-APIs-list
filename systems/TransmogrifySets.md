@@ -1,54 +1,56 @@
 # TransmogrifySets (`C_TransmogSets`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_TransmogSets.ClearLatestSource()` |  |  |
-| `C_TransmogSets.ClearNewSource(sourceID)` |  |  |
-| `C_TransmogSets.ClearSetNewSourcesForSlot(transmogSetID, slot)` |  |  |
-| `C_TransmogSets.GetAllSets()` | sets |  |
-| `C_TransmogSets.GetAllSourceIDs(transmogSetID)` | sources |  |
-| `C_TransmogSets.GetAvailableSets()` | sets |  |
-| `C_TransmogSets.GetBaseSetID(transmogSetID)` | baseTransmogSetID |  |
-| `C_TransmogSets.GetBaseSets()` | sets |  |
-| `C_TransmogSets.GetBaseSetsFilter(index)` | isChecked |  |
-| `C_TransmogSets.GetCameraIDs()` | detailsCameraID, vendorCameraID |  |
-| `C_TransmogSets.GetFilteredBaseSetsCounts()` | numCollected, numTotal |  |
-| `C_TransmogSets.GetFullBaseSetsCounts()` | numCollected, numTotal |  |
-| `C_TransmogSets.GetIsFavorite(transmogSetID)` | isFavorite, isGroupFavorite |  |
-| `C_TransmogSets.GetLatestSource()` | sourceID |  |
-| `C_TransmogSets.GetSetInfo(transmogSetID)` | set |  |
-| `C_TransmogSets.GetSetNewSources(transmogSetID)` | sourceIDs |  |
-| `C_TransmogSets.GetSetPrimaryAppearances(transmogSetID)` | apppearances |  |
-| `C_TransmogSets.GetSetsContainingSourceID(sourceID)` | setIDs |  |
-| `C_TransmogSets.GetSetsFilter(index)` | isChecked |  |
-| `C_TransmogSets.GetSourceIDsForSlot(transmogSetID, slot)` | sources |  |
-| `C_TransmogSets.GetSourcesForSlot(transmogSetID, slot)` | sources |  |
-| `C_TransmogSets.GetTransmogSetsClassFilter()` | classID |  |
-| `C_TransmogSets.GetUsableSets()` | sets |  |
-| `C_TransmogSets.GetValidBaseSetsCountsForCharacter()` | numCollected, numTotal |  |
-| `C_TransmogSets.GetValidClassForSet(transmogSetID)` | classID |  |
-| `C_TransmogSets.GetVariantSets(transmogSetID)` | sets |  |
-| `C_TransmogSets.HasAnyValidSets()` | hasAnyValidSets |  |
-| `C_TransmogSets.HasAvailableSets()` | hasAvailableSets |  |
-| `C_TransmogSets.HasUsableSets()` | hasUsableSets |  |
-| `C_TransmogSets.IsBaseSetCollected(transmogSetID)` | isCollected |  |
-| `C_TransmogSets.IsNewSource(sourceID)` | isNew |  |
-| `C_TransmogSets.IsSetVisible(transmogSetID)` | isVisible |  |
-| `C_TransmogSets.IsUsingDefaultBaseSetsFilters()` | isUsingDefaultBaseSetsFilters |  |
-| `C_TransmogSets.IsUsingDefaultSetsFilters()` | isUsingDefaultSetsFilters |  |
-| `C_TransmogSets.SetBaseSetsFilter(index, isChecked)` |  |  |
-| `C_TransmogSets.SetDefaultBaseSetsFilters()` |  |  |
-| `C_TransmogSets.SetDefaultSetsFilters()` |  |  |
-| `C_TransmogSets.SetHasNewSources(transmogSetID)` | hasNewSources |  |
-| `C_TransmogSets.SetHasNewSourcesForSlot(transmogSetID, slot)` | hasNewSources |  |
-| `C_TransmogSets.SetIsFavorite(transmogSetID, isFavorite)` |  |  |
-| `C_TransmogSets.SetSetsFilter(index, isChecked)` |  |  |
-| `C_TransmogSets.SetTransmogSetsClassFilter(classID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_TransmogSets.ClearLatestSource()` |  | ✅ | ✅ |  |
+| `C_TransmogSets.ClearNewSource(sourceID)` |  | ✅ | ✅ |  |
+| `C_TransmogSets.ClearSetNewSourcesForSlot(transmogSetID, slot)` |  | ✅ | ✅ |  |
+| `C_TransmogSets.GetAllSets()` | sets | ✅ | ✅ |  |
+| `C_TransmogSets.GetAllSourceIDs(transmogSetID)` | sources | ✅ | ✅ |  |
+| `C_TransmogSets.GetAvailableSets()` | sets | ✅ | ✅ |  |
+| `C_TransmogSets.GetBaseSetID(transmogSetID)` | baseTransmogSetID | ✅ | ✅ |  |
+| `C_TransmogSets.GetBaseSets()` | sets | ✅ | ✅ |  |
+| `C_TransmogSets.GetBaseSetsFilter(index)` | isChecked | ✅ | ✅ |  |
+| `C_TransmogSets.GetCameraIDs()` | detailsCameraID, vendorCameraID | ✅ | ✅ |  |
+| `C_TransmogSets.GetFilteredBaseSetsCounts()` | numCollected, numTotal | ✅ | ✅ |  |
+| `C_TransmogSets.GetFullBaseSetsCounts()` | numCollected, numTotal | ✅ | ✅ |  |
+| `C_TransmogSets.GetIsFavorite(transmogSetID)` | isFavorite, isGroupFavorite | ✅ | ✅ |  |
+| `C_TransmogSets.GetLatestSource()` | sourceID | ✅ | ✅ |  |
+| `C_TransmogSets.GetSetInfo(transmogSetID)` | set | ✅ | ✅ |  |
+| `C_TransmogSets.GetSetNewSources(transmogSetID)` | sourceIDs | ✅ | ✅ |  |
+| `C_TransmogSets.GetSetPrimaryAppearances(transmogSetID)` | apppearances | ✅ | ✅ |  |
+| `C_TransmogSets.GetSetsContainingSourceID(sourceID)` | setIDs | ✅ | ✅ |  |
+| `C_TransmogSets.GetSetsFilter(index)` | isChecked | ✅ | ✅ |  |
+| `C_TransmogSets.GetSourceIDsForSlot(transmogSetID, slot)` | sources | ✅ | ✅ |  |
+| `C_TransmogSets.GetSourcesForSlot(transmogSetID, slot)` | sources | ✅ | ✅ |  |
+| `C_TransmogSets.GetTransmogSetsClassFilter()` | classID | ✅ | ✅ |  |
+| `C_TransmogSets.GetUsableSets()` | sets | ✅ | ✅ |  |
+| `C_TransmogSets.GetValidBaseSetsCountsForCharacter()` | numCollected, numTotal | ✅ | ✅ |  |
+| `C_TransmogSets.GetValidClassForSet(transmogSetID)` | classID | ✅ | ✅ |  |
+| `C_TransmogSets.GetVariantSets(transmogSetID)` | sets | ✅ | ✅ |  |
+| `C_TransmogSets.HasAnyValidSets()` | hasAnyValidSets | ✅ | ✅ |  |
+| `C_TransmogSets.HasAvailableSets()` | hasAvailableSets | ✅ | ✅ |  |
+| `C_TransmogSets.HasUsableSets()` | hasUsableSets | ✅ | ✅ |  |
+| `C_TransmogSets.IsBaseSetCollected(transmogSetID)` | isCollected | ✅ | ✅ |  |
+| `C_TransmogSets.IsNewSource(sourceID)` | isNew | ✅ | ✅ |  |
+| `C_TransmogSets.IsSetVisible(transmogSetID)` | isVisible | ✅ | ✅ |  |
+| `C_TransmogSets.IsUsingDefaultBaseSetsFilters()` | isUsingDefaultBaseSetsFilters | ✅ | ✅ |  |
+| `C_TransmogSets.IsUsingDefaultSetsFilters()` | isUsingDefaultSetsFilters | ✅ | ✅ |  |
+| `C_TransmogSets.SetBaseSetsFilter(index, isChecked)` |  | ✅ | ✅ |  |
+| `C_TransmogSets.SetDefaultBaseSetsFilters()` |  | ✅ | ✅ |  |
+| `C_TransmogSets.SetDefaultSetsFilters()` |  | ✅ | ✅ |  |
+| `C_TransmogSets.SetHasNewSources(transmogSetID)` | hasNewSources | ✅ | ✅ |  |
+| `C_TransmogSets.SetHasNewSourcesForSlot(transmogSetID, slot)` | hasNewSources | ✅ | ✅ |  |
+| `C_TransmogSets.SetIsFavorite(transmogSetID, isFavorite)` |  | ✅ | ✅ |  |
+| `C_TransmogSets.SetSetsFilter(index, isChecked)` |  | ✅ | ✅ |  |
+| `C_TransmogSets.SetTransmogSetsClassFilter(classID)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

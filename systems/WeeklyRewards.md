@@ -1,33 +1,35 @@
 # WeeklyRewards (`C_WeeklyRewards`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_WeeklyRewards.AreRewardsForCurrentRewardPeriod()` | isCurrentPeriod |  |
-| `C_WeeklyRewards.CanClaimRewards()` | canClaimRewards |  |
-| `C_WeeklyRewards.ClaimReward(id)` |  |  |
-| `C_WeeklyRewards.CloseInteraction()` |  |  |
-| `C_WeeklyRewards.GetActivities([type])` | activities |  |
-| `C_WeeklyRewards.GetActivityEncounterInfo(type, index)` | info |  |
-| `C_WeeklyRewards.GetConquestWeeklyProgress()` | weeklyProgress |  |
-| `C_WeeklyRewards.GetDifficultyIDForActivityTier(activityTierID)` | difficultyID |  |
-| `C_WeeklyRewards.GetExampleRewardItemHyperlinks(id)` | hyperlink, upgradeHyperlink |  |
-| `C_WeeklyRewards.GetItemHyperlink(itemDBID)` | hyperlink |  |
-| `C_WeeklyRewards.GetNextActivitiesIncrease(activityTierID, level)` | hasSeasonData, nextActivityTierID, nextLevel, itemLevel |  |
-| `C_WeeklyRewards.GetNextMythicPlusIncrease(mythicPlusLevel)` | hasSeasonData, nextMythicPlusLevel, itemLevel |  |
-| `C_WeeklyRewards.GetNumCompletedDungeonRuns()` | numHeroic, numMythic, numMythicPlus |  |
-| `C_WeeklyRewards.GetSortedProgressForActivity(type, combineSharedDifficulty)` | progress |  |
-| `C_WeeklyRewards.HasAvailableRewards()` | hasAvailableRewards |  |
-| `C_WeeklyRewards.HasGeneratedRewards()` | hasGeneratedRewards |  |
-| `C_WeeklyRewards.HasInteraction()` | isInteracting |  |
-| `C_WeeklyRewards.IsWeeklyChestRetired()` | isRetired |  |
-| `C_WeeklyRewards.OnUIInteract()` |  |  |
-| `C_WeeklyRewards.ShouldShowFinalRetirementMessage()` | showRetirementMessage |  |
-| `C_WeeklyRewards.ShouldShowRetirementMessage()` | showRetirementMessage |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_WeeklyRewards.AreRewardsForCurrentRewardPeriod()` | isCurrentPeriod | ✅ | ✅ |  |
+| `C_WeeklyRewards.CanClaimRewards()` | canClaimRewards | ✅ | ✅ |  |
+| `C_WeeklyRewards.ClaimReward(id)` |  | ✅ | ✅ |  |
+| `C_WeeklyRewards.CloseInteraction()` |  | ✅ | ✅ |  |
+| `C_WeeklyRewards.GetActivities([type])` | activities | ✅ | ✅ |  |
+| `C_WeeklyRewards.GetActivityEncounterInfo(type, index)` | info | ✅ | ✅ |  |
+| `C_WeeklyRewards.GetConquestWeeklyProgress()` | weeklyProgress | ✅ | ✅ |  |
+| `C_WeeklyRewards.GetDifficultyIDForActivityTier(activityTierID)` | difficultyID | ✅ | ✅ |  |
+| `C_WeeklyRewards.GetExampleRewardItemHyperlinks(id)` | hyperlink, upgradeHyperlink | ✅ | ✅ |  |
+| `C_WeeklyRewards.GetItemHyperlink(itemDBID)` | hyperlink | ✅ | ✅ |  |
+| `C_WeeklyRewards.GetNextActivitiesIncrease(activityTierID, level)` | hasSeasonData, nextActivityTierID, nextLevel, itemLevel | ✅ | ✅ |  |
+| `C_WeeklyRewards.GetNextMythicPlusIncrease(mythicPlusLevel)` | hasSeasonData, nextMythicPlusLevel, itemLevel | ✅ | ✅ |  |
+| `C_WeeklyRewards.GetNumCompletedDungeonRuns()` | numHeroic, numMythic, numMythicPlus | ✅ | ✅ |  |
+| `C_WeeklyRewards.GetSortedProgressForActivity(type, combineSharedDifficulty)` | progress | ✅ | ✅ |  |
+| `C_WeeklyRewards.HasAvailableRewards()` | hasAvailableRewards | ✅ | ✅ |  |
+| `C_WeeklyRewards.HasGeneratedRewards()` | hasGeneratedRewards | ✅ | ✅ |  |
+| `C_WeeklyRewards.HasInteraction()` | isInteracting | ✅ | ✅ |  |
+| `C_WeeklyRewards.IsWeeklyChestRetired()` | isRetired | ✅ | ✅ |  |
+| `C_WeeklyRewards.OnUIInteract()` |  | ✅ | ✅ |  |
+| `C_WeeklyRewards.ShouldShowFinalRetirementMessage()` | showRetirementMessage | ✅ | ✅ |  |
+| `C_WeeklyRewards.ShouldShowRetirementMessage()` | showRetirementMessage | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -147,10 +149,10 @@ C_WeeklyRewards.ShouldShowRetirementMessage() -> showRetirementMessage: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `WEEKLY_REWARDS_ITEM_CHANGED` |  |  |
-| `WEEKLY_REWARDS_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `WEEKLY_REWARDS_ITEM_CHANGED` |  | ✅ | ✅ |  |
+| `WEEKLY_REWARDS_UPDATE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,20 +1,22 @@
 # RemixArtifactUI (`C_RemixArtifactUI`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_RemixArtifactUI.ClearRemixArtifactItem()` |  |  |
-| `C_RemixArtifactUI.GetAppearanceInfoByID(artifactAppearanceID)` | uiCameraID, altHandUICameraID |  |
-| `C_RemixArtifactUI.GetArtifactArtInfo()` | artifactArtInfo |  |
-| `C_RemixArtifactUI.GetArtifactItemInfo()` | itemID, altItemID, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop |  |
-| `C_RemixArtifactUI.GetCurrArtifactItemID()` | reqitemID |  |
-| `C_RemixArtifactUI.GetCurrItemSpecIndex()` | specIndex |  |
-| `C_RemixArtifactUI.GetCurrTraitTreeID()` | traitTreeID |  |
-| `C_RemixArtifactUI.ItemInSlotIsRemixArtifact(invSlot)` | isRemixArtifact |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_RemixArtifactUI.ClearRemixArtifactItem()` |  | ✅ | ✅ |  |
+| `C_RemixArtifactUI.GetAppearanceInfoByID(artifactAppearanceID)` | uiCameraID, altHandUICameraID | ✅ | ✅ |  |
+| `C_RemixArtifactUI.GetArtifactArtInfo()` | artifactArtInfo | ✅ | ✅ |  |
+| `C_RemixArtifactUI.GetArtifactItemInfo()` | itemID, altItemID, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop | ✅ | ✅ |  |
+| `C_RemixArtifactUI.GetCurrArtifactItemID()` | reqitemID | ✅ | ✅ |  |
+| `C_RemixArtifactUI.GetCurrItemSpecIndex()` | specIndex | ✅ | ✅ |  |
+| `C_RemixArtifactUI.GetCurrTraitTreeID()` | traitTreeID | ✅ | ✅ |  |
+| `C_RemixArtifactUI.ItemInSlotIsRemixArtifact(invSlot)` | isRemixArtifact | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -62,10 +64,10 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `REMIX_ARTIFACT_ITEM_SPECS_LOADED` | success |  |
-| `REMIX_ARTIFACT_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `REMIX_ARTIFACT_ITEM_SPECS_LOADED` | success | ✅ | ✅ |  |
+| `REMIX_ARTIFACT_UPDATE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,19 +1,21 @@
 # QuestLineUI (`C_QuestLine`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_QuestLine.GetAvailableQuestLines(uiMapID)` | questLines |  |
-| `C_QuestLine.GetForceVisibleQuests(uiMapID)` | questIDs |  |
-| `C_QuestLine.GetQuestLineInfo(questID, [uiMapID], displayableOnly)` | questLineInfo |  |
-| `C_QuestLine.GetQuestLineQuests(questLineID)` | questIDs |  |
-| `C_QuestLine.IsComplete(questLineID)` | isComplete |  |
-| `C_QuestLine.QuestLineIgnoresAccountCompletedFiltering(uiMapID, questLineID)` | questLineIgnoresAccountCompletedFiltering |  |
-| `C_QuestLine.RequestQuestLinesForMap(uiMapID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_QuestLine.GetAvailableQuestLines(uiMapID)` | questLines | ✅ | ✅ |  |
+| `C_QuestLine.GetForceVisibleQuests(uiMapID)` | questIDs | ✅ | ✅ |  |
+| `C_QuestLine.GetQuestLineInfo(questID, [uiMapID], displayableOnly)` | questLineInfo | ✅ | ✅ |  |
+| `C_QuestLine.GetQuestLineQuests(questLineID)` | questIDs | ✅ | ✅ |  |
+| `C_QuestLine.IsComplete(questLineID)` | isComplete | ✅ | ✅ |  |
+| `C_QuestLine.QuestLineIgnoresAccountCompletedFiltering(uiMapID, questLineID)` | questLineIgnoresAccountCompletedFiltering | ✅ | ✅ |  |
+| `C_QuestLine.RequestQuestLinesForMap(uiMapID)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

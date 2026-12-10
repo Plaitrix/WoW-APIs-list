@@ -1,20 +1,22 @@
 # DyeColorInfo (`C_DyeColor`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_DyeColor.GetAllDyeColorCategories()` | dyeColorCategoryIDs |  |
-| `C_DyeColor.GetAllDyeColors(ownedColorsOnly)` | dyeColorIDs |  |
-| `C_DyeColor.GetDyeColorCategoryInfo(dyeColorCategoryID)` | dyeColorCategoryInfo |  |
-| `C_DyeColor.GetDyeColorInfo(dyeColorID)` | dyeColorInfo |  |
-| `C_DyeColor.GetDyeColorsForItem(itemLinkOrID)` | dyeColorIDs |  |
-| `C_DyeColor.GetDyeColorsForItemLocation(itemLocation)` | dyeColorIDs |  |
-| `C_DyeColor.GetDyeColorsInCategory(dyeColorCategory, ownedColorsOnly)` | dyeColorIDs |  |
-| `C_DyeColor.IsDyeColorOwned(dyeColorID)` | isOwned |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_DyeColor.GetAllDyeColorCategories()` | dyeColorCategoryIDs | ✅ | ✅ |  |
+| `C_DyeColor.GetAllDyeColors(ownedColorsOnly)` | dyeColorIDs | ✅ | ✅ |  |
+| `C_DyeColor.GetDyeColorCategoryInfo(dyeColorCategoryID)` | dyeColorCategoryInfo | ✅ | ✅ |  |
+| `C_DyeColor.GetDyeColorInfo(dyeColorID)` | dyeColorInfo | ✅ | ✅ |  |
+| `C_DyeColor.GetDyeColorsForItem(itemLinkOrID)` | dyeColorIDs | ✅ | ✅ |  |
+| `C_DyeColor.GetDyeColorsForItemLocation(itemLocation)` | dyeColorIDs | ✅ | ✅ |  |
+| `C_DyeColor.GetDyeColorsInCategory(dyeColorCategory, ownedColorsOnly)` | dyeColorIDs | ✅ | ✅ |  |
+| `C_DyeColor.IsDyeColorOwned(dyeColorID)` | isOwned | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -68,8 +70,8 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `DYE_COLOR_CATEGORY_UPDATED` | dyeColorCategoryID |  |
-| `DYE_COLOR_UPDATED` | dyeColorID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `DYE_COLOR_CATEGORY_UPDATED` | dyeColorCategoryID | ✅ | ✅ |  |
+| `DYE_COLOR_UPDATED` | dyeColorID | ✅ | ✅ |  |
 

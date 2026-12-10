@@ -1,15 +1,17 @@
 # Camera (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `GetCameraFOVDefaults()` | fieldOfViewDegreesDefault, fieldOfViewDegreesPlayerMin, fieldOfViewDegreesPlayerMax |  |
-| `GetUICameraInfo(uiCameraID)` | posX, posY, posZ, lookAtX, lookAtY, lookAtZ, animID, animVariation, animFrame, useModelCenter |  |
-| `TurnOrActionToggle()` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `GetCameraFOVDefaults()` | fieldOfViewDegreesDefault, fieldOfViewDegreesPlayerMin, fieldOfViewDegreesPlayerMax | ✅ | ✅ |  |
+| `GetUICameraInfo(uiCameraID)` | posX, posY, posZ, lookAtX, lookAtY, lookAtZ, animID, animVariation, animFrame, useModelCenter | ✅ | ✅ |  |
+| `TurnOrActionToggle()` |  | ✅ | ❌ | restricted |
 
 ### Signatures
 
@@ -28,5 +30,6 @@ Flags: secret args only when untainted
 ```lua
 TurnOrActionToggle()
 ```
+Not in Forever.
 Flags: restricted
 

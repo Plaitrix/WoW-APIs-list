@@ -1,203 +1,205 @@
 # PlayerScript (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AcceptAreaSpiritHeal()` |  |  |
-| `AcceptGuild()` |  |  |
-| `AcceptResurrect()` |  |  |
-| `Ambiguate(fullName, context)` | result | secret args ok |
-| `AutoEquipCursorItem()` |  |  |
-| `BeginTrade()` |  |  |
-| `CanDualWield()` | result |  |
-| `CanInspect(targetGUID)` | result |  |
-| `CanLootUnit(targetUnit)` | hasLoot, canLoot |  |
-| `CanPortGraveyard()` | canPortGraveyard |  |
-| `CancelAreaSpiritHeal()` |  |  |
-| `CancelPendingEquip(index)` |  |  |
-| `CancelTrade()` |  |  |
-| `CheckInteractDistance(unitGUID, distIndex)` | result |  |
-| `CheckTalentMasterDist()` | result |  |
-| `ClearPendingBindConversionItem()` |  |  |
-| `ConfirmTalentWipe()` |  |  |
-| `ConvertItemToBindToAccount()` |  |  |
-| `DeclineGuild()` |  |  |
-| `DeclineResurrect()` |  |  |
-| `Dismount()` |  |  |
-| `EquipPendingItem(index)` |  |  |
-| `FollowUnit(name, exactMatch)` |  |  |
-| `GetAllowLowLevelRaid()` | result |  |
-| `GetAllowRecentAlliesSeeLocation()` | allowRecentAlliesSeeLocation |  |
-| `GetAreaSpiritHealerTime()` | result |  |
-| `GetArmorPenetration()` | result | secret when unit stats restricted |
-| `GetAttackPowerForStat(stat, value)` | result | secret when unit stats restricted |
-| `GetAutoDeclineGuildInvites()` | result |  |
-| `GetAutoDeclineNeighborhoodInvites()` | result |  |
-| `GetAvoidance()` | result | secret when unit stats restricted |
-| `GetBindLocation()` | result |  |
-| `GetBlockChance()` | result | secret when unit stats restricted |
-| `GetCemeteryPreference()` | result |  |
-| `GetCollapsingStarCost()` | cost |  |
-| `GetCombatRating(ratingIndex)` | result | secret when unit stats restricted |
-| `GetCombatRatingBonus(ratingIndex)` | result | secret when unit stats restricted |
-| `GetCombatRatingBonusForCombatRatingValue(ratingIndex, value)` | result |  |
-| `GetCorpseRecoveryDelay()` | result |  |
-| `GetCorruption()` | result |  |
-| `GetCorruptionResistance()` | result |  |
-| `GetCritChance()` | result | secret when unit stats restricted |
-| `GetCritChanceFromStat(stat, value)` | critChance | secret when unit stats restricted |
-| `GetCritChanceProvidesParryEffect()` | result |  |
-| `GetDodgeChance()` | result | secret when unit stats restricted |
-| `GetDodgeChanceFromAttribute()` | result | secret when unit stats restricted |
-| `GetEvictionTimeRemaining()` | result |  |
-| `GetExpertise()` | mainhandExpertise, offhandExpertise, rangedExpertise | secret when unit stats restricted |
-| `GetExpertisePercent()` | mainhandExpertisePercent, offhandExpertisePercent, rangedExpertisePercent | secret when unit stats restricted |
-| `GetGlancingBlowChance([playerWeaponSkill], targetDefenseSkill)` | result | secret when unit stats restricted |
-| `GetGlancingBlowPenalty([playerWeaponSkill], targetDefenseSkill)` | result | secret when unit stats restricted |
-| `GetHaste()` | result | secret when unit stats restricted |
-| `GetHealthRegen()` | healthRegen, combatHealthRegen |  |
-| `GetHealthRegenFromSpirit()` | healthRegen, combatHealthRegen |  |
-| `GetHitModifier()` | result | secret when unit stats restricted |
-| `GetJailersTowerLevel()` | result |  |
-| `GetLifesteal()` | result | secret when unit stats restricted |
-| `GetLootSpecialization()` | specializationID |  |
-| `GetManaRegen()` | baseManaRegen, castingManaRegen | secret when unit stats restricted |
-| `GetManaRegenFromSpirit()` | powerRegen, combatPowerRegen |  |
-| `GetMastery()` | result | secret when unit stats restricted |
-| `GetMasteryEffect()` | masteryEffect, bonusCoefficient | secret when unit stats restricted |
-| `GetMaxPlayerLevel()` | maxPlayerLevel |  |
-| `GetMeleeHaste()` | result | secret when unit stats restricted |
-| `GetMeleeHitChanceTakenModifier()` | result | secret when unit stats restricted |
-| `GetModResilienceDamageReduction()` | result | secret when unit stats restricted |
-| `GetMoney()` | result |  |
-| `GetNormalizedRealmName()` | result |  |
-| `GetOffhandHitModifier()` | result | secret when unit stats restricted |
-| `GetOverrideAPBySpellPower()` | result | secret when unit stats restricted |
-| `GetOverrideSpellPowerByAP()` | result | secret when unit stats restricted |
-| `GetPVPDesired()` | result |  |
-| `GetPVPGearStatRules()` | result |  |
-| `GetPVPLifetimeStats()` | lifetimeHonorableKills, lifetimeMaxPVPRank |  |
-| `GetPVPSessionStats()` | honorableKills, dishonorableKills |  |
-| `GetPVPTimer()` | result |  |
-| `GetPVPYesterdayStats()` | honorableKills, dishonorableKills |  |
-| `GetParryChance()` | result | secret when unit stats restricted |
-| `GetParryChanceFromAttribute()` | result | secret when unit stats restricted |
-| `GetPetCritChance()` | meleeCrit, spellCrit | secret when unit stats restricted |
-| `GetPetDodgeChance()` | result | secret when unit stats restricted |
-| `GetPetHitChanceModifier()` | result | secret when unit stats restricted |
-| `GetPetMeleeHaste()` | result | secret when unit stats restricted |
-| `GetPetSpellBonusDamage()` | result | secret when unit stats restricted |
-| `GetPetSpellHitChanceModifier()` | result | secret when unit stats restricted |
-| `GetPlayerFacing()` | result |  |
-| `GetPlayerInfoByGUID(guid)` | localizedClass, englishClass, localizedRace, englishRace, sex, name, realmName, level | secret args ok |
-| `GetPowerRegen()` | basePowerRegen, castingPowerRegen | secret when unit stats restricted |
-| `GetPowerRegenForPowerType(powerType)` | basePowerRegen, castingPowerRegen | secret when unit stats restricted |
-| `GetPvpPowerDamage()` | result | secret when unit stats restricted |
-| `GetPvpPowerHealing()` | result | secret when unit stats restricted |
-| `GetRangedAttackPowerForStat(stat, value)` | result | secret when unit stats restricted |
-| `GetRangedCritChance()` | result | secret when unit stats restricted |
-| `GetRangedHaste()` | result, quiverHaste | secret when unit stats restricted |
-| `GetRangedHitModifier()` | result | secret when unit stats restricted |
-| `GetReleaseTimeRemaining()` | result |  |
-| `GetResSicknessDuration()` | result |  |
-| `GetRestState()` | exhaustionID, name, factor |  |
-| `GetRestrictedAccountData()` | maxLevel, maxMoney, professionCap |  |
-| `GetRuneCooldown(runeIndex)` | startTime, duration, isRuneReady |  |
-| `GetRuneCount(runeIndex)` | result |  |
-| `GetSheathState()` | result |  |
-| `GetShieldBlock()` | result | secret when unit stats restricted |
-| `GetSpeed()` | result | secret when unit stats restricted |
-| `GetSpellBonusDamage(school)` | result | secret when unit stats restricted |
-| `GetSpellBonusHealing()` | result | secret when unit stats restricted |
-| `GetSpellCritChance()` | result | secret when unit stats restricted |
-| `GetSpellCritChanceFromStat(stat, value)` | spellCritChance | secret when unit stats restricted |
-| `GetSpellHitModifier()` | result | secret when unit stats restricted |
-| `GetSpellPenetration()` | result | secret when unit stats restricted |
-| `GetSturdiness()` | result | secret when unit stats restricted |
-| `GetTaxiBenchmarkMode()` | result |  |
-| `GetVersatilityBonus(combatRating)` | result | secret when unit stats restricted |
-| `GetXPExhaustion()` | result |  |
-| `HasAPEffectsSpellPower()` | result |  |
-| `HasDualWieldPenalty()` | result |  |
-| `HasFullControl()` | result |  |
-| `HasIgnoreDualWieldWeapon()` | result |  |
-| `HasKey()` | hasKey |  |
-| `HasNoReleaseAura()` | hasCannotReleaseEffect, longestDuration, hasUntilCancelledDuration |  |
-| `HasSPEffectsAttackPower()` | result |  |
-| `InitiateTrade(guid)` |  |  |
-| `IsAccountSecured()` | result |  |
-| `IsAdvancedFlyableArea()` | result |  |
-| `IsCemeterySelectionAvailable()` | result |  |
-| `IsCharacterNewlyBoosted()` | newlyBoosted |  |
-| `IsDrivableArea()` | result |  |
-| `IsDualWielding()` | result |  |
-| `IsFlyableArea()` | result |  |
-| `IsGuildLeader()` | result |  |
-| `IsInGuild()` | result |  |
-| `IsInJailersTower()` | result |  |
-| `IsIndoors()` | result |  |
-| `IsInsane()` | result |  |
-| `IsItemPreferredArmorType(itemLocation)` | isItemPreferredArmorType |  |
-| `IsJailersTowerLayerTimeLocked(layerLevel)` | result |  |
-| `IsLoggedIn()` | result |  |
-| `IsMounted()` | result |  |
-| `IsOnGroundFloorInJailersTower()` | result |  |
-| `IsOutOfBounds()` | result |  |
-| `IsOutdoors()` | result |  |
-| `IsPVPTimerRunning()` | result |  |
-| `IsPlayerInWorld()` | result |  |
-| `IsPlayerMoving()` | result |  |
-| `IsRangedWeapon()` | result |  |
-| `IsResting()` | result |  |
-| `IsRestrictedAccount()` | result |  |
-| `IsStealthed()` | result |  |
-| `IsXPUserDisabled()` | result |  |
-| `NoPlayTime()` | result |  |
-| `NotifyInspect(targetGUID)` |  |  |
-| `PartialPlayTime()` | result |  |
-| `PlayerCanTeleport()` | result |  |
-| `PlayerEffectiveAttackPower()` | mainHandAttackPower, offHandAttackPower, rangedAttackPower, baseAttackPower, baseRangedAttackPower | secret when unit stats restricted |
-| `PlayerGetTimerunningSeasonID()` | timerunningSeasonID |  |
-| `PlayerIsInCombat()` | playerIsInCombat |  |
-| `PlayerIsTimerunning()` | playerIsTimerunning |  |
-| `PortGraveyard()` |  |  |
-| `RandomRoll(min, max)` |  |  |
-| `ReagentsFromBankAllowed()` | allowed |  |
-| `RepopMe()` |  |  |
-| `RequestTimePlayed()` |  |  |
-| `RespondInstanceLock(acceptLock)` |  |  |
-| `ResurrectGetOfferer()` | name |  |
-| `ResurrectHasSickness()` | result |  |
-| `ResurrectHasTimer()` | result |  |
-| `RetrieveCorpse()` |  |  |
-| `SetAllowLowLevelRaid(allow)` |  |  |
-| `SetAllowRecentAlliesSeeLocation(allowRecentAlliesSeeLocation)` |  |  |
-| `SetAutoDeclineGuildInvites(allow)` |  |  |
-| `SetAutoDeclineNeighborhoodInvites(allow)` |  |  |
-| `SetCemeteryPreference(cemetaryID)` |  |  |
-| `SetLootSpecialization(specializationID)` |  |  |
-| `SetTaxiBenchmarkMode(enable)` |  |  |
-| `ShouldDisplayRaidRolesInSocialFrame()` | result |  |
-| `ShouldDisplayStoryModeTooltipInSocialFrame()` | result |  |
-| `ShouldShowIslandsWeeklyPOI()` | result |  |
-| `ShouldShowSpecialSplashScreen()` | result |  |
-| `ShowCloak(show)` |  |  |
-| `ShowHelm(show)` |  |  |
-| `ShowingCloak()` | result |  |
-| `ShowingHelm()` | result |  |
-| `SitStandOrDescendStart()` |  | restricted |
-| `SplashFrameCanBeShown()` | result |  |
-| `StartAttack(name, exactMatch)` |  |  |
-| `StopAttack()` |  |  |
-| `Stuck()` |  |  |
-| `TimeoutResurrect()` |  |  |
-| `ToggleSelfHighlight()` | enabled |  |
-| `ToggleSheath()` |  |  |
-| `ToggleSit()` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AcceptAreaSpiritHeal()` |  | ✅ | ✅ |  |
+| `AcceptGuild()` |  | ✅ | ✅ |  |
+| `AcceptResurrect()` |  | ✅ | ✅ |  |
+| `Ambiguate(fullName, context)` | result | ✅ | ✅ | secret args ok |
+| `AutoEquipCursorItem()` |  | ✅ | ✅ |  |
+| `BeginTrade()` |  | ✅ | ✅ |  |
+| `CanDualWield()` | result | ✅ | ✅ |  |
+| `CanInspect(targetGUID)` | result | ✅ | ✅ |  |
+| `CanLootUnit(targetUnit)` | hasLoot, canLoot | ✅ | ✅ |  |
+| `CanPortGraveyard()` | canPortGraveyard | ✅ | ✅ |  |
+| `CancelAreaSpiritHeal()` |  | ✅ | ✅ |  |
+| `CancelPendingEquip(index)` |  | ✅ | ✅ |  |
+| `CancelTrade()` |  | ✅ | ✅ |  |
+| `CheckInteractDistance(unitGUID, distIndex)` | result | ✅ | ✅ |  |
+| `CheckTalentMasterDist()` | result | ✅ | ✅ |  |
+| `ClearPendingBindConversionItem()` |  | ✅ | ✅ |  |
+| `ConfirmTalentWipe()` |  | ✅ | ✅ |  |
+| `ConvertItemToBindToAccount()` |  | ✅ | ✅ |  |
+| `DeclineGuild()` |  | ✅ | ✅ |  |
+| `DeclineResurrect()` |  | ✅ | ✅ |  |
+| `Dismount()` |  | ✅ | ✅ |  |
+| `EquipPendingItem(index)` |  | ✅ | ✅ |  |
+| `FollowUnit(name, exactMatch)` |  | ✅ | ✅ |  |
+| `GetAllowLowLevelRaid()` | result | ✅ | ✅ |  |
+| `GetAllowRecentAlliesSeeLocation()` | allowRecentAlliesSeeLocation | ✅ | ✅ |  |
+| `GetAreaSpiritHealerTime()` | result | ✅ | ✅ |  |
+| `GetArmorPenetration()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetAttackPowerForStat(stat, value)` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetAutoDeclineGuildInvites()` | result | ✅ | ✅ |  |
+| `GetAutoDeclineNeighborhoodInvites()` | result | ✅ | ✅ |  |
+| `GetAvoidance()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetBindLocation()` | result | ✅ | ✅ |  |
+| `GetBlockChance()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetCemeteryPreference()` | result | ✅ | ✅ |  |
+| `GetCollapsingStarCost()` | cost | ✅ | ✅ |  |
+| `GetCombatRating(ratingIndex)` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetCombatRatingBonus(ratingIndex)` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetCombatRatingBonusForCombatRatingValue(ratingIndex, value)` | result | ✅ | ✅ |  |
+| `GetCorpseRecoveryDelay()` | result | ✅ | ✅ |  |
+| `GetCorruption()` | result | ✅ | ✅ |  |
+| `GetCorruptionResistance()` | result | ✅ | ✅ |  |
+| `GetCritChance()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetCritChanceFromStat(stat, value)` | critChance | ✅ | ✅ | secret when unit stats restricted |
+| `GetCritChanceProvidesParryEffect()` | result | ✅ | ✅ |  |
+| `GetDodgeChance()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetDodgeChanceFromAttribute()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetEvictionTimeRemaining()` | result | ✅ | ⚠️ differs |  |
+| `GetExpertise()` | mainhandExpertise, offhandExpertise, rangedExpertise | ✅ | ✅ | secret when unit stats restricted |
+| `GetExpertisePercent()` | mainhandExpertisePercent, offhandExpertisePercent, rangedExpertisePercent | ✅ | ✅ | secret when unit stats restricted |
+| `GetGlancingBlowChance([playerWeaponSkill], targetDefenseSkill)` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetGlancingBlowPenalty([playerWeaponSkill], targetDefenseSkill)` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetHaste()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetHealthRegen()` | healthRegen, combatHealthRegen | ✅ | ✅ |  |
+| `GetHealthRegenFromSpirit()` | healthRegen, combatHealthRegen | ✅ | ✅ |  |
+| `GetHitModifier()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetJailersTowerLevel()` | result | ✅ | ✅ |  |
+| `GetLifesteal()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetLootSpecialization()` | specializationID | ✅ | ✅ |  |
+| `GetManaRegen()` | baseManaRegen, castingManaRegen | ✅ | ✅ | secret when unit stats restricted |
+| `GetManaRegenFromSpirit()` | powerRegen, combatPowerRegen | ✅ | ✅ |  |
+| `GetMastery()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetMasteryEffect()` | masteryEffect, bonusCoefficient | ✅ | ✅ | secret when unit stats restricted |
+| `GetMaxPlayerLevel()` | maxPlayerLevel | ✅ | ✅ |  |
+| `GetMeleeHaste()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetMeleeHitChanceTakenModifier()` | result | ✅ | ❌ | secret when unit stats restricted |
+| `GetModResilienceDamageReduction()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetMoney()` | result | ✅ | ✅ |  |
+| `GetNormalizedRealmName()` | result | ✅ | ✅ |  |
+| `GetOffhandHitModifier()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetOverrideAPBySpellPower()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetOverrideSpellPowerByAP()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetPVPDesired()` | result | ✅ | ✅ |  |
+| `GetPVPGearStatRules()` | result | ✅ | ✅ |  |
+| `GetPVPLifetimeStats()` | lifetimeHonorableKills, lifetimeMaxPVPRank | ✅ | ✅ |  |
+| `GetPVPSessionStats()` | honorableKills, dishonorableKills | ✅ | ✅ |  |
+| `GetPVPTimer()` | result | ✅ | ✅ |  |
+| `GetPVPYesterdayStats()` | honorableKills, dishonorableKills | ✅ | ✅ |  |
+| `GetParryChance()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetParryChanceFromAttribute()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetPetCritChance()` | meleeCrit, spellCrit | ✅ | ✅ | secret when unit stats restricted |
+| `GetPetDodgeChance()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetPetHitChanceModifier()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetPetMeleeHaste()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetPetSpellBonusDamage()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetPetSpellHitChanceModifier()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetPlayerFacing()` | result | ✅ | ✅ |  |
+| `GetPlayerInfoByGUID(guid)` | localizedClass, englishClass, localizedRace, englishRace, sex, name, realmName, level | ✅ | ✅ | secret args ok |
+| `GetPowerRegen()` | basePowerRegen, castingPowerRegen | ✅ | ✅ | secret when unit stats restricted |
+| `GetPowerRegenForPowerType(powerType)` | basePowerRegen, castingPowerRegen | ✅ | ✅ | secret when unit stats restricted |
+| `GetPvpPowerDamage()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetPvpPowerHealing()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetRangedAttackPowerForStat(stat, value)` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetRangedCritChance()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetRangedHaste()` | result, quiverHaste | ✅ | ✅ | secret when unit stats restricted |
+| `GetRangedHitModifier()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetReleaseTimeRemaining()` | result | ✅ | ✅ |  |
+| `GetResSicknessDuration()` | result | ✅ | ✅ |  |
+| `GetRestState()` | exhaustionID, name, factor | ✅ | ✅ |  |
+| `GetRestrictedAccountData()` | maxLevel, maxMoney, professionCap | ✅ | ✅ |  |
+| `GetRuneCooldown(runeIndex)` | startTime, duration, isRuneReady | ✅ | ✅ |  |
+| `GetRuneCount(runeIndex)` | result | ✅ | ✅ |  |
+| `GetSheathState()` | result | ✅ | ✅ |  |
+| `GetShieldBlock()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetSpeed()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetSpellBonusDamage(school)` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetSpellBonusHealing()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetSpellCritChance()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetSpellCritChanceFromStat(stat, value)` | spellCritChance | ✅ | ✅ | secret when unit stats restricted |
+| `GetSpellHitModifier()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetSpellPenetration()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetSturdiness()` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetTaxiBenchmarkMode()` | result | ✅ | ✅ |  |
+| `GetVersatilityBonus(combatRating)` | result | ✅ | ✅ | secret when unit stats restricted |
+| `GetXPExhaustion()` | result | ✅ | ✅ |  |
+| `HasAPEffectsSpellPower()` | result | ✅ | ✅ |  |
+| `HasDualWieldPenalty()` | result | ✅ | ✅ |  |
+| `HasFullControl()` | result | ✅ | ✅ |  |
+| `HasIgnoreDualWieldWeapon()` | result | ✅ | ✅ |  |
+| `HasKey()` | hasKey | ✅ | ✅ |  |
+| `HasNoReleaseAura()` | hasCannotReleaseEffect, longestDuration, hasUntilCancelledDuration | ✅ | ✅ |  |
+| `HasSPEffectsAttackPower()` | result | ✅ | ✅ |  |
+| `InitiateTrade(guid)` |  | ✅ | ✅ |  |
+| `IsAccountSecured()` | result | ✅ | ✅ |  |
+| `IsAdvancedFlyableArea()` | result | ✅ | ✅ |  |
+| `IsCemeterySelectionAvailable()` | result | ✅ | ✅ |  |
+| `IsCharacterNewlyBoosted()` | newlyBoosted | ✅ | ✅ |  |
+| `IsDrivableArea()` | result | ✅ | ✅ |  |
+| `IsDualWielding()` | result | ✅ | ✅ |  |
+| `IsFlyableArea()` | result | ✅ | ✅ |  |
+| `IsGuildLeader()` | result | ✅ | ✅ |  |
+| `IsInGuild()` | result | ✅ | ✅ |  |
+| `IsInJailersTower()` | result | ✅ | ✅ |  |
+| `IsIndoors()` | result | ✅ | ✅ |  |
+| `IsInsane()` | result | ✅ | ✅ |  |
+| `IsItemPreferredArmorType(itemLocation)` | isItemPreferredArmorType | ✅ | ✅ |  |
+| `IsJailersTowerLayerTimeLocked(layerLevel)` | result | ✅ | ✅ |  |
+| `IsLoggedIn()` | result | ✅ | ✅ |  |
+| `IsMounted()` | result | ✅ | ✅ |  |
+| `IsOnGroundFloorInJailersTower()` | result | ✅ | ✅ |  |
+| `IsOutOfBounds()` | result | ✅ | ✅ |  |
+| `IsOutdoors()` | result | ✅ | ✅ |  |
+| `IsPVPTimerRunning()` | result | ✅ | ✅ |  |
+| `IsPlayerInWorld()` | result | ✅ | ✅ |  |
+| `IsPlayerMoving()` | result | ✅ | ✅ |  |
+| `IsRangedWeapon()` | result | ✅ | ✅ |  |
+| `IsResting()` | result | ✅ | ✅ |  |
+| `IsRestrictedAccount()` | result | ✅ | ✅ |  |
+| `IsStealthed()` | result | ✅ | ✅ |  |
+| `IsXPUserDisabled()` | result | ✅ | ✅ |  |
+| `NoPlayTime()` | result | ✅ | ✅ |  |
+| `NotifyInspect(targetGUID)` |  | ✅ | ✅ |  |
+| `PartialPlayTime()` | result | ✅ | ✅ |  |
+| `PlayerCanTeleport()` | result | ✅ | ✅ |  |
+| `PlayerEffectiveAttackPower()` | mainHandAttackPower, offHandAttackPower, rangedAttackPower, baseAttackPower, baseRangedAttackPower | ✅ | ✅ | secret when unit stats restricted |
+| `PlayerGetTimerunningSeasonID()` | timerunningSeasonID | ✅ | ✅ |  |
+| `PlayerIsInCombat()` | playerIsInCombat | ✅ | ✅ |  |
+| `PlayerIsTimerunning()` | playerIsTimerunning | ✅ | ✅ |  |
+| `PortGraveyard()` |  | ✅ | ✅ |  |
+| `RandomRoll(min, max)` |  | ✅ | ✅ |  |
+| `ReagentsFromBankAllowed()` | allowed | ✅ | ✅ |  |
+| `RepopMe()` |  | ✅ | ✅ |  |
+| `RequestTimePlayed()` |  | ✅ | ✅ |  |
+| `RespondInstanceLock(acceptLock)` |  | ✅ | ✅ |  |
+| `ResurrectGetOfferer()` | name | ✅ | ✅ |  |
+| `ResurrectHasSickness()` | result | ✅ | ✅ |  |
+| `ResurrectHasTimer()` | result | ✅ | ✅ |  |
+| `RetrieveCorpse()` |  | ✅ | ✅ |  |
+| `SetAllowLowLevelRaid(allow)` |  | ✅ | ✅ |  |
+| `SetAllowRecentAlliesSeeLocation(allowRecentAlliesSeeLocation)` |  | ✅ | ✅ |  |
+| `SetAutoDeclineGuildInvites(allow)` |  | ✅ | ✅ |  |
+| `SetAutoDeclineNeighborhoodInvites(allow)` |  | ✅ | ✅ |  |
+| `SetCemeteryPreference(cemetaryID)` |  | ✅ | ✅ |  |
+| `SetLootSpecialization(specializationID)` |  | ✅ | ✅ |  |
+| `SetTaxiBenchmarkMode(enable)` |  | ✅ | ✅ |  |
+| `ShouldDisplayRaidRolesInSocialFrame()` | result | ✅ | ✅ |  |
+| `ShouldDisplayStoryModeTooltipInSocialFrame()` | result | ✅ | ✅ |  |
+| `ShouldShowIslandsWeeklyPOI()` | result | ✅ | ✅ |  |
+| `ShouldShowSpecialSplashScreen()` | result | ✅ | ✅ |  |
+| `ShowCloak(show)` |  | ✅ | ✅ |  |
+| `ShowHelm(show)` |  | ✅ | ✅ |  |
+| `ShowingCloak()` | result | ✅ | ✅ |  |
+| `ShowingHelm()` | result | ✅ | ✅ |  |
+| `SitStandOrDescendStart()` |  | ✅ | ✅ | restricted |
+| `SplashFrameCanBeShown()` | result | ✅ | ✅ |  |
+| `StartAttack(name, exactMatch)` |  | ✅ | ✅ |  |
+| `StopAttack()` |  | ✅ | ✅ |  |
+| `Stuck()` |  | ✅ | ✅ |  |
+| `TimeoutResurrect()` |  | ✅ | ✅ |  |
+| `ToggleSelfHighlight()` | enabled | ✅ | ✅ |  |
+| `ToggleSheath()` |  | ✅ | ✅ |  |
+| `ToggleSit()` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -453,6 +455,10 @@ Flags: secret when unit stats restricted
 ```lua
 GetEvictionTimeRemaining() -> result: number?
 ```
+Forever signature differs:
+```lua
+GetEvictionTimeRemaining() -> result: number
+```
 
 #### GetExpertise
 ```lua
@@ -556,6 +562,7 @@ Flags: secret when unit stats restricted
 ```lua
 GetMeleeHitChanceTakenModifier() -> result: number
 ```
+Not in Forever.
 Flags: secret when unit stats restricted
 
 #### GetModResilienceDamageReduction
@@ -1242,10 +1249,10 @@ Flags: restricted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `PLAYER_IN_COMBAT_CHANGED` | inCombat |  |
-| `PLAYER_TARGET_DIED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `PLAYER_IN_COMBAT_CHANGED` | inCombat | ✅ | ✅ |  |
+| `PLAYER_TARGET_DIED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

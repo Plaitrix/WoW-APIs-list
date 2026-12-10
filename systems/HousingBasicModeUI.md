@@ -1,34 +1,36 @@
 # HousingBasicModeUI (`C_HousingBasicMode`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HousingBasicMode.CancelActiveEditing()` |  |  |
-| `C_HousingBasicMode.CommitDecorMovement()` |  |  |
-| `C_HousingBasicMode.CommitHouseExteriorPosition()` |  |  |
-| `C_HousingBasicMode.FinishPlacingNewDecor()` |  |  |
-| `C_HousingBasicMode.GetHoveredDecorInfo()` | info |  |
-| `C_HousingBasicMode.GetSelectedDecorInfo()` | info |  |
-| `C_HousingBasicMode.IsDecorSelected()` | hasSelectedDecor |  |
-| `C_HousingBasicMode.IsFreePlaceEnabled()` | freePlaceEnabled |  |
-| `C_HousingBasicMode.IsGridSnapEnabled()` | isGridSnapEnabled |  |
-| `C_HousingBasicMode.IsGridVisible()` | gridVisible |  |
-| `C_HousingBasicMode.IsHouseExteriorHovered()` | isHouseExteriorHovered |  |
-| `C_HousingBasicMode.IsHouseExteriorSelected()` | isHouseExteriorSelected |  |
-| `C_HousingBasicMode.IsHoveringDecor()` | isHoveringDecor |  |
-| `C_HousingBasicMode.IsPlacingNewDecor()` | hasPendingDecor |  |
-| `C_HousingBasicMode.RemoveSelectedDecor()` |  |  |
-| `C_HousingBasicMode.RotateDecor(rotDegrees)` |  |  |
-| `C_HousingBasicMode.RotateHouseExterior(rotDegrees)` |  |  |
-| `C_HousingBasicMode.SetFreePlaceEnabled(freePlaceEnabled)` |  |  |
-| `C_HousingBasicMode.SetGridSnapEnabled(isGridSnapEnabled)` |  |  |
-| `C_HousingBasicMode.SetGridVisible(gridVisible)` |  |  |
-| `C_HousingBasicMode.StartPlacingNewDecor(catalogEntryVariantID)` |  |  |
-| `C_HousingBasicMode.StartPlacingPreviewDecor(decorRecordID, [bundleCatalogShopProductID])` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HousingBasicMode.CancelActiveEditing()` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.CommitDecorMovement()` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.CommitHouseExteriorPosition()` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.FinishPlacingNewDecor()` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.GetHoveredDecorInfo()` | info | ✅ | ✅ |  |
+| `C_HousingBasicMode.GetSelectedDecorInfo()` | info | ✅ | ✅ |  |
+| `C_HousingBasicMode.IsDecorSelected()` | hasSelectedDecor | ✅ | ✅ |  |
+| `C_HousingBasicMode.IsFreePlaceEnabled()` | freePlaceEnabled | ✅ | ✅ |  |
+| `C_HousingBasicMode.IsGridSnapEnabled()` | isGridSnapEnabled | ✅ | ✅ |  |
+| `C_HousingBasicMode.IsGridVisible()` | gridVisible | ✅ | ✅ |  |
+| `C_HousingBasicMode.IsHouseExteriorHovered()` | isHouseExteriorHovered | ✅ | ✅ |  |
+| `C_HousingBasicMode.IsHouseExteriorSelected()` | isHouseExteriorSelected | ✅ | ✅ |  |
+| `C_HousingBasicMode.IsHoveringDecor()` | isHoveringDecor | ✅ | ✅ |  |
+| `C_HousingBasicMode.IsPlacingNewDecor()` | hasPendingDecor | ✅ | ✅ |  |
+| `C_HousingBasicMode.RemoveSelectedDecor()` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.RotateDecor(rotDegrees)` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.RotateHouseExterior(rotDegrees)` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.SetFreePlaceEnabled(freePlaceEnabled)` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.SetGridSnapEnabled(isGridSnapEnabled)` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.SetGridVisible(gridVisible)` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.StartPlacingNewDecor(catalogEntryVariantID)` |  | ✅ | ✅ |  |
+| `C_HousingBasicMode.StartPlacingPreviewDecor(decorRecordID, [bundleCatalogShopProductID])` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -165,14 +167,14 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `HOUSING_BASIC_MODE_HOVERED_TARGET_CHANGED` | hasHoveredTarget, targetType |  |
-| `HOUSING_BASIC_MODE_PLACEMENT_FLAGS_UPDATED` | targetType, activeFlags |  |
-| `HOUSING_BASIC_MODE_SELECTED_TARGET_CHANGED` | hasSelectedTarget, targetType, isPreview |  |
-| `HOUSING_DECOR_FREE_PLACE_STATUS_CHANGED` | isFreePlaceEnabled |  |
-| `HOUSING_DECOR_GRID_SNAP_OCCURRED` |  |  |
-| `HOUSING_DECOR_GRID_SNAP_STATUS_CHANGED` | isGridSnapEnabled |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `HOUSING_BASIC_MODE_HOVERED_TARGET_CHANGED` | hasHoveredTarget, targetType | ✅ | ✅ |  |
+| `HOUSING_BASIC_MODE_PLACEMENT_FLAGS_UPDATED` | targetType, activeFlags | ✅ | ✅ |  |
+| `HOUSING_BASIC_MODE_SELECTED_TARGET_CHANGED` | hasSelectedTarget, targetType, isPreview | ✅ | ✅ |  |
+| `HOUSING_DECOR_FREE_PLACE_STATUS_CHANGED` | isFreePlaceEnabled | ✅ | ✅ |  |
+| `HOUSING_DECOR_GRID_SNAP_OCCURRED` |  | ✅ | ✅ |  |
+| `HOUSING_DECOR_GRID_SNAP_STATUS_CHANGED` | isGridSnapEnabled | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

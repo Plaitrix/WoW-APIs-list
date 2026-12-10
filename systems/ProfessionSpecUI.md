@@ -1,39 +1,41 @@
 # ProfessionSpecUI (`C_ProfSpecs`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ProfSpecs.CanRefundPath(pathID, configID)` | canRefund |  |
-| `C_ProfSpecs.CanUnlockTab(tabTreeID, configID)` | canUnlock |  |
-| `C_ProfSpecs.GetChildrenForPath(pathID)` | childIDs |  |
-| `C_ProfSpecs.GetConfigIDForSkillLine(skillLineID)` | configID |  |
-| `C_ProfSpecs.GetCurrencyInfoForSkillLine(skillLineID)` | info |  |
-| `C_ProfSpecs.GetDefaultSpecSkillLine()` | defaultSpecSkillLine |  |
-| `C_ProfSpecs.GetDescriptionForPath(pathID)` | description |  |
-| `C_ProfSpecs.GetDescriptionForPerk(perkID)` | description |  |
-| `C_ProfSpecs.GetEntryIDForPerk(perkID)` | entryID |  |
-| `C_ProfSpecs.GetNewSpecReminderProfName()` | profName |  |
-| `C_ProfSpecs.GetPerksForPath(pathID)` | perkInfos |  |
-| `C_ProfSpecs.GetRootPathForTab(tabTreeID)` | rootPathID |  |
-| `C_ProfSpecs.GetSourceTextForPath(pathID, configID)` | sourceText |  |
-| `C_ProfSpecs.GetSpecTabIDsForSkillLine(skillLineID)` | specTabIDs |  |
-| `C_ProfSpecs.GetSpecTabInfo()` | specTabInfo |  |
-| `C_ProfSpecs.GetSpendCurrencyForPath(pathID)` | currencyID |  |
-| `C_ProfSpecs.GetSpendEntryForPath(pathID)` | entryID |  |
-| `C_ProfSpecs.GetStateForPath(pathID, configID)` | state |  |
-| `C_ProfSpecs.GetStateForPerk(perkID, configID)` | state |  |
-| `C_ProfSpecs.GetStateForTab(tabTreeID, configID)` | tabInfo |  |
-| `C_ProfSpecs.GetTabInfo(tabTreeID)` | tabInfo |  |
-| `C_ProfSpecs.GetUnlockEntryForPath(pathID)` | entryID |  |
-| `C_ProfSpecs.GetUnlockRankForPerk(perkID)` | unlockRank |  |
-| `C_ProfSpecs.ShouldShowPointsReminder()` | showReminder |  |
-| `C_ProfSpecs.ShouldShowPointsReminderForSkillLine(skillLineID)` | showReminder |  |
-| `C_ProfSpecs.ShouldShowSpecTab()` | showSpecTab |  |
-| `C_ProfSpecs.SkillLineHasSpecialization(skillLineID)` | hasSpecialization |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ProfSpecs.CanRefundPath(pathID, configID)` | canRefund | ✅ | ✅ |  |
+| `C_ProfSpecs.CanUnlockTab(tabTreeID, configID)` | canUnlock | ✅ | ✅ |  |
+| `C_ProfSpecs.GetChildrenForPath(pathID)` | childIDs | ✅ | ✅ |  |
+| `C_ProfSpecs.GetConfigIDForSkillLine(skillLineID)` | configID | ✅ | ✅ |  |
+| `C_ProfSpecs.GetCurrencyInfoForSkillLine(skillLineID)` | info | ✅ | ✅ |  |
+| `C_ProfSpecs.GetDefaultSpecSkillLine()` | defaultSpecSkillLine | ✅ | ✅ |  |
+| `C_ProfSpecs.GetDescriptionForPath(pathID)` | description | ✅ | ✅ |  |
+| `C_ProfSpecs.GetDescriptionForPerk(perkID)` | description | ✅ | ✅ |  |
+| `C_ProfSpecs.GetEntryIDForPerk(perkID)` | entryID | ✅ | ✅ |  |
+| `C_ProfSpecs.GetNewSpecReminderProfName()` | profName | ✅ | ✅ |  |
+| `C_ProfSpecs.GetPerksForPath(pathID)` | perkInfos | ✅ | ✅ |  |
+| `C_ProfSpecs.GetRootPathForTab(tabTreeID)` | rootPathID | ✅ | ✅ |  |
+| `C_ProfSpecs.GetSourceTextForPath(pathID, configID)` | sourceText | ✅ | ✅ |  |
+| `C_ProfSpecs.GetSpecTabIDsForSkillLine(skillLineID)` | specTabIDs | ✅ | ✅ |  |
+| `C_ProfSpecs.GetSpecTabInfo()` | specTabInfo | ✅ | ✅ |  |
+| `C_ProfSpecs.GetSpendCurrencyForPath(pathID)` | currencyID | ✅ | ✅ |  |
+| `C_ProfSpecs.GetSpendEntryForPath(pathID)` | entryID | ✅ | ✅ |  |
+| `C_ProfSpecs.GetStateForPath(pathID, configID)` | state | ✅ | ✅ |  |
+| `C_ProfSpecs.GetStateForPerk(perkID, configID)` | state | ✅ | ✅ |  |
+| `C_ProfSpecs.GetStateForTab(tabTreeID, configID)` | tabInfo | ✅ | ✅ |  |
+| `C_ProfSpecs.GetTabInfo(tabTreeID)` | tabInfo | ✅ | ✅ |  |
+| `C_ProfSpecs.GetUnlockEntryForPath(pathID)` | entryID | ✅ | ✅ |  |
+| `C_ProfSpecs.GetUnlockRankForPerk(perkID)` | unlockRank | ✅ | ✅ |  |
+| `C_ProfSpecs.ShouldShowPointsReminder()` | showReminder | ✅ | ✅ |  |
+| `C_ProfSpecs.ShouldShowPointsReminderForSkillLine(skillLineID)` | showReminder | ✅ | ✅ |  |
+| `C_ProfSpecs.ShouldShowSpecTab()` | showSpecTab | ✅ | ✅ |  |
+| `C_ProfSpecs.SkillLineHasSpecialization(skillLineID)` | hasSpecialization | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -196,8 +198,8 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `SKILL_LINE_SPECS_RANKS_CHANGED` |  | unique |
-| `SKILL_LINE_SPECS_UNLOCKED` | skillLineID, tradeSkillID | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `SKILL_LINE_SPECS_RANKS_CHANGED` |  | ✅ | ✅ | unique |
+| `SKILL_LINE_SPECS_UNLOCKED` | skillLineID, tradeSkillID | ✅ | ✅ | unique |
 

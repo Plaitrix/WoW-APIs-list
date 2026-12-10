@@ -1,22 +1,24 @@
 # AuraContainerUtil (`C_AuraContainerUtil`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AuraContainerUtil.ProcessAuraTooltipBackdropOptions(options)` | result |  |
-| `C_AuraContainerUtil.ProcessAuraTooltipNineSliceOptions(options)` | result |  |
-| `C_AuraContainerUtil.ProcessAuraTooltipTextureSliceOptions(options)` | result |  |
-| `C_AuraContainerUtil.ProcessCustomAuraButtonApplicationBarOptions(options)` | result |  |
-| `C_AuraContainerUtil.ProcessCustomAuraButtonApplicationCountOptions([options])` | result |  |
-| `C_AuraContainerUtil.ProcessCustomAuraButtonCasterNameOptions([options])` | result |  |
-| `C_AuraContainerUtil.ProcessCustomAuraButtonDispelTypeTextOptions([options])` | result |  |
-| `C_AuraContainerUtil.ProcessCustomAuraButtonDispelTypeTextureOptions([options])` | result |  |
-| `C_AuraContainerUtil.ProcessCustomAuraButtonDurationBarOptions([options])` | result |  |
-| `C_AuraContainerUtil.ProcessCustomAuraButtonDurationTextOptions([options])` | result |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AuraContainerUtil.ProcessAuraTooltipBackdropOptions(options)` | result | ✅ | ✅ |  |
+| `C_AuraContainerUtil.ProcessAuraTooltipNineSliceOptions(options)` | result | ✅ | ✅ |  |
+| `C_AuraContainerUtil.ProcessAuraTooltipTextureSliceOptions(options)` | result | ✅ | ✅ |  |
+| `C_AuraContainerUtil.ProcessCustomAuraButtonApplicationBarOptions(options)` | result | ✅ | ✅ |  |
+| `C_AuraContainerUtil.ProcessCustomAuraButtonApplicationCountOptions([options])` | result | ✅ | ✅ |  |
+| `C_AuraContainerUtil.ProcessCustomAuraButtonCasterNameOptions([options])` | result | ✅ | ✅ |  |
+| `C_AuraContainerUtil.ProcessCustomAuraButtonDispelTypeTextOptions([options])` | result | ✅ | ✅ |  |
+| `C_AuraContainerUtil.ProcessCustomAuraButtonDispelTypeTextureOptions([options])` | result | ✅ | ✅ |  |
+| `C_AuraContainerUtil.ProcessCustomAuraButtonDurationBarOptions([options])` | result | ✅ | ✅ |  |
+| `C_AuraContainerUtil.ProcessCustomAuraButtonDurationTextOptions([options])` | result | ✅ | ✅ |  |
 
 ### Signatures
 

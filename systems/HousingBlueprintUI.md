@@ -1,31 +1,33 @@
 # HousingBlueprintUI (`C_HousingBlueprint`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HousingBlueprint.CanExportRoom(roomGUID)` | canExport |  |
-| `C_HousingBlueprint.CanExportTypeFromCurrentLocation(type)` | locationValid |  |
-| `C_HousingBlueprint.CanImportTypeFromCurrentLocation(type)` | locationValid |  |
-| `C_HousingBlueprint.DeleteBlueprint(blueprintID)` |  |  |
-| `C_HousingBlueprint.ExportBlueprint(type, name)` |  |  |
-| `C_HousingBlueprint.ExportRoomBlueprint(name, roomGUID)` |  |  |
-| `C_HousingBlueprint.GetBlueprintHyperlink(blueprintShareCode)` | hyperLink |  |
-| `C_HousingBlueprint.GetBlueprintTypeForCode(shareCode)` | type |  |
-| `C_HousingBlueprint.GetExportAvailability()` | availability |  |
-| `C_HousingBlueprint.GetFeatureAvailability()` | blueprintsAvailability |  |
-| `C_HousingBlueprint.GetImportAvailability()` | availability |  |
-| `C_HousingBlueprint.ImportBlueprint(shareCode)` |  |  |
-| `C_HousingBlueprint.IsShareCodeValid(shareCode)` | isValid |  |
-| `C_HousingBlueprint.RenameBlueprint(blueprintID, newName)` |  |  |
-| `C_HousingBlueprint.RequestBlueprintCollection()` |  |  |
-| `C_HousingBlueprint.RequestBlueprintContents(shareCode)` |  |  |
-| `C_HousingBlueprint.RequestBlueprintContentsForContext(shareCode, [optionalHouseGUID])` |  |  |
-| `C_HousingBlueprint.StartImportRoomBlueprint(shareCode)` |  |  |
-| `C_HousingBlueprint.UpdateBlueprintStringFromInput(inputShareCode)` | updatedShareCode |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HousingBlueprint.CanExportRoom(roomGUID)` | canExport | ✅ | ✅ |  |
+| `C_HousingBlueprint.CanExportTypeFromCurrentLocation(type)` | locationValid | ✅ | ✅ |  |
+| `C_HousingBlueprint.CanImportTypeFromCurrentLocation(type)` | locationValid | ✅ | ✅ |  |
+| `C_HousingBlueprint.DeleteBlueprint(blueprintID)` |  | ✅ | ✅ |  |
+| `C_HousingBlueprint.ExportBlueprint(type, name)` |  | ✅ | ✅ |  |
+| `C_HousingBlueprint.ExportRoomBlueprint(name, roomGUID)` |  | ✅ | ✅ |  |
+| `C_HousingBlueprint.GetBlueprintHyperlink(blueprintShareCode)` | hyperLink | ✅ | ✅ |  |
+| `C_HousingBlueprint.GetBlueprintTypeForCode(shareCode)` | type | ✅ | ✅ |  |
+| `C_HousingBlueprint.GetExportAvailability()` | availability | ✅ | ✅ |  |
+| `C_HousingBlueprint.GetFeatureAvailability()` | blueprintsAvailability | ✅ | ✅ |  |
+| `C_HousingBlueprint.GetImportAvailability()` | availability | ✅ | ✅ |  |
+| `C_HousingBlueprint.ImportBlueprint(shareCode)` |  | ✅ | ✅ |  |
+| `C_HousingBlueprint.IsShareCodeValid(shareCode)` | isValid | ✅ | ✅ |  |
+| `C_HousingBlueprint.RenameBlueprint(blueprintID, newName)` |  | ✅ | ✅ |  |
+| `C_HousingBlueprint.RequestBlueprintCollection()` |  | ✅ | ✅ |  |
+| `C_HousingBlueprint.RequestBlueprintContents(shareCode)` |  | ✅ | ✅ |  |
+| `C_HousingBlueprint.RequestBlueprintContentsForContext(shareCode, [optionalHouseGUID])` |  | ✅ | ✅ |  |
+| `C_HousingBlueprint.StartImportRoomBlueprint(shareCode)` |  | ✅ | ✅ |  |
+| `C_HousingBlueprint.UpdateBlueprintStringFromInput(inputShareCode)` | updatedShareCode | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -158,20 +160,20 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `HOUSING_BLUEPRINTS_AVAILABILITY_CHANGED` |  |  |
-| `HOUSING_BLUEPRINT_COLLECTION_FAILURE` | result |  |
-| `HOUSING_BLUEPRINT_COLLECTION_RECEIVED` | collection |  |
-| `HOUSING_BLUEPRINT_CONTENTS_FAILURE` | blueprintShareCode, result |  |
-| `HOUSING_BLUEPRINT_CONTENTS_RECEIVED` | contentInfo |  |
-| `HOUSING_BLUEPRINT_DELETE_FAILURE` | blueprintID, result |  |
-| `HOUSING_BLUEPRINT_DELETE_SUCCESS` | blueprintID |  |
-| `HOUSING_BLUEPRINT_EXPORT_FAILURE` | result |  |
-| `HOUSING_BLUEPRINT_EXPORT_SUCCESS` | blueprintShareCode |  |
-| `HOUSING_BLUEPRINT_IMPORT_FAILURE` | result |  |
-| `HOUSING_BLUEPRINT_IMPORT_STARTED` |  |  |
-| `HOUSING_BLUEPRINT_IMPORT_SUCCESS` |  |  |
-| `HOUSING_BLUEPRINT_RENAME_FAILURE` | blueprintID, result |  |
-| `HOUSING_BLUEPRINT_RENAME_SUCCESS` | blueprintID, name |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `HOUSING_BLUEPRINTS_AVAILABILITY_CHANGED` |  | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_COLLECTION_FAILURE` | result | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_COLLECTION_RECEIVED` | collection | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_CONTENTS_FAILURE` | blueprintShareCode, result | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_CONTENTS_RECEIVED` | contentInfo | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_DELETE_FAILURE` | blueprintID, result | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_DELETE_SUCCESS` | blueprintID | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_EXPORT_FAILURE` | result | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_EXPORT_SUCCESS` | blueprintShareCode | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_IMPORT_FAILURE` | result | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_IMPORT_STARTED` |  | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_IMPORT_SUCCESS` |  | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_RENAME_FAILURE` | blueprintID, result | ✅ | ✅ |  |
+| `HOUSING_BLUEPRINT_RENAME_SUCCESS` | blueprintID, name | ✅ | ✅ |  |
 

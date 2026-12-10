@@ -1,47 +1,49 @@
 # HousingDecorUI (`C_HousingDecor`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HousingDecor.AnyDecorPlacedInRoom(roomGUID)` | isPlaced |  |
-| `C_HousingDecor.CancelActiveEditing()` |  |  |
-| `C_HousingDecor.CommitDecorMovement()` |  |  |
-| `C_HousingDecor.EnterPreviewState()` |  |  |
-| `C_HousingDecor.ExitPreviewState()` |  |  |
-| `C_HousingDecor.GetAllMaxPlacementBudgets()` | interiorMaxBudgets, exteriorMaxBudgets |  |
-| `C_HousingDecor.GetAllPlacedDecor()` | placedDecor | restricted |
-| `C_HousingDecor.GetAllSpentPlacementBudgets()` | interiorSpentBudgets, exteriorSpentBudgets |  |
-| `C_HousingDecor.GetDecorAssignedPetName(decorGUID)` | name |  |
-| `C_HousingDecor.GetDecorCanAttachPet(decorID)` | canAttachPet |  |
-| `C_HousingDecor.GetDecorHyperlink(decorID)` | hyperLink |  |
-| `C_HousingDecor.GetDecorIcon(decorID)` | icon |  |
-| `C_HousingDecor.GetDecorInstanceInfoForGUID(decorGUID)` | info |  |
-| `C_HousingDecor.GetDecorName(decorID)` | name |  |
-| `C_HousingDecor.GetHoveredDecorInfo()` | info |  |
-| `C_HousingDecor.GetMaxPetPlacementBudget()` | maxBudget |  |
-| `C_HousingDecor.GetMaxPlacementBudget()` | maxBudget |  |
-| `C_HousingDecor.GetNumDecorPlaced()` | numPlaced |  |
-| `C_HousingDecor.GetNumPreviewDecor()` | numDecor |  |
-| `C_HousingDecor.GetSelectedDecorInfo()` | info |  |
-| `C_HousingDecor.GetSpentPetPlacementBudget()` | totalCost |  |
-| `C_HousingDecor.GetSpentPlacementBudget()` | totalCost |  |
-| `C_HousingDecor.HasMaxPlacementBudget()` | hasMaxBudget |  |
-| `C_HousingDecor.IsDecorSelected()` | hasSelectedDecor |  |
-| `C_HousingDecor.IsGridVisible()` | gridVisible |  |
-| `C_HousingDecor.IsHouseExteriorDoorHovered()` | isHouseExteriorDoorHovered |  |
-| `C_HousingDecor.IsHouseExteriorHovered()` | isHouseExteriorHovered |  |
-| `C_HousingDecor.IsHoveringDecor()` | isHoveringDecor |  |
-| `C_HousingDecor.IsModeDisabledForPreviewState(mode)` | isModeDisabled |  |
-| `C_HousingDecor.IsPreviewState()` | isPreviewState |  |
-| `C_HousingDecor.RemovePlacedDecorEntry(decorGUID)` |  | restricted |
-| `C_HousingDecor.RemoveSelectedDecor()` |  |  |
-| `C_HousingDecor.SetGridVisible(gridVisible)` |  |  |
-| `C_HousingDecor.SetPlacedDecorEntryHovered(decorGUID, hovered)` |  | restricted |
-| `C_HousingDecor.SetPlacedDecorEntrySelected(decorGUID, selected)` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HousingDecor.AnyDecorPlacedInRoom(roomGUID)` | isPlaced | ✅ | ✅ |  |
+| `C_HousingDecor.CancelActiveEditing()` |  | ✅ | ✅ |  |
+| `C_HousingDecor.CommitDecorMovement()` |  | ✅ | ✅ |  |
+| `C_HousingDecor.EnterPreviewState()` |  | ✅ | ✅ |  |
+| `C_HousingDecor.ExitPreviewState()` |  | ✅ | ✅ |  |
+| `C_HousingDecor.GetAllMaxPlacementBudgets()` | interiorMaxBudgets, exteriorMaxBudgets | ✅ | ✅ |  |
+| `C_HousingDecor.GetAllPlacedDecor()` | placedDecor | ✅ | ✅ | restricted |
+| `C_HousingDecor.GetAllSpentPlacementBudgets()` | interiorSpentBudgets, exteriorSpentBudgets | ✅ | ✅ |  |
+| `C_HousingDecor.GetDecorAssignedPetName(decorGUID)` | name | ✅ | ✅ |  |
+| `C_HousingDecor.GetDecorCanAttachPet(decorID)` | canAttachPet | ✅ | ✅ |  |
+| `C_HousingDecor.GetDecorHyperlink(decorID)` | hyperLink | ✅ | ✅ |  |
+| `C_HousingDecor.GetDecorIcon(decorID)` | icon | ✅ | ✅ |  |
+| `C_HousingDecor.GetDecorInstanceInfoForGUID(decorGUID)` | info | ✅ | ✅ |  |
+| `C_HousingDecor.GetDecorName(decorID)` | name | ✅ | ✅ |  |
+| `C_HousingDecor.GetHoveredDecorInfo()` | info | ✅ | ✅ |  |
+| `C_HousingDecor.GetMaxPetPlacementBudget()` | maxBudget | ✅ | ✅ |  |
+| `C_HousingDecor.GetMaxPlacementBudget()` | maxBudget | ✅ | ✅ |  |
+| `C_HousingDecor.GetNumDecorPlaced()` | numPlaced | ✅ | ✅ |  |
+| `C_HousingDecor.GetNumPreviewDecor()` | numDecor | ✅ | ✅ |  |
+| `C_HousingDecor.GetSelectedDecorInfo()` | info | ✅ | ✅ |  |
+| `C_HousingDecor.GetSpentPetPlacementBudget()` | totalCost | ✅ | ✅ |  |
+| `C_HousingDecor.GetSpentPlacementBudget()` | totalCost | ✅ | ✅ |  |
+| `C_HousingDecor.HasMaxPlacementBudget()` | hasMaxBudget | ✅ | ✅ |  |
+| `C_HousingDecor.IsDecorSelected()` | hasSelectedDecor | ✅ | ✅ |  |
+| `C_HousingDecor.IsGridVisible()` | gridVisible | ✅ | ✅ |  |
+| `C_HousingDecor.IsHouseExteriorDoorHovered()` | isHouseExteriorDoorHovered | ✅ | ✅ |  |
+| `C_HousingDecor.IsHouseExteriorHovered()` | isHouseExteriorHovered | ✅ | ✅ |  |
+| `C_HousingDecor.IsHoveringDecor()` | isHoveringDecor | ✅ | ✅ |  |
+| `C_HousingDecor.IsModeDisabledForPreviewState(mode)` | isModeDisabled | ✅ | ✅ |  |
+| `C_HousingDecor.IsPreviewState()` | isPreviewState | ✅ | ✅ |  |
+| `C_HousingDecor.RemovePlacedDecorEntry(decorGUID)` |  | ✅ | ✅ | restricted |
+| `C_HousingDecor.RemoveSelectedDecor()` |  | ✅ | ✅ |  |
+| `C_HousingDecor.SetGridVisible(gridVisible)` |  | ✅ | ✅ |  |
+| `C_HousingDecor.SetPlacedDecorEntryHovered(decorGUID, hovered)` |  | ✅ | ✅ | restricted |
+| `C_HousingDecor.SetPlacedDecorEntrySelected(decorGUID, selected)` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -259,19 +261,19 @@ Flags: restricted, secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `HOUSE_DECOR_ADDED_TO_CHEST` | decorGUID, decorID |  |
-| `HOUSE_EXTERIOR_POSITION_FAILURE` | housingResult |  |
-| `HOUSE_EXTERIOR_POSITION_SUCCESS` |  |  |
-| `HOUSING_DECOR_GRID_VISIBILITY_STATUS_CHANGED` | isGridVisible |  |
-| `HOUSING_DECOR_PLACE_FAILURE` | housingResult |  |
-| `HOUSING_DECOR_PLACE_SUCCESS` | decorGUID, size, isNew, isPreview |  |
-| `HOUSING_DECOR_PREVIEW_STATE_CHANGED` | isPreviewState |  |
-| `HOUSING_DECOR_REMOVED` | decorGUID |  |
-| `HOUSING_DECOR_SELECT_RESPONSE` | result |  |
-| `HOUSING_NEW_DECOR_PLACE_COMPLETE` | decorGUID |  |
-| `HOUSING_NUM_DECOR_PLACED_CHANGED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `HOUSE_DECOR_ADDED_TO_CHEST` | decorGUID, decorID | ✅ | ✅ |  |
+| `HOUSE_EXTERIOR_POSITION_FAILURE` | housingResult | ✅ | ✅ |  |
+| `HOUSE_EXTERIOR_POSITION_SUCCESS` |  | ✅ | ✅ |  |
+| `HOUSING_DECOR_GRID_VISIBILITY_STATUS_CHANGED` | isGridVisible | ✅ | ✅ |  |
+| `HOUSING_DECOR_PLACE_FAILURE` | housingResult | ✅ | ✅ |  |
+| `HOUSING_DECOR_PLACE_SUCCESS` | decorGUID, size, isNew, isPreview | ✅ | ✅ |  |
+| `HOUSING_DECOR_PREVIEW_STATE_CHANGED` | isPreviewState | ✅ | ✅ |  |
+| `HOUSING_DECOR_REMOVED` | decorGUID | ✅ | ✅ |  |
+| `HOUSING_DECOR_SELECT_RESPONSE` | result | ✅ | ✅ |  |
+| `HOUSING_NEW_DECOR_PLACE_COMPLETE` | decorGUID | ✅ | ✅ |  |
+| `HOUSING_NUM_DECOR_PLACED_CHANGED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

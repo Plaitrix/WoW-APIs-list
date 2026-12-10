@@ -1,74 +1,76 @@
 # ArtifactUI (`C_ArtifactUI`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ArtifactUI.AddPower(powerID)` | success |  |
-| `C_ArtifactUI.ApplyCursorRelicToSlot(relicSlotIndex)` |  |  |
-| `C_ArtifactUI.CanApplyArtifactRelic(relicItemID, onlyUnlocked)` | canApply |  |
-| `C_ArtifactUI.CanApplyCursorRelicToSlot(relicSlotIndex)` | canApply |  |
-| `C_ArtifactUI.CanApplyRelicItemIDToEquippedArtifactSlot(relicItemID, relicSlotIndex)` | canApply |  |
-| `C_ArtifactUI.CanApplyRelicItemIDToSlot(relicItemID, relicSlotIndex)` | canApply |  |
-| `C_ArtifactUI.CheckRespecNPC()` | canRespec |  |
-| `C_ArtifactUI.Clear()` |  |  |
-| `C_ArtifactUI.ClearForgeCamera()` |  |  |
-| `C_ArtifactUI.ConfirmRespec()` |  |  |
-| `C_ArtifactUI.DoesEquippedArtifactHaveAnyRelicsSlotted()` | hasAnyRelicsSlotted |  |
-| `C_ArtifactUI.GetAppearanceInfo(appearanceSetIndex, appearanceIndex)` | artifactAppearanceID, appearanceName, displayIndex, unlocked, failureDescription, uiCameraID, altHandCameraID, swatchColorR, swatchColorG, swatchColorB, modelOpacity, modelSaturation, obtainable |  |
-| `C_ArtifactUI.GetAppearanceInfoByID(artifactAppearanceID)` | artifactAppearanceSetID, artifactAppearanceID, appearanceName, displayIndex, unlocked, failureDescription, uiCameraID, altHandCameraID, swatchColorR, swatchColorG, swatchColorB, modelOpacity, modelSaturation, obtainable |  |
-| `C_ArtifactUI.GetAppearanceSetInfo(appearanceSetIndex)` | artifactAppearanceSetID, appearanceSetName, appearanceSetDescription, numAppearances |  |
-| `C_ArtifactUI.GetArtifactArtInfo()` | artifactArtInfo |  |
-| `C_ArtifactUI.GetArtifactInfo()` | itemID, altItemID, name, icon, xp, pointsSpent, quality, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop, tier |  |
-| `C_ArtifactUI.GetArtifactItemID()` | itemID |  |
-| `C_ArtifactUI.GetArtifactTier()` | tier |  |
-| `C_ArtifactUI.GetArtifactXPRewardTargetInfo(artifactCategoryID)` | name, icon |  |
-| `C_ArtifactUI.GetCostForPointAtRank(rank, tier)` | cost |  |
-| `C_ArtifactUI.GetEquippedArtifactArtInfo()` | artifactArtInfo |  |
-| `C_ArtifactUI.GetEquippedArtifactInfo()` | itemID, altItemID, name, icon, xp, pointsSpent, quality, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop, tier |  |
-| `C_ArtifactUI.GetEquippedArtifactItemID()` | itemID |  |
-| `C_ArtifactUI.GetEquippedArtifactNumRelicSlots(onlyUnlocked)` | numRelicSlots |  |
-| `C_ArtifactUI.GetEquippedArtifactRelicInfo(relicSlotIndex)` | name, icon, slotTypeName, link |  |
-| `C_ArtifactUI.GetEquippedRelicLockedReason(relicSlotIndex)` | lockedReason |  |
-| `C_ArtifactUI.GetForgeRotation()` | forgeRotationX, forgeRotationY, forgeRotationZ |  |
-| `C_ArtifactUI.GetItemLevelIncreaseProvidedByRelic(itemLinkOrID)` | itemIevelIncrease |  |
-| `C_ArtifactUI.GetMetaPowerInfo()` | spellID, powerCost, currentRank |  |
-| `C_ArtifactUI.GetNumAppearanceSets()` | numAppearanceSets |  |
-| `C_ArtifactUI.GetNumObtainedArtifacts()` | numObtainedArtifacts |  |
-| `C_ArtifactUI.GetNumRelicSlots(onlyUnlocked)` | numRelicSlots |  |
-| `C_ArtifactUI.GetPointsRemaining()` | pointsRemaining |  |
-| `C_ArtifactUI.GetPowerHyperlink(powerID)` | link |  |
-| `C_ArtifactUI.GetPowerInfo(powerID)` | powerInfo |  |
-| `C_ArtifactUI.GetPowerLinks(powerID)` | linkingPowerID |  |
-| `C_ArtifactUI.GetPowers()` | powerID |  |
-| `C_ArtifactUI.GetPowersAffectedByRelic(relicSlotIndex)` | powerIDs |  |
-| `C_ArtifactUI.GetPowersAffectedByRelicItemLink(relicItemInfo)` | powerIDs |  |
-| `C_ArtifactUI.GetPreviewAppearance()` | artifactAppearanceID |  |
-| `C_ArtifactUI.GetRelicInfo(relicSlotIndex)` | name, icon, slotTypeName, link |  |
-| `C_ArtifactUI.GetRelicInfoByItemID(itemID)` | name, icon, slotTypeName, link |  |
-| `C_ArtifactUI.GetRelicLockedReason(relicSlotIndex)` | lockedReason |  |
-| `C_ArtifactUI.GetRelicSlotType(relicSlotIndex)` | slotTypeName |  |
-| `C_ArtifactUI.GetRespecArtifactArtInfo()` | artifactArtInfo |  |
-| `C_ArtifactUI.GetRespecArtifactInfo()` | itemID, altItemID, name, icon, xp, pointsSpent, quality, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop, tier |  |
-| `C_ArtifactUI.GetRespecCost()` | cost |  |
-| `C_ArtifactUI.GetTotalPowerCost(startingTrait, numTraits, artifactTier)` | totalArtifactPowerCost |  |
-| `C_ArtifactUI.GetTotalPurchasedRanks()` | totalPurchasedRanks |  |
-| `C_ArtifactUI.IsArtifactDisabled()` | artifactDisabled |  |
-| `C_ArtifactUI.IsArtifactItem(itemLocation)` | isArtifact |  |
-| `C_ArtifactUI.IsAtForge()` | isAtForge |  |
-| `C_ArtifactUI.IsEquippedArtifactDisabled()` | artifactDisabled |  |
-| `C_ArtifactUI.IsEquippedArtifactMaxed()` | artifactMaxed |  |
-| `C_ArtifactUI.IsMaxedByRulesOrEffect()` | isEffectivelyMaxed |  |
-| `C_ArtifactUI.IsPowerKnown(powerID)` | known |  |
-| `C_ArtifactUI.IsViewedArtifactEquipped()` | isViewedArtifactEquipped |  |
-| `C_ArtifactUI.SetAppearance(artifactAppearanceID)` |  |  |
-| `C_ArtifactUI.SetForgeCamera()` |  |  |
-| `C_ArtifactUI.SetForgeRotation(forgeRotationX, forgeRotationY, forgeRotationZ)` |  |  |
-| `C_ArtifactUI.SetPreviewAppearance(artifactAppearanceID)` |  |  |
-| `C_ArtifactUI.ShouldSuppressForgeRotation()` | shouldSuppressForgeRotation |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ArtifactUI.AddPower(powerID)` | success | ✅ | ✅ |  |
+| `C_ArtifactUI.ApplyCursorRelicToSlot(relicSlotIndex)` |  | ✅ | ✅ |  |
+| `C_ArtifactUI.CanApplyArtifactRelic(relicItemID, onlyUnlocked)` | canApply | ✅ | ✅ |  |
+| `C_ArtifactUI.CanApplyCursorRelicToSlot(relicSlotIndex)` | canApply | ✅ | ✅ |  |
+| `C_ArtifactUI.CanApplyRelicItemIDToEquippedArtifactSlot(relicItemID, relicSlotIndex)` | canApply | ✅ | ✅ |  |
+| `C_ArtifactUI.CanApplyRelicItemIDToSlot(relicItemID, relicSlotIndex)` | canApply | ✅ | ✅ |  |
+| `C_ArtifactUI.CheckRespecNPC()` | canRespec | ✅ | ✅ |  |
+| `C_ArtifactUI.Clear()` |  | ✅ | ✅ |  |
+| `C_ArtifactUI.ClearForgeCamera()` |  | ✅ | ✅ |  |
+| `C_ArtifactUI.ConfirmRespec()` |  | ✅ | ✅ |  |
+| `C_ArtifactUI.DoesEquippedArtifactHaveAnyRelicsSlotted()` | hasAnyRelicsSlotted | ✅ | ✅ |  |
+| `C_ArtifactUI.GetAppearanceInfo(appearanceSetIndex, appearanceIndex)` | artifactAppearanceID, appearanceName, displayIndex, unlocked, failureDescription, uiCameraID, altHandCameraID, swatchColorR, swatchColorG, swatchColorB, modelOpacity, modelSaturation, obtainable | ✅ | ✅ |  |
+| `C_ArtifactUI.GetAppearanceInfoByID(artifactAppearanceID)` | artifactAppearanceSetID, artifactAppearanceID, appearanceName, displayIndex, unlocked, failureDescription, uiCameraID, altHandCameraID, swatchColorR, swatchColorG, swatchColorB, modelOpacity, modelSaturation, obtainable | ✅ | ✅ |  |
+| `C_ArtifactUI.GetAppearanceSetInfo(appearanceSetIndex)` | artifactAppearanceSetID, appearanceSetName, appearanceSetDescription, numAppearances | ✅ | ✅ |  |
+| `C_ArtifactUI.GetArtifactArtInfo()` | artifactArtInfo | ✅ | ✅ |  |
+| `C_ArtifactUI.GetArtifactInfo()` | itemID, altItemID, name, icon, xp, pointsSpent, quality, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop, tier | ✅ | ✅ |  |
+| `C_ArtifactUI.GetArtifactItemID()` | itemID | ✅ | ✅ |  |
+| `C_ArtifactUI.GetArtifactTier()` | tier | ✅ | ✅ |  |
+| `C_ArtifactUI.GetArtifactXPRewardTargetInfo(artifactCategoryID)` | name, icon | ✅ | ✅ |  |
+| `C_ArtifactUI.GetCostForPointAtRank(rank, tier)` | cost | ✅ | ✅ |  |
+| `C_ArtifactUI.GetEquippedArtifactArtInfo()` | artifactArtInfo | ✅ | ✅ |  |
+| `C_ArtifactUI.GetEquippedArtifactInfo()` | itemID, altItemID, name, icon, xp, pointsSpent, quality, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop, tier | ✅ | ✅ |  |
+| `C_ArtifactUI.GetEquippedArtifactItemID()` | itemID | ✅ | ✅ |  |
+| `C_ArtifactUI.GetEquippedArtifactNumRelicSlots(onlyUnlocked)` | numRelicSlots | ✅ | ✅ |  |
+| `C_ArtifactUI.GetEquippedArtifactRelicInfo(relicSlotIndex)` | name, icon, slotTypeName, link | ✅ | ✅ |  |
+| `C_ArtifactUI.GetEquippedRelicLockedReason(relicSlotIndex)` | lockedReason | ✅ | ✅ |  |
+| `C_ArtifactUI.GetForgeRotation()` | forgeRotationX, forgeRotationY, forgeRotationZ | ✅ | ✅ |  |
+| `C_ArtifactUI.GetItemLevelIncreaseProvidedByRelic(itemLinkOrID)` | itemIevelIncrease | ✅ | ✅ |  |
+| `C_ArtifactUI.GetMetaPowerInfo()` | spellID, powerCost, currentRank | ✅ | ✅ |  |
+| `C_ArtifactUI.GetNumAppearanceSets()` | numAppearanceSets | ✅ | ✅ |  |
+| `C_ArtifactUI.GetNumObtainedArtifacts()` | numObtainedArtifacts | ✅ | ✅ |  |
+| `C_ArtifactUI.GetNumRelicSlots(onlyUnlocked)` | numRelicSlots | ✅ | ✅ |  |
+| `C_ArtifactUI.GetPointsRemaining()` | pointsRemaining | ✅ | ✅ |  |
+| `C_ArtifactUI.GetPowerHyperlink(powerID)` | link | ✅ | ✅ |  |
+| `C_ArtifactUI.GetPowerInfo(powerID)` | powerInfo | ✅ | ✅ |  |
+| `C_ArtifactUI.GetPowerLinks(powerID)` | linkingPowerID | ✅ | ✅ |  |
+| `C_ArtifactUI.GetPowers()` | powerID | ✅ | ✅ |  |
+| `C_ArtifactUI.GetPowersAffectedByRelic(relicSlotIndex)` | powerIDs | ✅ | ✅ |  |
+| `C_ArtifactUI.GetPowersAffectedByRelicItemLink(relicItemInfo)` | powerIDs | ✅ | ✅ |  |
+| `C_ArtifactUI.GetPreviewAppearance()` | artifactAppearanceID | ✅ | ✅ |  |
+| `C_ArtifactUI.GetRelicInfo(relicSlotIndex)` | name, icon, slotTypeName, link | ✅ | ✅ |  |
+| `C_ArtifactUI.GetRelicInfoByItemID(itemID)` | name, icon, slotTypeName, link | ✅ | ✅ |  |
+| `C_ArtifactUI.GetRelicLockedReason(relicSlotIndex)` | lockedReason | ✅ | ✅ |  |
+| `C_ArtifactUI.GetRelicSlotType(relicSlotIndex)` | slotTypeName | ✅ | ✅ |  |
+| `C_ArtifactUI.GetRespecArtifactArtInfo()` | artifactArtInfo | ✅ | ✅ |  |
+| `C_ArtifactUI.GetRespecArtifactInfo()` | itemID, altItemID, name, icon, xp, pointsSpent, quality, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop, tier | ✅ | ✅ |  |
+| `C_ArtifactUI.GetRespecCost()` | cost | ✅ | ✅ |  |
+| `C_ArtifactUI.GetTotalPowerCost(startingTrait, numTraits, artifactTier)` | totalArtifactPowerCost | ✅ | ✅ |  |
+| `C_ArtifactUI.GetTotalPurchasedRanks()` | totalPurchasedRanks | ✅ | ✅ |  |
+| `C_ArtifactUI.IsArtifactDisabled()` | artifactDisabled | ✅ | ✅ |  |
+| `C_ArtifactUI.IsArtifactItem(itemLocation)` | isArtifact | ✅ | ✅ |  |
+| `C_ArtifactUI.IsAtForge()` | isAtForge | ✅ | ✅ |  |
+| `C_ArtifactUI.IsEquippedArtifactDisabled()` | artifactDisabled | ✅ | ✅ |  |
+| `C_ArtifactUI.IsEquippedArtifactMaxed()` | artifactMaxed | ✅ | ✅ |  |
+| `C_ArtifactUI.IsMaxedByRulesOrEffect()` | isEffectivelyMaxed | ✅ | ✅ |  |
+| `C_ArtifactUI.IsPowerKnown(powerID)` | known | ✅ | ✅ |  |
+| `C_ArtifactUI.IsViewedArtifactEquipped()` | isViewedArtifactEquipped | ✅ | ✅ |  |
+| `C_ArtifactUI.SetAppearance(artifactAppearanceID)` |  | ✅ | ✅ |  |
+| `C_ArtifactUI.SetForgeCamera()` |  | ✅ | ✅ |  |
+| `C_ArtifactUI.SetForgeRotation(forgeRotationX, forgeRotationY, forgeRotationZ)` |  | ✅ | ✅ |  |
+| `C_ArtifactUI.SetPreviewAppearance(artifactAppearanceID)` |  | ✅ | ✅ |  |
+| `C_ArtifactUI.ShouldSuppressForgeRotation()` | shouldSuppressForgeRotation | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -416,18 +418,18 @@ C_ArtifactUI.ShouldSuppressForgeRotation() -> shouldSuppressForgeRotation: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ARTIFACT_CLOSE` |  |  |
-| `ARTIFACT_ENDGAME_REFUND` | numRefundedPowers, refundedTier, bagOrSlotIndex, slotIndex |  |
-| `ARTIFACT_RELIC_FORGE_CLOSE` |  |  |
-| `ARTIFACT_RELIC_FORGE_PREVIEW_RELIC_CHANGED` |  |  |
-| `ARTIFACT_RELIC_FORGE_UPDATE` |  |  |
-| `ARTIFACT_RELIC_INFO_RECEIVED` |  |  |
-| `ARTIFACT_RESPEC_PROMPT` |  |  |
-| `ARTIFACT_TIER_CHANGED` | newTier, bagOrSlotIndex, slotIndex |  |
-| `ARTIFACT_UPDATE` | newItem |  |
-| `ARTIFACT_XP_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ARTIFACT_CLOSE` |  | ✅ | ✅ |  |
+| `ARTIFACT_ENDGAME_REFUND` | numRefundedPowers, refundedTier, bagOrSlotIndex, slotIndex | ✅ | ✅ |  |
+| `ARTIFACT_RELIC_FORGE_CLOSE` |  | ✅ | ✅ |  |
+| `ARTIFACT_RELIC_FORGE_PREVIEW_RELIC_CHANGED` |  | ✅ | ✅ |  |
+| `ARTIFACT_RELIC_FORGE_UPDATE` |  | ✅ | ✅ |  |
+| `ARTIFACT_RELIC_INFO_RECEIVED` |  | ✅ | ✅ |  |
+| `ARTIFACT_RESPEC_PROMPT` |  | ✅ | ✅ |  |
+| `ARTIFACT_TIER_CHANGED` | newTier, bagOrSlotIndex, slotIndex | ✅ | ✅ |  |
+| `ARTIFACT_UPDATE` | newItem | ✅ | ✅ |  |
+| `ARTIFACT_XP_UPDATE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

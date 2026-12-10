@@ -1,53 +1,55 @@
 # HousingLayoutUI (`C_HousingLayout`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HousingLayout.AnyRoomsOnFloor(floor)` | anyRooms |  |
-| `C_HousingLayout.CanSetViewedFloor(floor)` | canSet |  |
-| `C_HousingLayout.CancelActiveLayoutEditing()` |  |  |
-| `C_HousingLayout.ConfirmStairChoice([choice])` |  |  |
-| `C_HousingLayout.DeselectFloorplan()` |  |  |
-| `C_HousingLayout.DeselectRoomOrDoor()` |  |  |
-| `C_HousingLayout.GetBaseRoomFloor()` | floor |  |
-| `C_HousingLayout.GetHighestOccupiedFloorIndex()` | highestFloorIndex |  |
-| `C_HousingLayout.GetLowestOccupiedFloorIndex()` | lowestFloorIndex |  |
-| `C_HousingLayout.GetNumActiveRooms()` | numRooms |  |
-| `C_HousingLayout.GetRoomPlacementBudget()` | placementBudget |  |
-| `C_HousingLayout.GetRoomPlayerIsIn()` | roomGUID |  |
-| `C_HousingLayout.GetSelectedBlueprintFloorplan()` | roomID, shareCode |  |
-| `C_HousingLayout.GetSelectedDoor()` | selectedDoorComponentID, roomGUID |  |
-| `C_HousingLayout.GetSelectedFloorplan()` | roomID |  |
-| `C_HousingLayout.GetSelectedRoom()` | roomGUID |  |
-| `C_HousingLayout.GetSelectedStairwellRoomCount()` | stairwellRoomCount |  |
-| `C_HousingLayout.GetSpentPlacementBudget()` | spentPlacementBudget |  |
-| `C_HousingLayout.GetViewedFloor()` | floor |  |
-| `C_HousingLayout.HasAnySelections()` | hasAnySelections |  |
-| `C_HousingLayout.HasRoomPlacementBudget()` | hasBudget |  |
-| `C_HousingLayout.HasSelectedBlueprintFloorplan()` | hasSelectedBlueprintFloorplan |  |
-| `C_HousingLayout.HasSelectedDoor()` | hasSelectedDoor |  |
-| `C_HousingLayout.HasSelectedFloorplan()` | hasSelectedFloorplan |  |
-| `C_HousingLayout.HasSelectedRoom()` | hasSelectedRoom |  |
-| `C_HousingLayout.HasStairs(roomRecordID)` | hasStairs |  |
-| `C_HousingLayout.HasValidConnection(roomGUID, componentID, roomId)` | canPlace |  |
-| `C_HousingLayout.IsBaseRoom(roomGUID)` | isBaseRoom |  |
-| `C_HousingLayout.IsDraggingRoom()` | isDragging, isAccessibleDrag |  |
-| `C_HousingLayout.MoveDraggedRoom(sourceDoorIndex, destRoom, destDoorIndex)` |  |  |
-| `C_HousingLayout.MoveLayoutCamera(direction, isPressed)` |  |  |
-| `C_HousingLayout.RemoveRoom(roomGUID)` |  |  |
-| `C_HousingLayout.RoomHasStairs(roomGUID)` | hasStairs |  |
-| `C_HousingLayout.RotateFocusedRoom(isLeft)` |  |  |
-| `C_HousingLayout.RotateRoom(roomGUID, isLeft)` |  |  |
-| `C_HousingLayout.SelectFloorplan(roomID)` |  |  |
-| `C_HousingLayout.SetViewedFloor(floor)` |  |  |
-| `C_HousingLayout.StartDrag()` |  |  |
-| `C_HousingLayout.StopDrag()` |  |  |
-| `C_HousingLayout.StopDraggingRoom()` |  |  |
-| `C_HousingLayout.ZoomLayoutCamera(zoomIn)` | zoomChanged |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HousingLayout.AnyRoomsOnFloor(floor)` | anyRooms | ✅ | ✅ |  |
+| `C_HousingLayout.CanSetViewedFloor(floor)` | canSet | ✅ | ✅ |  |
+| `C_HousingLayout.CancelActiveLayoutEditing()` |  | ✅ | ✅ |  |
+| `C_HousingLayout.ConfirmStairChoice([choice])` |  | ✅ | ✅ |  |
+| `C_HousingLayout.DeselectFloorplan()` |  | ✅ | ✅ |  |
+| `C_HousingLayout.DeselectRoomOrDoor()` |  | ✅ | ✅ |  |
+| `C_HousingLayout.GetBaseRoomFloor()` | floor | ✅ | ✅ |  |
+| `C_HousingLayout.GetHighestOccupiedFloorIndex()` | highestFloorIndex | ✅ | ✅ |  |
+| `C_HousingLayout.GetLowestOccupiedFloorIndex()` | lowestFloorIndex | ✅ | ✅ |  |
+| `C_HousingLayout.GetNumActiveRooms()` | numRooms | ✅ | ✅ |  |
+| `C_HousingLayout.GetRoomPlacementBudget()` | placementBudget | ✅ | ✅ |  |
+| `C_HousingLayout.GetRoomPlayerIsIn()` | roomGUID | ✅ | ✅ |  |
+| `C_HousingLayout.GetSelectedBlueprintFloorplan()` | roomID, shareCode | ✅ | ✅ |  |
+| `C_HousingLayout.GetSelectedDoor()` | selectedDoorComponentID, roomGUID | ✅ | ✅ |  |
+| `C_HousingLayout.GetSelectedFloorplan()` | roomID | ✅ | ✅ |  |
+| `C_HousingLayout.GetSelectedRoom()` | roomGUID | ✅ | ✅ |  |
+| `C_HousingLayout.GetSelectedStairwellRoomCount()` | stairwellRoomCount | ✅ | ✅ |  |
+| `C_HousingLayout.GetSpentPlacementBudget()` | spentPlacementBudget | ✅ | ✅ |  |
+| `C_HousingLayout.GetViewedFloor()` | floor | ✅ | ✅ |  |
+| `C_HousingLayout.HasAnySelections()` | hasAnySelections | ✅ | ✅ |  |
+| `C_HousingLayout.HasRoomPlacementBudget()` | hasBudget | ✅ | ✅ |  |
+| `C_HousingLayout.HasSelectedBlueprintFloorplan()` | hasSelectedBlueprintFloorplan | ✅ | ✅ |  |
+| `C_HousingLayout.HasSelectedDoor()` | hasSelectedDoor | ✅ | ✅ |  |
+| `C_HousingLayout.HasSelectedFloorplan()` | hasSelectedFloorplan | ✅ | ✅ |  |
+| `C_HousingLayout.HasSelectedRoom()` | hasSelectedRoom | ✅ | ✅ |  |
+| `C_HousingLayout.HasStairs(roomRecordID)` | hasStairs | ✅ | ✅ |  |
+| `C_HousingLayout.HasValidConnection(roomGUID, componentID, roomId)` | canPlace | ✅ | ✅ |  |
+| `C_HousingLayout.IsBaseRoom(roomGUID)` | isBaseRoom | ✅ | ✅ |  |
+| `C_HousingLayout.IsDraggingRoom()` | isDragging, isAccessibleDrag | ✅ | ✅ |  |
+| `C_HousingLayout.MoveDraggedRoom(sourceDoorIndex, destRoom, destDoorIndex)` |  | ✅ | ✅ |  |
+| `C_HousingLayout.MoveLayoutCamera(direction, isPressed)` |  | ✅ | ✅ |  |
+| `C_HousingLayout.RemoveRoom(roomGUID)` |  | ✅ | ✅ |  |
+| `C_HousingLayout.RoomHasStairs(roomGUID)` | hasStairs | ✅ | ✅ |  |
+| `C_HousingLayout.RotateFocusedRoom(isLeft)` |  | ✅ | ✅ |  |
+| `C_HousingLayout.RotateRoom(roomGUID, isLeft)` |  | ✅ | ✅ |  |
+| `C_HousingLayout.SelectFloorplan(roomID)` |  | ✅ | ✅ |  |
+| `C_HousingLayout.SetViewedFloor(floor)` |  | ✅ | ✅ |  |
+| `C_HousingLayout.StartDrag()` |  | ✅ | ✅ |  |
+| `C_HousingLayout.StopDrag()` |  | ✅ | ✅ |  |
+| `C_HousingLayout.StopDraggingRoom()` |  | ✅ | ✅ |  |
+| `C_HousingLayout.ZoomLayoutCamera(zoomIn)` | zoomChanged | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -287,24 +289,24 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `HOUSING_LAYOUT_DOOR_SELECTED` | roomGUID, componentID |  |
-| `HOUSING_LAYOUT_DOOR_SELECTION_CHANGED` | hasSelection |  |
-| `HOUSING_LAYOUT_DRAG_TARGET_CHANGED` | isDraggingRoom |  |
-| `HOUSING_LAYOUT_FLOORPLAN_SELECTION_CHANGED` | hasSelection, roomID, blueprintShareCode |  |
-| `HOUSING_LAYOUT_OCCUPIED_FLOOR_RANGE_CHANGED` | lowestFloor, highestFloor |  |
-| `HOUSING_LAYOUT_PIN_FRAMES_RELEASED` |  |  |
-| `HOUSING_LAYOUT_PIN_FRAME_ADDED` | pinFrame |  |
-| `HOUSING_LAYOUT_PIN_FRAME_RELEASED` | pinFrame |  |
-| `HOUSING_LAYOUT_ROOM_COMPONENT_THEME_SET_CHANGED` | roomGUID, componentID, newThemeSet, result |  |
-| `HOUSING_LAYOUT_ROOM_MOVED` |  |  |
-| `HOUSING_LAYOUT_ROOM_MOVE_INVALID` |  |  |
-| `HOUSING_LAYOUT_ROOM_RECEIVED` | playAddedSound |  |
-| `HOUSING_LAYOUT_ROOM_REMOVED` |  |  |
-| `HOUSING_LAYOUT_ROOM_RETURNED` |  |  |
-| `HOUSING_LAYOUT_ROOM_SELECTION_CHANGED` | hasSelection |  |
-| `HOUSING_LAYOUT_ROOM_SNAPPED` |  |  |
-| `HOUSING_LAYOUT_VIEWED_FLOOR_CHANGED` | floor |  |
-| `SHOW_STAIR_DIRECTION_CONFIRMATION` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `HOUSING_LAYOUT_DOOR_SELECTED` | roomGUID, componentID | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_DOOR_SELECTION_CHANGED` | hasSelection | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_DRAG_TARGET_CHANGED` | isDraggingRoom | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_FLOORPLAN_SELECTION_CHANGED` | hasSelection, roomID, blueprintShareCode | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_OCCUPIED_FLOOR_RANGE_CHANGED` | lowestFloor, highestFloor | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_PIN_FRAMES_RELEASED` |  | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_PIN_FRAME_ADDED` | pinFrame | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_PIN_FRAME_RELEASED` | pinFrame | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_ROOM_COMPONENT_THEME_SET_CHANGED` | roomGUID, componentID, newThemeSet, result | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_ROOM_MOVED` |  | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_ROOM_MOVE_INVALID` |  | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_ROOM_RECEIVED` | playAddedSound | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_ROOM_REMOVED` |  | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_ROOM_RETURNED` |  | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_ROOM_SELECTION_CHANGED` | hasSelection | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_ROOM_SNAPPED` |  | ✅ | ✅ |  |
+| `HOUSING_LAYOUT_VIEWED_FLOOR_CHANGED` | floor | ✅ | ✅ |  |
+| `SHOW_STAIR_DIRECTION_CONFIRMATION` |  | ✅ | ✅ |  |
 

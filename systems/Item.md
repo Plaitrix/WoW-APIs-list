@@ -1,133 +1,135 @@
 # Item (`C_Item`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Item.ActionBindsItem()` |  |  |
-| `C_Item.BindEnchant()` |  |  |
-| `C_Item.CanBeRefunded(itemLocation)` | canBeRefunded |  |
-| `C_Item.CanItemTransmogAppearance(itemLoc)` | canTransmog, errorCode |  |
-| `C_Item.CanScrapItem(itemLoc)` | canBeScrapped |  |
-| `C_Item.CanViewItemPowers(itemLoc)` | isItemViewable |  |
-| `C_Item.ConfirmBindOnUse()` |  |  |
-| `C_Item.ConfirmDeleteItem(itemGUID)` |  | restricted |
-| `C_Item.ConfirmNoRefundOnUse()` |  |  |
-| `C_Item.ConfirmOnUse()` |  |  |
-| `C_Item.DeleteItem(itemGUID)` |  | restricted |
-| `C_Item.DoesItemContainSpec(itemInfo, classID, specID)` | result |  |
-| `C_Item.DoesItemExist(emptiableItemLocation)` | itemExists |  |
-| `C_Item.DoesItemExistByID(itemInfo)` | itemExists |  |
-| `C_Item.DoesItemMatchBonusTreeReplacement(itemLoc)` | matchesBonusTree |  |
-| `C_Item.DoesItemMatchSpellItemCondition(itemLoc)` | matches |  |
-| `C_Item.DoesItemMatchTargetEnchantingSpell(itemLoc)` | matchesTargetEnchantingSpell |  |
-| `C_Item.DoesItemMatchTrackJump(itemLoc)` | matchesTrackJump |  |
-| `C_Item.DropItemOnUnit(unitGUID)` |  |  |
-| `C_Item.EndBoundTradeable(type)` |  |  |
-| `C_Item.EndRefund(type)` |  |  |
-| `C_Item.EquipItemByName(itemInfo, [dstSlot])` |  |  |
-| `C_Item.GetAppliedItemTransmogInfo(itemLoc)` | info |  |
-| `C_Item.GetBaseItemTransmogInfo(itemLoc)` | info |  |
-| `C_Item.GetCurrentItemLevel(itemLocation)` | currentItemLevel |  |
-| `C_Item.GetCurrentItemTransmogInfo(itemLoc)` | info |  |
-| `C_Item.GetDelvePreviewItemLink(itemID, context)` | itemLink |  |
-| `C_Item.GetDelvePreviewItemQuality(itemID, context)` | itemQuality |  |
-| `C_Item.GetDetailedItemLevelInfo(itemInfo)` | actualItemLevel, previewLevel, sparseItemLevel |  |
-| `C_Item.GetFirstTriggeredSpellForItem(itemID, itemQuality)` | spellID |  |
-| `C_Item.GetItemChildInfo(itemInfo, [slotID])` | result |  |
-| `C_Item.GetItemClassInfo(itemClassID)` | result |  |
-| `C_Item.GetItemConversionOutputIcon(itemLoc)` | icon |  |
-| `C_Item.GetItemCooldown(itemInfo)` | startTimeSeconds, durationSeconds, enableCooldownTimer |  |
-| `C_Item.GetItemCount(itemInfo, includeBank, includeUses, includeReagentBank, includeAccountBank)` | count |  |
-| `C_Item.GetItemCreationContext(itemInfo)` | itemID, creationContext |  |
-| `C_Item.GetItemFamily(itemInfo)` | result |  |
-| `C_Item.GetItemGUID(itemLocation)` | itemGUID |  |
-| `C_Item.GetItemGem(hyperlink, index)` | gemName, gemLink |  |
-| `C_Item.GetItemGemID(itemInfo, index)` | gemID |  |
-| `C_Item.GetItemID(itemLocation)` | itemID |  |
-| `C_Item.GetItemIDByGUID(itemGUID)` | itemID |  |
-| `C_Item.GetItemIDForItemInfo(itemInfo)` | itemID |  |
-| `C_Item.GetItemIcon(itemLocation)` | icon |  |
-| `C_Item.GetItemIconByID(itemInfo)` | icon |  |
-| `C_Item.GetItemInfo(itemInfo)` | itemName, itemLink, itemQuality, itemLevel, itemMinLevel, itemType, itemSubType, itemStackCount, itemEquipLoc, itemTexture, sellPrice, classID, subclassID, bindType, expansionID, setID, isCraftingReagent, itemDescription |  |
-| `C_Item.GetItemInfoInstant(itemInfo)` | itemID, itemType, itemSubType, itemEquipLoc, icon, classID, subClassID |  |
-| `C_Item.GetItemInventorySlotInfo(inventorySlot)` | result |  |
-| `C_Item.GetItemInventorySlotKey(inventorySlot)` | result |  |
-| `C_Item.GetItemInventoryType(itemLocation)` | inventoryType |  |
-| `C_Item.GetItemInventoryTypeByID(itemInfo)` | inventoryType |  |
-| `C_Item.GetItemLearnTransmogSet(itemInfo)` | setID |  |
-| `C_Item.GetItemLink(itemLocation)` | itemLink |  |
-| `C_Item.GetItemLinkByGUID(itemGUID)` | itemLink |  |
-| `C_Item.GetItemLocation(itemGUID)` | itemLocation |  |
-| `C_Item.GetItemMaxStackSize(itemLocation)` | stackSize |  |
-| `C_Item.GetItemMaxStackSizeByID(itemInfo)` | stackSize |  |
-| `C_Item.GetItemName(itemLocation)` | itemName |  |
-| `C_Item.GetItemNameByID(itemInfo)` | itemName |  |
-| `C_Item.GetItemNumAddedSockets(itemInfo)` | socketCount |  |
-| `C_Item.GetItemNumSockets(itemInfo)` | socketCount |  |
-| `C_Item.GetItemQuality(itemLocation)` | itemQuality |  |
-| `C_Item.GetItemQualityByID(itemInfo)` | itemQuality |  |
-| `C_Item.GetItemQualityColor(quality)` | colorRGBR, colorRGBG, colorRGBB, qualityString |  |
-| `C_Item.GetItemSetInfo(setID)` | result |  |
-| `C_Item.GetItemSpecInfo(itemInfo)` | specTable |  |
-| `C_Item.GetItemSpell(itemInfo)` | spellName, spellID |  |
-| `C_Item.GetItemStatDelta(itemLink1, itemLink2)` | statTable |  |
-| `C_Item.GetItemStats(itemLink)` | statTable |  |
-| `C_Item.GetItemSubClassInfo(itemClassID, itemSubClassID)` | subClassName, subClassUsesInvType |  |
-| `C_Item.GetItemUniqueness(itemInfo)` | limitCategory, limitMax |  |
-| `C_Item.GetItemUniquenessByID(itemInfo)` | isUnique, limitCategoryName, limitCategoryCount, limitCategoryID |  |
-| `C_Item.GetItemUpgradeInfo(itemInfo)` | itemUpgradeInfo |  |
-| `C_Item.GetLimitedCurrencyItemInfo(itemInfo)` | name, icon, quantity, maxQuantity, totalEarned |  |
-| `C_Item.GetSetBonusesForSpecializationByItemID(specID, itemID)` | itemSetSpellIDs |  |
-| `C_Item.GetStackCount(itemLocation)` | stackCount |  |
-| `C_Item.GetWeaponEnchantInfo(weaponSlot)` | enchants |  |
-| `C_Item.IsAnimaItemByID(itemInfo)` | isAnimaItem |  |
-| `C_Item.IsArtifactPowerItem(itemInfo)` | result |  |
-| `C_Item.IsBound(itemLocation)` | isBound |  |
-| `C_Item.IsBoundToAccountUntilEquip(itemLocation)` | isBoundToAccountUntilEquip |  |
-| `C_Item.IsConsumableItem(itemInfo)` | result |  |
-| `C_Item.IsCorruptedItem(itemInfo)` | result |  |
-| `C_Item.IsCosmeticItem(itemInfo)` | result |  |
-| `C_Item.IsCurioItem(itemInfo)` | result |  |
-| `C_Item.IsCurrentItem(itemInfo)` | result |  |
-| `C_Item.IsDecorItem(itemInfo)` | isDecor |  |
-| `C_Item.IsDressableItemByID(itemInfo)` | isDressableItem |  |
-| `C_Item.IsEquippableItem(itemInfo)` | result |  |
-| `C_Item.IsEquippedItem(itemInfo)` | result |  |
-| `C_Item.IsEquippedItemType(type)` | result |  |
-| `C_Item.IsHarmfulItem(itemInfo)` | result |  |
-| `C_Item.IsHelpfulItem(itemInfo)` | result |  |
-| `C_Item.IsItemBindToAccount(itemInfo)` | isItemBindToAccount |  |
-| `C_Item.IsItemBindToAccountUntilEquip(itemInfo)` | isItemBindToAccountUntilEquip |  |
-| `C_Item.IsItemConduit(itemLoc)` | isConduit |  |
-| `C_Item.IsItemConvertibleAndValidForPlayer(itemLoc)` | isItemConvertibleAndValidForPlayer |  |
-| `C_Item.IsItemCorrupted(itemLoc)` | isCorrupted |  |
-| `C_Item.IsItemCorruptionRelated(itemLoc)` | isCorruptionRelated |  |
-| `C_Item.IsItemCorruptionResistant(itemLoc)` | isCorruptionResistant |  |
-| `C_Item.IsItemDataCached(itemLocation)` | isCached |  |
-| `C_Item.IsItemDataCachedByID(itemInfo)` | isCached |  |
-| `C_Item.IsItemGUIDInInventory(itemGUID)` | valid |  |
-| `C_Item.IsItemInRange(itemInfo, targetToken)` | result |  |
-| `C_Item.IsItemKeystoneByID(itemInfo)` | isKeystone |  |
-| `C_Item.IsItemSpecificToPlayerClass(itemInfo)` | isItemSpecificToPlayerClass |  |
-| `C_Item.IsLocked(itemLocation)` | isLocked |  |
-| `C_Item.IsRelicItem(itemInfo)` | result |  |
-| `C_Item.IsUsableItem(itemInfo)` | usable, noMana |  |
-| `C_Item.ItemHasRange(itemInfo)` | result |  |
-| `C_Item.LockItem(itemLocation)` |  |  |
-| `C_Item.LockItemByGUID(itemGUID)` |  |  |
-| `C_Item.PickupItem(itemInfo)` |  |  |
-| `C_Item.ReplaceEnchant()` |  |  |
-| `C_Item.ReplaceTradeEnchant()` |  |  |
-| `C_Item.ReplaceTradeskillEnchant()` |  |  |
-| `C_Item.RequestLoadItemData(itemLocation)` |  |  |
-| `C_Item.RequestLoadItemDataByID(itemInfo)` |  |  |
-| `C_Item.UnlockItem(itemLocation)` |  |  |
-| `C_Item.UnlockItemByGUID(itemGUID)` |  |  |
-| `C_Item.UseItemByName(itemInfo, [target])` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Item.ActionBindsItem()` |  | ✅ | ✅ |  |
+| `C_Item.BindEnchant()` |  | ✅ | ✅ |  |
+| `C_Item.CanBeRefunded(itemLocation)` | canBeRefunded | ✅ | ✅ |  |
+| `C_Item.CanItemTransmogAppearance(itemLoc)` | canTransmog, errorCode | ✅ | ✅ |  |
+| `C_Item.CanScrapItem(itemLoc)` | canBeScrapped | ✅ | ✅ |  |
+| `C_Item.CanViewItemPowers(itemLoc)` | isItemViewable | ✅ | ✅ |  |
+| `C_Item.ConfirmBindOnUse()` |  | ✅ | ✅ |  |
+| `C_Item.ConfirmDeleteItem(itemGUID)` |  | ✅ | ✅ | restricted |
+| `C_Item.ConfirmNoRefundOnUse()` |  | ✅ | ✅ |  |
+| `C_Item.ConfirmOnUse()` |  | ✅ | ✅ |  |
+| `C_Item.DeleteItem(itemGUID)` |  | ✅ | ✅ | restricted |
+| `C_Item.DoesItemContainSpec(itemInfo, classID, specID)` | result | ✅ | ✅ |  |
+| `C_Item.DoesItemExist(emptiableItemLocation)` | itemExists | ✅ | ✅ |  |
+| `C_Item.DoesItemExistByID(itemInfo)` | itemExists | ✅ | ✅ |  |
+| `C_Item.DoesItemMatchBonusTreeReplacement(itemLoc)` | matchesBonusTree | ✅ | ✅ |  |
+| `C_Item.DoesItemMatchSpellItemCondition(itemLoc)` | matches | ✅ | ✅ |  |
+| `C_Item.DoesItemMatchTargetEnchantingSpell(itemLoc)` | matchesTargetEnchantingSpell | ✅ | ✅ |  |
+| `C_Item.DoesItemMatchTrackJump(itemLoc)` | matchesTrackJump | ✅ | ✅ |  |
+| `C_Item.DropItemOnUnit(unitGUID)` |  | ✅ | ✅ |  |
+| `C_Item.EndBoundTradeable(type)` |  | ✅ | ✅ |  |
+| `C_Item.EndRefund(type)` |  | ✅ | ✅ |  |
+| `C_Item.EquipItemByName(itemInfo, [dstSlot])` |  | ✅ | ✅ |  |
+| `C_Item.GetAppliedItemTransmogInfo(itemLoc)` | info | ✅ | ✅ |  |
+| `C_Item.GetBaseItemTransmogInfo(itemLoc)` | info | ✅ | ✅ |  |
+| `C_Item.GetCurrentItemLevel(itemLocation)` | currentItemLevel | ✅ | ✅ |  |
+| `C_Item.GetCurrentItemTransmogInfo(itemLoc)` | info | ✅ | ✅ |  |
+| `C_Item.GetDelvePreviewItemLink(itemID, context)` | itemLink | ✅ | ✅ |  |
+| `C_Item.GetDelvePreviewItemQuality(itemID, context)` | itemQuality | ✅ | ✅ |  |
+| `C_Item.GetDetailedItemLevelInfo(itemInfo)` | actualItemLevel, previewLevel, sparseItemLevel | ✅ | ✅ |  |
+| `C_Item.GetFirstTriggeredSpellForItem(itemID, itemQuality)` | spellID | ✅ | ✅ |  |
+| `C_Item.GetItemChildInfo(itemInfo, [slotID])` | result | ✅ | ✅ |  |
+| `C_Item.GetItemClassInfo(itemClassID)` | result | ✅ | ✅ |  |
+| `C_Item.GetItemConversionOutputIcon(itemLoc)` | icon | ✅ | ✅ |  |
+| `C_Item.GetItemCooldown(itemInfo)` | startTimeSeconds, durationSeconds, enableCooldownTimer | ✅ | ✅ |  |
+| `C_Item.GetItemCount(itemInfo, includeBank, includeUses, includeReagentBank, includeAccountBank)` | count | ✅ | ✅ |  |
+| `C_Item.GetItemCreationContext(itemInfo)` | itemID, creationContext | ✅ | ✅ |  |
+| `C_Item.GetItemFamily(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.GetItemGUID(itemLocation)` | itemGUID | ✅ | ✅ |  |
+| `C_Item.GetItemGem(hyperlink, index)` | gemName, gemLink | ✅ | ✅ |  |
+| `C_Item.GetItemGemID(itemInfo, index)` | gemID | ✅ | ✅ |  |
+| `C_Item.GetItemID(itemLocation)` | itemID | ✅ | ✅ |  |
+| `C_Item.GetItemIDByGUID(itemGUID)` | itemID | ✅ | ✅ |  |
+| `C_Item.GetItemIDForItemInfo(itemInfo)` | itemID | ✅ | ✅ |  |
+| `C_Item.GetItemIcon(itemLocation)` | icon | ✅ | ✅ |  |
+| `C_Item.GetItemIconByID(itemInfo)` | icon | ✅ | ✅ |  |
+| `C_Item.GetItemInfo(itemInfo)` | itemName, itemLink, itemQuality, itemLevel, itemMinLevel, itemType, itemSubType, itemStackCount, itemEquipLoc, itemTexture, sellPrice, classID, subclassID, bindType, expansionID, setID, isCraftingReagent, itemDescription | ✅ | ✅ |  |
+| `C_Item.GetItemInfoInstant(itemInfo)` | itemID, itemType, itemSubType, itemEquipLoc, icon, classID, subClassID | ✅ | ✅ |  |
+| `C_Item.GetItemInventorySlotInfo(inventorySlot)` | result | ✅ | ✅ |  |
+| `C_Item.GetItemInventorySlotKey(inventorySlot)` | result | ✅ | ✅ |  |
+| `C_Item.GetItemInventoryType(itemLocation)` | inventoryType | ✅ | ✅ |  |
+| `C_Item.GetItemInventoryTypeByID(itemInfo)` | inventoryType | ✅ | ✅ |  |
+| `C_Item.GetItemLearnTransmogSet(itemInfo)` | setID | ✅ | ✅ |  |
+| `C_Item.GetItemLink(itemLocation)` | itemLink | ✅ | ✅ |  |
+| `C_Item.GetItemLinkByGUID(itemGUID)` | itemLink | ✅ | ✅ |  |
+| `C_Item.GetItemLocation(itemGUID)` | itemLocation | ✅ | ✅ |  |
+| `C_Item.GetItemMaxStackSize(itemLocation)` | stackSize | ✅ | ✅ |  |
+| `C_Item.GetItemMaxStackSizeByID(itemInfo)` | stackSize | ✅ | ✅ |  |
+| `C_Item.GetItemName(itemLocation)` | itemName | ✅ | ✅ |  |
+| `C_Item.GetItemNameByID(itemInfo)` | itemName | ✅ | ✅ |  |
+| `C_Item.GetItemNumAddedSockets(itemInfo)` | socketCount | ✅ | ✅ |  |
+| `C_Item.GetItemNumSockets(itemInfo)` | socketCount | ✅ | ✅ |  |
+| `C_Item.GetItemQuality(itemLocation)` | itemQuality | ✅ | ✅ |  |
+| `C_Item.GetItemQualityByID(itemInfo)` | itemQuality | ✅ | ✅ |  |
+| `C_Item.GetItemQualityColor(quality)` | colorRGBR, colorRGBG, colorRGBB, qualityString | ✅ | ✅ |  |
+| `C_Item.GetItemSetInfo(setID)` | result | ✅ | ✅ |  |
+| `C_Item.GetItemSpecInfo(itemInfo)` | specTable | ✅ | ✅ |  |
+| `C_Item.GetItemSpell(itemInfo)` | spellName, spellID | ✅ | ✅ |  |
+| `C_Item.GetItemStatDelta(itemLink1, itemLink2)` | statTable | ✅ | ✅ |  |
+| `C_Item.GetItemStats(itemLink)` | statTable | ✅ | ✅ |  |
+| `C_Item.GetItemSubClassInfo(itemClassID, itemSubClassID)` | subClassName, subClassUsesInvType | ✅ | ✅ |  |
+| `C_Item.GetItemUniqueness(itemInfo)` | limitCategory, limitMax | ✅ | ✅ |  |
+| `C_Item.GetItemUniquenessByID(itemInfo)` | isUnique, limitCategoryName, limitCategoryCount, limitCategoryID | ✅ | ✅ |  |
+| `C_Item.GetItemUpgradeInfo(itemInfo)` | itemUpgradeInfo | ✅ | ✅ |  |
+| `C_Item.GetLimitedCurrencyItemInfo(itemInfo)` | name, icon, quantity, maxQuantity, totalEarned | ✅ | ✅ |  |
+| `C_Item.GetSetBonusesForSpecializationByItemID(specID, itemID)` | itemSetSpellIDs | ✅ | ✅ |  |
+| `C_Item.GetStackCount(itemLocation)` | stackCount | ✅ | ✅ |  |
+| `C_Item.GetWeaponEnchantInfo(weaponSlot)` | enchants | ✅ | ✅ |  |
+| `C_Item.IsAnimaItemByID(itemInfo)` | isAnimaItem | ✅ | ✅ |  |
+| `C_Item.IsArtifactPowerItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsBound(itemLocation)` | isBound | ✅ | ✅ |  |
+| `C_Item.IsBoundToAccountUntilEquip(itemLocation)` | isBoundToAccountUntilEquip | ✅ | ✅ |  |
+| `C_Item.IsConsumableItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsCorruptedItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsCosmeticItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsCurioItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsCurrentItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsDecorItem(itemInfo)` | isDecor | ✅ | ✅ |  |
+| `C_Item.IsDressableItemByID(itemInfo)` | isDressableItem | ✅ | ✅ |  |
+| `C_Item.IsEquippableItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsEquippedItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsEquippedItemType(type)` | result | ✅ | ✅ |  |
+| `C_Item.IsHarmfulItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsHelpfulItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsItemBindToAccount(itemInfo)` | isItemBindToAccount | ✅ | ✅ |  |
+| `C_Item.IsItemBindToAccountUntilEquip(itemInfo)` | isItemBindToAccountUntilEquip | ✅ | ✅ |  |
+| `C_Item.IsItemConduit(itemLoc)` | isConduit | ✅ | ✅ |  |
+| `C_Item.IsItemConvertibleAndValidForPlayer(itemLoc)` | isItemConvertibleAndValidForPlayer | ✅ | ✅ |  |
+| `C_Item.IsItemCorrupted(itemLoc)` | isCorrupted | ✅ | ✅ |  |
+| `C_Item.IsItemCorruptionRelated(itemLoc)` | isCorruptionRelated | ✅ | ✅ |  |
+| `C_Item.IsItemCorruptionResistant(itemLoc)` | isCorruptionResistant | ✅ | ✅ |  |
+| `C_Item.IsItemDataCached(itemLocation)` | isCached | ✅ | ✅ |  |
+| `C_Item.IsItemDataCachedByID(itemInfo)` | isCached | ✅ | ✅ |  |
+| `C_Item.IsItemGUIDInInventory(itemGUID)` | valid | ✅ | ✅ |  |
+| `C_Item.IsItemInRange(itemInfo, targetToken)` | result | ✅ | ✅ |  |
+| `C_Item.IsItemKeystoneByID(itemInfo)` | isKeystone | ✅ | ✅ |  |
+| `C_Item.IsItemSpecificToPlayerClass(itemInfo)` | isItemSpecificToPlayerClass | ✅ | ✅ |  |
+| `C_Item.IsLocked(itemLocation)` | isLocked | ✅ | ✅ |  |
+| `C_Item.IsRelicItem(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.IsUsableItem(itemInfo)` | usable, noMana | ✅ | ✅ |  |
+| `C_Item.ItemHasRange(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Item.LockItem(itemLocation)` |  | ✅ | ✅ |  |
+| `C_Item.LockItemByGUID(itemGUID)` |  | ✅ | ✅ |  |
+| `C_Item.PickupItem(itemInfo)` |  | ✅ | ✅ |  |
+| `C_Item.ReplaceEnchant()` |  | ✅ | ✅ |  |
+| `C_Item.ReplaceTradeEnchant()` |  | ✅ | ✅ |  |
+| `C_Item.ReplaceTradeskillEnchant()` |  | ✅ | ✅ |  |
+| `C_Item.RequestLoadItemData(itemLocation)` |  | ✅ | ✅ |  |
+| `C_Item.RequestLoadItemDataByID(itemInfo)` |  | ✅ | ✅ |  |
+| `C_Item.UnlockItem(itemLocation)` |  | ✅ | ✅ |  |
+| `C_Item.UnlockItemByGUID(itemGUID)` |  | ✅ | ✅ |  |
+| `C_Item.UseItemByName(itemInfo, [target])` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -856,27 +858,27 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ACTION_WILL_BIND_ITEM` |  |  |
-| `BIND_ENCHANT` |  |  |
-| `CHARACTER_ITEM_FIXUP_NOTIFICATION` | fixupVersion |  |
-| `CONFIRM_BEFORE_USE` |  |  |
-| `CONVERT_TO_BIND_TO_ACCOUNT_CONFIRM` |  |  |
-| `DELETE_ITEM_CONFIRM` | itemName, qualityID, bonding, questWarn, itemGUID |  |
-| `END_BOUND_TRADEABLE` | reason |  |
-| `GET_ITEM_INFO_RECEIVED` | itemID, success |  |
-| `ITEM_CHANGED` | previousHyperlink, newHyperlink |  |
-| `ITEM_CONVERSION_DATA_READY` | itemGUID |  |
-| `ITEM_COUNT_CHANGED` | itemID | unique |
-| `ITEM_DATA_LOAD_RESULT` | itemID, success |  |
-| `MERCHANT_CONFIRM_TRADE_TIMER_REMOVAL` | itemLink |  |
-| `REPLACE_ENCHANT` | existingStr, replacementStr |  |
-| `REPLACE_TRADESKILL_ENCHANT` | existing, replacement |  |
-| `TRADE_REPLACE_ENCHANT` | existing, replacement |  |
-| `USE_BIND_CONFIRM` |  |  |
-| `USE_NO_REFUND_CONFIRM` |  |  |
-| `WEAPON_ENCHANT_CHANGED` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ACTION_WILL_BIND_ITEM` |  | ✅ | ✅ |  |
+| `BIND_ENCHANT` |  | ✅ | ✅ |  |
+| `CHARACTER_ITEM_FIXUP_NOTIFICATION` | fixupVersion | ✅ | ✅ |  |
+| `CONFIRM_BEFORE_USE` |  | ✅ | ✅ |  |
+| `CONVERT_TO_BIND_TO_ACCOUNT_CONFIRM` |  | ✅ | ✅ |  |
+| `DELETE_ITEM_CONFIRM` | itemName, qualityID, bonding, questWarn, itemGUID | ✅ | ✅ |  |
+| `END_BOUND_TRADEABLE` | reason | ✅ | ✅ |  |
+| `GET_ITEM_INFO_RECEIVED` | itemID, success | ✅ | ✅ |  |
+| `ITEM_CHANGED` | previousHyperlink, newHyperlink | ✅ | ✅ |  |
+| `ITEM_CONVERSION_DATA_READY` | itemGUID | ✅ | ✅ |  |
+| `ITEM_COUNT_CHANGED` | itemID | ✅ | ✅ | unique |
+| `ITEM_DATA_LOAD_RESULT` | itemID, success | ✅ | ✅ |  |
+| `MERCHANT_CONFIRM_TRADE_TIMER_REMOVAL` | itemLink | ✅ | ✅ |  |
+| `REPLACE_ENCHANT` | existingStr, replacementStr | ✅ | ✅ |  |
+| `REPLACE_TRADESKILL_ENCHANT` | existing, replacement | ✅ | ✅ |  |
+| `TRADE_REPLACE_ENCHANT` | existing, replacement | ✅ | ✅ |  |
+| `USE_BIND_CONFIRM` |  | ✅ | ✅ |  |
+| `USE_NO_REFUND_CONFIRM` |  | ✅ | ✅ |  |
+| `WEAPON_ENCHANT_CHANGED` |  | ✅ | ✅ | unique |
 
 ## Tables (enums and structures)
 

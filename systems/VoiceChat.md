@@ -1,95 +1,97 @@
 # VoiceChat (`C_VoiceChat`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_VoiceChat.ActivateChannel(channelID)` |  |  |
-| `C_VoiceChat.ActivateChannelTranscription(channelID)` |  |  |
-| `C_VoiceChat.BeginLocalCapture(listenToLocalUser)` |  | restricted |
-| `C_VoiceChat.CanAccessSettings()` | canAccess |  |
-| `C_VoiceChat.CanPlayerUseVoiceChat()` | canUseVoiceChat |  |
-| `C_VoiceChat.CreateChannel(channelDisplayName)` | status |  |
-| `C_VoiceChat.DeactivateChannel(channelID)` |  |  |
-| `C_VoiceChat.DeactivateChannelTranscription(channelID)` |  |  |
-| `C_VoiceChat.EndLocalCapture()` |  |  |
-| `C_VoiceChat.GetActiveChannelID()` | channelID |  |
-| `C_VoiceChat.GetActiveChannelType()` | channelType |  |
-| `C_VoiceChat.GetActiveVoiceProviderID()` | activeVoiceProviderID |  |
-| `C_VoiceChat.GetAvailableInputDevices()` | inputDevices |  |
-| `C_VoiceChat.GetAvailableOutputDevices()` | outputDevices |  |
-| `C_VoiceChat.GetChannel(channelID)` | channel | secret in chat lockdown |
-| `C_VoiceChat.GetChannelForChannelType(channelType)` | channel | secret in chat lockdown |
-| `C_VoiceChat.GetChannelForCommunityStream(clubId, streamId)` | channel | secret in chat lockdown |
-| `C_VoiceChat.GetCommunicationMode()` | communicationMode |  |
-| `C_VoiceChat.GetCurrentVoiceChatConnectionStatusCode()` | statusCode |  |
-| `C_VoiceChat.GetInputVolume()` | volume |  |
-| `C_VoiceChat.GetJoinClubVoiceChannelError(clubId)` | errorReason |  |
-| `C_VoiceChat.GetLocalPlayerActiveChannelMemberInfo()` | memberInfo |  |
-| `C_VoiceChat.GetLocalPlayerMemberID(channelID)` | memberID |  |
-| `C_VoiceChat.GetMasterVolumeScale()` | scale |  |
-| `C_VoiceChat.GetMemberGUID(memberID, channelID)` | memberGUID | secret in chat lockdown |
-| `C_VoiceChat.GetMemberID(channelID, memberGUID)` | memberID | secret in chat lockdown |
-| `C_VoiceChat.GetMemberInfo(memberID, channelID)` | memberInfo | secret in chat lockdown |
-| `C_VoiceChat.GetMemberName(memberID, channelID)` | memberName | secret in chat lockdown |
-| `C_VoiceChat.GetMemberVolume(playerLocation)` | volume |  |
-| `C_VoiceChat.GetOutputVolume()` | volume |  |
-| `C_VoiceChat.GetPTTButtonPressedState()` | isPressed |  |
-| `C_VoiceChat.GetProcesses()` | processes |  |
-| `C_VoiceChat.GetPushToTalkBinding()` | keys |  |
-| `C_VoiceChat.GetRemoteTtsVoices()` | ttsVoices |  |
-| `C_VoiceChat.GetTtsVoices()` | ttsVoices |  |
-| `C_VoiceChat.GetVADSensitivity()` | sensitivity |  |
-| `C_VoiceChat.IsChannelJoinPending(channelType, [clubId], [streamId])` | isPending |  |
-| `C_VoiceChat.IsDeafened()` | isDeafened |  |
-| `C_VoiceChat.IsEnabled()` | isEnabled |  |
-| `C_VoiceChat.IsLoggedIn()` | isLoggedIn |  |
-| `C_VoiceChat.IsMemberLocalPlayer(memberID, channelID)` | isLocalPlayer |  |
-| `C_VoiceChat.IsMemberMuted(playerLocation)` | mutedForMe |  |
-| `C_VoiceChat.IsMemberMutedForAll(memberID, channelID)` | mutedForAll | secret in chat lockdown |
-| `C_VoiceChat.IsMemberSilenced(memberID, channelID)` | silenced | secret in chat lockdown |
-| `C_VoiceChat.IsMuted()` | isMuted |  |
-| `C_VoiceChat.IsParentalDisabled()` | isParentalDisabled |  |
-| `C_VoiceChat.IsParentalMuted()` | isParentalMuted |  |
-| `C_VoiceChat.IsPartyLeaderInVoiceChat()` | isPartyLeaderInVoiceChat |  |
-| `C_VoiceChat.IsPlayerUsingVoice(playerLocation)` | isUsingVoice |  |
-| `C_VoiceChat.IsSilenced()` | isSilenced |  |
-| `C_VoiceChat.IsSpeakForMeActive()` | isActive |  |
-| `C_VoiceChat.IsSpeakForMeAllowed()` | isAllowed |  |
-| `C_VoiceChat.IsTranscribing()` | isTranscribing |  |
-| `C_VoiceChat.IsTranscriptionAllowed()` | isAllowed |  |
-| `C_VoiceChat.IsVoiceChatConnected()` | connected |  |
-| `C_VoiceChat.LeaveChannel(channelID)` |  |  |
-| `C_VoiceChat.Login([channelType])` | status |  |
-| `C_VoiceChat.Logout()` | status |  |
-| `C_VoiceChat.MarkChannelsDiscovered()` |  |  |
-| `C_VoiceChat.RequestJoinAndActivateCommunityStreamChannel(clubId, streamId)` |  |  |
-| `C_VoiceChat.RequestJoinChannelByChannelType(channelType, [autoActivate])` |  |  |
-| `C_VoiceChat.RestoreActiveVoiceProvider()` | changed |  |
-| `C_VoiceChat.SetActiveVoiceProvider(voiceProviderID)` | success |  |
-| `C_VoiceChat.SetCommunicationMode(communicationMode)` |  |  |
-| `C_VoiceChat.SetDeafened(isDeafened)` |  |  |
-| `C_VoiceChat.SetInputDevice(deviceID)` |  |  |
-| `C_VoiceChat.SetInputVolume(volume)` |  |  |
-| `C_VoiceChat.SetMasterVolumeScale(scale)` |  |  |
-| `C_VoiceChat.SetMemberMuted(playerLocation, muted)` |  |  |
-| `C_VoiceChat.SetMemberVolume(playerLocation, volume)` |  |  |
-| `C_VoiceChat.SetMuted(isMuted)` |  |  |
-| `C_VoiceChat.SetOutputDevice(deviceID)` |  |  |
-| `C_VoiceChat.SetOutputVolume(volume)` |  |  |
-| `C_VoiceChat.SetPortraitTexture(textureObject, memberID, channelID)` |  |  |
-| `C_VoiceChat.SetPushToTalkBinding(keys)` |  |  |
-| `C_VoiceChat.SetVADSensitivity(sensitivity)` |  |  |
-| `C_VoiceChat.ShouldDiscoverChannels()` | shouldDiscoverChannels |  |
-| `C_VoiceChat.SpeakRemoteTextSample(text)` |  |  |
-| `C_VoiceChat.SpeakText(voiceID, text, rate, volume, overlap)` |  | secret args ok |
-| `C_VoiceChat.StopSpeakingText()` |  |  |
-| `C_VoiceChat.ToggleDeafened()` |  |  |
-| `C_VoiceChat.ToggleMemberMuted(playerLocation)` |  |  |
-| `C_VoiceChat.ToggleMuted()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_VoiceChat.ActivateChannel(channelID)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.ActivateChannelTranscription(channelID)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.BeginLocalCapture(listenToLocalUser)` |  | ✅ | ✅ | restricted |
+| `C_VoiceChat.CanAccessSettings()` | canAccess | ✅ | ✅ |  |
+| `C_VoiceChat.CanPlayerUseVoiceChat()` | canUseVoiceChat | ✅ | ✅ |  |
+| `C_VoiceChat.CreateChannel(channelDisplayName)` | status | ✅ | ✅ |  |
+| `C_VoiceChat.DeactivateChannel(channelID)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.DeactivateChannelTranscription(channelID)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.EndLocalCapture()` |  | ✅ | ✅ |  |
+| `C_VoiceChat.GetActiveChannelID()` | channelID | ✅ | ✅ |  |
+| `C_VoiceChat.GetActiveChannelType()` | channelType | ✅ | ✅ |  |
+| `C_VoiceChat.GetActiveVoiceProviderID()` | activeVoiceProviderID | ✅ | ✅ |  |
+| `C_VoiceChat.GetAvailableInputDevices()` | inputDevices | ✅ | ✅ |  |
+| `C_VoiceChat.GetAvailableOutputDevices()` | outputDevices | ✅ | ✅ |  |
+| `C_VoiceChat.GetChannel(channelID)` | channel | ✅ | ✅ | secret in chat lockdown |
+| `C_VoiceChat.GetChannelForChannelType(channelType)` | channel | ✅ | ✅ | secret in chat lockdown |
+| `C_VoiceChat.GetChannelForCommunityStream(clubId, streamId)` | channel | ✅ | ✅ | secret in chat lockdown |
+| `C_VoiceChat.GetCommunicationMode()` | communicationMode | ✅ | ✅ |  |
+| `C_VoiceChat.GetCurrentVoiceChatConnectionStatusCode()` | statusCode | ✅ | ✅ |  |
+| `C_VoiceChat.GetInputVolume()` | volume | ✅ | ✅ |  |
+| `C_VoiceChat.GetJoinClubVoiceChannelError(clubId)` | errorReason | ✅ | ✅ |  |
+| `C_VoiceChat.GetLocalPlayerActiveChannelMemberInfo()` | memberInfo | ✅ | ✅ |  |
+| `C_VoiceChat.GetLocalPlayerMemberID(channelID)` | memberID | ✅ | ✅ |  |
+| `C_VoiceChat.GetMasterVolumeScale()` | scale | ✅ | ✅ |  |
+| `C_VoiceChat.GetMemberGUID(memberID, channelID)` | memberGUID | ✅ | ✅ | secret in chat lockdown |
+| `C_VoiceChat.GetMemberID(channelID, memberGUID)` | memberID | ✅ | ✅ | secret in chat lockdown |
+| `C_VoiceChat.GetMemberInfo(memberID, channelID)` | memberInfo | ✅ | ✅ | secret in chat lockdown |
+| `C_VoiceChat.GetMemberName(memberID, channelID)` | memberName | ✅ | ✅ | secret in chat lockdown |
+| `C_VoiceChat.GetMemberVolume(playerLocation)` | volume | ✅ | ✅ |  |
+| `C_VoiceChat.GetOutputVolume()` | volume | ✅ | ✅ |  |
+| `C_VoiceChat.GetPTTButtonPressedState()` | isPressed | ✅ | ✅ |  |
+| `C_VoiceChat.GetProcesses()` | processes | ✅ | ✅ |  |
+| `C_VoiceChat.GetPushToTalkBinding()` | keys | ✅ | ✅ |  |
+| `C_VoiceChat.GetRemoteTtsVoices()` | ttsVoices | ✅ | ✅ |  |
+| `C_VoiceChat.GetTtsVoices()` | ttsVoices | ✅ | ✅ |  |
+| `C_VoiceChat.GetVADSensitivity()` | sensitivity | ✅ | ✅ |  |
+| `C_VoiceChat.IsChannelJoinPending(channelType, [clubId], [streamId])` | isPending | ✅ | ✅ |  |
+| `C_VoiceChat.IsDeafened()` | isDeafened | ✅ | ✅ |  |
+| `C_VoiceChat.IsEnabled()` | isEnabled | ✅ | ✅ |  |
+| `C_VoiceChat.IsLoggedIn()` | isLoggedIn | ✅ | ✅ |  |
+| `C_VoiceChat.IsMemberLocalPlayer(memberID, channelID)` | isLocalPlayer | ✅ | ✅ |  |
+| `C_VoiceChat.IsMemberMuted(playerLocation)` | mutedForMe | ✅ | ✅ |  |
+| `C_VoiceChat.IsMemberMutedForAll(memberID, channelID)` | mutedForAll | ✅ | ✅ | secret in chat lockdown |
+| `C_VoiceChat.IsMemberSilenced(memberID, channelID)` | silenced | ✅ | ✅ | secret in chat lockdown |
+| `C_VoiceChat.IsMuted()` | isMuted | ✅ | ✅ |  |
+| `C_VoiceChat.IsParentalDisabled()` | isParentalDisabled | ✅ | ✅ |  |
+| `C_VoiceChat.IsParentalMuted()` | isParentalMuted | ✅ | ✅ |  |
+| `C_VoiceChat.IsPartyLeaderInVoiceChat()` | isPartyLeaderInVoiceChat | ✅ | ❌ |  |
+| `C_VoiceChat.IsPlayerUsingVoice(playerLocation)` | isUsingVoice | ✅ | ✅ |  |
+| `C_VoiceChat.IsSilenced()` | isSilenced | ✅ | ✅ |  |
+| `C_VoiceChat.IsSpeakForMeActive()` | isActive | ✅ | ✅ |  |
+| `C_VoiceChat.IsSpeakForMeAllowed()` | isAllowed | ✅ | ✅ |  |
+| `C_VoiceChat.IsTranscribing()` | isTranscribing | ✅ | ✅ |  |
+| `C_VoiceChat.IsTranscriptionAllowed()` | isAllowed | ✅ | ✅ |  |
+| `C_VoiceChat.IsVoiceChatConnected()` | connected | ✅ | ✅ |  |
+| `C_VoiceChat.LeaveChannel(channelID)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.Login([channelType])` | status | ✅ | ✅ |  |
+| `C_VoiceChat.Logout()` | status | ✅ | ✅ |  |
+| `C_VoiceChat.MarkChannelsDiscovered()` |  | ✅ | ✅ |  |
+| `C_VoiceChat.RequestJoinAndActivateCommunityStreamChannel(clubId, streamId)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.RequestJoinChannelByChannelType(channelType, [autoActivate])` |  | ✅ | ✅ |  |
+| `C_VoiceChat.RestoreActiveVoiceProvider()` | changed | ✅ | ✅ |  |
+| `C_VoiceChat.SetActiveVoiceProvider(voiceProviderID)` | success | ✅ | ✅ |  |
+| `C_VoiceChat.SetCommunicationMode(communicationMode)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetDeafened(isDeafened)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetInputDevice(deviceID)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetInputVolume(volume)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetMasterVolumeScale(scale)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetMemberMuted(playerLocation, muted)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetMemberVolume(playerLocation, volume)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetMuted(isMuted)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetOutputDevice(deviceID)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetOutputVolume(volume)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetPortraitTexture(textureObject, memberID, channelID)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetPushToTalkBinding(keys)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SetVADSensitivity(sensitivity)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.ShouldDiscoverChannels()` | shouldDiscoverChannels | ✅ | ✅ |  |
+| `C_VoiceChat.SpeakRemoteTextSample(text)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.SpeakText(voiceID, text, rate, volume, overlap)` |  | ✅ | ✅ | secret args ok |
+| `C_VoiceChat.StopSpeakingText()` |  | ✅ | ✅ |  |
+| `C_VoiceChat.ToggleDeafened()` |  | ✅ | ✅ |  |
+| `C_VoiceChat.ToggleMemberMuted(playerLocation)` |  | ✅ | ✅ |  |
+| `C_VoiceChat.ToggleMuted()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -353,6 +355,7 @@ C_VoiceChat.IsParentalMuted() -> isParentalMuted: bool
 ```lua
 C_VoiceChat.IsPartyLeaderInVoiceChat() -> isPartyLeaderInVoiceChat: bool
 ```
+Not in Forever.
 
 #### C_VoiceChat.IsPlayerUsingVoice
 ```lua
@@ -559,59 +562,59 @@ C_VoiceChat.ToggleMuted()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `VOICE_CHAT_ACTIVE_INPUT_DEVICE_UPDATED` |  |  |
-| `VOICE_CHAT_ACTIVE_OUTPUT_DEVICE_UPDATED` |  |  |
-| `VOICE_CHAT_ACTIVE_VOICE_PROVIDER_CHANGED` | voiceProviderID |  |
-| `VOICE_CHAT_AUDIO_CAPTURE_ENERGY` | isSpeaking, energy |  |
-| `VOICE_CHAT_AUDIO_CAPTURE_STARTED` |  |  |
-| `VOICE_CHAT_AUDIO_CAPTURE_STOPPED` |  |  |
-| `VOICE_CHAT_CHANNEL_ACTIVATED` | channelID |  |
-| `VOICE_CHAT_CHANNEL_DEACTIVATED` | channelID |  |
-| `VOICE_CHAT_CHANNEL_DISPLAY_NAME_CHANGED` | channelID, channelDisplayName | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_JOINED` | status, channelID, channelType, clubId, streamId |  |
-| `VOICE_CHAT_CHANNEL_MEMBER_ACTIVE_STATE_CHANGED` | memberID, channelID, isActive | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_MEMBER_ADDED` | memberID, channelID | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_MEMBER_ENERGY_CHANGED` | memberID, channelID, speakingEnergy | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_MEMBER_GUID_UPDATED` | memberID, channelID | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ALL_CHANGED` | memberID, channelID, isMutedForAll | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ME_CHANGED` | memberID, channelID, isMutedForMe |  |
-| `VOICE_CHAT_CHANNEL_MEMBER_REMOVED` | memberID, channelID | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_MEMBER_SILENCED_CHANGED` | memberID, channelID, isSilenced | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_MEMBER_SPEAKING_STATE_CHANGED` | memberID, channelID, isSpeaking | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_MEMBER_STT_MESSAGE` | memberID, channelID, message, language | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_MEMBER_VOLUME_CHANGED` | memberID, channelID, volume | secret in chat lockdown |
-| `VOICE_CHAT_CHANNEL_MUTE_STATE_CHANGED` | channelID, isMuted |  |
-| `VOICE_CHAT_CHANNEL_PTT_CHANGED` | channelID, pushToTalkSetting |  |
-| `VOICE_CHAT_CHANNEL_REMOVED` | channelID |  |
-| `VOICE_CHAT_CHANNEL_TRANSCRIBING_CHANGED` | channelID, isTranscribing |  |
-| `VOICE_CHAT_CHANNEL_TRANSMIT_CHANGED` | channelID, isTransmitting |  |
-| `VOICE_CHAT_CHANNEL_VOLUME_CHANGED` | channelID, volume |  |
-| `VOICE_CHAT_COMMUNICATION_MODE_CHANGED` | communicationMode |  |
-| `VOICE_CHAT_CONNECTION_SUCCESS` |  |  |
-| `VOICE_CHAT_DEAFENED_CHANGED` | isDeafened |  |
-| `VOICE_CHAT_DISCORD_SETTINGS_UPDATED` |  |  |
-| `VOICE_CHAT_ERROR` | platformCode, statusCode |  |
-| `VOICE_CHAT_INPUT_DEVICES_UPDATED` |  |  |
-| `VOICE_CHAT_LOGIN` | status |  |
-| `VOICE_CHAT_LOGOUT` | status |  |
-| `VOICE_CHAT_MUTED_CHANGED` | isMuted |  |
-| `VOICE_CHAT_OUTPUT_DEVICES_UPDATED` |  |  |
-| `VOICE_CHAT_PENDING_CHANNEL_JOIN_STATE` | channelType, clubId, streamId, pendingJoin |  |
-| `VOICE_CHAT_PTT_BUTTON_PRESSED_STATE_CHANGED` | isPressed |  |
-| `VOICE_CHAT_SILENCED_CHANGED` | isSilenced |  |
-| `VOICE_CHAT_SPEAK_FOR_ME_ACTIVE_STATUS_UPDATED` |  |  |
-| `VOICE_CHAT_SPEAK_FOR_ME_FEATURE_STATUS_UPDATED` |  |  |
-| `VOICE_CHAT_TTS_PLAYBACK_BOOKMARK` | utteranceID, bookmarkName |  |
-| `VOICE_CHAT_TTS_PLAYBACK_FAILED` | utteranceID, status |  |
-| `VOICE_CHAT_TTS_PLAYBACK_FINISHED` | utteranceID |  |
-| `VOICE_CHAT_TTS_PLAYBACK_STARTED` | utteranceID |  |
-| `VOICE_CHAT_TTS_SPEAK_TEXT_UPDATE` | status, utteranceID |  |
-| `VOICE_CHAT_TTS_VOICES_UPDATE` |  |  |
-| `VOICE_CHAT_VAD_SETTINGS_UPDATED` |  |  |
-| `VOICE_CHAT_VOICE_PROVIDERS_AVAILABLE_CHANGED` |  |  |
-| `VOICE_CHAT_VOICE_PROVIDER_CHANGED` | voiceProviderID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `VOICE_CHAT_ACTIVE_INPUT_DEVICE_UPDATED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_ACTIVE_OUTPUT_DEVICE_UPDATED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_ACTIVE_VOICE_PROVIDER_CHANGED` | voiceProviderID | ✅ | ✅ |  |
+| `VOICE_CHAT_AUDIO_CAPTURE_ENERGY` | isSpeaking, energy | ✅ | ✅ |  |
+| `VOICE_CHAT_AUDIO_CAPTURE_STARTED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_AUDIO_CAPTURE_STOPPED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_CHANNEL_ACTIVATED` | channelID | ✅ | ✅ |  |
+| `VOICE_CHAT_CHANNEL_DEACTIVATED` | channelID | ✅ | ✅ |  |
+| `VOICE_CHAT_CHANNEL_DISPLAY_NAME_CHANGED` | channelID, channelDisplayName | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_JOINED` | status, channelID, channelType, clubId, streamId | ✅ | ✅ |  |
+| `VOICE_CHAT_CHANNEL_MEMBER_ACTIVE_STATE_CHANGED` | memberID, channelID, isActive | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_MEMBER_ADDED` | memberID, channelID | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_MEMBER_ENERGY_CHANGED` | memberID, channelID, speakingEnergy | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_MEMBER_GUID_UPDATED` | memberID, channelID | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ALL_CHANGED` | memberID, channelID, isMutedForAll | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ME_CHANGED` | memberID, channelID, isMutedForMe | ✅ | ✅ |  |
+| `VOICE_CHAT_CHANNEL_MEMBER_REMOVED` | memberID, channelID | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_MEMBER_SILENCED_CHANGED` | memberID, channelID, isSilenced | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_MEMBER_SPEAKING_STATE_CHANGED` | memberID, channelID, isSpeaking | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_MEMBER_STT_MESSAGE` | memberID, channelID, message, language | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_MEMBER_VOLUME_CHANGED` | memberID, channelID, volume | ✅ | ✅ | secret in chat lockdown |
+| `VOICE_CHAT_CHANNEL_MUTE_STATE_CHANGED` | channelID, isMuted | ✅ | ✅ |  |
+| `VOICE_CHAT_CHANNEL_PTT_CHANGED` | channelID, pushToTalkSetting | ✅ | ✅ |  |
+| `VOICE_CHAT_CHANNEL_REMOVED` | channelID | ✅ | ✅ |  |
+| `VOICE_CHAT_CHANNEL_TRANSCRIBING_CHANGED` | channelID, isTranscribing | ✅ | ✅ |  |
+| `VOICE_CHAT_CHANNEL_TRANSMIT_CHANGED` | channelID, isTransmitting | ✅ | ✅ |  |
+| `VOICE_CHAT_CHANNEL_VOLUME_CHANGED` | channelID, volume | ✅ | ✅ |  |
+| `VOICE_CHAT_COMMUNICATION_MODE_CHANGED` | communicationMode | ✅ | ✅ |  |
+| `VOICE_CHAT_CONNECTION_SUCCESS` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_DEAFENED_CHANGED` | isDeafened | ✅ | ✅ |  |
+| `VOICE_CHAT_DISCORD_SETTINGS_UPDATED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_ERROR` | platformCode, statusCode | ✅ | ✅ |  |
+| `VOICE_CHAT_INPUT_DEVICES_UPDATED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_LOGIN` | status | ✅ | ✅ |  |
+| `VOICE_CHAT_LOGOUT` | status | ✅ | ✅ |  |
+| `VOICE_CHAT_MUTED_CHANGED` | isMuted | ✅ | ✅ |  |
+| `VOICE_CHAT_OUTPUT_DEVICES_UPDATED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_PENDING_CHANNEL_JOIN_STATE` | channelType, clubId, streamId, pendingJoin | ✅ | ✅ |  |
+| `VOICE_CHAT_PTT_BUTTON_PRESSED_STATE_CHANGED` | isPressed | ✅ | ✅ |  |
+| `VOICE_CHAT_SILENCED_CHANGED` | isSilenced | ✅ | ✅ |  |
+| `VOICE_CHAT_SPEAK_FOR_ME_ACTIVE_STATUS_UPDATED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_SPEAK_FOR_ME_FEATURE_STATUS_UPDATED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_TTS_PLAYBACK_BOOKMARK` | utteranceID, bookmarkName | ✅ | ✅ |  |
+| `VOICE_CHAT_TTS_PLAYBACK_FAILED` | utteranceID, status | ✅ | ✅ |  |
+| `VOICE_CHAT_TTS_PLAYBACK_FINISHED` | utteranceID | ✅ | ✅ |  |
+| `VOICE_CHAT_TTS_PLAYBACK_STARTED` | utteranceID | ✅ | ✅ |  |
+| `VOICE_CHAT_TTS_SPEAK_TEXT_UPDATE` | status, utteranceID | ✅ | ✅ |  |
+| `VOICE_CHAT_TTS_VOICES_UPDATE` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_VAD_SETTINGS_UPDATED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_VOICE_PROVIDERS_AVAILABLE_CHANGED` |  | ✅ | ✅ |  |
+| `VOICE_CHAT_VOICE_PROVIDER_CHANGED` | voiceProviderID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

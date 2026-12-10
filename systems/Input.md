@@ -1,43 +1,45 @@
 # Input (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `GetCursorCenterPosition()` | posX, posY |  |
-| `GetCursorDelta()` | deltaX, deltaY |  |
-| `GetCursorPosition()` | posX, posY |  |
-| `GetMouseButtonClicked()` | buttonName |  |
-| `GetMouseButtonName(button)` | buttonName |  |
-| `GetMouseFoci()` | region |  |
-| `GetStringFromModifiers(modifiers)` | modifierString |  |
-| `IsAltKeyDown()` | down |  |
-| `IsControlKeyDown()` | down |  |
-| `IsCursorVisible()` | visible |  |
-| `IsKeyDown(keyOrMouseName, excludeBindingState)` | down |  |
-| `IsLeftAltKeyDown()` | down |  |
-| `IsLeftControlKeyDown()` | down |  |
-| `IsLeftMetaKeyDown()` | down |  |
-| `IsLeftShiftKeyDown()` | down |  |
-| `IsMetaKeyDown()` | down |  |
-| `IsModifierKeyDown()` | down |  |
-| `IsMouseButtonDown([button])` | down |  |
-| `IsRightAltKeyDown()` | down |  |
-| `IsRightControlKeyDown()` | down |  |
-| `IsRightMetaKeyDown()` | down |  |
-| `IsRightShiftKeyDown()` | down |  |
-| `IsShiftKeyDown()` | down |  |
-| `IsUsingGamepad()` | down |  |
-| `IsUsingMouse()` | down |  |
-| `MakeModifiers()` | modifiers |  |
-| `SetCursorPosition(xPosition, yPosition)` |  |  |
-| `SimulateMouseClick(button)` |  |  |
-| `SimulateMouseDown(button)` |  |  |
-| `SimulateMouseUp(button)` |  |  |
-| `SimulateMouseWheel(delta)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `GetCursorCenterPosition()` | posX, posY | ✅ | ✅ |  |
+| `GetCursorDelta()` | deltaX, deltaY | ✅ | ✅ |  |
+| `GetCursorPosition()` | posX, posY | ✅ | ✅ |  |
+| `GetMouseButtonClicked()` | buttonName | ✅ | ✅ |  |
+| `GetMouseButtonName(button)` | buttonName | ✅ | ✅ |  |
+| `GetMouseFoci()` | region | ✅ | ✅ |  |
+| `GetStringFromModifiers(modifiers)` | modifierString | ✅ | ✅ |  |
+| `IsAltKeyDown()` | down | ✅ | ✅ |  |
+| `IsControlKeyDown()` | down | ✅ | ✅ |  |
+| `IsCursorVisible()` | visible | ✅ | ✅ |  |
+| `IsKeyDown(keyOrMouseName, excludeBindingState)` | down | ✅ | ✅ |  |
+| `IsLeftAltKeyDown()` | down | ✅ | ✅ |  |
+| `IsLeftControlKeyDown()` | down | ✅ | ✅ |  |
+| `IsLeftMetaKeyDown()` | down | ✅ | ✅ |  |
+| `IsLeftShiftKeyDown()` | down | ✅ | ✅ |  |
+| `IsMetaKeyDown()` | down | ✅ | ✅ |  |
+| `IsModifierKeyDown()` | down | ✅ | ✅ |  |
+| `IsMouseButtonDown([button])` | down | ✅ | ✅ |  |
+| `IsRightAltKeyDown()` | down | ✅ | ✅ |  |
+| `IsRightControlKeyDown()` | down | ✅ | ✅ |  |
+| `IsRightMetaKeyDown()` | down | ✅ | ✅ |  |
+| `IsRightShiftKeyDown()` | down | ✅ | ✅ |  |
+| `IsShiftKeyDown()` | down | ✅ | ✅ |  |
+| `IsUsingGamepad()` | down | ✅ | ✅ |  |
+| `IsUsingMouse()` | down | ✅ | ✅ |  |
+| `MakeModifiers()` | modifiers | ✅ | ✅ |  |
+| `SetCursorPosition(xPosition, yPosition)` |  | ✅ | ✅ |  |
+| `SimulateMouseClick(button)` |  | ✅ | ✅ |  |
+| `SimulateMouseDown(button)` |  | ✅ | ✅ |  |
+| `SimulateMouseUp(button)` |  | ✅ | ✅ |  |
+| `SimulateMouseWheel(delta)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -212,7 +214,7 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `INPUT_DEVICE_INTERFACE_TRANSITION` | newMode, oldMode |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `INPUT_DEVICE_INTERFACE_TRANSITION` | newMode, oldMode | ✅ | ✅ |  |
 

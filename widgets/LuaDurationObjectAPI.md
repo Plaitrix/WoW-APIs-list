@@ -1,43 +1,45 @@
 # LuaDurationObjectAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `Assign(other)` |  |  |
-| `Copy()` | copy | never secret |
-| `EvaluateElapsedDuration(curve, modifier)` | result |  |
-| `EvaluateElapsedPercent(curve, modifier)` | result |  |
-| `EvaluateRemainingDuration(curve, modifier)` | result |  |
-| `EvaluateRemainingPercent(curve, modifier)` | result |  |
-| `EvaluateTotalDuration(curve, modifier)` | result |  |
-| `FormatElapsedDuration(formatter, modifier)` | formatted |  |
-| `FormatRemainingDuration(formatter, modifier)` | formatted |  |
-| `FormatTotalDuration(formatter, modifier)` | formatted |  |
-| `GetClock()` | clock |  |
-| `GetClockTime()` | clockTime |  |
-| `GetElapsedDuration(modifier)` | elapsedDuration |  |
-| `GetElapsedPercent(modifier)` | elapsedPercent |  |
-| `GetEndTime(modifier)` | endTime |  |
-| `GetModRate()` | modRate |  |
-| `GetRemainingDuration(modifier)` | remainingDuration |  |
-| `GetRemainingPercent(modifier)` | remainingPercent |  |
-| `GetStartTime(modifier)` | startTime |  |
-| `GetTotalDuration(modifier)` | totalDuration |  |
-| `HasExpired(modifier)` | hasExpired |  |
-| `HasSecretValues()` | hasSecretValues | never secret |
-| `HasStarted(modifier)` | hasStarted |  |
-| `IsActive(modifier)` | isActive |  |
-| `IsZero()` | isZero |  |
-| `Reset()` |  |  |
-| `SetClock([clock])` |  |  |
-| `SetTimeFromEnd(endTime, duration, modRate)` |  |  |
-| `SetTimeFromStart(startTime, duration, modRate)` |  |  |
-| `SetTimeSpan(startTime, endTime)` |  |  |
-| `SetToDefaults()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `Assign(other)` |  | ✅ | ✅ |  |
+| `Copy()` | copy | ✅ | ✅ | never secret |
+| `EvaluateElapsedDuration(curve, modifier)` | result | ✅ | ✅ |  |
+| `EvaluateElapsedPercent(curve, modifier)` | result | ✅ | ✅ |  |
+| `EvaluateRemainingDuration(curve, modifier)` | result | ✅ | ✅ |  |
+| `EvaluateRemainingPercent(curve, modifier)` | result | ✅ | ✅ |  |
+| `EvaluateTotalDuration(curve, modifier)` | result | ✅ | ✅ |  |
+| `FormatElapsedDuration(formatter, modifier)` | formatted | ✅ | ✅ |  |
+| `FormatRemainingDuration(formatter, modifier)` | formatted | ✅ | ✅ |  |
+| `FormatTotalDuration(formatter, modifier)` | formatted | ✅ | ✅ |  |
+| `GetClock()` | clock | ✅ | ✅ |  |
+| `GetClockTime()` | clockTime | ✅ | ✅ |  |
+| `GetElapsedDuration(modifier)` | elapsedDuration | ✅ | ✅ |  |
+| `GetElapsedPercent(modifier)` | elapsedPercent | ✅ | ✅ |  |
+| `GetEndTime(modifier)` | endTime | ✅ | ✅ |  |
+| `GetModRate()` | modRate | ✅ | ✅ |  |
+| `GetRemainingDuration(modifier)` | remainingDuration | ✅ | ✅ |  |
+| `GetRemainingPercent(modifier)` | remainingPercent | ✅ | ✅ |  |
+| `GetStartTime(modifier)` | startTime | ✅ | ✅ |  |
+| `GetTotalDuration(modifier)` | totalDuration | ✅ | ✅ |  |
+| `HasExpired(modifier)` | hasExpired | ✅ | ✅ |  |
+| `HasSecretValues()` | hasSecretValues | ✅ | ✅ | never secret |
+| `HasStarted(modifier)` | hasStarted | ✅ | ✅ |  |
+| `IsActive(modifier)` | isActive | ✅ | ✅ |  |
+| `IsZero()` | isZero | ✅ | ✅ |  |
+| `Reset()` |  | ✅ | ✅ |  |
+| `SetClock([clock])` |  | ✅ | ✅ |  |
+| `SetTimeFromEnd(endTime, duration, modRate)` |  | ✅ | ✅ |  |
+| `SetTimeFromStart(startTime, duration, modRate)` |  | ✅ | ✅ |  |
+| `SetTimeSpan(startTime, endTime)` |  | ✅ | ✅ |  |
+| `SetToDefaults()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

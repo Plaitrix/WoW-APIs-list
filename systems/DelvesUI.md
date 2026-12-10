@@ -1,56 +1,58 @@
 # DelvesUI (`C_DelvesUI`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_DelvesUI.GetActiveDelveTier()` | tierInfo |  |
-| `C_DelvesUI.GetActiveTieredEntranceProgress()` | progress |  |
-| `C_DelvesUI.GetCompanionInfoForActivePlayer()` | playerCompanionInfoID |  |
-| `C_DelvesUI.GetCreatureDisplayInfoForCompanion([companionID])` | creatureDisplayInfoID |  |
-| `C_DelvesUI.GetCurioLink(spellID, rarity)` | curioLink | secret args ok |
-| `C_DelvesUI.GetCurioNodeForCompanion(curioType, [companionID])` | nodeID |  |
-| `C_DelvesUI.GetCurioRarityByTraitCondAccountElementID(traitCondAccountElementID)` | rarity |  |
-| `C_DelvesUI.GetCurrentDelvesSeasonNumber()` | seasonNumber |  |
-| `C_DelvesUI.GetDelveEntranceBackgroundWidgetSetID()` | backgroundWidgetSetID |  |
-| `C_DelvesUI.GetDelveEntranceDescriptionString()` | description |  |
-| `C_DelvesUI.GetDelveEntranceHeaderString()` | header |  |
-| `C_DelvesUI.GetDelveEntranceMapID()` | mapID |  |
-| `C_DelvesUI.GetDelveEntranceTiers()` | levelInfo |  |
-| `C_DelvesUI.GetDelveEntranceTitleString()` | title |  |
-| `C_DelvesUI.GetDelvesAffixSpellsForSeason()` | affixSpellIDs |  |
-| `C_DelvesUI.GetDelvesFactionForSeason()` | factionID |  |
-| `C_DelvesUI.GetDelvesMinRequiredLevel()` | minRequiredLevel |  |
-| `C_DelvesUI.GetFactionForCompanion([companionID])` | factionID |  |
-| `C_DelvesUI.GetFlavorNodeForCompanion([companionID])` | nodeID |  |
-| `C_DelvesUI.GetFlavorNodeNameForCompanion([companionID])` | name |  |
-| `C_DelvesUI.GetLockedTextForCompanion([companionID])` | text |  |
-| `C_DelvesUI.GetModelSceneForCompanion([companionID])` | modelSceneID |  |
-| `C_DelvesUI.GetPlayerCompanionPDEID([companionID])` | pdeID |  |
-| `C_DelvesUI.GetRoleNodeForCompanion([companionID])` | nodeID |  |
-| `C_DelvesUI.GetRoleSubtreeForCompanion(roleType, [companionID])` | subTreeID |  |
-| `C_DelvesUI.GetTieredEntranceOptionalAffixTraitTreeID()` | treeID |  |
-| `C_DelvesUI.GetTieredEntrancePDEID()` | pdeID |  |
-| `C_DelvesUI.GetTieredEntranceType()` | entranceType |  |
-| `C_DelvesUI.GetTraitTreeForCompanion([companionID])` | treeID |  |
-| `C_DelvesUI.GetUnseenCuriosBySlotType(slotType, ownedCurioNodeIDs)` | unseenCurioNodeIDs |  |
-| `C_DelvesUI.GetWorldTierDifficultyForActivePlayer()` | difficulty |  |
-| `C_DelvesUI.HasActiveDelve()` | result |  |
-| `C_DelvesUI.HasActiveLFGLair()` | result |  |
-| `C_DelvesUI.HasActiveLair()` | result |  |
-| `C_DelvesUI.HasActiveTale()` | result |  |
-| `C_DelvesUI.IsDelveEntranceTierEnabled(tier)` | isEnabled, failureReason |  |
-| `C_DelvesUI.IsEligibleForActiveDelveRewards(unit)` | result |  |
-| `C_DelvesUI.IsInLair()` | result |  |
-| `C_DelvesUI.IsPartyLeaderInTaleInstance()` | result |  |
-| `C_DelvesUI.IsTraitTreeForCompanion(traitTreeID)` | isForCompanion |  |
-| `C_DelvesUI.RequestClearActiveTale()` |  |  |
-| `C_DelvesUI.RequestPartyEligibilityForDelveTiers(mapID)` |  |  |
-| `C_DelvesUI.SaveSeenCuriosBySlotType(slotType, ownedCurioNodeIDs)` |  |  |
-| `C_DelvesUI.SelectDelveEntranceTier(tier)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_DelvesUI.GetActiveDelveTier()` | tierInfo | ✅ | ✅ |  |
+| `C_DelvesUI.GetActiveTieredEntranceProgress()` | progress | ✅ | ❌ |  |
+| `C_DelvesUI.GetCompanionInfoForActivePlayer()` | playerCompanionInfoID | ✅ | ✅ |  |
+| `C_DelvesUI.GetCreatureDisplayInfoForCompanion([companionID])` | creatureDisplayInfoID | ✅ | ✅ |  |
+| `C_DelvesUI.GetCurioLink(spellID, rarity)` | curioLink | ✅ | ✅ | secret args ok |
+| `C_DelvesUI.GetCurioNodeForCompanion(curioType, [companionID])` | nodeID | ✅ | ✅ |  |
+| `C_DelvesUI.GetCurioRarityByTraitCondAccountElementID(traitCondAccountElementID)` | rarity | ✅ | ✅ |  |
+| `C_DelvesUI.GetCurrentDelvesSeasonNumber()` | seasonNumber | ✅ | ✅ |  |
+| `C_DelvesUI.GetDelveEntranceBackgroundWidgetSetID()` | backgroundWidgetSetID | ✅ | ✅ |  |
+| `C_DelvesUI.GetDelveEntranceDescriptionString()` | description | ✅ | ✅ |  |
+| `C_DelvesUI.GetDelveEntranceHeaderString()` | header | ✅ | ✅ |  |
+| `C_DelvesUI.GetDelveEntranceMapID()` | mapID | ✅ | ✅ |  |
+| `C_DelvesUI.GetDelveEntranceTiers()` | levelInfo | ✅ | ✅ |  |
+| `C_DelvesUI.GetDelveEntranceTitleString()` | title | ✅ | ✅ |  |
+| `C_DelvesUI.GetDelvesAffixSpellsForSeason()` | affixSpellIDs | ✅ | ✅ |  |
+| `C_DelvesUI.GetDelvesFactionForSeason()` | factionID | ✅ | ✅ |  |
+| `C_DelvesUI.GetDelvesMinRequiredLevel()` | minRequiredLevel | ✅ | ✅ |  |
+| `C_DelvesUI.GetFactionForCompanion([companionID])` | factionID | ✅ | ✅ |  |
+| `C_DelvesUI.GetFlavorNodeForCompanion([companionID])` | nodeID | ✅ | ✅ |  |
+| `C_DelvesUI.GetFlavorNodeNameForCompanion([companionID])` | name | ✅ | ✅ |  |
+| `C_DelvesUI.GetLockedTextForCompanion([companionID])` | text | ✅ | ✅ |  |
+| `C_DelvesUI.GetModelSceneForCompanion([companionID])` | modelSceneID | ✅ | ✅ |  |
+| `C_DelvesUI.GetPlayerCompanionPDEID([companionID])` | pdeID | ✅ | ✅ |  |
+| `C_DelvesUI.GetRoleNodeForCompanion([companionID])` | nodeID | ✅ | ✅ |  |
+| `C_DelvesUI.GetRoleSubtreeForCompanion(roleType, [companionID])` | subTreeID | ✅ | ✅ |  |
+| `C_DelvesUI.GetTieredEntranceOptionalAffixTraitTreeID()` | treeID | ✅ | ✅ |  |
+| `C_DelvesUI.GetTieredEntrancePDEID()` | pdeID | ✅ | ✅ |  |
+| `C_DelvesUI.GetTieredEntranceType()` | entranceType | ✅ | ✅ |  |
+| `C_DelvesUI.GetTraitTreeForCompanion([companionID])` | treeID | ✅ | ✅ |  |
+| `C_DelvesUI.GetUnseenCuriosBySlotType(slotType, ownedCurioNodeIDs)` | unseenCurioNodeIDs | ✅ | ✅ |  |
+| `C_DelvesUI.GetWorldTierDifficultyForActivePlayer()` | difficulty | ✅ | ✅ |  |
+| `C_DelvesUI.HasActiveDelve()` | result | ✅ | ✅ |  |
+| `C_DelvesUI.HasActiveLFGLair()` | result | ✅ | ✅ |  |
+| `C_DelvesUI.HasActiveLair()` | result | ✅ | ✅ |  |
+| `C_DelvesUI.HasActiveTale()` | result | ✅ | ❌ |  |
+| `C_DelvesUI.IsDelveEntranceTierEnabled(tier)` | isEnabled, failureReason | ✅ | ✅ |  |
+| `C_DelvesUI.IsEligibleForActiveDelveRewards(unit)` | result | ✅ | ✅ |  |
+| `C_DelvesUI.IsInLair()` | result | ✅ | ✅ |  |
+| `C_DelvesUI.IsPartyLeaderInTaleInstance()` | result | ✅ | ❌ |  |
+| `C_DelvesUI.IsTraitTreeForCompanion(traitTreeID)` | isForCompanion | ✅ | ✅ |  |
+| `C_DelvesUI.RequestClearActiveTale()` |  | ✅ | ❌ |  |
+| `C_DelvesUI.RequestPartyEligibilityForDelveTiers(mapID)` |  | ✅ | ✅ |  |
+| `C_DelvesUI.SaveSeenCuriosBySlotType(slotType, ownedCurioNodeIDs)` |  | ✅ | ✅ |  |
+| `C_DelvesUI.SelectDelveEntranceTier(tier)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -65,6 +67,7 @@ C_DelvesUI.GetActiveDelveTier() -> tierInfo: TieredEntranceTierInfo
 ```lua
 C_DelvesUI.GetActiveTieredEntranceProgress() -> progress: TieredEntranceProgressInfo[]
 ```
+Not in Forever.
 
 #### C_DelvesUI.GetCompanionInfoForActivePlayer
 ```lua
@@ -246,6 +249,7 @@ C_DelvesUI.HasActiveLair() -> result: bool
 ```lua
 C_DelvesUI.HasActiveTale() -> result: bool
 ```
+Not in Forever.
 
 #### C_DelvesUI.IsDelveEntranceTierEnabled
 ```lua
@@ -269,6 +273,7 @@ C_DelvesUI.IsInLair() -> result: bool
 ```lua
 C_DelvesUI.IsPartyLeaderInTaleInstance() -> result: bool
 ```
+Not in Forever.
 
 #### C_DelvesUI.IsTraitTreeForCompanion
 ```lua
@@ -280,6 +285,7 @@ Flags: secret args only when untainted
 ```lua
 C_DelvesUI.RequestClearActiveTale()
 ```
+Not in Forever.
 
 #### C_DelvesUI.RequestPartyEligibilityForDelveTiers
 > Queries private party members to see what level they have unlocked for the Delve. Ineligible members are added to the tooltip of dropdown entries.
@@ -302,15 +308,15 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ACTIVE_DELVE_DATA_UPDATE` |  |  |
-| `DELVES_ACCOUNT_DATA_ELEMENT_CHANGED` |  |  |
-| `DELVE_ASSIST_ACTION` | data |  |
-| `PARTY_ELIGIBILITY_FOR_DELVE_TIERS_CHANGED` | playerName, maxEligibleLevel |  |
-| `SHOW_DELVES_COMPANION_CONFIGURATION_UI` |  |  |
-| `TALE_RUN_CLEAR_RESULT` | success |  |
-| `WALK_IN_DATA_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ACTIVE_DELVE_DATA_UPDATE` |  | ✅ | ✅ |  |
+| `DELVES_ACCOUNT_DATA_ELEMENT_CHANGED` |  | ✅ | ✅ |  |
+| `DELVE_ASSIST_ACTION` | data | ✅ | ✅ |  |
+| `PARTY_ELIGIBILITY_FOR_DELVE_TIERS_CHANGED` | playerName, maxEligibleLevel | ✅ | ✅ |  |
+| `SHOW_DELVES_COMPANION_CONFIGURATION_UI` |  | ✅ | ✅ |  |
+| `TALE_RUN_CLEAR_RESULT` | success | ✅ | ❌ |  |
+| `WALK_IN_DATA_UPDATE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 
@@ -328,6 +334,7 @@ Flags: secret args only when untainted
 | `Utility` | CurioType | = 1 |
 
 ### TieredEntranceProgressInfo (Structure)
+Retail ✅ · Forever ❌
 | Field | Type | Notes |
 |---|---|---|
 | `questID` | number |  |

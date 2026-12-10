@@ -1,33 +1,35 @@
 # AzeriteEssence (`C_AzeriteEssence`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AzeriteEssence.ActivateEssence(essenceID, milestoneID)` |  | restricted |
-| `C_AzeriteEssence.CanActivateEssence(essenceID, milestoneID)` | canActivate |  |
-| `C_AzeriteEssence.CanDeactivateEssence(milestoneID)` | canDeactivate |  |
-| `C_AzeriteEssence.CanOpenUI()` | canOpen |  |
-| `C_AzeriteEssence.ClearPendingActivationEssence()` |  |  |
-| `C_AzeriteEssence.CloseForge()` |  |  |
-| `C_AzeriteEssence.GetEssenceHyperlink(essenceID, rank)` | link |  |
-| `C_AzeriteEssence.GetEssenceInfo(essenceID)` | info |  |
-| `C_AzeriteEssence.GetEssences()` | essences |  |
-| `C_AzeriteEssence.GetMilestoneEssence(milestoneID)` | essenceID |  |
-| `C_AzeriteEssence.GetMilestoneInfo(milestoneID)` | info |  |
-| `C_AzeriteEssence.GetMilestoneSpell(milestoneID)` | spellID |  |
-| `C_AzeriteEssence.GetMilestones()` | milestones |  |
-| `C_AzeriteEssence.GetNumUnlockedEssences()` | numUnlockedEssences |  |
-| `C_AzeriteEssence.GetNumUsableEssences()` | numUsableEssences |  |
-| `C_AzeriteEssence.GetPendingActivationEssence()` | essenceID |  |
-| `C_AzeriteEssence.HasNeverActivatedAnyEssences()` | hasNeverActivatedAnyEssences |  |
-| `C_AzeriteEssence.HasPendingActivationEssence()` | hasEssence |  |
-| `C_AzeriteEssence.IsAtForge()` | isAtForge |  |
-| `C_AzeriteEssence.SetPendingActivationEssence(essenceID)` |  | restricted |
-| `C_AzeriteEssence.UnlockMilestone(milestoneID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AzeriteEssence.ActivateEssence(essenceID, milestoneID)` |  | ✅ | ✅ | restricted |
+| `C_AzeriteEssence.CanActivateEssence(essenceID, milestoneID)` | canActivate | ✅ | ✅ |  |
+| `C_AzeriteEssence.CanDeactivateEssence(milestoneID)` | canDeactivate | ✅ | ✅ |  |
+| `C_AzeriteEssence.CanOpenUI()` | canOpen | ✅ | ✅ |  |
+| `C_AzeriteEssence.ClearPendingActivationEssence()` |  | ✅ | ✅ |  |
+| `C_AzeriteEssence.CloseForge()` |  | ✅ | ✅ |  |
+| `C_AzeriteEssence.GetEssenceHyperlink(essenceID, rank)` | link | ✅ | ✅ |  |
+| `C_AzeriteEssence.GetEssenceInfo(essenceID)` | info | ✅ | ✅ |  |
+| `C_AzeriteEssence.GetEssences()` | essences | ✅ | ✅ |  |
+| `C_AzeriteEssence.GetMilestoneEssence(milestoneID)` | essenceID | ✅ | ✅ |  |
+| `C_AzeriteEssence.GetMilestoneInfo(milestoneID)` | info | ✅ | ✅ |  |
+| `C_AzeriteEssence.GetMilestoneSpell(milestoneID)` | spellID | ✅ | ✅ |  |
+| `C_AzeriteEssence.GetMilestones()` | milestones | ✅ | ✅ |  |
+| `C_AzeriteEssence.GetNumUnlockedEssences()` | numUnlockedEssences | ✅ | ✅ |  |
+| `C_AzeriteEssence.GetNumUsableEssences()` | numUsableEssences | ✅ | ✅ |  |
+| `C_AzeriteEssence.GetPendingActivationEssence()` | essenceID | ✅ | ✅ |  |
+| `C_AzeriteEssence.HasNeverActivatedAnyEssences()` | hasNeverActivatedAnyEssences | ✅ | ✅ |  |
+| `C_AzeriteEssence.HasPendingActivationEssence()` | hasEssence | ✅ | ✅ |  |
+| `C_AzeriteEssence.IsAtForge()` | isAtForge | ✅ | ✅ |  |
+| `C_AzeriteEssence.SetPendingActivationEssence(essenceID)` |  | ✅ | ✅ | restricted |
+| `C_AzeriteEssence.UnlockMilestone(milestoneID)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -148,16 +150,16 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `AZERITE_ESSENCE_ACTIVATED` | slot, essenceID |  |
-| `AZERITE_ESSENCE_ACTIVATION_FAILED` | slot, essenceID |  |
-| `AZERITE_ESSENCE_CHANGED` | essenceID, newRank |  |
-| `AZERITE_ESSENCE_FORGE_CLOSE` |  |  |
-| `AZERITE_ESSENCE_FORGE_OPEN` |  |  |
-| `AZERITE_ESSENCE_MILESTONE_UNLOCKED` | milestoneID |  |
-| `AZERITE_ESSENCE_UPDATE` |  | unique |
-| `PENDING_AZERITE_ESSENCE_CHANGED` | essenceID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `AZERITE_ESSENCE_ACTIVATED` | slot, essenceID | ✅ | ✅ |  |
+| `AZERITE_ESSENCE_ACTIVATION_FAILED` | slot, essenceID | ✅ | ✅ |  |
+| `AZERITE_ESSENCE_CHANGED` | essenceID, newRank | ✅ | ✅ |  |
+| `AZERITE_ESSENCE_FORGE_CLOSE` |  | ✅ | ✅ |  |
+| `AZERITE_ESSENCE_FORGE_OPEN` |  | ✅ | ✅ |  |
+| `AZERITE_ESSENCE_MILESTONE_UNLOCKED` | milestoneID | ✅ | ✅ |  |
+| `AZERITE_ESSENCE_UPDATE` |  | ✅ | ✅ | unique |
+| `PENDING_AZERITE_ESSENCE_CHANGED` | essenceID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

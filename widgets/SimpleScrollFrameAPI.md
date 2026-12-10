@@ -1,21 +1,23 @@
 # SimpleScrollFrameAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `GetHorizontalScroll()` | offset | secret for aspect: Enum.SecretAspect.ScrollOffset |
-| `GetHorizontalScrollRange()` | range | secret for aspect: Enum.SecretAspect.ScrollRange |
-| `GetScrollChild()` | scrollChild |  |
-| `GetVerticalScroll()` | offset | secret for aspect: Enum.SecretAspect.ScrollOffset |
-| `GetVerticalScrollRange()` | range | secret for aspect: Enum.SecretAspect.ScrollRange |
-| `SetHorizontalScroll(offset)` |  | protected |
-| `SetScrollChild(scrollChild)` |  | protected |
-| `SetVerticalScroll(offset)` |  | protected |
-| `UpdateScrollChildRect()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `GetHorizontalScroll()` | offset | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ScrollOffset |
+| `GetHorizontalScrollRange()` | range | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ScrollRange |
+| `GetScrollChild()` | scrollChild | ✅ | ✅ |  |
+| `GetVerticalScroll()` | offset | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ScrollOffset |
+| `GetVerticalScrollRange()` | range | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ScrollRange |
+| `SetHorizontalScroll(offset)` |  | ✅ | ✅ | protected |
+| `SetScrollChild(scrollChild)` |  | ✅ | ✅ | protected |
+| `SetVerticalScroll(offset)` |  | ✅ | ✅ | protected |
+| `UpdateScrollChildRect()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

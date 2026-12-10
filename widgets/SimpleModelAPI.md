@@ -1,77 +1,79 @@
 # SimpleModelAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AdvanceTime()` |  |  |
-| `ClearFog()` |  |  |
-| `ClearModel()` |  |  |
-| `ClearTransform()` |  |  |
-| `GetCameraDistance()` | distance |  |
-| `GetCameraFacing()` | radians |  |
-| `GetCameraPosition()` | positionX, positionY, positionZ |  |
-| `GetCameraRoll()` | radians |  |
-| `GetCameraTarget()` | targetX, targetY, targetZ |  |
-| `GetDesaturation()` | strength |  |
-| `GetFacing()` | facing |  |
-| `GetFogColor()` | colorR, colorG, colorB, colorA |  |
-| `GetFogFar()` | fogFar |  |
-| `GetFogNear()` | fogNear |  |
-| `GetLight()` | enabled, light |  |
-| `GetModelAlpha()` | alpha |  |
-| `GetModelDrawLayer()` | layer, sublayer |  |
-| `GetModelFileID()` | modelFileID |  |
-| `GetModelScale()` | scale |  |
-| `GetPaused()` | paused |  |
-| `GetPitch()` | pitch |  |
-| `GetPosition()` | positionX, positionY, positionZ |  |
-| `GetRoll()` | roll |  |
-| `GetShadowEffect()` | strength |  |
-| `GetViewInsets()` | left, right, top, bottom |  |
-| `GetViewTranslation()` | x, y |  |
-| `GetWorldScale()` | worldScale |  |
-| `HasAttachmentPoints()` | hasAttachmentPoints |  |
-| `HasCustomCamera()` | hasCustomCamera |  |
-| `IsUsingModelCenterToTransform()` | useCenter |  |
-| `MakeCurrentCameraCustom()` |  |  |
-| `ReplaceIconTexture(asset)` |  |  |
-| `SetCamera(cameraIndex)` |  |  |
-| `SetCameraDistance(distance)` |  |  |
-| `SetCameraFacing(radians)` |  |  |
-| `SetCameraPosition(positionX, positionY, positionZ)` |  |  |
-| `SetCameraRoll(radians)` |  |  |
-| `SetCameraTarget(targetX, targetY, targetZ)` |  |  |
-| `SetCustomCamera(cameraIndex)` |  |  |
-| `SetDesaturation(strength)` |  |  |
-| `SetFacing(facing)` |  |  |
-| `SetFogColor(colorR, colorG, colorB, [a])` |  |  |
-| `SetFogFar(fogFar)` |  |  |
-| `SetFogNear(fogNear)` |  |  |
-| `SetGlow(glow)` |  |  |
-| `SetGradientMask(grad0, grad1, grad2, grad3)` |  |  |
-| `SetLight(enabled, light)` |  |  |
-| `SetModel(asset, noMip)` |  |  |
-| `SetModelAlpha(alpha)` |  |  |
-| `SetModelDrawLayer(layer)` |  |  |
-| `SetModelScale(scale)` |  |  |
-| `SetParticlesEnabled(enabled)` |  |  |
-| `SetPaused(paused)` |  |  |
-| `SetPitch(pitch)` |  |  |
-| `SetPosition(positionX, positionY, positionZ)` |  |  |
-| `SetRoll(roll)` |  |  |
-| `SetSequence(sequence)` |  |  |
-| `SetSequenceTime(sequence, timeOffset)` |  |  |
-| `SetShadowEffect(strength)` |  |  |
-| `SetTransform([translation], [rotation], [scale])` |  |  |
-| `SetUseGBuffer(useGBuffer)` |  | restricted |
-| `SetViewInsets(left, right, top, bottom)` |  |  |
-| `SetViewTranslation(x, y)` |  |  |
-| `TransformCameraSpaceToModelSpace(cameraPosition)` | modelPosition |  |
-| `UseModelCenterToTransform(useCenter)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AdvanceTime()` |  | ✅ | ✅ |  |
+| `ClearFog()` |  | ✅ | ✅ |  |
+| `ClearModel()` |  | ✅ | ✅ |  |
+| `ClearTransform()` |  | ✅ | ✅ |  |
+| `GetCameraDistance()` | distance | ✅ | ✅ |  |
+| `GetCameraFacing()` | radians | ✅ | ✅ |  |
+| `GetCameraPosition()` | positionX, positionY, positionZ | ✅ | ✅ |  |
+| `GetCameraRoll()` | radians | ✅ | ✅ |  |
+| `GetCameraTarget()` | targetX, targetY, targetZ | ✅ | ✅ |  |
+| `GetDesaturation()` | strength | ✅ | ✅ |  |
+| `GetFacing()` | facing | ✅ | ✅ |  |
+| `GetFogColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetFogFar()` | fogFar | ✅ | ✅ |  |
+| `GetFogNear()` | fogNear | ✅ | ✅ |  |
+| `GetLight()` | enabled, light | ✅ | ✅ |  |
+| `GetModelAlpha()` | alpha | ✅ | ✅ |  |
+| `GetModelDrawLayer()` | layer, sublayer | ✅ | ✅ |  |
+| `GetModelFileID()` | modelFileID | ✅ | ✅ |  |
+| `GetModelScale()` | scale | ✅ | ✅ |  |
+| `GetPaused()` | paused | ✅ | ✅ |  |
+| `GetPitch()` | pitch | ✅ | ✅ |  |
+| `GetPosition()` | positionX, positionY, positionZ | ✅ | ✅ |  |
+| `GetRoll()` | roll | ✅ | ✅ |  |
+| `GetShadowEffect()` | strength | ✅ | ✅ |  |
+| `GetViewInsets()` | left, right, top, bottom | ✅ | ✅ |  |
+| `GetViewTranslation()` | x, y | ✅ | ✅ |  |
+| `GetWorldScale()` | worldScale | ✅ | ✅ |  |
+| `HasAttachmentPoints()` | hasAttachmentPoints | ✅ | ✅ |  |
+| `HasCustomCamera()` | hasCustomCamera | ✅ | ✅ |  |
+| `IsUsingModelCenterToTransform()` | useCenter | ✅ | ✅ |  |
+| `MakeCurrentCameraCustom()` |  | ✅ | ✅ |  |
+| `ReplaceIconTexture(asset)` |  | ✅ | ✅ |  |
+| `SetCamera(cameraIndex)` |  | ✅ | ✅ |  |
+| `SetCameraDistance(distance)` |  | ✅ | ✅ |  |
+| `SetCameraFacing(radians)` |  | ✅ | ✅ |  |
+| `SetCameraPosition(positionX, positionY, positionZ)` |  | ✅ | ✅ |  |
+| `SetCameraRoll(radians)` |  | ✅ | ✅ |  |
+| `SetCameraTarget(targetX, targetY, targetZ)` |  | ✅ | ✅ |  |
+| `SetCustomCamera(cameraIndex)` |  | ✅ | ✅ |  |
+| `SetDesaturation(strength)` |  | ✅ | ✅ |  |
+| `SetFacing(facing)` |  | ✅ | ✅ |  |
+| `SetFogColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
+| `SetFogFar(fogFar)` |  | ✅ | ✅ |  |
+| `SetFogNear(fogNear)` |  | ✅ | ✅ |  |
+| `SetGlow(glow)` |  | ✅ | ✅ |  |
+| `SetGradientMask(grad0, grad1, grad2, grad3)` |  | ✅ | ✅ |  |
+| `SetLight(enabled, light)` |  | ✅ | ✅ |  |
+| `SetModel(asset, noMip)` |  | ✅ | ✅ |  |
+| `SetModelAlpha(alpha)` |  | ✅ | ✅ |  |
+| `SetModelDrawLayer(layer)` |  | ✅ | ✅ |  |
+| `SetModelScale(scale)` |  | ✅ | ✅ |  |
+| `SetParticlesEnabled(enabled)` |  | ✅ | ✅ |  |
+| `SetPaused(paused)` |  | ✅ | ✅ |  |
+| `SetPitch(pitch)` |  | ✅ | ✅ |  |
+| `SetPosition(positionX, positionY, positionZ)` |  | ✅ | ✅ |  |
+| `SetRoll(roll)` |  | ✅ | ✅ |  |
+| `SetSequence(sequence)` |  | ✅ | ✅ |  |
+| `SetSequenceTime(sequence, timeOffset)` |  | ✅ | ✅ |  |
+| `SetShadowEffect(strength)` |  | ✅ | ✅ |  |
+| `SetTransform([translation], [rotation], [scale])` |  | ✅ | ✅ |  |
+| `SetUseGBuffer(useGBuffer)` |  | ✅ | ✅ | restricted |
+| `SetViewInsets(left, right, top, bottom)` |  | ✅ | ✅ |  |
+| `SetViewTranslation(x, y)` |  | ✅ | ✅ |  |
+| `TransformCameraSpaceToModelSpace(cameraPosition)` | modelPosition | ✅ | ✅ |  |
+| `UseModelCenterToTransform(useCenter)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

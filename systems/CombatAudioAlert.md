@@ -1,28 +1,30 @@
 # CombatAudioAlert (`C_CombatAudioAlert`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_CombatAudioAlert.AddToKnownTargetingList(unit)` | added | restricted |
-| `C_CombatAudioAlert.GetCategoryVoice(category)` | voice |  |
-| `C_CombatAudioAlert.GetCategoryVolume(category)` | volume |  |
-| `C_CombatAudioAlert.GetFormatSetting(unit, alertType)` | formatVal |  |
-| `C_CombatAudioAlert.GetSpeakerSpeed()` | speed |  |
-| `C_CombatAudioAlert.GetSpecSetting(setting)` | value |  |
-| `C_CombatAudioAlert.GetThrottle(throttleType)` | throttle |  |
-| `C_CombatAudioAlert.IsEnabled()` | isEnabled |  |
-| `C_CombatAudioAlert.RemoveFromKnownTargetingList(unit)` | removed | restricted |
-| `C_CombatAudioAlert.SetCategoryVoice(category, newVal)` | success |  |
-| `C_CombatAudioAlert.SetCategoryVolume(category, newVal)` | success |  |
-| `C_CombatAudioAlert.SetFormatSetting(unit, alertType, newVal)` | success |  |
-| `C_CombatAudioAlert.SetSpeakerSpeed(newVal)` | success |  |
-| `C_CombatAudioAlert.SetSpecSetting(setting, newVal)` | success |  |
-| `C_CombatAudioAlert.SetThrottle(throttleType, newVal)` | success |  |
-| `C_CombatAudioAlert.SpeakText(text, category, allowOverlap)` | utteranceID |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_CombatAudioAlert.AddToKnownTargetingList(unit)` | added | ✅ | ✅ | restricted |
+| `C_CombatAudioAlert.GetCategoryVoice(category)` | voice | ✅ | ✅ |  |
+| `C_CombatAudioAlert.GetCategoryVolume(category)` | volume | ✅ | ✅ |  |
+| `C_CombatAudioAlert.GetFormatSetting(unit, alertType)` | formatVal | ✅ | ✅ |  |
+| `C_CombatAudioAlert.GetSpeakerSpeed()` | speed | ✅ | ✅ |  |
+| `C_CombatAudioAlert.GetSpecSetting(setting)` | value | ✅ | ✅ |  |
+| `C_CombatAudioAlert.GetThrottle(throttleType)` | throttle | ✅ | ✅ |  |
+| `C_CombatAudioAlert.IsEnabled()` | isEnabled | ✅ | ✅ |  |
+| `C_CombatAudioAlert.RemoveFromKnownTargetingList(unit)` | removed | ✅ | ✅ | restricted |
+| `C_CombatAudioAlert.SetCategoryVoice(category, newVal)` | success | ✅ | ✅ |  |
+| `C_CombatAudioAlert.SetCategoryVolume(category, newVal)` | success | ✅ | ✅ |  |
+| `C_CombatAudioAlert.SetFormatSetting(unit, alertType, newVal)` | success | ✅ | ✅ |  |
+| `C_CombatAudioAlert.SetSpeakerSpeed(newVal)` | success | ✅ | ✅ |  |
+| `C_CombatAudioAlert.SetSpecSetting(setting, newVal)` | success | ✅ | ✅ |  |
+| `C_CombatAudioAlert.SetThrottle(throttleType, newVal)` | success | ✅ | ✅ |  |
+| `C_CombatAudioAlert.SpeakText(text, category, allowOverlap)` | utteranceID | ✅ | ✅ |  |
 
 ### Signatures
 

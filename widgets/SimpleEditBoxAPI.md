@@ -1,91 +1,93 @@
 # SimpleEditBoxAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AddHistoryLine(text)` |  |  |
-| `ClearFocus()` |  |  |
-| `ClearHighlightText()` |  |  |
-| `ClearHistory()` |  |  |
-| `Disable()` |  |  |
-| `Enable()` |  |  |
-| `GetAltArrowKeyMode()` | altMode |  |
-| `GetBlinkSpeed()` | cursorBlinkSpeedSec |  |
-| `GetCursorPosition()` | cursorPosition | secret for aspect: Enum.SecretAspect.Cursor, Enum.SecretAspect.Text |
-| `GetDisplayText()` | displayText | secret for aspect: Enum.SecretAspect.Text |
-| `GetFont()` | name, fontHeight, flags |  |
-| `GetFontObject()` | font |  |
-| `GetHighlightColor()` | colorR, colorG, colorB, colorA |  |
-| `GetHistoryLines()` | numHistoryLines |  |
-| `GetIndentedWordWrap()` | isIndented |  |
-| `GetInputLanguage()` | language |  |
-| `GetJustifyH()` | justifyH |  |
-| `GetJustifyV()` | justifyV |  |
-| `GetMaxBytes()` | maxBytes |  |
-| `GetMaxLetters()` | maxLetters |  |
-| `GetNumLetters()` | numLetters |  |
-| `GetNumLines()` | lines |  |
-| `GetNumber()` | number | secret for aspect: Enum.SecretAspect.Text |
-| `GetShadowColor()` | colorR, colorG, colorB, colorA |  |
-| `GetShadowOffset()` | offsetX, offsetY |  |
-| `GetSpacing()` | fontHeight |  |
-| `GetText()` | text | secret for aspect: Enum.SecretAspect.Text |
-| `GetTextColor()` | colorR, colorG, colorB, colorA |  |
-| `GetTextInsets()` | left, right, top, bottom |  |
-| `GetUTF8CursorPosition()` | cursorPosition | secret for aspect: Enum.SecretAspect.Cursor, Enum.SecretAspect.Text |
-| `GetVisibleTextByteLimit()` | maxVisibleBytes |  |
-| `HasFocus()` | hasFocus |  |
-| `HasText()` | hasText |  |
-| `HighlightText(start, stop)` |  |  |
-| `Insert(text)` |  |  |
-| `IsAlphabeticOnly()` | enabled |  |
-| `IsAutoFocus()` | autoFocus |  |
-| `IsCountInvisibleLetters()` | countInvisibleLetters |  |
-| `IsEnabled()` | isEnabled |  |
-| `IsInIMECompositionMode()` | isInIMECompositionMode |  |
-| `IsMultiLine()` | multiline |  |
-| `IsNumeric()` | isNumeric |  |
-| `IsNumericFullRange()` | isNumeric |  |
-| `IsPassword()` | isPassword |  |
-| `IsSecureText()` | isSecure | secret for aspect: Enum.SecretAspect.SecureText |
-| `ResetInputMode()` |  |  |
-| `SetAlphabeticOnly(enabled)` |  |  |
-| `SetAltArrowKeyMode(altMode)` |  |  |
-| `SetAutoFocus(autoFocus)` |  |  |
-| `SetBlinkSpeed(cursorBlinkSpeedSec)` |  |  |
-| `SetCountInvisibleLetters(countInvisibleLetters)` |  |  |
-| `SetCursorPosition(cursorPosition)` |  |  |
-| `SetEnabled(enabled)` |  |  |
-| `SetFocus()` |  |  |
-| `SetFont(fontFile, height, flags)` | success |  |
-| `SetFontObject(font)` |  |  |
-| `SetHighlightColor(colorR, colorG, colorB, [a])` |  |  |
-| `SetHistoryLines(numHistoryLines)` |  |  |
-| `SetIndentedWordWrap(isIndented)` |  |  |
-| `SetJustifyH(justifyH)` |  |  |
-| `SetJustifyV(justifyV)` |  |  |
-| `SetMaxBytes(maxBytes)` |  |  |
-| `SetMaxLetters(maxLetters)` |  |  |
-| `SetMultiLine(multiline)` |  |  |
-| `SetNumber(number)` |  |  |
-| `SetNumeric(isNumeric)` |  |  |
-| `SetNumericFullRange(isNumeric)` |  |  |
-| `SetPassword(isPassword)` |  |  |
-| `SetSecureText(isSecure)` |  |  |
-| `SetSecurityDisablePaste()` |  |  |
-| `SetSecurityDisableSetText()` |  |  |
-| `SetShadowColor(colorR, colorG, colorB, [a])` |  |  |
-| `SetShadowOffset(offsetX, offsetY)` |  |  |
-| `SetSpacing(fontHeight)` |  |  |
-| `SetText(text)` |  |  |
-| `SetTextColor(colorR, colorG, colorB, [a])` |  |  |
-| `SetTextInsets(left, right, top, bottom)` |  |  |
-| `SetVisibleTextByteLimit(maxVisibleBytes)` |  |  |
-| `ToggleInputLanguage()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AddHistoryLine(text)` |  | ✅ | ✅ |  |
+| `ClearFocus()` |  | ✅ | ✅ |  |
+| `ClearHighlightText()` |  | ✅ | ✅ |  |
+| `ClearHistory()` |  | ✅ | ✅ |  |
+| `Disable()` |  | ✅ | ✅ |  |
+| `Enable()` |  | ✅ | ✅ |  |
+| `GetAltArrowKeyMode()` | altMode | ✅ | ✅ |  |
+| `GetBlinkSpeed()` | cursorBlinkSpeedSec | ✅ | ✅ |  |
+| `GetCursorPosition()` | cursorPosition | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Cursor, Enum.SecretAspect.Text |
+| `GetDisplayText()` | displayText | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `GetFont()` | name, fontHeight, flags | ✅ | ✅ |  |
+| `GetFontObject()` | font | ✅ | ✅ |  |
+| `GetHighlightColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetHistoryLines()` | numHistoryLines | ✅ | ✅ |  |
+| `GetIndentedWordWrap()` | isIndented | ✅ | ✅ |  |
+| `GetInputLanguage()` | language | ✅ | ✅ |  |
+| `GetJustifyH()` | justifyH | ✅ | ✅ |  |
+| `GetJustifyV()` | justifyV | ✅ | ✅ |  |
+| `GetMaxBytes()` | maxBytes | ✅ | ✅ |  |
+| `GetMaxLetters()` | maxLetters | ✅ | ✅ |  |
+| `GetNumLetters()` | numLetters | ✅ | ✅ |  |
+| `GetNumLines()` | lines | ✅ | ✅ |  |
+| `GetNumber()` | number | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `GetShadowColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetShadowOffset()` | offsetX, offsetY | ✅ | ✅ |  |
+| `GetSpacing()` | fontHeight | ✅ | ✅ |  |
+| `GetText()` | text | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `GetTextColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetTextInsets()` | left, right, top, bottom | ✅ | ✅ |  |
+| `GetUTF8CursorPosition()` | cursorPosition | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Cursor, Enum.SecretAspect.Text |
+| `GetVisibleTextByteLimit()` | maxVisibleBytes | ✅ | ✅ |  |
+| `HasFocus()` | hasFocus | ✅ | ✅ |  |
+| `HasText()` | hasText | ✅ | ✅ |  |
+| `HighlightText(start, stop)` |  | ✅ | ✅ |  |
+| `Insert(text)` |  | ✅ | ✅ |  |
+| `IsAlphabeticOnly()` | enabled | ✅ | ✅ |  |
+| `IsAutoFocus()` | autoFocus | ✅ | ✅ |  |
+| `IsCountInvisibleLetters()` | countInvisibleLetters | ✅ | ✅ |  |
+| `IsEnabled()` | isEnabled | ✅ | ✅ |  |
+| `IsInIMECompositionMode()` | isInIMECompositionMode | ✅ | ✅ |  |
+| `IsMultiLine()` | multiline | ✅ | ✅ |  |
+| `IsNumeric()` | isNumeric | ✅ | ✅ |  |
+| `IsNumericFullRange()` | isNumeric | ✅ | ✅ |  |
+| `IsPassword()` | isPassword | ✅ | ✅ |  |
+| `IsSecureText()` | isSecure | ✅ | ✅ | secret for aspect: Enum.SecretAspect.SecureText |
+| `ResetInputMode()` |  | ✅ | ✅ |  |
+| `SetAlphabeticOnly(enabled)` |  | ✅ | ✅ |  |
+| `SetAltArrowKeyMode(altMode)` |  | ✅ | ✅ |  |
+| `SetAutoFocus(autoFocus)` |  | ✅ | ✅ |  |
+| `SetBlinkSpeed(cursorBlinkSpeedSec)` |  | ✅ | ✅ |  |
+| `SetCountInvisibleLetters(countInvisibleLetters)` |  | ✅ | ✅ |  |
+| `SetCursorPosition(cursorPosition)` |  | ✅ | ✅ |  |
+| `SetEnabled(enabled)` |  | ✅ | ✅ |  |
+| `SetFocus()` |  | ✅ | ✅ |  |
+| `SetFont(fontFile, height, flags)` | success | ✅ | ✅ |  |
+| `SetFontObject(font)` |  | ✅ | ✅ |  |
+| `SetHighlightColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
+| `SetHistoryLines(numHistoryLines)` |  | ✅ | ✅ |  |
+| `SetIndentedWordWrap(isIndented)` |  | ✅ | ✅ |  |
+| `SetJustifyH(justifyH)` |  | ✅ | ✅ |  |
+| `SetJustifyV(justifyV)` |  | ✅ | ✅ |  |
+| `SetMaxBytes(maxBytes)` |  | ✅ | ✅ |  |
+| `SetMaxLetters(maxLetters)` |  | ✅ | ✅ |  |
+| `SetMultiLine(multiline)` |  | ✅ | ✅ |  |
+| `SetNumber(number)` |  | ✅ | ✅ |  |
+| `SetNumeric(isNumeric)` |  | ✅ | ✅ |  |
+| `SetNumericFullRange(isNumeric)` |  | ✅ | ✅ |  |
+| `SetPassword(isPassword)` |  | ✅ | ✅ |  |
+| `SetSecureText(isSecure)` |  | ✅ | ✅ |  |
+| `SetSecurityDisablePaste()` |  | ✅ | ✅ |  |
+| `SetSecurityDisableSetText()` |  | ✅ | ✅ |  |
+| `SetShadowColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
+| `SetShadowOffset(offsetX, offsetY)` |  | ✅ | ✅ |  |
+| `SetSpacing(fontHeight)` |  | ✅ | ✅ |  |
+| `SetText(text)` |  | ✅ | ✅ |  |
+| `SetTextColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
+| `SetTextInsets(left, right, top, bottom)` |  | ✅ | ✅ |  |
+| `SetVisibleTextByteLimit(maxVisibleBytes)` |  | ✅ | ✅ |  |
+| `ToggleInputLanguage()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

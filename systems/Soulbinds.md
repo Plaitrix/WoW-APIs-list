@@ -1,51 +1,53 @@
 # Soulbinds (`C_Soulbinds`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Soulbinds.ActivateSoulbind(soulbindID)` |  |  |
-| `C_Soulbinds.CanActivateSoulbind(soulbindID)` | result, errorDescription |  |
-| `C_Soulbinds.CanModifySoulbind()` | result |  |
-| `C_Soulbinds.CanResetConduitsInSoulbind(soulbindID)` | result, errorDescription |  |
-| `C_Soulbinds.CanSwitchActiveSoulbindTreeBranch()` | result |  |
-| `C_Soulbinds.CloseUI()` |  |  |
-| `C_Soulbinds.CommitPendingConduitsInSoulbind(soulbindID)` |  |  |
-| `C_Soulbinds.FindNodeIDActuallyInstalled(soulbindID, conduitID)` | nodeID |  |
-| `C_Soulbinds.FindNodeIDAppearingInstalled(soulbindID, conduitID)` | nodeID |  |
-| `C_Soulbinds.FindNodeIDPendingInstall(soulbindID, conduitID)` | nodeID |  |
-| `C_Soulbinds.FindNodeIDPendingUninstall(soulbindID, conduitID)` | nodeID |  |
-| `C_Soulbinds.GetActiveSoulbindID()` | soulbindID |  |
-| `C_Soulbinds.GetConduitCollection(conduitType)` | collectionData |  |
-| `C_Soulbinds.GetConduitCollectionCount()` | count |  |
-| `C_Soulbinds.GetConduitCollectionData(conduitID)` | collectionData |  |
-| `C_Soulbinds.GetConduitCollectionDataAtCursor()` | collectionData |  |
-| `C_Soulbinds.GetConduitCollectionDataByVirtualID(virtualID)` | collectionData |  |
-| `C_Soulbinds.GetConduitDisplayed(nodeID)` | conduitID |  |
-| `C_Soulbinds.GetConduitHyperlink(conduitID, rank)` | link |  |
-| `C_Soulbinds.GetConduitIDPendingInstall(nodeID)` | conduitID |  |
-| `C_Soulbinds.GetConduitQuality(conduitID, rank)` | quality |  |
-| `C_Soulbinds.GetConduitRank(conduitID)` | conduitRank |  |
-| `C_Soulbinds.GetConduitSpellID(conduitID, conduitRank)` | spellID |  |
-| `C_Soulbinds.GetInstalledConduitID(nodeID)` | conduitID |  |
-| `C_Soulbinds.GetNode(nodeID)` | node |  |
-| `C_Soulbinds.GetSoulbindData(soulbindID)` | data |  |
-| `C_Soulbinds.GetSpecsAssignedToSoulbind(soulbindID)` | specIDs |  |
-| `C_Soulbinds.GetTree(treeID)` | tree |  |
-| `C_Soulbinds.HasAnyInstalledConduitInSoulbind(soulbindID)` | result |  |
-| `C_Soulbinds.HasAnyPendingConduits()` | result |  |
-| `C_Soulbinds.HasPendingConduitsInSoulbind(soulbindID)` | result |  |
-| `C_Soulbinds.IsConduitInstalled(nodeID)` | result |  |
-| `C_Soulbinds.IsConduitInstalledInSoulbind(soulbindID, conduitID)` | result |  |
-| `C_Soulbinds.IsItemConduitByItemInfo(itemInfo)` | result |  |
-| `C_Soulbinds.IsNodePendingModify(nodeID)` | result |  |
-| `C_Soulbinds.IsUnselectedConduitPendingInSoulbind(soulbindID)` | result |  |
-| `C_Soulbinds.ModifyNode(nodeID, conduitID, type)` |  |  |
-| `C_Soulbinds.SelectNode(nodeID)` |  |  |
-| `C_Soulbinds.UnmodifyNode(nodeID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Soulbinds.ActivateSoulbind(soulbindID)` |  | ✅ | ✅ |  |
+| `C_Soulbinds.CanActivateSoulbind(soulbindID)` | result, errorDescription | ✅ | ✅ |  |
+| `C_Soulbinds.CanModifySoulbind()` | result | ✅ | ✅ |  |
+| `C_Soulbinds.CanResetConduitsInSoulbind(soulbindID)` | result, errorDescription | ✅ | ✅ |  |
+| `C_Soulbinds.CanSwitchActiveSoulbindTreeBranch()` | result | ✅ | ✅ |  |
+| `C_Soulbinds.CloseUI()` |  | ✅ | ✅ |  |
+| `C_Soulbinds.CommitPendingConduitsInSoulbind(soulbindID)` |  | ✅ | ✅ |  |
+| `C_Soulbinds.FindNodeIDActuallyInstalled(soulbindID, conduitID)` | nodeID | ✅ | ✅ |  |
+| `C_Soulbinds.FindNodeIDAppearingInstalled(soulbindID, conduitID)` | nodeID | ✅ | ✅ |  |
+| `C_Soulbinds.FindNodeIDPendingInstall(soulbindID, conduitID)` | nodeID | ✅ | ✅ |  |
+| `C_Soulbinds.FindNodeIDPendingUninstall(soulbindID, conduitID)` | nodeID | ✅ | ✅ |  |
+| `C_Soulbinds.GetActiveSoulbindID()` | soulbindID | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitCollection(conduitType)` | collectionData | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitCollectionCount()` | count | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitCollectionData(conduitID)` | collectionData | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitCollectionDataAtCursor()` | collectionData | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitCollectionDataByVirtualID(virtualID)` | collectionData | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitDisplayed(nodeID)` | conduitID | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitHyperlink(conduitID, rank)` | link | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitIDPendingInstall(nodeID)` | conduitID | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitQuality(conduitID, rank)` | quality | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitRank(conduitID)` | conduitRank | ✅ | ✅ |  |
+| `C_Soulbinds.GetConduitSpellID(conduitID, conduitRank)` | spellID | ✅ | ✅ |  |
+| `C_Soulbinds.GetInstalledConduitID(nodeID)` | conduitID | ✅ | ✅ |  |
+| `C_Soulbinds.GetNode(nodeID)` | node | ✅ | ✅ |  |
+| `C_Soulbinds.GetSoulbindData(soulbindID)` | data | ✅ | ✅ |  |
+| `C_Soulbinds.GetSpecsAssignedToSoulbind(soulbindID)` | specIDs | ✅ | ✅ |  |
+| `C_Soulbinds.GetTree(treeID)` | tree | ✅ | ✅ |  |
+| `C_Soulbinds.HasAnyInstalledConduitInSoulbind(soulbindID)` | result | ✅ | ✅ |  |
+| `C_Soulbinds.HasAnyPendingConduits()` | result | ✅ | ✅ |  |
+| `C_Soulbinds.HasPendingConduitsInSoulbind(soulbindID)` | result | ✅ | ✅ |  |
+| `C_Soulbinds.IsConduitInstalled(nodeID)` | result | ✅ | ✅ |  |
+| `C_Soulbinds.IsConduitInstalledInSoulbind(soulbindID, conduitID)` | result | ✅ | ✅ |  |
+| `C_Soulbinds.IsItemConduitByItemInfo(itemInfo)` | result | ✅ | ✅ |  |
+| `C_Soulbinds.IsNodePendingModify(nodeID)` | result | ✅ | ✅ |  |
+| `C_Soulbinds.IsUnselectedConduitPendingInSoulbind(soulbindID)` | result | ✅ | ✅ |  |
+| `C_Soulbinds.ModifyNode(nodeID, conduitID, type)` |  | ✅ | ✅ |  |
+| `C_Soulbinds.SelectNode(nodeID)` |  | ✅ | ✅ |  |
+| `C_Soulbinds.UnmodifyNode(nodeID)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -278,21 +280,21 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `SOULBIND_ACTIVATED` | soulbindID |  |
-| `SOULBIND_CONDUIT_COLLECTION_CLEARED` |  |  |
-| `SOULBIND_CONDUIT_COLLECTION_REMOVED` | conduitID |  |
-| `SOULBIND_CONDUIT_COLLECTION_UPDATED` | collectionData |  |
-| `SOULBIND_CONDUIT_INSTALLED` | nodeID, data |  |
-| `SOULBIND_CONDUIT_UNINSTALLED` | nodeID, data |  |
-| `SOULBIND_FORGE_INTERACTION_ENDED` |  |  |
-| `SOULBIND_FORGE_INTERACTION_STARTED` |  |  |
-| `SOULBIND_NODE_LEARNED` | nodeID |  |
-| `SOULBIND_NODE_UNLEARNED` | nodeID |  |
-| `SOULBIND_NODE_UPDATED` | nodeID |  |
-| `SOULBIND_PATH_CHANGED` |  |  |
-| `SOULBIND_PENDING_CONDUIT_CHANGED` | nodeID, conduitID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `SOULBIND_ACTIVATED` | soulbindID | ✅ | ✅ |  |
+| `SOULBIND_CONDUIT_COLLECTION_CLEARED` |  | ✅ | ✅ |  |
+| `SOULBIND_CONDUIT_COLLECTION_REMOVED` | conduitID | ✅ | ✅ |  |
+| `SOULBIND_CONDUIT_COLLECTION_UPDATED` | collectionData | ✅ | ✅ |  |
+| `SOULBIND_CONDUIT_INSTALLED` | nodeID, data | ✅ | ✅ |  |
+| `SOULBIND_CONDUIT_UNINSTALLED` | nodeID, data | ✅ | ✅ |  |
+| `SOULBIND_FORGE_INTERACTION_ENDED` |  | ✅ | ✅ |  |
+| `SOULBIND_FORGE_INTERACTION_STARTED` |  | ✅ | ✅ |  |
+| `SOULBIND_NODE_LEARNED` | nodeID | ✅ | ✅ |  |
+| `SOULBIND_NODE_UNLEARNED` | nodeID | ✅ | ✅ |  |
+| `SOULBIND_NODE_UPDATED` | nodeID | ✅ | ✅ |  |
+| `SOULBIND_PATH_CHANGED` |  | ✅ | ✅ |  |
+| `SOULBIND_PENDING_CONDUIT_CHANGED` | nodeID, conduitID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

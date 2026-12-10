@@ -1,66 +1,68 @@
 # PartyInfo (`C_PartyInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PartyInfo.AllowedToDoPartyConversion(toRaid)` | allowed |  |
-| `C_PartyInfo.CanFormCrossFactionParties()` | canFormCrossFactionParties |  |
-| `C_PartyInfo.CanInvite()` | allowedToInvite |  |
-| `C_PartyInfo.CanPromoteToLeader()` | success |  |
-| `C_PartyInfo.CanStartInstanceAbandonVote()` | canStart |  |
-| `C_PartyInfo.ChallengeModeRestrictionsActive()` | restrictionsActive |  |
-| `C_PartyInfo.ConfirmConvertToRaid()` |  | restricted |
-| `C_PartyInfo.ConfirmInviteTravelPass(targetName, targetGUID)` |  |  |
-| `C_PartyInfo.ConfirmInviteUnit(targetName)` |  |  |
-| `C_PartyInfo.ConfirmLeaveParty([category])` |  |  |
-| `C_PartyInfo.ConfirmReadyCheck(isReady)` |  | restricted |
-| `C_PartyInfo.ConfirmRequestInviteFromUnit(targetName, [tank], [healer], [dps])` |  |  |
-| `C_PartyInfo.ConvertToParty()` |  | restricted |
-| `C_PartyInfo.ConvertToRaid()` |  | restricted |
-| `C_PartyInfo.DelveTeleportOut()` |  |  |
-| `C_PartyInfo.DemoteAssistant(name, [exactNameMatch])` |  | restricted |
-| `C_PartyInfo.DoCountdown(seconds)` | success | restricted |
-| `C_PartyInfo.DoReadyCheck()` |  | restricted |
-| `C_PartyInfo.GetActiveCategories()` | categories |  |
-| `C_PartyInfo.GetAvailableLootMethods()` | methods |  |
-| `C_PartyInfo.GetInstanceAbandonShutdownTime()` | durationSeconds, timeLeftSeconds |  |
-| `C_PartyInfo.GetInstanceAbandonVoteCooldownTime()` | durationSeconds, timeLeftSeconds |  |
-| `C_PartyInfo.GetInstanceAbandonVoteRequirements()` | votesRequired, keystoneOwnerVoteWeight |  |
-| `C_PartyInfo.GetInstanceAbandonVoteResponse()` | response |  |
-| `C_PartyInfo.GetInstanceAbandonVoteTime()` | durationSeconds, timeLeftSeconds |  |
-| `C_PartyInfo.GetInviteConfirmationInvalidQueues(inviteGUID)` | invalidQueues |  |
-| `C_PartyInfo.GetInviteReferralInfo(inviteGUID)` | outReferredByGuid, outReferredByName, outRelationType, outIsQuickJoin, outClubId |  |
-| `C_PartyInfo.GetLootMethod()` | method, masterLootPartyID, masterLooterRaidID |  |
-| `C_PartyInfo.GetLootMethodStyle()` | methodStyle |  |
-| `C_PartyInfo.GetMinItemLevel(avgItemLevelCategory)` | minItemLevel, playerNameWithLowestItemLevel |  |
-| `C_PartyInfo.GetMinLevel([category])` | minLevel |  |
-| `C_PartyInfo.GetNumInstanceAbandonGroupVoteResponses()` | count |  |
-| `C_PartyInfo.GetRestrictPings()` | restrictTo |  |
-| `C_PartyInfo.InviteUnit(targetName)` |  |  |
-| `C_PartyInfo.IsChallengeModeActive()` | active |  |
-| `C_PartyInfo.IsChallengeModeKeystoneOwner()` | isKeystoneOwner |  |
-| `C_PartyInfo.IsCrossFactionParty([category])` | isCrossFactionParty |  |
-| `C_PartyInfo.IsDelveComplete()` | isDelveComplete |  |
-| `C_PartyInfo.IsDelveInProgress()` | isDelveComplete |  |
-| `C_PartyInfo.IsGUIDInGroup(guid, [category])` | isInGroup |  |
-| `C_PartyInfo.IsLootMethodAvailable(method)` | available |  |
-| `C_PartyInfo.IsPartyFull([category])` | isFull |  |
-| `C_PartyInfo.IsPartyInJailersTower()` | isPartyInJailersTower |  |
-| `C_PartyInfo.IsPartyWalkIn()` | isPartyWalkIn |  |
-| `C_PartyInfo.LeaveParty([category])` |  |  |
-| `C_PartyInfo.PromoteToAssistant(name, [exactNameMatch])` |  | restricted |
-| `C_PartyInfo.PromoteToLeader(name, [exactNameMatch])` |  | restricted |
-| `C_PartyInfo.RequestInviteFromUnit(targetName, [tank], [healer], [dps])` |  |  |
-| `C_PartyInfo.SetEveryoneIsAssistant(isAssistant)` | updated | restricted |
-| `C_PartyInfo.SetInstanceAbandonVoteResponse(response)` |  | restricted |
-| `C_PartyInfo.SetLootMethod(method, [lootMaster])` | success | restricted |
-| `C_PartyInfo.SetRestrictPings(restrictTo)` |  | restricted |
-| `C_PartyInfo.StartInstanceAbandonVote()` |  | restricted |
-| `C_PartyInfo.UninviteUnit(name, [reason], [exactNameMatch])` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PartyInfo.AllowedToDoPartyConversion(toRaid)` | allowed | ✅ | ✅ |  |
+| `C_PartyInfo.CanFormCrossFactionParties()` | canFormCrossFactionParties | ✅ | ✅ |  |
+| `C_PartyInfo.CanInvite()` | allowedToInvite | ✅ | ✅ |  |
+| `C_PartyInfo.CanPromoteToLeader()` | success | ✅ | ❌ |  |
+| `C_PartyInfo.CanStartInstanceAbandonVote()` | canStart | ✅ | ✅ |  |
+| `C_PartyInfo.ChallengeModeRestrictionsActive()` | restrictionsActive | ✅ | ✅ |  |
+| `C_PartyInfo.ConfirmConvertToRaid()` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.ConfirmInviteTravelPass(targetName, targetGUID)` |  | ✅ | ✅ |  |
+| `C_PartyInfo.ConfirmInviteUnit(targetName)` |  | ✅ | ✅ |  |
+| `C_PartyInfo.ConfirmLeaveParty([category])` |  | ✅ | ✅ |  |
+| `C_PartyInfo.ConfirmReadyCheck(isReady)` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.ConfirmRequestInviteFromUnit(targetName, [tank], [healer], [dps])` |  | ✅ | ✅ |  |
+| `C_PartyInfo.ConvertToParty()` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.ConvertToRaid()` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.DelveTeleportOut()` |  | ✅ | ✅ |  |
+| `C_PartyInfo.DemoteAssistant(name, [exactNameMatch])` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.DoCountdown(seconds)` | success | ✅ | ✅ | restricted |
+| `C_PartyInfo.DoReadyCheck()` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.GetActiveCategories()` | categories | ✅ | ✅ |  |
+| `C_PartyInfo.GetAvailableLootMethods()` | methods | ✅ | ✅ |  |
+| `C_PartyInfo.GetInstanceAbandonShutdownTime()` | durationSeconds, timeLeftSeconds | ✅ | ✅ |  |
+| `C_PartyInfo.GetInstanceAbandonVoteCooldownTime()` | durationSeconds, timeLeftSeconds | ✅ | ✅ |  |
+| `C_PartyInfo.GetInstanceAbandonVoteRequirements()` | votesRequired, keystoneOwnerVoteWeight | ✅ | ✅ |  |
+| `C_PartyInfo.GetInstanceAbandonVoteResponse()` | response | ✅ | ✅ |  |
+| `C_PartyInfo.GetInstanceAbandonVoteTime()` | durationSeconds, timeLeftSeconds | ✅ | ✅ |  |
+| `C_PartyInfo.GetInviteConfirmationInvalidQueues(inviteGUID)` | invalidQueues | ✅ | ✅ |  |
+| `C_PartyInfo.GetInviteReferralInfo(inviteGUID)` | outReferredByGuid, outReferredByName, outRelationType, outIsQuickJoin, outClubId | ✅ | ✅ |  |
+| `C_PartyInfo.GetLootMethod()` | method, masterLootPartyID, masterLooterRaidID | ✅ | ✅ |  |
+| `C_PartyInfo.GetLootMethodStyle()` | methodStyle | ✅ | ✅ |  |
+| `C_PartyInfo.GetMinItemLevel(avgItemLevelCategory)` | minItemLevel, playerNameWithLowestItemLevel | ✅ | ✅ |  |
+| `C_PartyInfo.GetMinLevel([category])` | minLevel | ✅ | ✅ |  |
+| `C_PartyInfo.GetNumInstanceAbandonGroupVoteResponses()` | count | ✅ | ✅ |  |
+| `C_PartyInfo.GetRestrictPings()` | restrictTo | ✅ | ✅ |  |
+| `C_PartyInfo.InviteUnit(targetName)` |  | ✅ | ✅ |  |
+| `C_PartyInfo.IsChallengeModeActive()` | active | ✅ | ✅ |  |
+| `C_PartyInfo.IsChallengeModeKeystoneOwner()` | isKeystoneOwner | ✅ | ✅ |  |
+| `C_PartyInfo.IsCrossFactionParty([category])` | isCrossFactionParty | ✅ | ✅ |  |
+| `C_PartyInfo.IsDelveComplete()` | isDelveComplete | ✅ | ✅ |  |
+| `C_PartyInfo.IsDelveInProgress()` | isDelveComplete | ✅ | ✅ |  |
+| `C_PartyInfo.IsGUIDInGroup(guid, [category])` | isInGroup | ✅ | ✅ |  |
+| `C_PartyInfo.IsLootMethodAvailable(method)` | available | ✅ | ✅ |  |
+| `C_PartyInfo.IsPartyFull([category])` | isFull | ✅ | ✅ |  |
+| `C_PartyInfo.IsPartyInJailersTower()` | isPartyInJailersTower | ✅ | ✅ |  |
+| `C_PartyInfo.IsPartyWalkIn()` | isPartyWalkIn | ✅ | ✅ |  |
+| `C_PartyInfo.LeaveParty([category])` |  | ✅ | ✅ |  |
+| `C_PartyInfo.PromoteToAssistant(name, [exactNameMatch])` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.PromoteToLeader(name, [exactNameMatch])` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.RequestInviteFromUnit(targetName, [tank], [healer], [dps])` |  | ✅ | ✅ |  |
+| `C_PartyInfo.SetEveryoneIsAssistant(isAssistant)` | updated | ✅ | ✅ | restricted |
+| `C_PartyInfo.SetInstanceAbandonVoteResponse(response)` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.SetLootMethod(method, [lootMaster])` | success | ✅ | ✅ | restricted |
+| `C_PartyInfo.SetRestrictPings(restrictTo)` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.StartInstanceAbandonVote()` |  | ✅ | ✅ | restricted |
+| `C_PartyInfo.UninviteUnit(name, [reason], [exactNameMatch])` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -84,6 +86,7 @@ C_PartyInfo.CanInvite() -> allowedToInvite: bool
 ```lua
 C_PartyInfo.CanPromoteToLeader() -> success: bool
 ```
+Not in Forever.
 
 #### C_PartyInfo.CanStartInstanceAbandonVote
 > Returns whether it's possible to start a vote at this time
@@ -384,40 +387,40 @@ Flags: restricted, secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `BNET_REQUEST_INVITE_CONFIRMATION` | gameAccountID, questSessionActive, tank, healer, dps |  |
-| `CONVERT_TO_RAID_CONFIRMATION` |  |  |
-| `ENTERED_DIFFERENT_INSTANCE_FROM_PARTY` |  |  |
-| `GROUP_FORMED` | category, partyGUID |  |
-| `GROUP_INVITE_CONFIRMATION` |  |  |
-| `GROUP_JOINED` | category, partyGUID |  |
-| `GROUP_LEFT` | category, partyGUID |  |
-| `GROUP_ROSTER_UPDATE` |  | unique |
-| `INSTANCE_ABANDON_VOTE_FINISHED` | votePassed |  |
-| `INSTANCE_ABANDON_VOTE_STARTED` |  |  |
-| `INSTANCE_ABANDON_VOTE_UPDATED` |  |  |
-| `INSTANCE_BOOT_START` |  |  |
-| `INSTANCE_BOOT_STOP` |  |  |
-| `INSTANCE_GROUP_SIZE_CHANGED` |  |  |
-| `INVITE_TO_PARTY_CONFIRMATION` | targetName, willConvertToRaid, questSessionActive |  |
-| `INVITE_TRAVEL_PASS_CONFIRMATION` | targetName, targetGUID, willConvertToRaid, questSessionActive |  |
-| `LEAVE_PARTY_CONFIRMATION` | reason |  |
-| `PARTY_INVITE_CANCEL` |  |  |
-| `PARTY_INVITE_REQUEST` | name, isTank, isHealer, isDamage, isNativeRealm, isCrossShard, allowMultipleRoles, inviterGUID, questSessionActive |  |
-| `PARTY_LEADER_CHANGED` |  | unique |
-| `PARTY_LFG_RESTRICTED` |  |  |
-| `PARTY_LOOT_METHOD_CHANGED` |  | unique |
-| `PARTY_MEMBER_DISABLE` | unitTarget |  |
-| `PARTY_MEMBER_ENABLE` | unitTarget |  |
-| `PLAYER_DIFFICULTY_CHANGED` |  |  |
-| `PLAYER_ROLES_ASSIGNED` |  | unique |
-| `RAID_ROSTER_UPDATE` |  |  |
-| `READY_CHECK` | initiatorName, readyCheckTimeLeft | secret in chat lockdown |
-| `READY_CHECK_CONFIRM` | unitTarget, isReady |  |
-| `READY_CHECK_FINISHED` | preempted |  |
-| `REQUEST_INVITE_CONFIRMATION` | targetName, partyLevelLink, questSessionActive, tank, healer, dps |  |
-| `VOTE_KICK_REASON_NEEDED` | name, resultGUID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `BNET_REQUEST_INVITE_CONFIRMATION` | gameAccountID, questSessionActive, tank, healer, dps | ✅ | ✅ |  |
+| `CONVERT_TO_RAID_CONFIRMATION` |  | ✅ | ✅ |  |
+| `ENTERED_DIFFERENT_INSTANCE_FROM_PARTY` |  | ✅ | ✅ |  |
+| `GROUP_FORMED` | category, partyGUID | ✅ | ✅ |  |
+| `GROUP_INVITE_CONFIRMATION` |  | ✅ | ✅ |  |
+| `GROUP_JOINED` | category, partyGUID | ✅ | ✅ |  |
+| `GROUP_LEFT` | category, partyGUID | ✅ | ✅ |  |
+| `GROUP_ROSTER_UPDATE` |  | ✅ | ✅ | unique |
+| `INSTANCE_ABANDON_VOTE_FINISHED` | votePassed | ✅ | ✅ |  |
+| `INSTANCE_ABANDON_VOTE_STARTED` |  | ✅ | ✅ |  |
+| `INSTANCE_ABANDON_VOTE_UPDATED` |  | ✅ | ✅ |  |
+| `INSTANCE_BOOT_START` |  | ✅ | ✅ |  |
+| `INSTANCE_BOOT_STOP` |  | ✅ | ✅ |  |
+| `INSTANCE_GROUP_SIZE_CHANGED` |  | ✅ | ✅ |  |
+| `INVITE_TO_PARTY_CONFIRMATION` | targetName, willConvertToRaid, questSessionActive | ✅ | ✅ |  |
+| `INVITE_TRAVEL_PASS_CONFIRMATION` | targetName, targetGUID, willConvertToRaid, questSessionActive | ✅ | ✅ |  |
+| `LEAVE_PARTY_CONFIRMATION` | reason | ✅ | ✅ |  |
+| `PARTY_INVITE_CANCEL` |  | ✅ | ✅ |  |
+| `PARTY_INVITE_REQUEST` | name, isTank, isHealer, isDamage, isNativeRealm, isCrossShard, allowMultipleRoles, inviterGUID, questSessionActive | ✅ | ✅ |  |
+| `PARTY_LEADER_CHANGED` |  | ✅ | ✅ | unique |
+| `PARTY_LFG_RESTRICTED` |  | ✅ | ✅ |  |
+| `PARTY_LOOT_METHOD_CHANGED` |  | ✅ | ✅ | unique |
+| `PARTY_MEMBER_DISABLE` | unitTarget | ✅ | ✅ |  |
+| `PARTY_MEMBER_ENABLE` | unitTarget | ✅ | ✅ |  |
+| `PLAYER_DIFFICULTY_CHANGED` |  | ✅ | ✅ |  |
+| `PLAYER_ROLES_ASSIGNED` |  | ✅ | ✅ | unique |
+| `RAID_ROSTER_UPDATE` |  | ✅ | ✅ |  |
+| `READY_CHECK` | initiatorName, readyCheckTimeLeft | ✅ | ✅ | secret in chat lockdown |
+| `READY_CHECK_CONFIRM` | unitTarget, isReady | ✅ | ✅ |  |
+| `READY_CHECK_FINISHED` | preempted | ✅ | ✅ |  |
+| `REQUEST_INVITE_CONFIRMATION` | targetName, partyLevelLink, questSessionActive, tank, healer, dps | ✅ | ✅ |  |
+| `VOTE_KICK_REASON_NEEDED` | name, resultGUID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

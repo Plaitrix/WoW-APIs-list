@@ -1,24 +1,26 @@
 # EditModeManager (`C_EditMode`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_EditMode.ConvertLayoutInfoToString(layoutInfo)` | layoutInfoAsString |  |
-| `C_EditMode.ConvertStringToLayoutInfo(layoutInfoAsString)` | layoutInfo |  |
-| `C_EditMode.GetAccountSettings()` | accountSettings |  |
-| `C_EditMode.GetEditModeDefaultLayout()` | defaultLayout |  |
-| `C_EditMode.GetLayouts()` | layoutInfo |  |
-| `C_EditMode.IsValidLayoutName(name)` | isApproved |  |
-| `C_EditMode.OnEditModeExit()` |  |  |
-| `C_EditMode.OnLayoutAdded(addedLayoutIndex, activateNewLayout, isLayoutImported)` |  |  |
-| `C_EditMode.OnLayoutDeleted(deletedLayoutIndex)` |  |  |
-| `C_EditMode.SaveLayouts(saveInfo)` |  |  |
-| `C_EditMode.SetAccountSetting(setting, value)` |  |  |
-| `C_EditMode.SetActiveLayout(activeLayout)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_EditMode.ConvertLayoutInfoToString(layoutInfo)` | layoutInfoAsString | ✅ | ✅ |  |
+| `C_EditMode.ConvertStringToLayoutInfo(layoutInfoAsString)` | layoutInfo | ✅ | ✅ |  |
+| `C_EditMode.GetAccountSettings()` | accountSettings | ✅ | ✅ |  |
+| `C_EditMode.GetEditModeDefaultLayout()` | defaultLayout | ✅ | ✅ |  |
+| `C_EditMode.GetLayouts()` | layoutInfo | ✅ | ✅ |  |
+| `C_EditMode.IsValidLayoutName(name)` | isApproved | ✅ | ✅ |  |
+| `C_EditMode.OnEditModeExit()` |  | ✅ | ✅ |  |
+| `C_EditMode.OnLayoutAdded(addedLayoutIndex, activateNewLayout, isLayoutImported)` |  | ✅ | ✅ |  |
+| `C_EditMode.OnLayoutDeleted(deletedLayoutIndex)` |  | ✅ | ✅ |  |
+| `C_EditMode.SaveLayouts(saveInfo)` |  | ✅ | ✅ |  |
+| `C_EditMode.SetAccountSetting(setting, value)` |  | ✅ | ✅ |  |
+| `C_EditMode.SetActiveLayout(activeLayout)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -92,9 +94,9 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `EDIT_MODE_LAYOUTS_UPDATED` | layoutInfo, reconcileLayouts |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `EDIT_MODE_LAYOUTS_UPDATED` | layoutInfo, reconcileLayouts | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,50 +1,52 @@
 # UnitAuras (`C_UnitAuras`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_UnitAuras.AddAuraSound(trigger, sound)` | auraSoundID | restricted |
-| `C_UnitAuras.AddBlockedAura(unit, auraInstanceID)` |  |  |
-| `C_UnitAuras.AddPrivateAuraAnchor(args)` | anchorID |  |
-| `C_UnitAuras.AuraIsBigDefensive(spellID)` | isBigDefensive | secret args ok |
-| `C_UnitAuras.AuraIsPrivate(spellID)` | isPrivate | secret args ok |
-| `C_UnitAuras.CancelAuraByInstanceID(unit, auraInstanceID)` |  | restricted |
-| `C_UnitAuras.ClearBlockedAuras(unit)` |  |  |
-| `C_UnitAuras.DoesAuraHaveExpirationTime(auraInstanceUnit, auraInstanceID)` | hasExpirationTime | secret when aura restricted |
-| `C_UnitAuras.GetAuraApplicationDisplayCount(auraInstanceUnit, auraInstanceID, minDisplayCount, [maxDisplayCount])` | count | secret when aura restricted |
-| `C_UnitAuras.GetAuraBaseDuration(auraInstanceUnit, auraInstanceID, [spellID])` | newDuration | secret args ok, secret when aura restricted |
-| `C_UnitAuras.GetAuraCasterGUID(auraInstanceUnit, auraInstanceID)` | casterGUID | secret args ok, secret when aura restricted |
-| `C_UnitAuras.GetAuraDataByAuraInstanceID(unit, auraInstanceID)` | aura | secret when aura restricted |
-| `C_UnitAuras.GetAuraDataByIndex(unit, index, [filter])` | aura | secret when aura restricted |
-| `C_UnitAuras.GetAuraDataBySlot(unit, slot)` | aura | secret when aura restricted |
-| `C_UnitAuras.GetAuraDataBySpellName(unit, spellName, [filter])` | aura | secret when aura restricted |
-| `C_UnitAuras.GetAuraDispelTypeColor(auraInstanceUnit, auraInstanceID, curve)` | dispelTypeColor | secret when aura restricted |
-| `C_UnitAuras.GetAuraDuration(auraInstanceUnit, auraInstanceID)` | duration |  |
-| `C_UnitAuras.GetAuraSlots(unit, [filter], [maxSlots], [continuationToken])` | outContinuationToken, slots |  |
-| `C_UnitAuras.GetBuffDataByIndex(unit, index, [filter])` | aura | secret when aura restricted |
-| `C_UnitAuras.GetCooldownAuraBySpellID(spellID)` | cooldownSpellID | secret args ok |
-| `C_UnitAuras.GetDebuffDataByIndex(unit, index, [filter])` | aura | secret when aura restricted |
-| `C_UnitAuras.GetGroupBuffVisualAlerts()` | visualAlerts |  |
-| `C_UnitAuras.GetHiddenGroupBuffs()` | spellIDs |  |
-| `C_UnitAuras.GetPlayerAuraBySpellID(spellID)` | aura | secret args ok, secret when aura restricted |
-| `C_UnitAuras.GetRefreshCarryOverDuration(auraInstanceUnit, auraInstanceID, [spellID])` | newDuration | secret args ok, secret when aura restricted |
-| `C_UnitAuras.GetRefreshExtendedDuration(auraInstanceUnit, auraInstanceID, [spellID])` | newDuration | secret args ok, secret when aura restricted |
-| `C_UnitAuras.GetUnitAuraBySpellID(unit, spellID)` | aura | secret args ok, secret when aura restricted |
-| `C_UnitAuras.GetUnitAuraInstanceIDs(unit, filter, [maxCount], sortRule, sortDirection)` | auraInstanceIDs |  |
-| `C_UnitAuras.GetUnitAuras(unit, filter, [maxCount], sortRule, sortDirection)` | auras |  |
-| `C_UnitAuras.IsAuraFilteredOutByInstanceID(unit, auraInstanceID, filter)` | isFiltered |  |
-| `C_UnitAuras.RemoveAuraSound(auraSoundID)` |  |  |
-| `C_UnitAuras.RemovePrivateAuraAnchor(anchorID)` |  |  |
-| `C_UnitAuras.ResetAuraDataProvider()` |  |  |
-| `C_UnitAuras.SetGroupBuffVisualAlerts(visualAlerts)` |  | restricted |
-| `C_UnitAuras.SetHiddenGroupBuffs(spellIDs)` |  | restricted |
-| `C_UnitAuras.SetPrivateWarningTextAnchor(parent, [anchor])` |  |  |
-| `C_UnitAuras.SwitchAuraDataProvider()` |  |  |
-| `C_UnitAuras.WantsAlteredForm(unit)` | wantsAlteredForm |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_UnitAuras.AddAuraSound(trigger, sound)` | auraSoundID | ✅ | ✅ | restricted |
+| `C_UnitAuras.AddBlockedAura(unit, auraInstanceID)` |  | ✅ | ✅ |  |
+| `C_UnitAuras.AddPrivateAuraAnchor(args)` | anchorID | ✅ | ✅ |  |
+| `C_UnitAuras.AuraIsBigDefensive(spellID)` | isBigDefensive | ✅ | ✅ | secret args ok |
+| `C_UnitAuras.AuraIsPrivate(spellID)` | isPrivate | ✅ | ✅ | secret args ok |
+| `C_UnitAuras.CancelAuraByInstanceID(unit, auraInstanceID)` |  | ✅ | ✅ | restricted |
+| `C_UnitAuras.ClearBlockedAuras(unit)` |  | ✅ | ✅ |  |
+| `C_UnitAuras.DoesAuraHaveExpirationTime(auraInstanceUnit, auraInstanceID)` | hasExpirationTime | ✅ | ✅ | secret when aura restricted |
+| `C_UnitAuras.GetAuraApplicationDisplayCount(auraInstanceUnit, auraInstanceID, minDisplayCount, [maxDisplayCount])` | count | ✅ | ✅ | secret when aura restricted |
+| `C_UnitAuras.GetAuraBaseDuration(auraInstanceUnit, auraInstanceID, [spellID])` | newDuration | ✅ | ✅ | secret args ok, secret when aura restricted |
+| `C_UnitAuras.GetAuraCasterGUID(auraInstanceUnit, auraInstanceID)` | casterGUID | ✅ | ✅ | secret args ok, secret when aura restricted |
+| `C_UnitAuras.GetAuraDataByAuraInstanceID(unit, auraInstanceID)` | aura | ✅ | ✅ | secret when aura restricted |
+| `C_UnitAuras.GetAuraDataByIndex(unit, index, [filter])` | aura | ✅ | ✅ | secret when aura restricted |
+| `C_UnitAuras.GetAuraDataBySlot(unit, slot)` | aura | ✅ | ✅ | secret when aura restricted |
+| `C_UnitAuras.GetAuraDataBySpellName(unit, spellName, [filter])` | aura | ✅ | ✅ | secret when aura restricted |
+| `C_UnitAuras.GetAuraDispelTypeColor(auraInstanceUnit, auraInstanceID, curve)` | dispelTypeColor | ✅ | ✅ | secret when aura restricted |
+| `C_UnitAuras.GetAuraDuration(auraInstanceUnit, auraInstanceID)` | duration | ✅ | ✅ |  |
+| `C_UnitAuras.GetAuraSlots(unit, [filter], [maxSlots], [continuationToken])` | outContinuationToken, slots | ✅ | ✅ |  |
+| `C_UnitAuras.GetBuffDataByIndex(unit, index, [filter])` | aura | ✅ | ✅ | secret when aura restricted |
+| `C_UnitAuras.GetCooldownAuraBySpellID(spellID)` | cooldownSpellID | ✅ | ✅ | secret args ok |
+| `C_UnitAuras.GetDebuffDataByIndex(unit, index, [filter])` | aura | ✅ | ✅ | secret when aura restricted |
+| `C_UnitAuras.GetGroupBuffVisualAlerts()` | visualAlerts | ✅ | ✅ |  |
+| `C_UnitAuras.GetHiddenGroupBuffs()` | spellIDs | ✅ | ✅ |  |
+| `C_UnitAuras.GetPlayerAuraBySpellID(spellID)` | aura | ✅ | ✅ | secret args ok, secret when aura restricted |
+| `C_UnitAuras.GetRefreshCarryOverDuration(auraInstanceUnit, auraInstanceID, [spellID])` | newDuration | ✅ | ✅ | secret args ok, secret when aura restricted |
+| `C_UnitAuras.GetRefreshExtendedDuration(auraInstanceUnit, auraInstanceID, [spellID])` | newDuration | ✅ | ✅ | secret args ok, secret when aura restricted |
+| `C_UnitAuras.GetUnitAuraBySpellID(unit, spellID)` | aura | ✅ | ✅ | secret args ok, secret when aura restricted |
+| `C_UnitAuras.GetUnitAuraInstanceIDs(unit, filter, [maxCount], sortRule, sortDirection)` | auraInstanceIDs | ✅ | ✅ |  |
+| `C_UnitAuras.GetUnitAuras(unit, filter, [maxCount], sortRule, sortDirection)` | auras | ✅ | ✅ |  |
+| `C_UnitAuras.IsAuraFilteredOutByInstanceID(unit, auraInstanceID, filter)` | isFiltered | ✅ | ✅ |  |
+| `C_UnitAuras.RemoveAuraSound(auraSoundID)` |  | ✅ | ✅ |  |
+| `C_UnitAuras.RemovePrivateAuraAnchor(anchorID)` |  | ✅ | ✅ |  |
+| `C_UnitAuras.ResetAuraDataProvider()` |  | ✅ | ✅ |  |
+| `C_UnitAuras.SetGroupBuffVisualAlerts(visualAlerts)` |  | ✅ | ✅ | restricted |
+| `C_UnitAuras.SetHiddenGroupBuffs(spellIDs)` |  | ✅ | ✅ | restricted |
+| `C_UnitAuras.SetPrivateWarningTextAnchor(parent, [anchor])` |  | ✅ | ✅ |  |
+| `C_UnitAuras.SwitchAuraDataProvider()` |  | ✅ | ✅ |  |
+| `C_UnitAuras.WantsAlteredForm(unit)` | wantsAlteredForm | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -284,12 +286,12 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `AURA_DATA_PROVIDER_SWITCH` | useRealDataProvider |  |
-| `GROUP_BUFF_VISUAL_ALERTS_CHANGED` | visualAlerts |  |
-| `HIDDEN_GROUP_BUFFS_CHANGED` | spellIDs |  |
-| `UNIT_AURA` | unitTarget, updateInfo |  |
-| `UNIT_AURA_BLOCKED` | unitTarget, auraInstanceID |  |
-| `UNIT_AURA_BLOCK_LIST_CLEARED` | unitTarget |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `AURA_DATA_PROVIDER_SWITCH` | useRealDataProvider | ✅ | ✅ |  |
+| `GROUP_BUFF_VISUAL_ALERTS_CHANGED` | visualAlerts | ✅ | ✅ |  |
+| `HIDDEN_GROUP_BUFFS_CHANGED` | spellIDs | ✅ | ✅ |  |
+| `UNIT_AURA` | unitTarget, updateInfo | ✅ | ✅ |  |
+| `UNIT_AURA_BLOCKED` | unitTarget, auraInstanceID | ✅ | ✅ |  |
+| `UNIT_AURA_BLOCK_LIST_CLEARED` | unitTarget | ✅ | ✅ |  |
 

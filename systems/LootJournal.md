@@ -1,15 +1,16 @@
 # LootJournal (`C_LootJournal`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes
-- **Forever full check (2026-12-10):** 2 functions, 1 events, 2 tables. Identical to Retail.
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_LootJournal.GetItemSetItems(setID)` | items |  |
-| `C_LootJournal.GetItemSets([classID], [specID])` | itemSets |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_LootJournal.GetItemSetItems(setID)` | items | ✅ | ✅ |  |
+| `C_LootJournal.GetItemSets([classID], [specID])` | itemSets | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -27,9 +28,9 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `LOOT_JOURNAL_ITEM_UPDATE` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `LOOT_JOURNAL_ITEM_UPDATE` |  | ✅ | ✅ | unique |
 
 ## Tables (enums and structures)
 

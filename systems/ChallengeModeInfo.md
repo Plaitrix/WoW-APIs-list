@@ -1,41 +1,43 @@
 # ChallengeModeInfo (`C_ChallengeMode`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ChallengeMode.CanUseKeystoneInCurrentMap(itemLocation)` | canUse |  |
-| `C_ChallengeMode.ClearKeystone()` |  |  |
-| `C_ChallengeMode.CloseKeystoneFrame()` |  |  |
-| `C_ChallengeMode.GetActiveChallengeMapID()` | mapChallengeModeID |  |
-| `C_ChallengeMode.GetActiveKeystoneInfo()` | activeKeystoneLevel, activeAffixIDs, wasActiveKeystoneCharged |  |
-| `C_ChallengeMode.GetAffixInfo(affixID)` | name, description, filedataid |  |
-| `C_ChallengeMode.GetChallengeCompletionInfo()` | info |  |
-| `C_ChallengeMode.GetDeathCount()` | numDeaths, timeLost |  |
-| `C_ChallengeMode.GetDungeonScoreRarityColor(dungeonScore)` | scoreColor |  |
-| `C_ChallengeMode.GetGuildLeaders()` | topAttempt |  |
-| `C_ChallengeMode.GetKeystoneLevelRarityColor(level)` | levelScore |  |
-| `C_ChallengeMode.GetLeaverPenaltyWarningTimeLeft()` | timeLeftSeconds |  |
-| `C_ChallengeMode.GetMapScoreInfo()` | displayScores |  |
-| `C_ChallengeMode.GetMapTable()` | mapChallengeModeIDs |  |
-| `C_ChallengeMode.GetMapUIInfo(mapChallengeModeID)` | name, id, timeLimit, texture, backgroundTexture, mapID |  |
-| `C_ChallengeMode.GetOverallDungeonScore()` | overallDungeonScore |  |
-| `C_ChallengeMode.GetPowerLevelDamageHealthMod(powerLevel)` | damageMod, healthMod |  |
-| `C_ChallengeMode.GetSlottedKeystoneInfo()` | mapChallengeModeID, affixIDs, keystoneLevel |  |
-| `C_ChallengeMode.GetSpecificDungeonOverallScoreRarityColor(specificDungeonOverallScore)` | specificDungeonOverallScoreColor |  |
-| `C_ChallengeMode.GetSpecificDungeonScoreRarityColor(specificDungeonScore)` | specificDungeonScoreColor |  |
-| `C_ChallengeMode.GetStartTime()` | startTime |  |
-| `C_ChallengeMode.HasSlottedKeystone()` | hasSlottedKeystone |  |
-| `C_ChallengeMode.IsChallengeModeActive()` | challengeModeActive |  |
-| `C_ChallengeMode.IsChallengeModeResettable()` | canReset |  |
-| `C_ChallengeMode.RemoveKeystone()` | removalSuccessful |  |
-| `C_ChallengeMode.RequestLeaders(mapChallengeModeID)` |  |  |
-| `C_ChallengeMode.Reset()` |  |  |
-| `C_ChallengeMode.SlotKeystone()` |  |  |
-| `C_ChallengeMode.StartChallengeMode()` | success |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ChallengeMode.CanUseKeystoneInCurrentMap(itemLocation)` | canUse | ✅ | ✅ |  |
+| `C_ChallengeMode.ClearKeystone()` |  | ✅ | ✅ |  |
+| `C_ChallengeMode.CloseKeystoneFrame()` |  | ✅ | ✅ |  |
+| `C_ChallengeMode.GetActiveChallengeMapID()` | mapChallengeModeID | ✅ | ✅ |  |
+| `C_ChallengeMode.GetActiveKeystoneInfo()` | activeKeystoneLevel, activeAffixIDs, wasActiveKeystoneCharged | ✅ | ✅ |  |
+| `C_ChallengeMode.GetAffixInfo(affixID)` | name, description, filedataid | ✅ | ✅ |  |
+| `C_ChallengeMode.GetChallengeCompletionInfo()` | info | ✅ | ✅ |  |
+| `C_ChallengeMode.GetDeathCount()` | numDeaths, timeLost | ✅ | ✅ |  |
+| `C_ChallengeMode.GetDungeonScoreRarityColor(dungeonScore)` | scoreColor | ✅ | ✅ |  |
+| `C_ChallengeMode.GetGuildLeaders()` | topAttempt | ✅ | ✅ |  |
+| `C_ChallengeMode.GetKeystoneLevelRarityColor(level)` | levelScore | ✅ | ✅ |  |
+| `C_ChallengeMode.GetLeaverPenaltyWarningTimeLeft()` | timeLeftSeconds | ✅ | ✅ |  |
+| `C_ChallengeMode.GetMapScoreInfo()` | displayScores | ✅ | ✅ |  |
+| `C_ChallengeMode.GetMapTable()` | mapChallengeModeIDs | ✅ | ✅ |  |
+| `C_ChallengeMode.GetMapUIInfo(mapChallengeModeID)` | name, id, timeLimit, texture, backgroundTexture, mapID | ✅ | ✅ |  |
+| `C_ChallengeMode.GetOverallDungeonScore()` | overallDungeonScore | ✅ | ✅ |  |
+| `C_ChallengeMode.GetPowerLevelDamageHealthMod(powerLevel)` | damageMod, healthMod | ✅ | ✅ |  |
+| `C_ChallengeMode.GetSlottedKeystoneInfo()` | mapChallengeModeID, affixIDs, keystoneLevel | ✅ | ✅ |  |
+| `C_ChallengeMode.GetSpecificDungeonOverallScoreRarityColor(specificDungeonOverallScore)` | specificDungeonOverallScoreColor | ✅ | ✅ |  |
+| `C_ChallengeMode.GetSpecificDungeonScoreRarityColor(specificDungeonScore)` | specificDungeonScoreColor | ✅ | ✅ |  |
+| `C_ChallengeMode.GetStartTime()` | startTime | ✅ | ✅ |  |
+| `C_ChallengeMode.HasSlottedKeystone()` | hasSlottedKeystone | ✅ | ✅ |  |
+| `C_ChallengeMode.IsChallengeModeActive()` | challengeModeActive | ✅ | ✅ |  |
+| `C_ChallengeMode.IsChallengeModeResettable()` | canReset | ✅ | ✅ |  |
+| `C_ChallengeMode.RemoveKeystone()` | removalSuccessful | ✅ | ✅ |  |
+| `C_ChallengeMode.RequestLeaders(mapChallengeModeID)` |  | ✅ | ✅ |  |
+| `C_ChallengeMode.Reset()` |  | ✅ | ✅ |  |
+| `C_ChallengeMode.SlotKeystone()` |  | ✅ | ✅ |  |
+| `C_ChallengeMode.StartChallengeMode()` | success | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -201,22 +203,22 @@ C_ChallengeMode.StartChallengeMode() -> success: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CHALLENGE_MODE_COMPLETED` |  |  |
-| `CHALLENGE_MODE_COMPLETED_REWARDS` | mapID, medal, timeMS, money, rewards |  |
-| `CHALLENGE_MODE_DEATH_COUNT_UPDATED` |  |  |
-| `CHALLENGE_MODE_KEYSTONE_RECEPTABLE_OPEN` |  |  |
-| `CHALLENGE_MODE_KEYSTONE_SLOTTED` | keystoneID |  |
-| `CHALLENGE_MODE_LEADERBOARD_RESULT` | mapID, challengeModeID, page, results |  |
-| `CHALLENGE_MODE_LEADERS_UPDATE` |  |  |
-| `CHALLENGE_MODE_LEAVER_TIMER_ENDED` |  |  |
-| `CHALLENGE_MODE_LEAVER_TIMER_STARTED` |  |  |
-| `CHALLENGE_MODE_MAPS_UPDATE` |  |  |
-| `CHALLENGE_MODE_MEMBER_INFO_UPDATED` |  |  |
-| `CHALLENGE_MODE_NEW_RECORD` | mapID, timeMS, medal |  |
-| `CHALLENGE_MODE_RESET` | mapID |  |
-| `CHALLENGE_MODE_START` | mapID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CHALLENGE_MODE_COMPLETED` |  | ✅ | ✅ |  |
+| `CHALLENGE_MODE_COMPLETED_REWARDS` | mapID, medal, timeMS, money, rewards | ✅ | ✅ |  |
+| `CHALLENGE_MODE_DEATH_COUNT_UPDATED` |  | ✅ | ✅ |  |
+| `CHALLENGE_MODE_KEYSTONE_RECEPTABLE_OPEN` |  | ✅ | ✅ |  |
+| `CHALLENGE_MODE_KEYSTONE_SLOTTED` | keystoneID | ✅ | ✅ |  |
+| `CHALLENGE_MODE_LEADERBOARD_RESULT` | mapID, challengeModeID, page, results | ✅ | ✅ |  |
+| `CHALLENGE_MODE_LEADERS_UPDATE` |  | ✅ | ✅ |  |
+| `CHALLENGE_MODE_LEAVER_TIMER_ENDED` |  | ✅ | ✅ |  |
+| `CHALLENGE_MODE_LEAVER_TIMER_STARTED` |  | ✅ | ✅ |  |
+| `CHALLENGE_MODE_MAPS_UPDATE` |  | ✅ | ✅ |  |
+| `CHALLENGE_MODE_MEMBER_INFO_UPDATED` |  | ✅ | ✅ |  |
+| `CHALLENGE_MODE_NEW_RECORD` | mapID, timeMS, medal | ✅ | ✅ |  |
+| `CHALLENGE_MODE_RESET` | mapID | ✅ | ✅ |  |
+| `CHALLENGE_MODE_START` | mapID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

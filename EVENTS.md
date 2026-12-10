@@ -1,1827 +1,1834 @@
 # All events (A–Z)
 
-1821 events, Retail 12.1.7 (build 71401).
+Retail: 12.1.7, build 71401, interface 120107. Forever: 1.60.1, build 71346, interface 16001. Both come from the game's own API documentation (the data behind `/api`).
 
-| Event | System | Forever |
-|---|---|---|
-| `ACCOUNT_CHARACTER_CURRENCY_DATA_RECEIVED` | [CurrencySystem](systems/CurrencySystem.md) | ❔ unverified |
-| `ACCOUNT_CVARS_LOADED` | [Glue](systems/Glue.md) | ❔ unverified |
-| `ACCOUNT_MONEY` | [CurrencySystem](systems/CurrencySystem.md) | ❔ unverified |
-| `ACCOUNT_STORE_CURRENCY_AVAILABLE_UPDATED` | [AccountStore](systems/AccountStore.md) | ❔ unverified |
-| `ACCOUNT_STORE_FRONT_UPDATED` | [AccountStore](systems/AccountStore.md) | ❔ unverified |
-| `ACCOUNT_STORE_ITEM_INFO_UPDATED` | [AccountStore](systems/AccountStore.md) | ❔ unverified |
-| `ACCOUNT_STORE_TRANSACTION_ERROR` | [AccountStore](systems/AccountStore.md) | ❔ unverified |
-| `ACHIEVEMENT_EARNED` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `ACHIEVEMENT_PLAYER_NAME` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `ACHIEVEMENT_SEARCH_UPDATED` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `ACTIONBAR_HIDEGRID` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTIONBAR_PAGE_CHANGED` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTIONBAR_SHOWGRID` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTIONBAR_SHOW_BOTTOMLEFT` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTIONBAR_SLOT_CHANGED` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTIONBAR_UPDATE_COOLDOWN` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTIONBAR_UPDATE_STATE` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTIONBAR_UPDATE_USABLE` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTION_COMBAT_ACTION_RANGE_CHECK_UPDATE` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTION_RANGE_CHECK_UPDATE` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTION_USABLE_CHANGED` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `ACTION_WILL_BIND_ITEM` | [Item](systems/Item.md) | ❔ unverified |
-| `ACTIVATE_GLYPH` | [GlyphInfo](systems/GlyphInfo.md) | ❔ unverified |
-| `ACTIVE_COMBAT_CONFIG_CHANGED` | [ClassTalents](systems/ClassTalents.md) | ❔ unverified |
-| `ACTIVE_DELVE_DATA_UPDATE` | [DelvesUI](systems/DelvesUI.md) | ❔ unverified |
-| `ACTIVE_GAME_MODE_UPDATED` | [GameRules](systems/GameRules.md) | ❔ unverified |
-| `ACTIVE_PLAYER_SPECIALIZATION_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `ACTIVE_TALENT_GROUP_CHANGED` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ yes |
-| `ADAPTER_LIST_CHANGED` | [Video](systems/Video.md) | ✅ yes |
-| `ADDONS_UNLOADING` | [AddOns](systems/AddOns.md) | ❔ unverified |
-| `ADDON_ACTION_BLOCKED` | [RestrictedActions](systems/RestrictedActions.md) | ❔ unverified |
-| `ADDON_ACTION_FORBIDDEN` | [RestrictedActions](systems/RestrictedActions.md) | ❔ unverified |
-| `ADDON_LOADED` | [AddOns](systems/AddOns.md) | ❔ unverified |
-| `ADDON_RESTRICTION_STATE_CHANGED` | [RestrictedActions](systems/RestrictedActions.md) | ❔ unverified |
-| `ADD_NEIGHBORHOOD_CHARTER_SIGNATURE` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `ADVENTURE_MAP_CLOSE` | [AdventureMap](systems/AdventureMap.md) | ❔ unverified |
-| `ADVENTURE_MAP_OPEN` | [AdventureMap](systems/AdventureMap.md) | ❔ unverified |
-| `ADVENTURE_MAP_QUEST_UPDATE` | [AdventureMap](systems/AdventureMap.md) | ❔ unverified |
-| `ADVENTURE_MAP_UPDATE_INSETS` | [AdventureMap](systems/AdventureMap.md) | ❔ unverified |
-| `ADVENTURE_MAP_UPDATE_POIS` | [AdventureMap](systems/AdventureMap.md) | ❔ unverified |
-| `AJ_DUNGEON_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_OPEN` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_OPEN_COLLECTIONS_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_PVE_LFG_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_PVP_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_PVP_LFG_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_PVP_RBG_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_PVP_SKIRMISH_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_PVP_SPECIAL_BG_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_PVP_TRAINING_GROUNDS_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_QUEST_LOG_OPEN` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_RAID_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_REFRESH_DISPLAY` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `AJ_REWARD_DATA_RECEIVED` | [AdventureJournal](systems/AdventureJournal.md) | ❔ unverified |
-| `ALERT_AGE_VERIFICATION_RESTRICTED` | [SocialRestrictions](systems/SocialRestrictions.md) | ✅ yes |
-| `ALERT_REGIONAL_CHAT_DISABLED` | [SocialRestrictions](systems/SocialRestrictions.md) | ✅ yes |
-| `ALLIED_RACE_CLOSE` | [AlliedRaces](systems/AlliedRaces.md) | ❔ unverified |
-| `ALLIED_RACE_OPEN` | [AlliedRaces](systems/AlliedRaces.md) | ❔ unverified |
-| `ALTERNATIVE_DEFAULT_LANGUAGE_CHANGED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `ANIMA_DIVERSION_CLOSE` | [AnimaDiversionInfo](systems/AnimaDiversionInfo.md) | ❔ unverified |
-| `ANIMA_DIVERSION_OPEN` | [AnimaDiversionInfo](systems/AnimaDiversionInfo.md) | ❔ unverified |
-| `ANIMA_DIVERSION_TALENT_UPDATED` | [AnimaDiversionInfo](systems/AnimaDiversionInfo.md) | ❔ unverified |
-| `ARCHAEOLOGY_CLOSED` | [ResearchInfo](systems/ResearchInfo.md) | ❔ unverified |
-| `ARCHAEOLOGY_FIND_COMPLETE` | [ResearchInfo](systems/ResearchInfo.md) | ❔ unverified |
-| `ARCHAEOLOGY_SURVEY_CAST` | [ResearchInfo](systems/ResearchInfo.md) | ❔ unverified |
-| `ARCHAEOLOGY_TOGGLE` | [ResearchInfo](systems/ResearchInfo.md) | ❔ unverified |
-| `AREA_POIS_UPDATED` | [AreaPoiInfo](systems/AreaPoiInfo.md) | ❔ unverified |
-| `AREA_SPIRIT_HEALER_IN_RANGE` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `AREA_SPIRIT_HEALER_OUT_OF_RANGE` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `ARENA_COOLDOWNS_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `ARENA_CROWD_CONTROL_SPELL_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `ARENA_OPPONENT_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `ARENA_PREP_OPPONENT_SPECIALIZATIONS` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `ARENA_SEASON_WORLD_STATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `ARTIFACT_CLOSE` | [ArtifactUI](systems/ArtifactUI.md) | ❔ unverified |
-| `ARTIFACT_DIGSITE_COMPLETE` | [ResearchInfo](systems/ResearchInfo.md) | ❔ unverified |
-| `ARTIFACT_ENDGAME_REFUND` | [ArtifactUI](systems/ArtifactUI.md) | ❔ unverified |
-| `ARTIFACT_RELIC_FORGE_CLOSE` | [ArtifactUI](systems/ArtifactUI.md) | ❔ unverified |
-| `ARTIFACT_RELIC_FORGE_PREVIEW_RELIC_CHANGED` | [ArtifactUI](systems/ArtifactUI.md) | ❔ unverified |
-| `ARTIFACT_RELIC_FORGE_UPDATE` | [ArtifactUI](systems/ArtifactUI.md) | ❔ unverified |
-| `ARTIFACT_RELIC_INFO_RECEIVED` | [ArtifactUI](systems/ArtifactUI.md) | ❔ unverified |
-| `ARTIFACT_RESPEC_PROMPT` | [ArtifactUI](systems/ArtifactUI.md) | ❔ unverified |
-| `ARTIFACT_TIER_CHANGED` | [ArtifactUI](systems/ArtifactUI.md) | ❔ unverified |
-| `ARTIFACT_UPDATE` | [ArtifactUI](systems/ArtifactUI.md) | ❔ unverified |
-| `ARTIFACT_XP_UPDATE` | [ArtifactUI](systems/ArtifactUI.md) | ❔ unverified |
-| `ASSISTED_COMBAT_ACTION_SPELL_CAST` | [AssistedCombat](systems/AssistedCombat.md) | ❔ unverified |
-| `AUCTION_CANCELED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_AUCTIONS_EXPIRED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_AUCTION_CREATED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_BROWSE_FAILURE` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_BROWSE_RESULTS_ADDED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_BROWSE_RESULTS_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_CLOSED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_DISABLED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_FAVORITES_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_ITEM_DELIVERY_DELAY_UPDATE` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_NEW_BID_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_NEW_RESULTS_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_POST_ERROR` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_POST_WARNING` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_PURCHASE_COMPLETED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_SCRIPT_DEPRECATED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_SHOW` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_SHOW_COMMODITY_WON_NOTIFICATION` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_SHOW_ERROR` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_SHOW_FORMATTED_NOTIFICATION` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_SHOW_NOTIFICATION` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_THROTTLED_MESSAGE_DROPPED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_THROTTLED_MESSAGE_QUEUED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_THROTTLED_MESSAGE_RESPONSE_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_THROTTLED_MESSAGE_SENT` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_HOUSE_THROTTLED_SYSTEM_READY` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_MULTISELL_FAILURE` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_MULTISELL_START` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AUCTION_MULTISELL_UPDATE` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `AURA_DATA_PROVIDER_SWITCH` | [UnitAuras](systems/UnitAuras.md) | ✅ yes |
-| `AUTOFOLLOW_BEGIN` | [Unit](systems/Unit.md) | ✅ yes |
-| `AUTOFOLLOW_END` | [Unit](systems/Unit.md) | ✅ yes |
-| `AVAILABLE_GAME_MODES_UPDATED` | [GameRules](systems/GameRules.md) | ❔ unverified |
-| `AVATAR_LIST_UPDATED` | [Club](systems/Club.md) | ❔ unverified |
-| `AVOIDANCE_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `AZERITE_EMPOWERED_ITEM_EQUIPPED_STATUS_CHANGED` | [AzeriteEmpoweredItem](systems/AzeriteEmpoweredItem.md) | ❔ unverified |
-| `AZERITE_EMPOWERED_ITEM_LOOTED` | [Loot](systems/Loot.md) | ✅ yes |
-| `AZERITE_EMPOWERED_ITEM_SELECTION_UPDATED` | [AzeriteEmpoweredItem](systems/AzeriteEmpoweredItem.md) | ❔ unverified |
-| `AZERITE_ESSENCE_ACTIVATED` | [AzeriteEssence](systems/AzeriteEssence.md) | ❔ unverified |
-| `AZERITE_ESSENCE_ACTIVATION_FAILED` | [AzeriteEssence](systems/AzeriteEssence.md) | ❔ unverified |
-| `AZERITE_ESSENCE_CHANGED` | [AzeriteEssence](systems/AzeriteEssence.md) | ❔ unverified |
-| `AZERITE_ESSENCE_FORGE_CLOSE` | [AzeriteEssence](systems/AzeriteEssence.md) | ❔ unverified |
-| `AZERITE_ESSENCE_FORGE_OPEN` | [AzeriteEssence](systems/AzeriteEssence.md) | ❔ unverified |
-| `AZERITE_ESSENCE_MILESTONE_UNLOCKED` | [AzeriteEssence](systems/AzeriteEssence.md) | ❔ unverified |
-| `AZERITE_ESSENCE_UPDATE` | [AzeriteEssence](systems/AzeriteEssence.md) | ❔ unverified |
-| `AZERITE_ITEM_ENABLED_STATE_CHANGED` | [AzeriteItem](systems/AzeriteItem.md) | ❔ unverified |
-| `AZERITE_ITEM_EXPERIENCE_CHANGED` | [AzeriteItem](systems/AzeriteItem.md) | ❔ unverified |
-| `AZERITE_ITEM_POWER_LEVEL_CHANGED` | [AzeriteItem](systems/AzeriteItem.md) | ❔ unverified |
-| `BAG_CLOSED` | [Container](systems/Container.md) | ✅ yes |
-| `BAG_CONTAINER_UPDATE` | [Container](systems/Container.md) | ✅ yes |
-| `BAG_NEW_ITEMS_UPDATED` | [Container](systems/Container.md) | ✅ yes |
-| `BAG_OPEN` | [Container](systems/Container.md) | ✅ yes |
-| `BAG_OVERFLOW_WITH_FULL_INVENTORY` | [Container](systems/Container.md) | ✅ yes |
-| `BAG_SLOT_FLAGS_UPDATED` | [Container](systems/Container.md) | ✅ yes |
-| `BAG_UPDATE` | [Container](systems/Container.md) | ✅ yes |
-| `BAG_UPDATE_COOLDOWN` | [Container](systems/Container.md) | ✅ yes |
-| `BAG_UPDATE_DELAYED` | [Container](systems/Container.md) | ✅ yes |
-| `BANKFRAME_CLOSED` | [Bank](systems/Bank.md) | ❔ unverified |
-| `BANKFRAME_OPENED` | [Bank](systems/Bank.md) | ❔ unverified |
-| `BANK_BAG_SLOT_FLAGS_UPDATED` | [Bank](systems/Bank.md) | ❔ unverified |
-| `BANK_TABS_CHANGED` | [Bank](systems/Bank.md) | ❔ unverified |
-| `BANK_TAB_SETTINGS_UPDATED` | [Bank](systems/Bank.md) | ❔ unverified |
-| `BARBER_SHOP_APPEARANCE_APPLIED` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ❔ unverified |
-| `BARBER_SHOP_CAMERA_VALUES_UPDATED` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ❔ unverified |
-| `BARBER_SHOP_CLOSE` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ❔ unverified |
-| `BARBER_SHOP_COST_UPDATE` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ❔ unverified |
-| `BARBER_SHOP_FORCE_CUSTOMIZATIONS_UPDATE` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ❔ unverified |
-| `BARBER_SHOP_OPEN` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ❔ unverified |
-| `BARBER_SHOP_RESULT` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ❔ unverified |
-| `BATTLEFIELDS_CLOSED` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `BATTLEFIELDS_SHOW` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `BATTLEFIELD_AUTO_QUEUE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `BATTLEFIELD_AUTO_QUEUE_EJECT` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `BATTLEFIELD_QUEUE_TIMEOUT` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `BATTLEGROUND_OBJECTIVES_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `BATTLEGROUND_POINTS_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `BATTLEPET_FORCE_NAME_DECLENSION` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `BATTLE_NET_FRIEND_TAG_ENABLED_STATUS_UPDATED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BATTLE_NET_TITLE_FRIEND_CUSTOM_NAME_ENABLED_STATUS_UPDATED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BATTLE_PET_CURSOR_CLEAR` | [Cursor](systems/Cursor.md) | ❔ unverified |
-| `BC_26_COLD_SWAP_FEATURE_ENABLED_CHANGED` | [BlizzCon2026Scripts](systems/BlizzCon2026Scripts.md) | ❔ unverified |
-| `BC_26_EXPERIENCE_CHANGED` | [BlizzCon2026Scripts](systems/BlizzCon2026Scripts.md) | ❔ unverified |
-| `BEHAVIORAL_NOTIFICATION` | [BehavioralMessaging](systems/BehavioralMessaging.md) | ❔ unverified |
-| `BIDS_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `BID_ADDED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `BINDINGS_LOADED` | [KeyBindings](systems/KeyBindings.md) | ❔ unverified |
-| `BIND_ENCHANT` | [Item](systems/Item.md) | ❔ unverified |
-| `BLACK_MARKET_BID_RESULT` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ❔ unverified |
-| `BLACK_MARKET_CLOSE` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ❔ unverified |
-| `BLACK_MARKET_ITEM_UPDATE` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ❔ unverified |
-| `BLACK_MARKET_OPEN` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ❔ unverified |
-| `BLACK_MARKET_OUTBID` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ❔ unverified |
-| `BLACK_MARKET_UNAVAILABLE` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ❔ unverified |
-| `BLACK_MARKET_WON` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ❔ unverified |
-| `BNET_REQUEST_INVITE_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `BN_BLOCK_FAILED_TOO_MANY` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_BLOCK_LIST_UPDATED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_CHAT_MSG_ADDON` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `BN_CHAT_WHISPER_UNDELIVERABLE` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_CONNECTED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_CUSTOM_MESSAGE_CHANGED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_CUSTOM_MESSAGE_LOADED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_DISCONNECTED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_FRIEND_ACCOUNT_OFFLINE` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_FRIEND_ACCOUNT_ONLINE` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_FRIEND_INFO_CHANGED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_FRIEND_INVITE_ADDED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_FRIEND_INVITE_LIST_INITIALIZED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_FRIEND_INVITE_REMOVED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_FRIEND_LIST_SIZE_CHANGED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_INFO_CHANGED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BN_REQUEST_FOF_SUCCEEDED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `BONUS_ROLL_ACTIVATE` | [Loot](systems/Loot.md) | ✅ yes |
-| `BONUS_ROLL_DEACTIVATE` | [Loot](systems/Loot.md) | ✅ yes |
-| `BONUS_ROLL_FAILED` | [Loot](systems/Loot.md) | ✅ yes |
-| `BONUS_ROLL_RESULT` | [Loot](systems/Loot.md) | ✅ yes |
-| `BONUS_ROLL_STARTED` | [Loot](systems/Loot.md) | ✅ yes |
-| `BOSS_KILL` | [EncounterInfo](systems/EncounterInfo.md) | ❔ unverified |
-| `BULK_PURCHASE_RESULT_RECEIVED` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `BULK_REFUND_RESULT_RECEIVED` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `B_NET_NEIGHBORHOOD_LIST_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `CALENDAR_ACTION_PENDING` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_CLOSE_EVENT` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_EVENT_ALARM` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_NEW_EVENT` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_OPEN_EVENT` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_UPDATE_ERROR` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_UPDATE_ERROR_WITH_COUNT` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_UPDATE_ERROR_WITH_PLAYER_NAME` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_UPDATE_EVENT` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_UPDATE_EVENT_LIST` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_UPDATE_GUILD_EVENTS` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_UPDATE_INVITE_LIST` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CALENDAR_UPDATE_PENDING_INVITES` | [Calendar](systems/Calendar.md) | ❔ unverified |
-| `CANCEL_ALL_LOOT_ROLLS` | [Loot](systems/Loot.md) | ✅ yes |
-| `CANCEL_GLYPH_CAST` | [GlyphInfo](systems/GlyphInfo.md) | ❔ unverified |
-| `CANCEL_LOOT_ROLL` | [Loot](systems/Loot.md) | ✅ yes |
-| `CANCEL_NEIGHBORHOOD_INVITE_RESPONSE` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `CANCEL_PLAYER_COUNTDOWN` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ yes |
-| `CANCEL_SUMMON` | [Unit](systems/Unit.md) | ✅ yes |
-| `CAN_LOCAL_WHISPER_TARGET_RESPONSE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CAN_PLAYER_SPEAK_LANGUAGE_CHANGED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CAPTUREFRAMES_FAILED` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `CAPTUREFRAMES_SUCCEEDED` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `CATALOG_SHOP_ADD_PENDING_PRODUCT` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_DATA_REFRESH` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_DISABLED` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_FETCH_FAILURE` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_FETCH_SUCCESS` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_OPEN_SIMPLE_CHECKOUT` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_PURCHASE_SUCCESS` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_REBUILD_SCROLL_BOX` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_REFUNDABLE_DECORS_UPDATED` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_REMOVE_PENDING_PRODUCT` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_RESULT_ERROR` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_SPECIFIC_PRODUCT_REFRESH` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE_FAILURE` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `CAUTIONARY_CHANNEL_MESSAGE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CAUTIONARY_CHAT_MESSAGE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CEMETERY_PREFERENCE_UPDATED` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_COMPLETED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_COMPLETED_REWARDS` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_DEATH_COUNT_UPDATED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_KEYSTONE_RECEPTABLE_OPEN` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_KEYSTONE_SLOTTED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_LEADERBOARD_RESULT` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_LEADERS_UPDATE` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_LEAVER_TIMER_ENDED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_LEAVER_TIMER_STARTED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_MAPS_UPDATE` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_MEMBER_INFO_UPDATED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_NEW_RECORD` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_RESET` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHALLENGE_MODE_START` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ❔ unverified |
-| `CHANNEL_COUNT_UPDATE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHANNEL_FLAGS_UPDATED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHANNEL_INVITE_REQUEST` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHANNEL_LEFT` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHANNEL_PASSWORD_REQUEST` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHANNEL_ROSTER_UPDATE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHANNEL_UI_UPDATE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHARACTER_ITEM_FIXUP_NOTIFICATION` | [Item](systems/Item.md) | ❔ unverified |
-| `CHARACTER_POINTS_CHANGED` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `CHARACTER_UPGRADE_SPELL_TIER_SET` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `CHAT_COMBAT_MSG_ARENA_POINTS_GAIN` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_DISABLED_CHANGED` | [SocialRestrictions](systems/SocialRestrictions.md) | ✅ yes |
-| `CHAT_DISABLED_CHANGE_FAILED` | [SocialRestrictions](systems/SocialRestrictions.md) | ✅ yes |
-| `CHAT_LOGGING_CHANGED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_ACHIEVEMENT` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_ADDON` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_ADDON_LOGGED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_AFK` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BG_SYSTEM_ALLIANCE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BG_SYSTEM_HORDE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BG_SYSTEM_NEUTRAL` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BN` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BN_INLINE_TOAST_ALERT` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BN_INLINE_TOAST_BROADCAST` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BN_INLINE_TOAST_BROADCAST_INFORM` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BN_INLINE_TOAST_CONVERSATION` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BN_WHISPER` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BN_WHISPER_INFORM` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_BN_WHISPER_PLAYER_OFFLINE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_CHANNEL` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_CHANNEL_JOIN` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_CHANNEL_LEAVE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_CHANNEL_LEAVE_PREVENTED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_CHANNEL_LIST` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_CHANNEL_NOTICE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_CHANNEL_NOTICE_USER` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_COLLECTED_APPEARANCE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_COMBAT_FACTION_CHANGE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_COMBAT_HONOR_GAIN` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_COMBAT_MISC_INFO` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_COMBAT_XP_GAIN` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_COMMUNITIES_CHANNEL` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_CURRENCY` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_DND` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_FILTERED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_GUILD` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_GUILD_ACHIEVEMENT` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_GUILD_DISCORD` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_GUILD_ITEM_LOOTED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_IGNORED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_INSTANCE_CHAT` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_INSTANCE_CHAT_LEADER` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_LOOT` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_MONEY` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_MONSTER_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_MONSTER_PARTY` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_MONSTER_SAY` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_MONSTER_WHISPER` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_MONSTER_YELL` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_OFFICER` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_OPENING` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_PARTY` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_PARTY_LEADER` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_PET_BATTLE_COMBAT_LOG` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_PET_BATTLE_INFO` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_PET_INFO` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_PING` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_RAID` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_RAID_BOSS_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_RAID_BOSS_WHISPER` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_RAID_LEADER` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_RAID_WARNING` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_RESTRICTED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_SAY` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_SKILL` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_SYSTEM` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_TARGETICONS` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_TEXT_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_TRADESKILLS` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_VOICE_TEXT` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_WHISPER` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_WHISPER_INFORM` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_MSG_YELL` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_REGIONAL_SEND_FAILED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_REGIONAL_STATUS_CHANGED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_SERVER_DISCONNECTED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHAT_SERVER_RECONNECTED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CHEST_REWARDS_UPDATED_FROM_SERVER` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `CINEMATIC_START` | [Cinematic](systems/Cinematic.md) | ❔ unverified |
-| `CINEMATIC_STOP` | [Cinematic](systems/Cinematic.md) | ❔ unverified |
-| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_INDEX` | [ClassTalents](systems/ClassTalents.md) | ❔ unverified |
-| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME` | [ClassTalents](systems/ClassTalents.md) | ❔ unverified |
-| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX` | [ClassTalents](systems/ClassTalents.md) | ❔ unverified |
-| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME` | [ClassTalents](systems/ClassTalents.md) | ❔ unverified |
-| `CLASS_TRIAL_TIMER_START` | [ClassTrial](systems/ClassTrial.md) | ❔ unverified |
-| `CLASS_TRIAL_UPGRADE_COMPLETE` | [ClassTrial](systems/ClassTrial.md) | ❔ unverified |
-| `CLEAR_BOSS_EMOTES` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `CLICKBINDINGS_SET_HIGHLIGHTS_SHOWN` | [ClickBindings](systems/ClickBindings.md) | ❔ unverified |
-| `CLIENT_SCENE_CLOSED` | [ClientScene](systems/ClientScene.md) | ❔ unverified |
-| `CLIENT_SCENE_OPENED` | [ClientScene](systems/ClientScene.md) | ❔ unverified |
-| `CLOSE_CHARTER_CONFIRMATION_UI` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `CLOSE_CREATE_CHARTER_NEIGHBORHOOD_UI` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `CLOSE_CREATE_GUILD_NEIGHBORHOOD_UI` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `CLOSE_INBOX_ITEM` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `CLOSE_PLOT_CORNERSTONE` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `CLOSE_TABARD_FRAME` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `CLUB_ADDED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_ERROR` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_FINDER_APPLICANT_INVITE_RECIEVED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_APPLICATIONS_UPDATED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_CAN_WHISPER_APPLICANT` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_CLUB_LIST_RETURNED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_CLUB_REPORTED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_COMMUNITY_OFFLINE_JOIN` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_ENABLED_OR_DISABLED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_GUILD_REALM_NAME_UPDATED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_LINKED_CLUB_RETURNED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_MEMBERSHIP_LIST_CHANGED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_PLAYER_PENDING_LIST_RECIEVED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_POST_UPDATED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_RECRUITMENT_POST_RETURNED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_RECRUITS_UPDATED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_FINDER_RECRUIT_LIST_CHANGED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ❔ unverified |
-| `CLUB_INVITATIONS_RECEIVED_FOR_CLUB` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_INVITATION_ADDED_FOR_SELF` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_INVITATION_REMOVED_FOR_SELF` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_MEMBERS_UPDATED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_MEMBER_ADDED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_MEMBER_PRESENCE_UPDATED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_MEMBER_REMOVED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_MEMBER_ROLE_UPDATED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_MEMBER_UPDATED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_MESSAGE_ADDED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_MESSAGE_HISTORY_RECEIVED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_MESSAGE_UPDATED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_REMOVED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_REMOVED_MESSAGE` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_SELF_MEMBER_ROLE_UPDATED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_STREAMS_LOADED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_STREAM_ADDED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_STREAM_REMOVED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_STREAM_SUBSCRIBED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_STREAM_UNSUBSCRIBED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_STREAM_UPDATED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_TICKETS_RECEIVED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_TICKET_CREATED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_TICKET_RECEIVED` | [Club](systems/Club.md) | ❔ unverified |
-| `CLUB_UPDATED` | [Club](systems/Club.md) | ❔ unverified |
-| `COLOR_OVERRIDES_RESET` | [ColorOverrides](systems/ColorOverrides.md) | ❔ unverified |
-| `COLOR_OVERRIDE_UPDATED` | [ColorOverrides](systems/ColorOverrides.md) | ❔ unverified |
-| `COMBAT_LOG_APPLY_FILTER_SETTINGS` | [CombatLogSecure](systems/CombatLogSecure.md) | ❔ unverified |
-| `COMBAT_LOG_ENTRIES_CLEARED` | [CombatLog](systems/CombatLog.md) | ❔ unverified |
-| `COMBAT_LOG_EVENT` | [CombatLog](systems/CombatLog.md) | ❔ unverified |
-| `COMBAT_LOG_EVENT_INTERNAL_UNFILTERED` | [CombatLogInternal](systems/CombatLogInternal.md) | ❔ unverified |
-| `COMBAT_LOG_EVENT_UNFILTERED` | [CombatLog](systems/CombatLog.md) | ❔ unverified |
-| `COMBAT_LOG_MESSAGE` | [CombatLogSecure](systems/CombatLogSecure.md) | ❔ unverified |
-| `COMBAT_LOG_MESSAGE_LIMIT_CHANGED` | [CombatLog](systems/CombatLog.md) | ❔ unverified |
-| `COMBAT_LOG_REFILTER_ENTRIES` | [CombatLogSecure](systems/CombatLogSecure.md) | ❔ unverified |
-| `COMBAT_RATING_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `COMBAT_TEXT_UPDATE` | [CombatText](systems/CombatText.md) | ❔ unverified |
-| `COMBO_TARGET_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `COMMENTATOR_COMBAT_EVENT` | [CommentatorFrame](systems/CommentatorFrame.md) | ❔ unverified |
-| `COMMENTATOR_ENTER_WORLD` | [CommentatorFrame](systems/CommentatorFrame.md) | ❔ unverified |
-| `COMMENTATOR_HISTORY_FLUSHED` | [CommentatorFrame](systems/CommentatorFrame.md) | ❔ unverified |
-| `COMMENTATOR_IMMEDIATE_FOV_UPDATE` | [CommentatorFrame](systems/CommentatorFrame.md) | ❔ unverified |
-| `COMMENTATOR_MAP_UPDATE` | [CommentatorFrame](systems/CommentatorFrame.md) | ❔ unverified |
-| `COMMENTATOR_PLAYER_NAME_OVERRIDE_UPDATE` | [CommentatorFrame](systems/CommentatorFrame.md) | ❔ unverified |
-| `COMMENTATOR_PLAYER_UPDATE` | [CommentatorFrame](systems/CommentatorFrame.md) | ❔ unverified |
-| `COMMENTATOR_RESET_SETTINGS` | [CommentatorFrame](systems/CommentatorFrame.md) | ❔ unverified |
-| `COMMENTATOR_TEAMS_SWAPPED` | [CommentatorFrame](systems/CommentatorFrame.md) | ❔ unverified |
-| `COMMENTATOR_TEAM_NAME_UPDATE` | [CommentatorFrame](systems/CommentatorFrame.md) | ❔ unverified |
-| `COMMODITY_PRICE_UNAVAILABLE` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `COMMODITY_PRICE_UNAVAILABLE_SELF_FOUND` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `COMMODITY_PRICE_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `COMMODITY_PURCHASED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `COMMODITY_PURCHASE_FAILED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `COMMODITY_PURCHASE_SUCCEEDED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `COMMODITY_SEARCH_RESULTS_ADDED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `COMMODITY_SEARCH_RESULTS_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `COMMODITY_SEARCH_RESULTS_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `COMPACT_UNIT_FRAME_PROFILES_LOADED` | [CompactUnitFrames](systems/CompactUnitFrames.md) | ❔ unverified |
-| `COMPANION_LEARNED` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `COMPANION_UNLEARNED` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `COMPANION_UPDATE` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `CONFIG_COMMIT_FAILED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `CONFIRM_BATTLE_NET_FRIEND_INVITE_SHOW` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `CONFIRM_BEFORE_USE` | [Item](systems/Item.md) | ❔ unverified |
-| `CONFIRM_BINDER` | [Unit](systems/Unit.md) | ✅ yes |
-| `CONFIRM_DISENCHANT_ROLL` | [Loot](systems/Loot.md) | ✅ yes |
-| `CONFIRM_LOOT_ROLL` | [Loot](systems/Loot.md) | ✅ yes |
-| `CONFIRM_PET_UNLEARN` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ yes |
-| `CONFIRM_SUMMON` | [Unit](systems/Unit.md) | ✅ yes |
-| `CONFIRM_TALENT_WIPE` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ yes |
-| `CONFIRM_XP_LOSS` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `CONSOLE_CLEAR` | [Console](systems/Console.md) | ❔ unverified |
-| `CONSOLE_COLORS_CHANGED` | [Console](systems/Console.md) | ❔ unverified |
-| `CONSOLE_FONT_SIZE_CHANGED` | [Console](systems/Console.md) | ❔ unverified |
-| `CONSOLE_LOG` | [Console](systems/Console.md) | ❔ unverified |
-| `CONSOLE_MESSAGE` | [Console](systems/Console.md) | ❔ unverified |
-| `CONTENT_TRACKING_IS_ENABLED_UPDATE` | [ContentTracking](systems/ContentTracking.md) | ❔ unverified |
-| `CONTENT_TRACKING_LIST_UPDATE` | [ContentTracking](systems/ContentTracking.md) | ❔ unverified |
-| `CONTENT_TRACKING_UPDATE` | [ContentTracking](systems/ContentTracking.md) | ❔ unverified |
-| `CONTRIBUTION_CHANGED` | [ContributionCollector](systems/ContributionCollector.md) | ❔ unverified |
-| `CONTRIBUTION_COLLECTOR_PENDING` | [ContributionCollector](systems/ContributionCollector.md) | ❔ unverified |
-| `CONTRIBUTION_COLLECTOR_UPDATE` | [ContributionCollector](systems/ContributionCollector.md) | ❔ unverified |
-| `CONTRIBUTION_COLLECTOR_UPDATE_SINGLE` | [ContributionCollector](systems/ContributionCollector.md) | ❔ unverified |
-| `CONVERT_TO_BIND_TO_ACCOUNT_CONFIRM` | [Item](systems/Item.md) | ❔ unverified |
-| `CONVERT_TO_RAID_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `COOLDOWN_VIEWER_DATA_LOADED` | [CooldownViewer](systems/CooldownViewer.md) | ❔ unverified |
-| `COOLDOWN_VIEWER_SPELL_OVERRIDE_UPDATED` | [CooldownViewer](systems/CooldownViewer.md) | ❔ unverified |
-| `COOLDOWN_VIEWER_TABLE_HOTFIXED` | [CooldownViewer](systems/CooldownViewer.md) | ❔ unverified |
-| `CORPSE_IN_INSTANCE` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `CORPSE_IN_RANGE` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `CORPSE_OUT_OF_RANGE` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `COVENANT_CALLINGS_UPDATED` | [CovenantCallings](systems/CovenantCallings.md) | ❔ unverified |
-| `COVENANT_CHOSEN` | [Covenant](systems/Covenant.md) | ❔ unverified |
-| `COVENANT_PREVIEW_CLOSE` | [CovenantPreview](systems/CovenantPreview.md) | ❔ unverified |
-| `COVENANT_PREVIEW_OPEN` | [CovenantPreview](systems/CovenantPreview.md) | ❔ unverified |
-| `COVENANT_RENOWN_CATCH_UP_STATE_UPDATE` | [CovenantSanctumUI](systems/CovenantSanctumUI.md) | ❔ unverified |
-| `COVENANT_SANCTUM_RENOWN_LEVEL_CHANGED` | [CovenantSanctumUI](systems/CovenantSanctumUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_CAN_REQUEST` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_CLAIMED_ORDER_ADDED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_CLAIMED_ORDER_REMOVED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_CLAIMED_ORDER_UPDATED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_CLAIM_ORDER_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_CRAFT_ORDER_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_CUSTOMER_FAVORITES_CHANGED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_CUSTOMER_OPTIONS_PARSED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_DISPLAY_CRAFTER_FULFILLED_MSG` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_FULFILL_ORDER_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_HIDE_CRAFTER` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_HIDE_CUSTOMER` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_ORDER_CANCEL_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_ORDER_PLACEMENT_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_REJECT_ORDER_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_RELEASE_ORDER_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_SHOW_CRAFTER` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_SHOW_CUSTOMER` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_UNEXPECTED_ERROR` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_UPDATE_CUSTOMER_NAME` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_UPDATE_ORDER_COUNT` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_UPDATE_PERSONAL_ORDER_COUNTS` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTINGORDERS_UPDATE_REWARDS` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CRAFTING_DETAILS_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `CRAFTING_HOUSE_DISABLED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ❔ unverified |
-| `CREATE_NEIGHBORHOOD_RESULT` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `CRITERIA_COMPLETE` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `CRITERIA_EARNED` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `CRITERIA_UPDATE` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `CURRENCY_DISPLAY_UPDATE` | [CurrencySystem](systems/CurrencySystem.md) | ❔ unverified |
-| `CURRENCY_TRANSFER_FAILED` | [CurrencySystem](systems/CurrencySystem.md) | ❔ unverified |
-| `CURRENCY_TRANSFER_INITIATED` | [CurrencySystem](systems/CurrencySystem.md) | ❔ unverified |
-| `CURRENCY_TRANSFER_LOG_UPDATE` | [CurrencySystem](systems/CurrencySystem.md) | ❔ unverified |
-| `CURRENCY_TRANSFER_SUCCESS` | [CurrencySystem](systems/CurrencySystem.md) | ❔ unverified |
-| `CURRENT_HOUSE_INFO_RECIEVED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `CURRENT_HOUSE_INFO_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `CURRENT_SPELL_CAST_CHANGED` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `CURSOR_CHANGED` | [Cursor](systems/Cursor.md) | ❔ unverified |
-| `CVAR_UPDATE` | [Console](systems/Console.md) | ❔ unverified |
-| `DAILY_RESET_INSTANCE_WELCOME` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `DAMAGE_METER_COMBAT_SESSION_UPDATED` | [DamageMeter](systems/DamageMeter.md) | ❔ unverified |
-| `DAMAGE_METER_CURRENT_SESSION_UPDATED` | [DamageMeter](systems/DamageMeter.md) | ❔ unverified |
-| `DAMAGE_METER_RESET` | [DamageMeter](systems/DamageMeter.md) | ❔ unverified |
-| `DECLINE_NEIGHBORHOOD_INVITATION_RESPONSE` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `DELETE_ITEM_CONFIRM` | [Item](systems/Item.md) | ❔ unverified |
-| `DELVES_ACCOUNT_DATA_ELEMENT_CHANGED` | [DelvesUI](systems/DelvesUI.md) | ❔ unverified |
-| `DELVE_ASSIST_ACTION` | [DelvesUI](systems/DelvesUI.md) | ❔ unverified |
-| `DIEL_CYCLE_CHANGED` | [DateAndTime](systems/DateAndTime.md) | ❔ unverified |
-| `DISABLE_DECLINE_GUILD_INVITE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `DISABLE_LOW_LEVEL_RAID` | [EncounterInfo](systems/EncounterInfo.md) | ❔ unverified |
-| `DISABLE_TAXI_BENCHMARK` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `DISABLE_XP_GAIN` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `DISCORD_GUILD_ACHIEVEMENT` | [Discord](systems/Discord.md) | ❔ unverified |
-| `DISCORD_GUILD_LOBBY_UPDATE` | [Discord](systems/Discord.md) | ❔ unverified |
-| `DISCORD_GUILD_SETTINGS_UPDATE` | [Discord](systems/Discord.md) | ❔ unverified |
-| `DISCORD_LINK_UPDATE` | [Discord](systems/Discord.md) | ❔ unverified |
-| `DISCORD_SERVER_LIST_UPDATE` | [Discord](systems/Discord.md) | ❔ unverified |
-| `DISCORD_STATUS_UPDATE` | [Discord](systems/Discord.md) | ❔ unverified |
-| `DISPLAY_EVENT_TOASTS` | [UIEventToastManagerInfo](systems/UIEventToastManagerInfo.md) | ✅ yes |
-| `DISPLAY_EVENT_TOAST_LINK` | [UIEventToastManagerInfo](systems/UIEventToastManagerInfo.md) | ✅ yes |
-| `DISPLAY_SIZE_CHANGED` | [Video](systems/Video.md) | ✅ yes |
-| `DUEL_FINISHED` | [DuelInfo](systems/DuelInfo.md) | ❔ unverified |
-| `DUEL_INBOUNDS` | [DuelInfo](systems/DuelInfo.md) | ❔ unverified |
-| `DUEL_OUTOFBOUNDS` | [DuelInfo](systems/DuelInfo.md) | ❔ unverified |
-| `DUEL_REQUESTED` | [DuelInfo](systems/DuelInfo.md) | ❔ unverified |
-| `DUEL_TO_THE_DEATH_REQUESTED` | [DuelInfo](systems/DuelInfo.md) | ❔ unverified |
-| `DYE_COLOR_CATEGORY_UPDATED` | [DyeColorInfo](systems/DyeColorInfo.md) | ❔ unverified |
-| `DYE_COLOR_UPDATED` | [DyeColorInfo](systems/DyeColorInfo.md) | ❔ unverified |
-| `DYNAMIC_GOSSIP_POI_UPDATED` | [GossipInfo](systems/GossipInfo.md) | ❔ unverified |
-| `ECLIPSE_DIRECTION_CHANGE` | [Unit](systems/Unit.md) | ✅ yes |
-| `EDIT_MODE_LAYOUTS_UPDATED` | [EditModeManager](systems/EditModeManager.md) | ❔ unverified |
-| `EJ_DIFFICULTY_UPDATE` | [EncounterJournal](systems/EncounterJournal.md) | ❔ unverified |
-| `EJ_LOOT_DATA_RECIEVED` | [EncounterJournal](systems/EncounterJournal.md) | ❔ unverified |
-| `ENABLE_DECLINE_GUILD_INVITE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `ENABLE_LOW_LEVEL_RAID` | [EncounterInfo](systems/EncounterInfo.md) | ❔ unverified |
-| `ENABLE_TAXI_BENCHMARK` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `ENABLE_XP_GAIN` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `ENCHANT_SPELL_COMPLETED` | [Spell](systems/Spell.md) | ✅ yes |
-| `ENCHANT_SPELL_SELECTED` | [Spell](systems/Spell.md) | ✅ yes |
-| `ENCOUNTER_END` | [EncounterInfo](systems/EncounterInfo.md) | ❔ unverified |
-| `ENCOUNTER_LOOT_RECEIVED` | [Loot](systems/Loot.md) | ✅ yes |
-| `ENCOUNTER_START` | [EncounterInfo](systems/EncounterInfo.md) | ❔ unverified |
-| `ENCOUNTER_STATE_CHANGED` | [InstanceEncounter](systems/InstanceEncounter.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_EVENT_ADDED` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_EVENT_BLOCK_STATE_CHANGED` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_EVENT_COLOR_CHANGED` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_EVENT_HIGHLIGHT` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_EVENT_REMOVED` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_EVENT_STATE_CHANGED` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_EVENT_TRACK_CHANGED` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_LAYOUT_UPDATED` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_STATE_UPDATED` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_VIEW_ACTIVATED` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_TIMELINE_VIEW_DEACTIVATED` | [EncounterTimeline](systems/EncounterTimeline.md) | ❔ unverified |
-| `ENCOUNTER_WARNING` | [EncounterWarnings](systems/EncounterWarnings.md) | ❔ unverified |
-| `END_BOUND_TRADEABLE` | [Item](systems/Item.md) | ❔ unverified |
-| `ENTERED_DIFFERENT_INSTANCE_FROM_PARTY` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `ENTITLEMENT_DELIVERED` | [WowEntitlementInfo](systems/WowEntitlementInfo.md) | ✅ yes |
-| `EQUIPMENT_SETS_CHANGED` | [EquipmentSet](systems/EquipmentSet.md) | ❔ unverified |
-| `EQUIPMENT_SWAP_FINISHED` | [EquipmentSet](systems/EquipmentSet.md) | ❔ unverified |
-| `EQUIPMENT_SWAP_PENDING` | [EquipmentSet](systems/EquipmentSet.md) | ❔ unverified |
-| `EQUIP_BIND_CONFIRM` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `EQUIP_BIND_REFUNDABLE_CONFIRM` | [Container](systems/Container.md) | ✅ yes |
-| `EQUIP_BIND_TRADEABLE_CONFIRM` | [Container](systems/Container.md) | ✅ yes |
-| `EVENT_REALM_QUEUES_UPDATED` | [GameRules](systems/GameRules.md) | ❔ unverified |
-| `EVENT_SCHEDULER_UPDATE` | [EventSchedulerUI](systems/EventSchedulerUI.md) | ❔ unverified |
-| `EXPAND_BAG_BAR_CHANGED` | [Container](systems/Container.md) | ✅ yes |
-| `EXTERNAL_EVENT_LAUNCH_URL_RESULT` | [ExternalEventURL](systems/ExternalEventURL.md) | ❔ unverified |
-| `EXTERNAL_EVENT_URL_CHANGED` | [ExternalEventURL](systems/ExternalEventURL.md) | ❔ unverified |
-| `EXTRA_BROWSE_INFO_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `FACTION_STANDING_CHANGED` | [ReputationInfo](systems/ReputationInfo.md) | ❔ unverified |
-| `FIRST_FRAME_RENDERED` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `FOG_OF_WAR_UPDATED` | [FogOfWar](systems/FogOfWar.md) | ❔ unverified |
-| `FORBIDDEN_NAME_PLATE_CREATED` | [NamePlateManager](systems/NamePlateManager.md) | ❔ unverified |
-| `FORBIDDEN_NAME_PLATE_UNIT_ADDED` | [NamePlateManager](systems/NamePlateManager.md) | ❔ unverified |
-| `FORBIDDEN_NAME_PLATE_UNIT_REMOVED` | [NamePlateManager](systems/NamePlateManager.md) | ❔ unverified |
-| `FORCE_REFRESH_HOUSE_FINDER` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `FRAME_MANAGER_UPDATE_ALL` | [UIFrameManager](systems/UIFrameManager.md) | ✅ yes |
-| `FRAME_MANAGER_UPDATE_FRAME` | [UIFrameManager](systems/UIFrameManager.md) | ✅ yes |
-| `FRIENDLIST_UPDATE` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `FULLSCREEN_BROWSER_SPINNER_HIDE` | [Browser](systems/Browser.md) | ❔ unverified |
-| `FULLSCREEN_BROWSER_SPINNER_SHOW` | [Browser](systems/Browser.md) | ❔ unverified |
-| `GAMEPAD_POSSESS_BAR_OVERRIDE_CHANGED` | [GamepadUI](systems/GamepadUI.md) | ❔ unverified |
-| `GAMEPAD_STANCE_BAR_OVERRIDE_CHANGED` | [GamepadUI](systems/GamepadUI.md) | ❔ unverified |
-| `GAME_MODE_DISPLAY_INFO_UPDATED` | [GameRules](systems/GameRules.md) | ❔ unverified |
-| `GAME_MODE_DISPLAY_MODE_TOGGLE_DISABLED` | [GameRules](systems/GameRules.md) | ❔ unverified |
-| `GAME_MODE_EXP_BAR_DATA_UPDATED` | [GameModeExpBarUI](systems/GameModeExpBarUI.md) | ❔ unverified |
-| `GAME_PAD_ACTIVE_CHANGED` | [GamePad](systems/GamePad.md) | ❔ unverified |
-| `GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED` | [GamePad](systems/GamePad.md) | ❔ unverified |
-| `GAME_PAD_CONFIGS_CHANGED` | [GamePad](systems/GamePad.md) | ❔ unverified |
-| `GAME_PAD_CONNECTED` | [GamePad](systems/GamePad.md) | ❔ unverified |
-| `GAME_PAD_DISCONNECTED` | [GamePad](systems/GamePad.md) | ❔ unverified |
-| `GAME_PAD_POWER_CHANGED` | [GamePad](systems/GamePad.md) | ❔ unverified |
-| `GAME_RULES_CHANGED` | [GameRules](systems/GameRules.md) | ❔ unverified |
-| `GARRISON_ARCHITECT_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_ARCHITECT_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_BUILDING_ACTIVATABLE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_BUILDING_ACTIVATED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_BUILDING_ERROR` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_BUILDING_LIST_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_BUILDING_PLACED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_BUILDING_REMOVED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_BUILDING_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_FOLLOWER_ADDED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_FOLLOWER_CATEGORIES_UPDATED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_FOLLOWER_DURABILITY_CHANGED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_FOLLOWER_HEALED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_FOLLOWER_LIST_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_FOLLOWER_REMOVED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_FOLLOWER_UPGRADED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_FOLLOWER_XP_CHANGED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_HIDE_LANDING_PAGE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_INVASION_AVAILABLE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_INVASION_UNAVAILABLE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_LANDINGPAGE_SHIPMENTS` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MISSION_AREA_BONUS_ADDED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MISSION_BONUS_ROLL_COMPLETE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MISSION_BONUS_ROLL_LOOT` | [Loot](systems/Loot.md) | ✅ yes |
-| `GARRISON_MISSION_COMPLETE_RESPONSE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MISSION_FINISHED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MISSION_LIST_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MISSION_NPC_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MISSION_NPC_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MISSION_REWARD_INFO` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MISSION_STARTED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MONUMENT_CLOSE_UI` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MONUMENT_LIST_LOADED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MONUMENT_REPLACED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MONUMENT_SELECTED_TROPHY_ID_LOADED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_MONUMENT_SHOW_UI` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_RANDOM_MISSION_ADDED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_RECALL_PORTAL_LAST_USED_TIME` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_RECALL_PORTAL_USED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_RECRUITMENT_FOLLOWERS_GENERATED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_RECRUITMENT_NPC_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_RECRUITMENT_NPC_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_RECRUITMENT_READY` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_RECRUIT_FOLLOWER_RESULT` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_SHIPMENT_RECEIVED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_SHIPYARD_NPC_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_SHIPYARD_NPC_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_SHOW_LANDING_PAGE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_SPEC_GROUPS_CLEARED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_SPEC_GROUP_UPDATED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_TALENT_COMPLETE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_TALENT_EVENT_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_TALENT_NPC_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_TALENT_NPC_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_TALENT_RESEARCH_STARTED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_TALENT_UNLOCKS_RESULT` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_TALENT_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_TRADESKILL_NPC_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_UPGRADEABLE_RESULT` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GARRISON_USE_PARTY_GARRISON_CHANGED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `GDF_SIM_COMPLETE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `GENERIC_ERROR` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `GENERIC_WIDGET_DISPLAY_SHOW` | [GenericWidgetDisplay](systems/GenericWidgetDisplay.md) | ❔ unverified |
-| `GET_ITEM_INFO_RECEIVED` | [Item](systems/Item.md) | ❔ unverified |
-| `GLOBAL_MOUSE_DOWN` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `GLOBAL_MOUSE_UP` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `GLOBAL_REGION_MOUSE_DOWN` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `GLOBAL_REGION_MOUSE_UP` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `GLUE_SCREENSHOT_FAILED` | [Video](systems/Video.md) | ✅ yes |
-| `GLUE_SCREENSHOT_STARTED` | [Video](systems/Video.md) | ✅ yes |
-| `GLUE_SCREENSHOT_SUCCEEDED` | [Video](systems/Video.md) | ✅ yes |
-| `GM_PLAYER_INFO` | [GMTicketInfo](systems/GMTicketInfo.md) | ❔ unverified |
-| `GOSSIP_CLOSED` | [GossipInfo](systems/GossipInfo.md) | ❔ unverified |
-| `GOSSIP_CONFIRM` | [GossipInfo](systems/GossipInfo.md) | ❔ unverified |
-| `GOSSIP_CONFIRM_CANCEL` | [GossipInfo](systems/GossipInfo.md) | ❔ unverified |
-| `GOSSIP_ENTER_CODE` | [GossipInfo](systems/GossipInfo.md) | ❔ unverified |
-| `GOSSIP_OPTIONS_REFRESHED` | [GossipInfo](systems/GossipInfo.md) | ❔ unverified |
-| `GOSSIP_SHOW` | [GossipInfo](systems/GossipInfo.md) | ❔ unverified |
-| `GROUP_BUFF_VISUAL_ALERTS_CHANGED` | [UnitAuras](systems/UnitAuras.md) | ✅ yes |
-| `GROUP_FORMED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `GROUP_INVITE_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `GROUP_JOINED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `GROUP_LEFT` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `GROUP_ROSTER_UPDATE` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `GUILDBANKBAGSLOTS_CHANGED` | [GuildBank](systems/GuildBank.md) | ❔ unverified |
-| `GUILDBANKFRAME_CLOSED` | [GuildBank](systems/GuildBank.md) | ❔ unverified |
-| `GUILDBANKFRAME_OPENED` | [GuildBank](systems/GuildBank.md) | ❔ unverified |
-| `GUILDBANKLOG_UPDATE` | [GuildBank](systems/GuildBank.md) | ❔ unverified |
-| `GUILDBANK_ITEM_LOCK_CHANGED` | [GuildBank](systems/GuildBank.md) | ❔ unverified |
-| `GUILDBANK_TEXT_CHANGED` | [GuildBank](systems/GuildBank.md) | ❔ unverified |
-| `GUILDBANK_UPDATE_MONEY` | [GuildBank](systems/GuildBank.md) | ❔ unverified |
-| `GUILDBANK_UPDATE_TABS` | [GuildBank](systems/GuildBank.md) | ❔ unverified |
-| `GUILDBANK_UPDATE_TEXT` | [GuildBank](systems/GuildBank.md) | ❔ unverified |
-| `GUILDBANK_UPDATE_WITHDRAWMONEY` | [GuildBank](systems/GuildBank.md) | ❔ unverified |
-| `GUILDTABARD_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_CHALLENGE_COMPLETED` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_CHALLENGE_UPDATED` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_EVENT_LOG_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_INVITE_CANCEL` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_INVITE_REQUEST` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_MOTD` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_NEWS_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_PARTY_STATE_UPDATED` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_PREFERRED_PLAY_SETTINGS_UPDATED` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_RANKS_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_RANKS_UPDATE_ACTIVE_PLAYER` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_RECIPE_KNOWN_BY_MEMBERS` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_REGISTRAR_CLOSED` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_REGISTRAR_SHOW` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_RENAME_NAME_CHECK` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_RENAME_REFUND_RESULT` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_RENAME_REQUIRED` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_RENAME_STATUS_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_REWARDS_LIST` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_REWARDS_LIST_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_ROSTER_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GUILD_TRADESKILL_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `GX_RESTARTED` | [Video](systems/Video.md) | ✅ yes |
-| `HANDLE_UI_ACTION` | [UIActionHandlerSystem](systems/UIActionHandlerSystem.md) | ✅ yes |
-| `HARDCORE_DEATHS` | [DeathAlert](systems/DeathAlert.md) | ❔ unverified |
-| `HEARTHSTONE_BOUND` | [Unit](systems/Unit.md) | ✅ yes |
-| `HEIRLOOMS_UPDATED` | [HeirloomInfo](systems/HeirloomInfo.md) | ❔ unverified |
-| `HEIRLOOM_UPGRADE_TARGETING_CHANGED` | [HeirloomInfo](systems/HeirloomInfo.md) | ❔ unverified |
-| `HIDDEN_GROUP_BUFFS_CHANGED` | [UnitAuras](systems/UnitAuras.md) | ✅ yes |
-| `HIDE_HYPERLINK_TOOLTIP` | [TooltipInfo](systems/TooltipInfo.md) | ✅ yes |
-| `HIDE_SUBTITLE` | [Cinematic](systems/Cinematic.md) | ❔ unverified |
-| `HONOR_LEVEL_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `HONOR_XP_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `HOUSE_DECOR_ADDED_TO_CHEST` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSE_EDITOR_AVAILABILITY_CHANGED` | [HouseEditorUI](systems/HouseEditorUI.md) | ❔ unverified |
-| `HOUSE_EDITOR_MODE_CHANGED` | [HouseEditorUI](systems/HouseEditorUI.md) | ❔ unverified |
-| `HOUSE_EDITOR_MODE_CHANGE_FAILURE` | [HouseEditorUI](systems/HouseEditorUI.md) | ❔ unverified |
-| `HOUSE_EXTERIOR_DECOR_HIDDEN_CHANGED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSE_EXTERIOR_POSITION_FAILURE` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSE_EXTERIOR_POSITION_SUCCESS` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSE_EXTERIOR_TYPE_UNLOCKED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSE_FINDER_NEIGHBORHOOD_DATA_RECIEVED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSE_INFO_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSE_LEVEL_CHANGED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSE_LEVEL_FAVOR_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSE_PLOT_ENTERED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSE_PLOT_EXITED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSE_RESERVATION_RESPONSE_RECIEVED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSE_RESET_COMPLETED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSE_RESET_FAILED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSING_BASIC_MODE_HOVERED_TARGET_CHANGED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ❔ unverified |
-| `HOUSING_BASIC_MODE_PLACEMENT_FLAGS_UPDATED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ❔ unverified |
-| `HOUSING_BASIC_MODE_SELECTED_TARGET_CHANGED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINTS_AVAILABILITY_CHANGED` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_COLLECTION_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_COLLECTION_RECEIVED` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_CONTENTS_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_CONTENTS_RECEIVED` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_DELETE_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_DELETE_SUCCESS` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_EXPORT_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_EXPORT_SUCCESS` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_IMPORT_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_IMPORT_STARTED` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_IMPORT_SUCCESS` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_RENAME_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_BLUEPRINT_RENAME_SUCCESS` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ❔ unverified |
-| `HOUSING_CATALOG_CATEGORY_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ❔ unverified |
-| `HOUSING_CATALOG_SUBCATEGORY_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ❔ unverified |
-| `HOUSING_CLEANUP_MODE_HOVERED_TARGET_CHANGED` | [HousingCleanupModeUI](systems/HousingCleanupModeUI.md) | ❔ unverified |
-| `HOUSING_CLEANUP_MODE_TARGET_SELECTED` | [HousingCleanupModeUI](systems/HousingCleanupModeUI.md) | ❔ unverified |
-| `HOUSING_CORE_FIXTURE_CHANGED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSING_CUSTOMIZE_MODE_HOVERED_TARGET_CHANGED` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ❔ unverified |
-| `HOUSING_CUSTOMIZE_MODE_SELECTED_TARGET_CHANGED` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ❔ unverified |
-| `HOUSING_DECOR_ADD_TO_PREVIEW_LIST` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ❔ unverified |
-| `HOUSING_DECOR_CUSTOMIZATION_CHANGED` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ❔ unverified |
-| `HOUSING_DECOR_DYE_FAILURE` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ❔ unverified |
-| `HOUSING_DECOR_FREE_PLACE_STATUS_CHANGED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ❔ unverified |
-| `HOUSING_DECOR_GRID_SNAP_OCCURRED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ❔ unverified |
-| `HOUSING_DECOR_GRID_SNAP_STATUS_CHANGED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ❔ unverified |
-| `HOUSING_DECOR_GRID_VISIBILITY_STATUS_CHANGED` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSING_DECOR_PLACE_FAILURE` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSING_DECOR_PLACE_SUCCESS` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSING_DECOR_PRECISION_MANIPULATION_EVENT` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ❔ unverified |
-| `HOUSING_DECOR_PRECISION_MANIPULATION_STATUS_CHANGED` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ❔ unverified |
-| `HOUSING_DECOR_PRECISION_SUBMODE_CHANGED` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ❔ unverified |
-| `HOUSING_DECOR_PREVIEW_LIST_REMOVE_FROM_WORLD` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ❔ unverified |
-| `HOUSING_DECOR_PREVIEW_LIST_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ❔ unverified |
-| `HOUSING_DECOR_PREVIEW_STATE_CHANGED` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSING_DECOR_REMOVED` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSING_DECOR_SELECT_RESPONSE` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSING_EXPERT_MODE_HOVERED_TARGET_CHANGED` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ❔ unverified |
-| `HOUSING_EXPERT_MODE_PLACEMENT_FLAGS_UPDATED` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ❔ unverified |
-| `HOUSING_EXPERT_MODE_SELECTED_TARGET_CHANGED` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ❔ unverified |
-| `HOUSING_FIXTURE_HOVER_CHANGED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSING_FIXTURE_POINT_FRAMES_RELEASED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSING_FIXTURE_POINT_FRAME_ADDED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSING_FIXTURE_POINT_FRAME_RELEASED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSING_FIXTURE_POINT_SELECTION_CHANGED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSING_FIXTURE_UNLOCKED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSING_INSPECT_MODE_DECOR_HOVERED_CHANGED` | [HousingInspectModeUI](systems/HousingInspectModeUI.md) | ❔ unverified |
-| `HOUSING_INSPECT_MODE_STATE_UPDATED` | [HousingInspectModeUI](systems/HousingInspectModeUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_DOOR_SELECTED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_DOOR_SELECTION_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_DRAG_TARGET_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_FLOORPLAN_SELECTION_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_OCCUPIED_FLOOR_RANGE_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_PIN_FRAMES_RELEASED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_PIN_FRAME_ADDED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_PIN_FRAME_RELEASED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_ROOM_COMPONENT_THEME_SET_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_ROOM_MOVED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_ROOM_MOVE_INVALID` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_ROOM_RECEIVED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_ROOM_REMOVED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_ROOM_RETURNED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_ROOM_SELECTION_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_ROOM_SNAPPED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_LAYOUT_VIEWED_FLOOR_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `HOUSING_MARKET_AVAILABILITY_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSING_NEW_DECOR_PLACE_COMPLETE` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSING_NUM_DECOR_PLACED_CHANGED` | [HousingDecorUI](systems/HousingDecorUI.md) | ❔ unverified |
-| `HOUSING_REFUND_LIST_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ❔ unverified |
-| `HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGED` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ❔ unverified |
-| `HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGE_FAILED` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ❔ unverified |
-| `HOUSING_SERVICES_AVAILABILITY_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `HOUSING_SET_EXTERIOR_HOUSE_SIZE_RESPONSE` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSING_SET_EXTERIOR_HOUSE_TYPE_RESPONSE` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSING_SET_FIXTURE_RESPONSE` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ❔ unverified |
-| `HOUSING_STORAGE_ENTRY_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ❔ unverified |
-| `HOUSING_STORAGE_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ❔ unverified |
-| `IGNORELIST_UPDATE` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `IGNORE_NEIGHBORHOOD_RESPONSE` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `IMMERSIVE_INTERACTION_BEGIN` | [ImmersiveInteraction](systems/ImmersiveInteraction.md) | ❔ unverified |
-| `IMMERSIVE_INTERACTION_END` | [ImmersiveInteraction](systems/ImmersiveInteraction.md) | ❔ unverified |
-| `INCOMING_RESURRECT_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `INCOMING_SUMMON_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `INITIAL_CLUBS_LOADED` | [Club](systems/Club.md) | ❔ unverified |
-| `INITIAL_HOTFIXES_APPLIED` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `INITIATIVE_ACTIVITY_LOG_UPDATED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ❔ unverified |
-| `INITIATIVE_COMPLETED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ❔ unverified |
-| `INITIATIVE_TASKS_TRACKED_LIST_CHANGED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ❔ unverified |
-| `INITIATIVE_TASKS_TRACKED_UPDATED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ❔ unverified |
-| `INITIATIVE_TASK_COMPLETED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ❔ unverified |
-| `INPUT_DEVICE_INTERFACE_TRANSITION` | [Input](systems/Input.md) | ❔ unverified |
-| `INSPECT_ACHIEVEMENT_READY` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `INSPECT_HONOR_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `INSPECT_READY` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `INSTANCE_ABANDON_VOTE_FINISHED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `INSTANCE_ABANDON_VOTE_STARTED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `INSTANCE_ABANDON_VOTE_UPDATED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `INSTANCE_BOOT_START` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `INSTANCE_BOOT_STOP` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `INSTANCE_ENCOUNTER_ADD_TIMER` | [InstanceEncounter](systems/InstanceEncounter.md) | ❔ unverified |
-| `INSTANCE_ENCOUNTER_ENGAGE_UNIT` | [InstanceEncounter](systems/InstanceEncounter.md) | ❔ unverified |
-| `INSTANCE_ENCOUNTER_OBJECTIVE_COMPLETE` | [InstanceEncounter](systems/InstanceEncounter.md) | ❔ unverified |
-| `INSTANCE_ENCOUNTER_OBJECTIVE_START` | [InstanceEncounter](systems/InstanceEncounter.md) | ❔ unverified |
-| `INSTANCE_ENCOUNTER_OBJECTIVE_UPDATE` | [InstanceEncounter](systems/InstanceEncounter.md) | ❔ unverified |
-| `INSTANCE_GROUP_SIZE_CHANGED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `INSTANCE_LEAVER_STATUS_CHANGED` | [InstanceLeaverInfo](systems/InstanceLeaverInfo.md) | ❔ unverified |
-| `INSTANCE_LOCK_START` | [EncounterInfo](systems/EncounterInfo.md) | ❔ unverified |
-| `INSTANCE_LOCK_STOP` | [EncounterInfo](systems/EncounterInfo.md) | ❔ unverified |
-| `INSTANCE_LOCK_WARNING` | [EncounterInfo](systems/EncounterInfo.md) | ❔ unverified |
-| `INSTANCE_RESET_WARNING` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `INVENTORY_SEARCH_UPDATE` | [Container](systems/Container.md) | ✅ yes |
-| `INVITE_TO_PARTY_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `INVITE_TRAVEL_PASS_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `ISLANDS_QUEUE_CLOSE` | [IslandsQueue](systems/IslandsQueue.md) | ❔ unverified |
-| `ISLANDS_QUEUE_OPEN` | [IslandsQueue](systems/IslandsQueue.md) | ❔ unverified |
-| `ISLAND_AZERITE_GAIN` | [IslandsInfo](systems/IslandsInfo.md) | ❔ unverified |
-| `ISLAND_COMPLETED` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `ITEM_CHANGED` | [Item](systems/Item.md) | ❔ unverified |
-| `ITEM_CONVERSION_DATA_READY` | [Item](systems/Item.md) | ❔ unverified |
-| `ITEM_COUNT_CHANGED` | [Item](systems/Item.md) | ❔ unverified |
-| `ITEM_DATA_LOAD_RESULT` | [Item](systems/Item.md) | ❔ unverified |
-| `ITEM_INTERACTION_CHARGE_INFO_UPDATED` | [ItemInteractionUI](systems/ItemInteractionUI.md) | ❔ unverified |
-| `ITEM_INTERACTION_ITEM_SELECTION_UPDATED` | [ItemInteractionUI](systems/ItemInteractionUI.md) | ❔ unverified |
-| `ITEM_KEY_ITEM_INFO_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `ITEM_LOCKED` | [Container](systems/Container.md) | ✅ yes |
-| `ITEM_LOCK_CHANGED` | [Container](systems/Container.md) | ✅ yes |
-| `ITEM_PURCHASED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `ITEM_PUSH` | [Loot](systems/Loot.md) | ✅ yes |
-| `ITEM_RESTORATION_BUTTON_STATUS` | [GMTicketInfo](systems/GMTicketInfo.md) | ❔ unverified |
-| `ITEM_SEARCH_RESULTS_ADDED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `ITEM_SEARCH_RESULTS_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `ITEM_TEXT_BEGIN` | [ItemText](systems/ItemText.md) | ❔ unverified |
-| `ITEM_TEXT_CLOSED` | [ItemText](systems/ItemText.md) | ❔ unverified |
-| `ITEM_TEXT_READY` | [ItemText](systems/ItemText.md) | ❔ unverified |
-| `ITEM_TEXT_TRANSLATION` | [ItemText](systems/ItemText.md) | ❔ unverified |
-| `ITEM_UNLOCKED` | [Container](systems/Container.md) | ✅ yes |
-| `ITEM_UPGRADE_FAILED` | [ItemUpgrade](systems/ItemUpgrade.md) | ❔ unverified |
-| `ITEM_UPGRADE_MASTER_SET_ITEM` | [ItemUpgrade](systems/ItemUpgrade.md) | ❔ unverified |
-| `ITEM_UPGRADE_MASTER_UPDATE` | [ItemUpgrade](systems/ItemUpgrade.md) | ❔ unverified |
-| `JAILERS_TOWER_LEVEL_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ❔ unverified |
-| `KNOWN_TITLES_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `LANGUAGE_LIST_CHANGED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `LEARNED_SPELL_IN_SKILL_LINE` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `LEAVE_PARTY_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `LEAVING_TUTORIAL_AREA` | [Tutorial](systems/Tutorial.md) | ✅ yes |
-| `LEGACY_FRIEND_SYSTEM_STATUS_UPDATED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `LEGACY_LOOT_RULES_CHANGED` | [Loot](systems/Loot.md) | ✅ yes |
-| `LET_RECENT_ALLIES_SEE_LOCATION_SETTING_UPDATED` | [RecentAllies](systems/RecentAllies.md) | ❔ unverified |
-| `LFG_BOOT_PROPOSAL_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_COMPLETION_REWARD` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_COOLDOWNS_UPDATED` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_ENABLED_STATE_CHANGED` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_GROUP_DELISTED_LEADERSHIP_CHANGE` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_INVALID_ERROR_MESSAGE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_LIST_ACTIVE_ENTRY_UPDATE` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_APPLICANT_LIST_UPDATED` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_APPLICANT_UPDATED` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_APPLICATION_STATUS_UPDATED` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_AVAILABILITY_UPDATE` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_CENSORED_ACTIVE_ENTRY_UPDATE` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_ENTRY_CREATION_FAILED` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_ENTRY_EXPIRED_TIMEOUT` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_ENTRY_EXPIRED_TOO_MANY_PLAYERS` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_JOINED_GROUP` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_REVEALED_CENSORED_ACTIVE_ENTRY` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_ROLE_UPDATE` | [LFGListRoles](systems/LFGListRoles.md) | ❔ unverified |
-| `LFG_LIST_SEARCH_FAILED` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_SEARCH_RESULTS_RECEIVED` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_SEARCH_RESULT_UPDATED` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_SHOW_SEARCH` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LIST_UPDATE_SEARCH_RESULTS` | [LFGList](systems/LFGList.md) | ❔ unverified |
-| `LFG_LOCK_INFO_RECEIVED` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_OFFER_CONTINUE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_OPEN_FROM_GOSSIP` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_PROPOSAL_DONE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_PROPOSAL_FAILED` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_PROPOSAL_SHOW` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_PROPOSAL_SUCCEEDED` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_PROPOSAL_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_QUEUE_STATUS_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_READY_CHECK_DECLINED` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_READY_CHECK_HIDE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_READY_CHECK_PLAYER_IS_READY` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_READY_CHECK_SHOW` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_READY_CHECK_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_ROLE_CHECK_DECLINED` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_ROLE_CHECK_HIDE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_ROLE_CHECK_ROLE_CHOSEN` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_ROLE_CHECK_SHOW` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_ROLE_CHECK_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_ROLE_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LFG_UPDATE_RANDOM_INFO` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `LIFESTEAL_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `LOADING_SCREEN_DISABLED` | [LoadingScreen](systems/LoadingScreen.md) | ❔ unverified |
-| `LOADING_SCREEN_ENABLED` | [LoadingScreen](systems/LoadingScreen.md) | ❔ unverified |
-| `LOBBY_MATCHMAKER_QUEUE_ABANDONED` | [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | ❔ unverified |
-| `LOBBY_MATCHMAKER_QUEUE_ERROR` | [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | ❔ unverified |
-| `LOBBY_MATCHMAKER_QUEUE_EXPIRED` | [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | ❔ unverified |
-| `LOBBY_MATCHMAKER_QUEUE_POPPED` | [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | ❔ unverified |
-| `LOBBY_MATCHMAKER_QUEUE_STATUS_UPDATE` | [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | ❔ unverified |
-| `LOCALPLAYER_PET_RENAMED` | [Unit](systems/Unit.md) | ✅ yes |
-| `LOC_RESULT` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `LOGOUT_CANCEL` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `LOOT_BIND_CONFIRM` | [Loot](systems/Loot.md) | ✅ yes |
-| `LOOT_CLOSED` | [Loot](systems/Loot.md) | ✅ yes |
-| `LOOT_HISTORY_CLEAR_HISTORY` | [LootHistory](systems/LootHistory.md) | ✅ yes |
-| `LOOT_HISTORY_GO_TO_ENCOUNTER` | [LootHistory](systems/LootHistory.md) | ✅ yes |
-| `LOOT_HISTORY_ONE_HUNDRED_ROLL` | [LootHistory](systems/LootHistory.md) | ✅ yes |
-| `LOOT_HISTORY_UPDATE_DROP` | [LootHistory](systems/LootHistory.md) | ✅ yes |
-| `LOOT_HISTORY_UPDATE_ENCOUNTER` | [LootHistory](systems/LootHistory.md) | ✅ yes |
-| `LOOT_ITEM_AVAILABLE` | [Loot](systems/Loot.md) | ✅ yes |
-| `LOOT_ITEM_ROLL_WON` | [Loot](systems/Loot.md) | ✅ yes |
-| `LOOT_JOURNAL_ITEM_UPDATE` | [LootJournal](systems/LootJournal.md) | ✅ yes |
-| `LOOT_OPENED` | [Loot](systems/Loot.md) | ✅ yes |
-| `LOOT_READY` | [Loot](systems/Loot.md) | ✅ yes |
-| `LOOT_ROLLS_COMPLETE` | [Loot](systems/Loot.md) | ✅ yes |
-| `LOOT_SLOT_CHANGED` | [Loot](systems/Loot.md) | ✅ yes |
-| `LOOT_SLOT_CLEARED` | [Loot](systems/Loot.md) | ✅ yes |
-| `LORE_TEXT_UPDATED_CAMPAIGN` | [LoreText](systems/LoreText.md) | ❔ unverified |
-| `LOSS_OF_CONTROL_ADDED` | [LossOfControl](systems/LossOfControl.md) | ❔ unverified |
-| `LOSS_OF_CONTROL_COMMENTATOR_ADDED` | [LossOfControl](systems/LossOfControl.md) | ❔ unverified |
-| `LOSS_OF_CONTROL_COMMENTATOR_UPDATE` | [LossOfControl](systems/LossOfControl.md) | ❔ unverified |
-| `LOSS_OF_CONTROL_UPDATE` | [LossOfControl](systems/LossOfControl.md) | ❔ unverified |
-| `LUA_WARNING` | [ScriptWarnings](systems/ScriptWarnings.md) | ❔ unverified |
-| `MACRO_ACTION_BLOCKED` | [RestrictedActions](systems/RestrictedActions.md) | ❔ unverified |
-| `MACRO_ACTION_FORBIDDEN` | [RestrictedActions](systems/RestrictedActions.md) | ❔ unverified |
-| `MAIL_CLOSED` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `MAIL_FAILED` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `MAIL_INBOX_UPDATE` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `MAIL_LOCK_SEND_ITEMS` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `MAIL_OPEN_ALL_CANCELED` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `MAIL_SEND_INFO_UPDATE` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `MAIL_SEND_SUCCESS` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `MAIL_SHOW` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `MAIL_SUCCESS` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `MAIL_UNLOCK_SEND_ITEMS` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `MAIN_SPEC_NEED_ROLL` | [Loot](systems/Loot.md) | ✅ yes |
-| `MAJOR_FACTION_INTERACTION_ENDED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ❔ unverified |
-| `MAJOR_FACTION_INTERACTION_STARTED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ❔ unverified |
-| `MAJOR_FACTION_RENOWN_LEVEL_CHANGED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ❔ unverified |
-| `MAJOR_FACTION_UNLOCKED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ❔ unverified |
-| `MAP_EXPLORATION_UPDATED` | [MapExplorationInfo](systems/MapExplorationInfo.md) | ✅ yes |
-| `MASTERY_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `MAX_EXPANSION_LEVEL_UPDATED` | [Expansion](systems/Expansion.md) | ❔ unverified |
-| `MAX_SPELL_START_RECOVERY_OFFSET_CHANGED` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `MENTORSHIP_STATUS_CHANGED` | [PlayerMentorship](systems/PlayerMentorship.md) | ❔ unverified |
-| `MERCHANT_CLOSED` | [MerchantFrame](systems/MerchantFrame.md) | ❔ unverified |
-| `MERCHANT_CONFIRM_TRADE_TIMER_REMOVAL` | [Item](systems/Item.md) | ❔ unverified |
-| `MERCHANT_FILTER_ITEM_UPDATE` | [MerchantFrame](systems/MerchantFrame.md) | ❔ unverified |
-| `MERCHANT_SHOW` | [MerchantFrame](systems/MerchantFrame.md) | ❔ unverified |
-| `MERCHANT_UPDATE` | [MerchantFrame](systems/MerchantFrame.md) | ❔ unverified |
-| `MINIMAP_PING` | [Minimap](systems/Minimap.md) | ✅ yes |
-| `MINIMAP_UPDATE_TRACKING` | [Minimap](systems/Minimap.md) | ✅ yes |
-| `MINIMAP_UPDATE_ZOOM` | [Minimap](systems/Minimap.md) | ✅ yes |
-| `MIN_EXPANSION_LEVEL_UPDATED` | [Expansion](systems/Expansion.md) | ❔ unverified |
-| `MIRROR_TIMER_PAUSE` | [Unit](systems/Unit.md) | ✅ yes |
-| `MIRROR_TIMER_START` | [Unit](systems/Unit.md) | ✅ yes |
-| `MIRROR_TIMER_STOP` | [Unit](systems/Unit.md) | ✅ yes |
-| `MODIFIER_STATE_CHANGED` | [KeyBindings](systems/KeyBindings.md) | ❔ unverified |
-| `MOUNT_CURSOR_CLEAR` | [Cursor](systems/Cursor.md) | ❔ unverified |
-| `MOUNT_EQUIPMENT_APPLY_RESULT` | [MountJournal](systems/MountJournal.md) | ❔ unverified |
-| `MOUNT_JOURNAL_SEARCH_UPDATED` | [MountJournal](systems/MountJournal.md) | ❔ unverified |
-| `MOUNT_JOURNAL_USABILITY_CHANGED` | [MountJournal](systems/MountJournal.md) | ❔ unverified |
-| `MOVE_OUT_RESERVATION_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `MUTELIST_UPDATE` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `MYTHIC_PLUS_CURRENT_AFFIX_UPDATE` | [MythicPlusInfo](systems/MythicPlusInfo.md) | ❔ unverified |
-| `MYTHIC_PLUS_NEW_WEEKLY_RECORD` | [MythicPlusInfo](systems/MythicPlusInfo.md) | ❔ unverified |
-| `NAME_PLATE_CREATED` | [NamePlateManager](systems/NamePlateManager.md) | ❔ unverified |
-| `NAME_PLATE_UNIT_ADDED` | [NamePlateManager](systems/NamePlateManager.md) | ❔ unverified |
-| `NAME_PLATE_UNIT_BEHIND_CAMERA_CHANGED` | [NamePlateManager](systems/NamePlateManager.md) | ❔ unverified |
-| `NAME_PLATE_UNIT_REMOVED` | [NamePlateManager](systems/NamePlateManager.md) | ❔ unverified |
-| `NAVIGATION_DESTINATION_REACHED` | [InGameNavigation](systems/InGameNavigation.md) | ❔ unverified |
-| `NAVIGATION_FRAME_CREATED` | [InGameNavigation](systems/InGameNavigation.md) | ❔ unverified |
-| `NAVIGATION_FRAME_DESTROYED` | [InGameNavigation](systems/InGameNavigation.md) | ❔ unverified |
-| `NEIGHBORHOOD_GUILD_SIZE_VALIDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `NEIGHBORHOOD_INFO_UPDATED` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `NEIGHBORHOOD_INITIATIVE_UPDATED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ❔ unverified |
-| `NEIGHBORHOOD_INVITE_RESPONSE` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `NEIGHBORHOOD_LIST_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `NEIGHBORHOOD_MAP_DATA_UPDATED` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `NEIGHBORHOOD_NAME_UPDATED` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `NEIGHBORHOOD_NAME_VALIDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `NEUTRAL_FACTION_SELECT_RESULT` | [Unit](systems/Unit.md) | ✅ yes |
-| `NEWCOMER_GRADUATION` | [PlayerMentorship](systems/PlayerMentorship.md) | ❔ unverified |
-| `NEW_HOUSING_ITEM_ACQUIRED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `NEW_MATCHMAKING_PARTY_INVITE` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `NEW_MOUNT_ADDED` | [MountJournal](systems/MountJournal.md) | ❔ unverified |
-| `NEW_PET_ADDED` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `NEW_RECIPE_LEARNED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `NEW_RUNEFORGE_POWER_ADDED` | [LegendaryCrafting](systems/LegendaryCrafting.md) | ❔ unverified |
-| `NEW_TOY_ADDED` | [ToyBoxInfo](systems/ToyBoxInfo.md) | ✅ yes |
-| `NEW_WARBAND_SCENE_ADDED` | [WarbandSceneInfo](systems/WarbandSceneInfo.md) | ✅ yes |
-| `NEW_WMO_CHUNK` | [MapUI](systems/MapUI.md) | ✅ yes |
-| `NOTCHED_DISPLAY_MODE_CHANGED` | [UI](systems/UI.md) | ✅ yes |
-| `NOTIFY_CHAT_SUPPRESSED` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `NOTIFY_PVP_AFK_RESULT` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `NOTIFY_TURN_STRAFE_CHANGE` | [KeyBindings](systems/KeyBindings.md) | ❔ unverified |
-| `NPE_TUTORIAL_UPDATE` | [Tutorial](systems/Tutorial.md) | ✅ yes |
-| `OBJECT_ENTERED_AOI` | [Unit](systems/Unit.md) | ✅ yes |
-| `OBJECT_LEFT_AOI` | [Unit](systems/Unit.md) | ✅ yes |
-| `OBLITERUM_FORGE_PENDING_ITEM_CHANGED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `OPEN_CHARTER_CONFIRMATION_UI` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `OPEN_CREATE_CHARTER_NEIGHBORHOOD_UI` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `OPEN_CREATE_GUILD_NEIGHBORHOOD_UI` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `OPEN_MASTER_LOOT_LIST` | [Loot](systems/Loot.md) | ✅ yes |
-| `OPEN_NEIGHBORHOOD_CHARTER` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `OPEN_NEIGHBORHOOD_CHARTER_SIGNATURE_REQUEST` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `OPEN_PLOT_CORNERSTONE` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `OPEN_RECIPE_RESPONSE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `OPEN_SPLASH_SCREEN` | [SplashScreen](systems/SplashScreen.md) | ✅ yes |
-| `OPEN_TABARD_FRAME` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `OWNED_AUCTIONS_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `OWNED_AUCTION_BIDDER_INFO_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `PARTY_ELIGIBILITY_FOR_DELVE_TIERS_CHANGED` | [DelvesUI](systems/DelvesUI.md) | ❔ unverified |
-| `PARTY_INVITE_CANCEL` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `PARTY_INVITE_REQUEST` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `PARTY_KILL` | [Unit](systems/Unit.md) | ✅ yes |
-| `PARTY_LEADER_CHANGED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `PARTY_LFG_RESTRICTED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `PARTY_LOOT_METHOD_CHANGED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `PARTY_MEMBER_DISABLE` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `PARTY_MEMBER_ENABLE` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `PENDING_AZERITE_ESSENCE_CHANGED` | [AzeriteEssence](systems/AzeriteEssence.md) | ❔ unverified |
-| `PENDING_NEIGHBORHOOD_INVITES_RECIEVED` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `PERKS_ACTIVITIES_TRACKED_LIST_CHANGED` | [PerksActivities](systems/PerksActivities.md) | ❔ unverified |
-| `PERKS_ACTIVITIES_TRACKED_UPDATED` | [PerksActivities](systems/PerksActivities.md) | ❔ unverified |
-| `PERKS_ACTIVITIES_UPDATED` | [PerksActivities](systems/PerksActivities.md) | ❔ unverified |
-| `PERKS_ACTIVITY_COMPLETED` | [PerksActivities](systems/PerksActivities.md) | ❔ unverified |
-| `PERKS_PROGRAM_ADD_PENDING_SHOP_ITEM` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_CLOSE` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_CURRENCY_AWARDED` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_CURRENCY_REFRESH` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_DATA_REFRESH` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_DATA_SPECIFIC_ITEM_REFRESH` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_DISABLED` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_OPEN` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_PURCHASE_CART_SUCCESS` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_PURCHASE_SUCCESS` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_REFUND_SUCCESS` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_REMOVE_PENDING_SHOP_ITEM` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_RESULT_ERROR` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PERKS_PROGRAM_SET_FROZEN_ITEM` | [PerksProgram](systems/PerksProgram.md) | ❔ unverified |
-| `PETITION_CLOSED` | [GMTicketInfo](systems/GMTicketInfo.md) | ❔ unverified |
-| `PETITION_SHOW` | [GMTicketInfo](systems/GMTicketInfo.md) | ❔ unverified |
-| `PET_ATTACK_START` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `PET_ATTACK_STOP` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `PET_BAR_HIDEGRID` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `PET_BAR_SHOWGRID` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `PET_BAR_UPDATE` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `PET_BAR_UPDATE_COOLDOWN` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `PET_BAR_UPDATE_USABLE` | [Unit](systems/Unit.md) | ✅ yes |
-| `PET_BATTLE_ABILITY_CHANGED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_ACTION_SELECTED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_AURA_APPLIED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_AURA_CANCELED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_AURA_CHANGED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_CAPTURED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_CLOSE` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_FINAL_ROUND` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_HEALTH_CHANGED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_LEVEL_CHANGED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_LOOT_RECEIVED` | [Loot](systems/Loot.md) | ✅ yes |
-| `PET_BATTLE_MAX_HEALTH_CHANGED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_OPENING_DONE` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_OPENING_START` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_OVER` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_OVERRIDE_ABILITY` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_PET_CHANGED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_PET_ROUND_PLAYBACK_COMPLETE` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_PET_ROUND_RESULTS` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_PET_TYPE_CHANGED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_PVP_DUEL_REQUESTED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_PVP_DUEL_REQUEST_CANCEL` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_QUEUE_PROPOSAL_ACCEPTED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_QUEUE_PROPOSAL_DECLINED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_QUEUE_PROPOSE_MATCH` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_QUEUE_STATUS` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_BATTLE_XP_CHANGED` | [BattlePet](systems/BattlePet.md) | ❔ unverified |
-| `PET_DISMISS_START` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `PET_FORCE_NAME_DECLENSION` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `PET_INFO_UPDATE` | [StableInfo](systems/StableInfo.md) | ✅ yes |
-| `PET_JOURNAL_AUTO_SLOTTED_PET` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `PET_JOURNAL_CAGE_FAILED` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `PET_JOURNAL_LIST_UPDATE` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `PET_JOURNAL_NEW_BATTLE_SLOT` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `PET_JOURNAL_PETS_HEALED` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `PET_JOURNAL_PET_DELETED` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `PET_JOURNAL_PET_RESTORED` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `PET_JOURNAL_PET_REVOKED` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `PET_JOURNAL_TRAP_LEVEL_SET` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `PET_ORDER_MOVE_TO_PENDING_CHANGED` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `PET_SPECIALIZATION_CHANGED` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ yes |
-| `PET_STABLE_CLOSED` | [StableInfo](systems/StableInfo.md) | ✅ yes |
-| `PET_STABLE_FAVORITES_UPDATED` | [StableInfo](systems/StableInfo.md) | ✅ yes |
-| `PET_STABLE_SHOW` | [StableInfo](systems/StableInfo.md) | ✅ yes |
-| `PET_STABLE_UPDATE` | [StableInfo](systems/StableInfo.md) | ✅ yes |
-| `PET_STATS_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `PET_UI_CLOSE` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `PET_UI_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `PHOTO_SHARING_AUTHORIZATION_NEEDED` | [PhotoSharingUI](systems/PhotoSharingUI.md) | ❔ unverified |
-| `PHOTO_SHARING_AUTHORIZATION_UPDATED` | [PhotoSharingUI](systems/PhotoSharingUI.md) | ❔ unverified |
-| `PHOTO_SHARING_PHOTO_UPLOAD_STATUS` | [PhotoSharingUI](systems/PhotoSharingUI.md) | ❔ unverified |
-| `PHOTO_SHARING_SCREENSHOT_READY` | [PhotoSharingUI](systems/PhotoSharingUI.md) | ❔ unverified |
-| `PHOTO_SHARING_THIRD_PARTY_AUTHORIZATION_NEEDED` | [PhotoSharingUI](systems/PhotoSharingUI.md) | ❔ unverified |
-| `PING_SYSTEM_ERROR` | [PingManager](systems/PingManager.md) | ❔ unverified |
-| `PLAYERBANKSLOTS_CHANGED` | [Bank](systems/Bank.md) | ❔ unverified |
-| `PLAYER_ACCOUNT_BANK_TAB_SLOTS_CHANGED` | [Bank](systems/Bank.md) | ❔ unverified |
-| `PLAYER_ALIVE` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `PLAYER_AVG_ITEM_LEVEL_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `PLAYER_CAMPING` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `PLAYER_CAN_GLIDE_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_CHARACTER_LIST_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `PLAYER_CHOICE_CLOSE` | [PlayerChoice](systems/PlayerChoice.md) | ❔ unverified |
-| `PLAYER_CHOICE_UPDATE` | [PlayerChoice](systems/PlayerChoice.md) | ❔ unverified |
-| `PLAYER_CONTROL_GAINED` | [LossOfControl](systems/LossOfControl.md) | ❔ unverified |
-| `PLAYER_CONTROL_LOST` | [LossOfControl](systems/LossOfControl.md) | ❔ unverified |
-| `PLAYER_DAMAGE_DONE_MODS` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_DEAD` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `PLAYER_DIFFICULTY_CHANGED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `PLAYER_ENTERING_BATTLEGROUND` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PLAYER_ENTERING_WORLD` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `PLAYER_ENTER_COMBAT` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_EQUIPMENT_CHANGED` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `PLAYER_FARSIGHT_FOCUS_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_FLAGS_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_FOCUS_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_GAINS_VEHICLE_DATA` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `PLAYER_GUILD_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `PLAYER_HOUSE_LIST_UPDATED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `PLAYER_IMPULSE_APPLIED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_INSIDE_QUEST_BLOB_STATE_CHANGED` | [Minimap](systems/Minimap.md) | ✅ yes |
-| `PLAYER_INTERACTION_MANAGER_FRAME_HIDE` | [PlayerInteractionManager](systems/PlayerInteractionManager.md) | ❔ unverified |
-| `PLAYER_INTERACTION_MANAGER_FRAME_SHOW` | [PlayerInteractionManager](systems/PlayerInteractionManager.md) | ❔ unverified |
-| `PLAYER_IN_COMBAT_CHANGED` | [PlayerScript](systems/PlayerScript.md) | ❔ unverified |
-| `PLAYER_IS_GLIDING_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_JOINED_PVP_MATCH` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PLAYER_LEARN_PVP_TALENT_FAILED` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ yes |
-| `PLAYER_LEARN_TALENT_FAILED` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ yes |
-| `PLAYER_LEAVE_COMBAT` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_LEAVING_WORLD` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `PLAYER_LEVEL_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_LEVEL_UP` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_LOGIN` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `PLAYER_LOGOUT` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `PLAYER_LOOT_SPEC_UPDATED` | [Loot](systems/Loot.md) | ✅ yes |
-| `PLAYER_LOSES_VEHICLE_DATA` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `PLAYER_MAP_CHANGED` | [MapUI](systems/MapUI.md) | ✅ yes |
-| `PLAYER_MAX_LEVEL_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_MONEY` | [CurrencySystem](systems/CurrencySystem.md) | ❔ unverified |
-| `PLAYER_MOUNT_DISPLAY_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_PVP_FLAG_CHANGED` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PLAYER_PVP_KILLS_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_PVP_RANK_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_PVP_TALENT_UPDATE` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ yes |
-| `PLAYER_QUITING` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `PLAYER_REGEN_DISABLED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_REGEN_ENABLED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_REPORT_SUBMITTED` | [GMTicketInfo](systems/GMTicketInfo.md) | ❔ unverified |
-| `PLAYER_ROLES_ASSIGNED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `PLAYER_SKINNED` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `PLAYER_SOFT_ENEMY_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_SOFT_FRIEND_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_SOFT_INTERACT_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_SOFT_TARGET_INTERACTION` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_SPECIALIZATION_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_STARTED_LOOKING` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_STARTED_MOVING` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_STARTED_TURNING` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_STOPPED_LOOKING` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_STOPPED_MOVING` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_STOPPED_TURNING` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_TALENT_UPDATE` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ yes |
-| `PLAYER_TARGET_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_TARGET_DIED` | [PlayerScript](systems/PlayerScript.md) | ❔ unverified |
-| `PLAYER_TOTEM_UPDATE` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `PLAYER_TRADE_CURRENCY` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `PLAYER_TRADE_MONEY` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `PLAYER_TRIAL_XP_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_UNGHOST` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `PLAYER_UPDATE_RESTING` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAYER_XP_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `PLAY_MOVIE` | [Cinematic](systems/Cinematic.md) | ❔ unverified |
-| `PORTRAITS_UPDATED` | [Unit](systems/Unit.md) | ✅ yes |
-| `POST_MATCH_CURRENCY_REWARD_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `POST_MATCH_ITEM_REWARD_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PROFESSION_EQUIPMENT_CHANGED` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `PROFESSION_RESPEC_CONFIRMATION` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `PROVING_GROUNDS_SCORE_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `PURCHASE_PLOT_RESULT` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `PVPQUEUE_ANYWHERE_SHOW` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVPQUEUE_ANYWHERE_UPDATE_AVAILABLE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_BRAWL_INFO_UPDATED` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_MATCH_ACTIVE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_MATCH_COMPLETE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_MATCH_INACTIVE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_MATCH_STATE_CHANGED` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_POWER_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `PVP_RATED_STATS_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_REWARDS_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_ROLE_POPUP_HIDE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_ROLE_POPUP_SHOW` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_ROLE_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_SPECIAL_EVENT_INFO_UPDATED` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_TIMER_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `PVP_TYPES_ENABLED` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_VEHICLE_INFO_UPDATED` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `PVP_WORLDSTATE_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `QUESTLINE_UPDATE` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_ACCEPTED` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_ACCEPT_CONFIRM` | [QuestOffer](systems/QuestOffer.md) | ❔ unverified |
-| `QUEST_AUTOCOMPLETE` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_BOSS_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `QUEST_COMPLETE` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_CURRENCY_LOOT_RECEIVED` | [Loot](systems/Loot.md) | ✅ yes |
-| `QUEST_DATA_LOAD_RESULT` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_DETAIL` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_FINISHED` | [QuestOffer](systems/QuestOffer.md) | ❔ unverified |
-| `QUEST_GREETING` | [QuestOffer](systems/QuestOffer.md) | ❔ unverified |
-| `QUEST_ITEM_UPDATE` | [QuestOffer](systems/QuestOffer.md) | ❔ unverified |
-| `QUEST_LOG_CRITERIA_UPDATE` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_LOG_UPDATE` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_LOOT_RECEIVED` | [Loot](systems/Loot.md) | ✅ yes |
-| `QUEST_POI_UPDATE` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_PROGRESS` | [QuestOffer](systems/QuestOffer.md) | ❔ unverified |
-| `QUEST_REMOVED` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_SESSION_CREATED` | [QuestSession](systems/QuestSession.md) | ❔ unverified |
-| `QUEST_SESSION_DESTROYED` | [QuestSession](systems/QuestSession.md) | ❔ unverified |
-| `QUEST_SESSION_ENABLED_STATE_CHANGED` | [QuestSession](systems/QuestSession.md) | ❔ unverified |
-| `QUEST_SESSION_JOINED` | [QuestSession](systems/QuestSession.md) | ❔ unverified |
-| `QUEST_SESSION_LEFT` | [QuestSession](systems/QuestSession.md) | ❔ unverified |
-| `QUEST_SESSION_MEMBER_CONFIRM` | [QuestSession](systems/QuestSession.md) | ❔ unverified |
-| `QUEST_SESSION_MEMBER_START_RESPONSE` | [QuestSession](systems/QuestSession.md) | ❔ unverified |
-| `QUEST_SESSION_NOTIFICATION` | [QuestSession](systems/QuestSession.md) | ❔ unverified |
-| `QUEST_TURNED_IN` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_WATCH_LIST_CHANGED` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUEST_WATCH_UPDATE` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `QUICK_TICKET_SYSTEM_STATUS` | [GMTicketInfo](systems/GMTicketInfo.md) | ❔ unverified |
-| `QUICK_TICKET_THROTTLE_CHANGED` | [GMTicketInfo](systems/GMTicketInfo.md) | ❔ unverified |
-| `RAF_ENTITLEMENT_DELIVERED` | [WowEntitlementInfo](systems/WowEntitlementInfo.md) | ✅ yes |
-| `RAF_INFO_UPDATED` | [RecruitAFriend](systems/RecruitAFriend.md) | ❔ unverified |
-| `RAF_RECRUITING_ENABLED_STATUS` | [RecruitAFriend](systems/RecruitAFriend.md) | ❔ unverified |
-| `RAF_REWARD_CLAIM_FAILED` | [RecruitAFriend](systems/RecruitAFriend.md) | ❔ unverified |
-| `RAF_SYSTEM_ENABLED_STATUS` | [RecruitAFriend](systems/RecruitAFriend.md) | ❔ unverified |
-| `RAF_SYSTEM_INFO_UPDATED` | [RecruitAFriend](systems/RecruitAFriend.md) | ❔ unverified |
-| `RAID_BOSS_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `RAID_BOSS_WHISPER` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `RAID_INSTANCE_WELCOME` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `RAID_ROSTER_UPDATE` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `RAID_TARGET_UPDATE` | [EncounterInfo](systems/EncounterInfo.md) | ❔ unverified |
-| `RAISED_AS_GHOUL` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `READY_CHECK` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `READY_CHECK_CONFIRM` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `READY_CHECK_FINISHED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `RECEIVED_ACHIEVEMENT_LIST` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `RECEIVED_ACHIEVEMENT_MEMBER_LIST` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `RECEIVED_HOUSE_LEVEL_REWARDS` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `RECENT_ALLIES_CACHE_UPDATE` | [RecentAllies](systems/RecentAllies.md) | ❔ unverified |
-| `RECENT_ALLIES_DATA_READY` | [RecentAllies](systems/RecentAllies.md) | ❔ unverified |
-| `RECENT_ALLIES_SYSTEM_STATUS_UPDATED` | [RecentAllies](systems/RecentAllies.md) | ❔ unverified |
-| `RECENT_ALLY_DATA_UPDATED` | [RecentAllies](systems/RecentAllies.md) | ❔ unverified |
-| `REJECTED_MATCHMAKING_PARTY_INVITE` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `REMIX_ARTIFACT_ITEM_SPECS_LOADED` | [RemixArtifactUI](systems/RemixArtifactUI.md) | ❔ unverified |
-| `REMIX_ARTIFACT_UPDATE` | [RemixArtifactUI](systems/RemixArtifactUI.md) | ❔ unverified |
-| `REMIX_END_OF_EVENT` | [TimerunningUI](systems/TimerunningUI.md) | ✅ yes |
-| `REMOVE_NEIGHBORHOOD_CHARTER_SIGNATURE` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `REPLACE_ENCHANT` | [Item](systems/Item.md) | ❔ unverified |
-| `REPLACE_TRADESKILL_ENCHANT` | [Item](systems/Item.md) | ❔ unverified |
-| `REPLICATE_ITEM_LIST_UPDATE` | [AuctionHouse](systems/AuctionHouse.md) | ❔ unverified |
-| `REPORT_PLAYER_RESULT` | [ReportSystem](systems/ReportSystem.md) | ❔ unverified |
-| `REPORT_SCREENSHOT_READY` | [ReportSystem](systems/ReportSystem.md) | ❔ unverified |
-| `REQUESTED_GUILD_RENAME_RESULT` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `REQUEST_CEMETERY_LIST_RESPONSE` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `REQUEST_INVITE_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `REQUIRED_GUILD_RENAME_RESULT` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `RESEARCH_ARTIFACT_COMPLETE` | [ResearchInfo](systems/ResearchInfo.md) | ❔ unverified |
-| `RESEARCH_ARTIFACT_DIG_SITE_UPDATED` | [ResearchInfo](systems/ResearchInfo.md) | ❔ unverified |
-| `RESEARCH_ARTIFACT_UPDATE` | [ResearchInfo](systems/ResearchInfo.md) | ❔ unverified |
-| `RESURRECT_REQUEST` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `ROLE_CHANGED_INFORM` | [UnitRole](systems/UnitRole.md) | ✅ yes |
-| `ROLE_POLL_BEGIN` | [UnitRole](systems/UnitRole.md) | ✅ yes |
-| `RUNEFORGE_LEGENDARY_CRAFTING_CLOSED` | [LegendaryCrafting](systems/LegendaryCrafting.md) | ❔ unverified |
-| `RUNEFORGE_LEGENDARY_CRAFTING_OPENED` | [LegendaryCrafting](systems/LegendaryCrafting.md) | ❔ unverified |
-| `RUNEFORGE_POWER_INFO_UPDATED` | [LegendaryCrafting](systems/LegendaryCrafting.md) | ❔ unverified |
-| `RUNE_POWER_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `RUNE_TYPE_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `SAVED_VARIABLES_TOO_LARGE` | [AddOns](systems/AddOns.md) | ❔ unverified |
-| `SCENARIO_BONUS_OBJECTIVE_COMPLETE` | [ScenarioInfo](systems/ScenarioInfo.md) | ❔ unverified |
-| `SCENARIO_BONUS_VISIBILITY_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ❔ unverified |
-| `SCENARIO_COMPLETED` | [ScenarioInfo](systems/ScenarioInfo.md) | ❔ unverified |
-| `SCENARIO_CRITERIA_SHOW_STATE_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ❔ unverified |
-| `SCENARIO_CRITERIA_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ❔ unverified |
-| `SCENARIO_POI_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ❔ unverified |
-| `SCENARIO_SPELL_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ❔ unverified |
-| `SCENARIO_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ❔ unverified |
-| `SCRAPPING_MACHINE_ITEM_ADDED` | [ScrappingMachineUI](systems/ScrappingMachineUI.md) | ❔ unverified |
-| `SCRAPPING_MACHINE_ITEM_REMOVED` | [ScrappingMachineUI](systems/ScrappingMachineUI.md) | ❔ unverified |
-| `SCRAPPING_MACHINE_PENDING_ITEM_CHANGED` | [ScrappingMachineUI](systems/ScrappingMachineUI.md) | ❔ unverified |
-| `SCRAPPING_MACHINE_SCRAPPING_FINISHED` | [ScrappingMachineUI](systems/ScrappingMachineUI.md) | ❔ unverified |
-| `SCREENSHOT_FAILED` | [Video](systems/Video.md) | ✅ yes |
-| `SCREENSHOT_STARTED` | [Video](systems/Video.md) | ✅ yes |
-| `SCREENSHOT_SUCCEEDED` | [Video](systems/Video.md) | ✅ yes |
-| `SCRIBE_CLASS_CHANGED` | [ScribeUI](systems/ScribeUI.md) | ❔ unverified |
-| `SCRIPTED_ANIMATIONS_UPDATE` | [ScriptedAnimations](systems/ScriptedAnimations.md) | ❔ unverified |
-| `SEARCH_DB_LOADED` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `SECURE_TRANSFER_CANCEL` | [SecureTransfer](systems/SecureTransfer.md) | ✅ yes |
-| `SECURE_TRANSFER_CONFIRM_SEND_MAIL` | [SecureTransfer](systems/SecureTransfer.md) | ✅ yes |
-| `SECURE_TRANSFER_CONFIRM_TAKE_MAIL_MONEY` | [SecureTransfer](systems/SecureTransfer.md) | ✅ yes |
-| `SECURE_TRANSFER_CONFIRM_TRADE_ACCEPT` | [SecureTransfer](systems/SecureTransfer.md) | ✅ yes |
-| `SECURE_TRANSFER_CONFIRM_VC_PRODUCT_PURCHASE` | [SecureTransfer](systems/SecureTransfer.md) | ✅ yes |
-| `SECURE_TRANSFER_HOUSING_CURRENCY_PURCHASE_CONFIRMATION` | [SecureTransfer](systems/SecureTransfer.md) | ✅ yes |
-| `SELECTED_LOADOUT_CHANGED` | [ClassTalents](systems/ClassTalents.md) | ❔ unverified |
-| `SELF_RES_SPELL_CHANGED` | [DeathInfo](systems/DeathInfo.md) | ❔ unverified |
-| `SEND_MAIL_COD_CHANGED` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `SEND_MAIL_MONEY_CHANGED` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `SETTINGS_HEADER_TEXT_UPDATE` | [GameRules](systems/GameRules.md) | ❔ unverified |
-| `SETTINGS_LOADED` | [SettingsUtil](systems/SettingsUtil.md) | ✅ yes |
-| `SETTINGS_PANEL_OPEN` | [SettingsUtil](systems/SettingsUtil.md) | ✅ yes |
-| `SET_SEEN_PRODUCTS` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `SHARD_TRANSFER` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `SHARD_TRANSFER_CANCELLED` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `SHARD_TRANSFER_IMMINENT` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `SHIPMENT_CRAFTER_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `SHIPMENT_CRAFTER_INFO` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `SHIPMENT_CRAFTER_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `SHIPMENT_CRAFTER_REAGENT_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `SHIPMENT_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ❔ unverified |
-| `SHOW_DELVES_COMPANION_CONFIGURATION_UI` | [DelvesUI](systems/DelvesUI.md) | ❔ unverified |
-| `SHOW_END_OF_MATCH_UI` | [EndOfMatchUI](systems/EndOfMatchUI.md) | ❔ unverified |
-| `SHOW_FACTION_SELECT_UI` | [Unit](systems/Unit.md) | ✅ yes |
-| `SHOW_HYPERLINK_TOOLTIP` | [TooltipInfo](systems/TooltipInfo.md) | ✅ yes |
-| `SHOW_JOURNEYS_UI` | [EncounterJournal](systems/EncounterJournal.md) | ❔ unverified |
-| `SHOW_LFG_EXPAND_SEARCH_PROMPT` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `SHOW_LOOT_TOAST` | [Loot](systems/Loot.md) | ✅ yes |
-| `SHOW_LOOT_TOAST_LEGENDARY_LOOTED` | [Loot](systems/Loot.md) | ✅ yes |
-| `SHOW_LOOT_TOAST_UPGRADE` | [Loot](systems/Loot.md) | ✅ yes |
-| `SHOW_NEIGHBORHOOD_OWNERSHIP_TRANSFER_DIALOG` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `SHOW_NEW_PRODUCT_NOTIFICATION` | [CatalogShop](systems/CatalogShop.md) | ❔ unverified |
-| `SHOW_PARTY_POSE_UI` | [PartyPose](systems/PartyPose.md) | ❔ unverified |
-| `SHOW_PLAYER_EVICTED_DIALOG` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `SHOW_PVP_FACTION_LOOT_TOAST` | [Loot](systems/Loot.md) | ✅ yes |
-| `SHOW_RATED_PVP_REWARD_TOAST` | [Loot](systems/Loot.md) | ✅ yes |
-| `SHOW_STAIR_DIRECTION_CONFIRMATION` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ❔ unverified |
-| `SHOW_SUBSCRIPTION_INTERSTITIAL` | [Expansion](systems/Expansion.md) | ❔ unverified |
-| `SHOW_SUBTITLE` | [Cinematic](systems/Cinematic.md) | ❔ unverified |
-| `SIMPLE_BROWSER_POPUP` | [Browser](systems/Browser.md) | ❔ unverified |
-| `SIMPLE_BROWSER_SOCIAL_CALLBACK_INVOKED` | [Browser](systems/Browser.md) | ❔ unverified |
-| `SIMPLE_BROWSER_WEB_ERROR` | [Browser](systems/Browser.md) | ❔ unverified |
-| `SIMPLE_BROWSER_WEB_PROXY_FAILED` | [Browser](systems/Browser.md) | ❔ unverified |
-| `SIMPLE_CHECKOUT_CLOSED` | [Browser](systems/Browser.md) | ❔ unverified |
-| `SKILL_LINES_CHANGED` | [SkillInfo](systems/SkillInfo.md) | ✅ yes |
-| `SKILL_LINE_SPECS_RANKS_CHANGED` | [ProfessionSpecUI](systems/ProfessionSpecUI.md) | ❔ unverified |
-| `SKILL_LINE_SPECS_UNLOCKED` | [ProfessionSpecUI](systems/ProfessionSpecUI.md) | ❔ unverified |
-| `SOCIAL_QUEUE_CONFIG_UPDATED` | [SocialQueue](systems/SocialQueue.md) | ✅ yes |
-| `SOCIAL_QUEUE_UPDATE` | [SocialQueue](systems/SocialQueue.md) | ✅ yes |
-| `SOCIAL_UI_FRIENDS_LIST_SYSTEM_STATUS_UPDATED` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `SOCIAL_UI_RAID_LIST_SYSTEM_STATUS_UPDATED` | [PartyInfoSystemStatus](systems/PartyInfoSystemStatus.md) | ❔ unverified |
-| `SOCIAL_UI_SOCIAL_QUEUE_SYSTEM_STATUS_UPDATED` | [SocialQueueSystemStatus](systems/SocialQueueSystemStatus.md) | ✅ yes |
-| `SOCIAL_UI_SYSTEM_STATUS_UPDATED` | [SocialUI](systems/SocialUI.md) | ✅ yes |
-| `SOCKET_INFO_ACCEPT` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ❔ unverified |
-| `SOCKET_INFO_BIND_CONFIRM` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ❔ unverified |
-| `SOCKET_INFO_CLOSE` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ❔ unverified |
-| `SOCKET_INFO_FAILURE` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ❔ unverified |
-| `SOCKET_INFO_REFUNDABLE_CONFIRM` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ❔ unverified |
-| `SOCKET_INFO_SUCCESS` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ❔ unverified |
-| `SOCKET_INFO_UI_EVENT_REGISTRATION_UPDATE` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ❔ unverified |
-| `SOCKET_INFO_UPDATE` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ❔ unverified |
-| `SOULBIND_ACTIVATED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_CONDUIT_COLLECTION_CLEARED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_CONDUIT_COLLECTION_REMOVED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_CONDUIT_COLLECTION_UPDATED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_CONDUIT_INSTALLED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_CONDUIT_UNINSTALLED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_FORGE_INTERACTION_ENDED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_FORGE_INTERACTION_STARTED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_NODE_LEARNED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_NODE_UNLEARNED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_NODE_UPDATED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_PATH_CHANGED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOULBIND_PENDING_CONDUIT_CHANGED` | [Soulbinds](systems/Soulbinds.md) | ✅ yes |
-| `SOUNDKIT_FINISHED` | [Sound](systems/Sound.md) | ✅ yes |
-| `SOUND_DEVICE_UPDATE` | [Sound](systems/Sound.md) | ✅ yes |
-| `SPECIALIZATION_CHANGE_CAST_FAILED` | [ClassTalents](systems/ClassTalents.md) | ❔ unverified |
-| `SPEC_INVOLUNTARILY_CHANGED` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ yes |
-| `SPEED_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `SPELLS_CHANGED` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `SPELL_ACTIVATION_OVERLAY_GLOW_HIDE` | [SpellActivationOverlay](systems/SpellActivationOverlay.md) | ✅ yes |
-| `SPELL_ACTIVATION_OVERLAY_GLOW_SHOW` | [SpellActivationOverlay](systems/SpellActivationOverlay.md) | ✅ yes |
-| `SPELL_ACTIVATION_OVERLAY_HIDE` | [SpellActivationOverlay](systems/SpellActivationOverlay.md) | ✅ yes |
-| `SPELL_ACTIVATION_OVERLAY_SHOW` | [SpellActivationOverlay](systems/SpellActivationOverlay.md) | ✅ yes |
-| `SPELL_CONFIRMATION_PROMPT` | [Unit](systems/Unit.md) | ✅ yes |
-| `SPELL_CONFIRMATION_TIMEOUT` | [Unit](systems/Unit.md) | ✅ yes |
-| `SPELL_DATA_LOAD_RESULT` | [Spell](systems/Spell.md) | ✅ yes |
-| `SPELL_FLYOUT_UPDATE` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `SPELL_POWER_CHANGED` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `SPELL_PUSHED_TO_ACTIONBAR` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `SPELL_PUSHED_TO_FLYOUT_ON_ACTIONBAR` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `SPELL_RANGE_CHECK_UPDATE` | [Spell](systems/Spell.md) | ✅ yes |
-| `SPELL_TEXT_UPDATE` | [Spell](systems/Spell.md) | ✅ yes |
-| `SPELL_UPDATE_CHARGES` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `SPELL_UPDATE_COOLDOWN` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `SPELL_UPDATE_ICON` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `SPELL_UPDATE_USABLE` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `SPELL_UPDATE_USES` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `STARTER_BUILD_ACTIVATION_FAILED` | [ClassTalents](systems/ClassTalents.md) | ❔ unverified |
-| `START_AUTOREPEAT_SPELL` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `START_LOOT_ROLL` | [Loot](systems/Loot.md) | ✅ yes |
-| `START_PLAYER_COUNTDOWN` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ yes |
-| `START_TIMER` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ yes |
-| `STOP_AUTOREPEAT_SPELL` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `STOP_MOVIE` | [Cinematic](systems/Cinematic.md) | ❔ unverified |
-| `STOP_TIMER_OF_TYPE` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ yes |
-| `STORE_FRONT_STATE_UPDATED` | [AccountStore](systems/AccountStore.md) | ❔ unverified |
-| `STREAMING_ICON` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `STREAM_VIEW_MARKER_UPDATED` | [Club](systems/Club.md) | ❔ unverified |
-| `STURDINESS_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `SUPER_TRACKING_CHANGED` | [SuperTrackManager](systems/SuperTrackManager.md) | ✅ yes |
-| `SUPER_TRACKING_PATH_UPDATED` | [SuperTrackManager](systems/SuperTrackManager.md) | ✅ yes |
-| `SURVEY_DELIVERED` | [WowSurvey](systems/WowSurvey.md) | ✅ yes |
-| `SYSMSG` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `SYSTEM_VISIBILITY_CHANGED` | [UISystemVisibilityManager](systems/UISystemVisibilityManager.md) | ✅ yes |
-| `TABARD_CANSAVE_CHANGED` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `TABARD_SAVE_PENDING` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `TALENTS_INVOLUNTARILY_RESET` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ yes |
-| `TALE_RUN_CLEAR_RESULT` | [DelvesUI](systems/DelvesUI.md) | ❔ unverified |
-| `TALKINGHEAD_CLOSE` | [TalkingHead](systems/TalkingHead.md) | ✅ yes |
-| `TALKINGHEAD_REQUESTED` | [TalkingHead](systems/TalkingHead.md) | ✅ yes |
-| `TASK_PROGRESS_UPDATE` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `TAXIMAP_CLOSED` | [TaxiMap](systems/TaxiMap.md) | ✅ yes |
-| `TAXIMAP_OPENED` | [TaxiMap](systems/TaxiMap.md) | ✅ yes |
-| `TAXI_NODE_STATUS_CHANGED` | [TaxiMap](systems/TaxiMap.md) | ✅ yes |
-| `TIME_PLAYED_MSG` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `TOGGLE_CONSOLE` | [Console](systems/Console.md) | ❔ unverified |
-| `TOKEN_AUCTION_SOLD` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_BUY_CONFIRM_REQUIRED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_BUY_RESULT` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_CAN_VETERAN_BUY_UPDATE` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_DISTRIBUTIONS_UPDATED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_MARKET_PRICE_UPDATED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_REDEEM_BALANCE_UPDATED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_REDEEM_CONFIRM_REQUIRED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_REDEEM_FRAME_SHOW` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_REDEEM_GAME_TIME_UPDATED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_REDEEM_RESULT` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_SELL_CONFIRMED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_SELL_CONFIRM_REQUIRED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_SELL_RESULT` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOKEN_STATUS_CHANGED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ yes |
-| `TOOLTIP_DATA_UPDATE` | [TooltipInfo](systems/TooltipInfo.md) | ✅ yes |
-| `TOOLTIP_SHOW_ITEM_COMPARISON` | [TooltipComparison](systems/TooltipComparison.md) | ✅ yes |
-| `TOYS_UPDATED` | [ToyBoxInfo](systems/ToyBoxInfo.md) | ✅ yes |
-| `TRACKABLE_INFO_UPDATE` | [ContentTracking](systems/ContentTracking.md) | ❔ unverified |
-| `TRACKED_ACHIEVEMENT_LIST_CHANGED` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `TRACKED_ACHIEVEMENT_UPDATE` | [AchievementInfo](systems/AchievementInfo.md) | ❔ unverified |
-| `TRACKED_HOUSE_CHANGED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `TRACKED_RECIPE_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRACKING_TARGET_INFO_UPDATE` | [ContentTracking](systems/ContentTracking.md) | ❔ unverified |
-| `TRADE_ACCEPT_UPDATE` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_CLOSED` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_CURRENCY_CHANGED` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_MONEY_CHANGED` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_PLAYER_ITEM_CHANGED` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_POTENTIAL_BIND_ENCHANT` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_POTENTIAL_REMOVE_TRANSMOG` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_REPLACE_ENCHANT` | [Item](systems/Item.md) | ❔ unverified |
-| `TRADE_REQUEST` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_REQUEST_CANCEL` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_SHOW` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_SKILL_CLOSE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_CRAFTING_REAGENT_BONUS_TEXT_UPDATED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_CRAFT_BEGIN` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_CURRENCY_REWARD_RESULT` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_DATA_SOURCE_CHANGED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_DATA_SOURCE_CHANGING` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_DETAILS_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_FAVORITES_CHANGED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_ITEM_CRAFTED_RESULT` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_ITEM_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_LIST_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_NAME_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_SKILL_SHOW` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `TRADE_TARGET_ITEM_CHANGED` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_UPDATE` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRADE_UPDATE_WARNINGS` | [TradeInfo](systems/TradeInfo.md) | ✅ yes |
-| `TRAINER_CLOSED` | [Trainer](systems/Trainer.md) | ✅ yes |
-| `TRAINER_DESCRIPTION_UPDATE` | [Trainer](systems/Trainer.md) | ✅ yes |
-| `TRAINER_SERVICE_INFO_NAME_UPDATE` | [Trainer](systems/Trainer.md) | ✅ yes |
-| `TRAINER_SHOW` | [Trainer](systems/Trainer.md) | ✅ yes |
-| `TRAINER_UPDATE` | [Trainer](systems/Trainer.md) | ✅ yes |
-| `TRAINING_GROUNDS_ENABLED_STATUS_UPDATED` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `TRAIT_COND_INFO_CHANGED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_CONFIG_CREATED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_CONFIG_DELETED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_CONFIG_LIST_UPDATED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_CONFIG_UPDATED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_NODE_CHANGED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_NODE_CHANGED_PARTIAL` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_NODE_ENTRY_UPDATED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_SUB_TREE_CHANGED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_SYSTEM_INTERACTION_STARTED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_SYSTEM_NPC_CLOSED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_TREE_CHANGED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRAIT_TREE_CURRENCY_INFO_UPDATED` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TRANSMOGRIFY_CLOSE` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOGRIFY_ITEM_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOGRIFY_OPEN` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOGRIFY_SUCCESS` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOGRIFY_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOG_COLLECTION_CAMERA_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOG_COLLECTION_ITEM_FAVORITE_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOG_COLLECTION_ITEM_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOG_COLLECTION_SOURCE_ADDED` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOG_COLLECTION_SOURCE_REMOVED` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOG_COLLECTION_UPDATED` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOG_COSMETIC_COLLECTION_SOURCE_ADDED` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOG_CUSTOM_SETS_CHANGED` | [EquipmentSet](systems/EquipmentSet.md) | ❔ unverified |
-| `TRANSMOG_DISPLAYED_OUTFIT_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ yes |
-| `TRANSMOG_OUTFITS_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ yes |
-| `TRANSMOG_SEARCH_UPDATED` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOG_SETS_UPDATE_FAVORITE` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TRANSMOG_SOURCE_COLLECTABILITY_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ yes |
-| `TREASURE_PICKER_CACHE_FLUSH` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `TRIAL_CAP_REACHED_MONEY` | [Loot](systems/Loot.md) | ✅ yes |
-| `TRY_PURCHASE_TO_NODE_PARTIAL_SUCCESS` | [SharedTraits](systems/SharedTraits.md) | ✅ yes |
-| `TUTORIAL_COMBAT_EVENT` | [Tutorial](systems/Tutorial.md) | ✅ yes |
-| `TUTORIAL_HIGHLIGHT_SPELL` | [Tutorial](systems/Tutorial.md) | ✅ yes |
-| `TUTORIAL_TRIGGER` | [Tutorial](systems/Tutorial.md) | ✅ yes |
-| `TUTORIAL_UNHIGHLIGHT_SPELL` | [Tutorial](systems/Tutorial.md) | ✅ yes |
-| `UI_ERROR_MESSAGE` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `UI_ERROR_POPUP` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `UI_INFO_MESSAGE` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `UI_MODEL_SCENE_INFO_UPDATED` | [ModelInfo](systems/ModelInfo.md) | ❔ unverified |
-| `UI_SCALE_CHANGED` | [UI](systems/UI.md) | ✅ yes |
-| `ULTIMATE_PROGRESS_CHANGED` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `UNIT_ABSORB_AMOUNT_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_AREA_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_ARENA_COOLDOWNS_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_ATTACK` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_ATTACK_POWER` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_ATTACK_SPEED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_AURA` | [UnitAuras](systems/UnitAuras.md) | ✅ yes |
-| `UNIT_AURA_BLOCKED` | [UnitAuras](systems/UnitAuras.md) | ✅ yes |
-| `UNIT_AURA_BLOCK_LIST_CLEARED` | [UnitAuras](systems/UnitAuras.md) | ✅ yes |
-| `UNIT_CHEAT_TOGGLE_EVENT` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_CLASSIFICATION_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_COMBAT` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_CONNECTION` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_CTR_OPTIONS` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_DAMAGE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_DEFENSE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_DIED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_DISPLAYPOWER` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_DISTANCE_CHECK_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_ENTERED_VEHICLE` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `UNIT_ENTERING_VEHICLE` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `UNIT_EXITED_VEHICLE` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `UNIT_EXITING_VEHICLE` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `UNIT_FACTION` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_FLAGS` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_FORM_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_GUILD_LEVEL` | [GuildInfo](systems/GuildInfo.md) | ❔ unverified |
-| `UNIT_HAPPINESS` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_HEALTH` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_HEAL_ABSORB_AMOUNT_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_HEAL_PREDICTION` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_INVENTORY_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_IN_RANGE_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_LEVEL` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_LOOT` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_MANA` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_MAXHEALTH` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_MAXPOWER` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_MAX_HEALTH_MODIFIERS_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_MODEL_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_NAME_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_OTHER_PARTY_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_PET` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_PET_EXPERIENCE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_PET_TRAINING_POINTS` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_PHASE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_PING_PIN_ADDED` | [PingManagerSecure](systems/PingManagerSecure.md) | ❔ unverified |
-| `UNIT_PING_PIN_REMOVED` | [PingManagerSecure](systems/PingManagerSecure.md) | ❔ unverified |
-| `UNIT_PORTRAIT_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_POWER_BAR_HIDE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_POWER_BAR_SHOW` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_POWER_BAR_TIMER_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_POWER_FREQUENT` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_POWER_POINT_CHARGE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_POWER_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_QUEST_LOG_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_RANGEDDAMAGE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_RANGED_ATTACK_POWER` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_RESISTANCES` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_CHANNEL_START` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_CHANNEL_STOP` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_CHANNEL_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_DELAYED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_EMPOWER_START` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_EMPOWER_STOP` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_EMPOWER_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_FAILED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_FAILED_QUIET` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_INTERRUPTED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_INTERRUPTIBLE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_NOT_INTERRUPTIBLE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_RETICLE_CLEAR` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_RETICLE_TARGET` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_SENT` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_START` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_STOP` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELLCAST_SUCCEEDED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_SPELL_DIMINISH_CATEGORY_STATE_UPDATED` | [SpellDiminishUI](systems/SpellDiminishUI.md) | ✅ yes |
-| `UNIT_SPELL_HASTE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_STATS` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_TARGET` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_TARGETABLE_CHANGED` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_THREAT_LIST_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UNIT_THREAT_SITUATION_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `UPDATE_ACTIVE_BATTLEFIELD` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `UPDATE_ALL_UI_WIDGETS` | [UIWidgetManager](systems/UIWidgetManager.md) | ✅ yes |
-| `UPDATE_BATTLEFIELD_SCORE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `UPDATE_BATTLEFIELD_STATUS` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `UPDATE_BINDINGS` | [KeyBindings](systems/KeyBindings.md) | ❔ unverified |
-| `UPDATE_BONUS_ACTIONBAR` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `UPDATE_BULLETIN_BOARD_MEMBER_TYPE` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `UPDATE_BULLETIN_BOARD_ROSTER` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `UPDATE_BULLETIN_BOARD_ROSTER_STATUSES` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ❔ unverified |
-| `UPDATE_CHAT_COLOR` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `UPDATE_CHAT_COLOR_NAME_BY_CLASS` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `UPDATE_CHAT_WINDOWS` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `UPDATE_EXHAUSTION` | [Unit](systems/Unit.md) | ✅ yes |
-| `UPDATE_EXTRA_ACTIONBAR` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `UPDATE_FACTION` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `UPDATE_FLOATING_CHAT_WINDOWS` | [ChatInfo](systems/ChatInfo.md) | ❔ unverified |
-| `UPDATE_INSTANCE_INFO` | [EncounterInfo](systems/EncounterInfo.md) | ❔ unverified |
-| `UPDATE_INVENTORY_ALERTS` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `UPDATE_INVENTORY_DURABILITY` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `UPDATE_LFG_LIST` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `UPDATE_MACROS` | [UIMacros](systems/UIMacros.md) | ✅ yes |
-| `UPDATE_MASTER_LOOT_LIST` | [Loot](systems/Loot.md) | ✅ yes |
-| `UPDATE_MOUSEOVER_UNIT` | [Unit](systems/Unit.md) | ✅ yes |
-| `UPDATE_MULTI_CAST_ACTIONBAR` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `UPDATE_OVERRIDE_ACTIONBAR` | [ActionBar](systems/ActionBar.md) | ❔ unverified |
-| `UPDATE_PENDING_MAIL` | [MailInfo](systems/MailInfo.md) | ✅ yes |
-| `UPDATE_POSSESS_BAR` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `UPDATE_SHAPESHIFT_COOLDOWN` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `UPDATE_SHAPESHIFT_FORM` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `UPDATE_SHAPESHIFT_FORMS` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `UPDATE_SHAPESHIFT_USABLE` | [SpellBook](systems/SpellBook.md) | ✅ yes |
-| `UPDATE_SPELL_TARGET_ITEM_CONTEXT` | [Spell](systems/Spell.md) | ✅ yes |
-| `UPDATE_STEALTH` | [Unit](systems/Unit.md) | ✅ yes |
-| `UPDATE_SUMMONPETS_ACTION` | [PetJournalInfo](systems/PetJournalInfo.md) | ❔ unverified |
-| `UPDATE_TRADESKILL_CAST_STOPPED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ yes |
-| `UPDATE_UI_WIDGET` | [UIWidgetManager](systems/UIWidgetManager.md) | ✅ yes |
-| `UPDATE_VEHICLE_ACTIONBAR` | [PetInfo](systems/PetInfo.md) | ❔ unverified |
-| `UPDATE_WEB_TICKET` | [GMTicketInfo](systems/GMTicketInfo.md) | ❔ unverified |
-| `URL_TEXTURE_REQUEST_RESULT` | [TextureUtils](systems/TextureUtils.md) | ✅ yes |
-| `USER_WAYPOINT_UPDATED` | [MapUI](systems/MapUI.md) | ✅ yes |
-| `USE_BIND_CONFIRM` | [Item](systems/Item.md) | ❔ unverified |
-| `USE_COMBINED_BAGS_CHANGED` | [Container](systems/Container.md) | ✅ yes |
-| `USE_GLYPH` | [GlyphInfo](systems/GlyphInfo.md) | ❔ unverified |
-| `USE_NO_REFUND_CONFIRM` | [Item](systems/Item.md) | ❔ unverified |
-| `VARIABLES_LOADED` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `VEHICLE_ANGLE_SHOW` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `VEHICLE_ANGLE_UPDATE` | [Unit](systems/Unit.md) | ✅ yes |
-| `VEHICLE_PASSENGERS_CHANGED` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `VEHICLE_POWER_SHOW` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `VEHICLE_UPDATE` | [Vehicle](systems/Vehicle.md) | ✅ yes |
-| `VIEWED_TRANSMOG_OUTFIT_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ yes |
-| `VIEWED_TRANSMOG_OUTFIT_SECONDARY_SLOTS_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ yes |
-| `VIEWED_TRANSMOG_OUTFIT_SITUATIONS_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ yes |
-| `VIEWED_TRANSMOG_OUTFIT_SLOT_OPTION_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ yes |
-| `VIEWED_TRANSMOG_OUTFIT_SLOT_REFRESH` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ yes |
-| `VIEWED_TRANSMOG_OUTFIT_SLOT_SAVE_SUCCESS` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ yes |
-| `VIEW_HOUSES_LIST_RECIEVED` | [HousingUI](systems/HousingUI.md) | ❔ unverified |
-| `VIGNETTES_UPDATED` | [Vignette](systems/Vignette.md) | ✅ yes |
-| `VIGNETTE_MINIMAP_UPDATED` | [Vignette](systems/Vignette.md) | ✅ yes |
-| `VOICE_CHAT_ACTIVE_INPUT_DEVICE_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_ACTIVE_OUTPUT_DEVICE_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_ACTIVE_VOICE_PROVIDER_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_AUDIO_CAPTURE_ENERGY` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_AUDIO_CAPTURE_STARTED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_AUDIO_CAPTURE_STOPPED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_ACTIVATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_DEACTIVATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_DISPLAY_NAME_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_JOINED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_ACTIVE_STATE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_ADDED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_ENERGY_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_GUID_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ALL_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ME_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_REMOVED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_SILENCED_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_SPEAKING_STATE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_STT_MESSAGE` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MEMBER_VOLUME_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_MUTE_STATE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_PTT_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_REMOVED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_TRANSCRIBING_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_TRANSMIT_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CHANNEL_VOLUME_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_COMMUNICATION_MODE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_CONNECTION_SUCCESS` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_DEAFENED_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_DISCORD_SETTINGS_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_ERROR` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_INPUT_DEVICES_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_LOGIN` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_LOGOUT` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_MUTED_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_OUTPUT_DEVICES_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_PENDING_CHANNEL_JOIN_STATE` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_PTT_BUTTON_PRESSED_STATE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_SILENCED_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_SPEAK_FOR_ME_ACTIVE_STATUS_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_SPEAK_FOR_ME_FEATURE_STATUS_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_TTS_PLAYBACK_BOOKMARK` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_TTS_PLAYBACK_FAILED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_TTS_PLAYBACK_FINISHED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_TTS_PLAYBACK_STARTED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_TTS_SPEAK_TEXT_UPDATE` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_TTS_VOICES_UPDATE` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_VAD_SETTINGS_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_VOICE_PROVIDERS_AVAILABLE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOICE_CHAT_VOICE_PROVIDER_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ yes |
-| `VOTE_KICK_REASON_NEEDED` | [PartyInfo](systems/PartyInfo.md) | ❔ unverified |
-| `WALK_IN_DATA_UPDATE` | [DelvesUI](systems/DelvesUI.md) | ❔ unverified |
-| `WARBAND_SCENE_FAVORITES_UPDATED` | [WarbandSceneInfo](systems/WarbandSceneInfo.md) | ✅ yes |
-| `WARFRONT_COMPLETED` | [LFGInfo](systems/LFGInfo.md) | ❔ unverified |
-| `WARGAME_INVITE_SENT` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `WARGAME_REQUESTED` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `WARGAME_REQUEST_RESPONSE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `WAR_MODE_STATUS_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `WAYPOINT_UPDATE` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `WEAPON_ENCHANT_CHANGED` | [Item](systems/Item.md) | ❔ unverified |
-| `WEAPON_SLOT_CHANGED` | [PaperDollInfo](systems/PaperDollInfo.md) | ❔ unverified |
-| `WEATHER_CHANGED` | [WeatherScript](systems/WeatherScript.md) | ✅ yes |
-| `WEEKLY_REWARDS_ITEM_CHANGED` | [WeeklyRewards](systems/WeeklyRewards.md) | ✅ yes |
-| `WEEKLY_REWARDS_UPDATE` | [WeeklyRewards](systems/WeeklyRewards.md) | ✅ yes |
-| `WHO_LIST_UPDATE` | [FriendList](systems/FriendList.md) | ❔ unverified |
-| `WORLD_CURSOR_TOOLTIP_UPDATE` | [Cursor](systems/Cursor.md) | ❔ unverified |
-| `WORLD_LOOT_OBJECT_INFO_UPDATED` | [WorldLootObject](systems/WorldLootObject.md) | ✅ yes |
-| `WORLD_MAP_OPEN` | [MapUI](systems/MapUI.md) | ✅ yes |
-| `WORLD_PVP_QUEUE` | [PvpInfo](systems/PvpInfo.md) | ❔ unverified |
-| `WORLD_QUEST_COMPLETED_BY_SPELL` | [QuestLog](systems/QuestLog.md) | ❔ unverified |
-| `WORLD_STATE_TIMER_START` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ yes |
-| `WORLD_STATE_TIMER_STOP` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ yes |
-| `WOW_HACK_STAT_POINTS_CHANGED` | [WoWHackCharacterStats](systems/WoWHackCharacterStats.md) | ❌ no |
-| `WOW_MOUSE_NOT_FOUND` | [SystemInfo](systems/SystemInfo.md) | ✅ yes |
-| `ZONE_CHANGED` | [MapUI](systems/MapUI.md) | ✅ yes |
-| `ZONE_CHANGED_INDOORS` | [MapUI](systems/MapUI.md) | ✅ yes |
-| `ZONE_CHANGED_NEW_AREA` | [MapUI](systems/MapUI.md) | ✅ yes |
+Marks: ✅ available, ❌ not available, ⚠️ exists in both but differs (signature, payload or members).
+
+1824 events.
+
+| Event | System | Retail | Forever |
+|---|---|---|---|
+| `ACCOUNT_CHARACTER_CURRENCY_DATA_RECEIVED` | [CurrencySystem](systems/CurrencySystem.md) | ✅ | ✅ |
+| `ACCOUNT_CVARS_LOADED` | [Glue](systems/Glue.md) | ✅ | ✅ |
+| `ACCOUNT_MONEY` | [CurrencySystem](systems/CurrencySystem.md) | ✅ | ✅ |
+| `ACCOUNT_STORE_CURRENCY_AVAILABLE_UPDATED` | [AccountStore](systems/AccountStore.md) | ✅ | ✅ |
+| `ACCOUNT_STORE_FRONT_UPDATED` | [AccountStore](systems/AccountStore.md) | ✅ | ✅ |
+| `ACCOUNT_STORE_ITEM_INFO_UPDATED` | [AccountStore](systems/AccountStore.md) | ✅ | ✅ |
+| `ACCOUNT_STORE_TRANSACTION_ERROR` | [AccountStore](systems/AccountStore.md) | ✅ | ✅ |
+| `ACHIEVEMENT_EARNED` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `ACHIEVEMENT_PLAYER_NAME` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `ACHIEVEMENT_SEARCH_UPDATED` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `ACTIONBAR_HIDEGRID` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `ACTIONBAR_PAGE_CHANGED` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `ACTIONBAR_SHOWGRID` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `ACTIONBAR_SHOW_BOTTOMLEFT` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `ACTIONBAR_SLOT_CHANGED` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `ACTIONBAR_UPDATE_COOLDOWN` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `ACTIONBAR_UPDATE_STATE` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `ACTIONBAR_UPDATE_USABLE` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `ACTION_COMBAT_ACTION_RANGE_CHECK_UPDATE` | [ActionBar](systems/ActionBar.md) | ✅ | ❌ |
+| `ACTION_RANGE_CHECK_UPDATE` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `ACTION_USABLE_CHANGED` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `ACTION_WILL_BIND_ITEM` | [Item](systems/Item.md) | ✅ | ✅ |
+| `ACTIVATE_GLYPH` | [GlyphInfo](systems/GlyphInfo.md) | ✅ | ✅ |
+| `ACTIVE_COMBAT_CONFIG_CHANGED` | [ClassTalents](systems/ClassTalents.md) | ✅ | ✅ |
+| `ACTIVE_DELVE_DATA_UPDATE` | [DelvesUI](systems/DelvesUI.md) | ✅ | ✅ |
+| `ACTIVE_GAME_MODE_UPDATED` | [GameRules](systems/GameRules.md) | ✅ | ✅ |
+| `ACTIVE_PLAYER_SPECIALIZATION_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `ACTIVE_TALENT_GROUP_CHANGED` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ | ✅ |
+| `ADAPTER_LIST_CHANGED` | [Video](systems/Video.md) | ✅ | ✅ |
+| `ADDONS_UNLOADING` | [AddOns](systems/AddOns.md) | ✅ | ✅ |
+| `ADDON_ACTION_BLOCKED` | [RestrictedActions](systems/RestrictedActions.md) | ✅ | ✅ |
+| `ADDON_ACTION_FORBIDDEN` | [RestrictedActions](systems/RestrictedActions.md) | ✅ | ✅ |
+| `ADDON_LOADED` | [AddOns](systems/AddOns.md) | ✅ | ✅ |
+| `ADDON_RESTRICTION_STATE_CHANGED` | [RestrictedActions](systems/RestrictedActions.md) | ✅ | ✅ |
+| `ADD_NEIGHBORHOOD_CHARTER_SIGNATURE` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `ADVENTURE_MAP_CLOSE` | [AdventureMap](systems/AdventureMap.md) | ✅ | ✅ |
+| `ADVENTURE_MAP_OPEN` | [AdventureMap](systems/AdventureMap.md) | ✅ | ✅ |
+| `ADVENTURE_MAP_QUEST_UPDATE` | [AdventureMap](systems/AdventureMap.md) | ✅ | ✅ |
+| `ADVENTURE_MAP_UPDATE_INSETS` | [AdventureMap](systems/AdventureMap.md) | ✅ | ✅ |
+| `ADVENTURE_MAP_UPDATE_POIS` | [AdventureMap](systems/AdventureMap.md) | ✅ | ✅ |
+| `AJ_DUNGEON_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_OPEN` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_OPEN_COLLECTIONS_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_PVE_LFG_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_PVP_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_PVP_LFG_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_PVP_RBG_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_PVP_SKIRMISH_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_PVP_SPECIAL_BG_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_PVP_TRAINING_GROUNDS_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_QUEST_LOG_OPEN` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_RAID_ACTION` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_REFRESH_DISPLAY` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `AJ_REWARD_DATA_RECEIVED` | [AdventureJournal](systems/AdventureJournal.md) | ✅ | ✅ |
+| `ALERT_AGE_VERIFICATION_RESTRICTED` | [SocialRestrictions](systems/SocialRestrictions.md) | ✅ | ✅ |
+| `ALERT_REGIONAL_CHAT_DISABLED` | [SocialRestrictions](systems/SocialRestrictions.md) | ✅ | ✅ |
+| `ALLIED_RACE_CLOSE` | [AlliedRaces](systems/AlliedRaces.md) | ✅ | ✅ |
+| `ALLIED_RACE_OPEN` | [AlliedRaces](systems/AlliedRaces.md) | ✅ | ✅ |
+| `ALTERNATIVE_DEFAULT_LANGUAGE_CHANGED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `ANIMA_DIVERSION_CLOSE` | [AnimaDiversionInfo](systems/AnimaDiversionInfo.md) | ✅ | ✅ |
+| `ANIMA_DIVERSION_OPEN` | [AnimaDiversionInfo](systems/AnimaDiversionInfo.md) | ✅ | ✅ |
+| `ANIMA_DIVERSION_TALENT_UPDATED` | [AnimaDiversionInfo](systems/AnimaDiversionInfo.md) | ✅ | ✅ |
+| `ARCHAEOLOGY_CLOSED` | [ResearchInfo](systems/ResearchInfo.md) | ✅ | ✅ |
+| `ARCHAEOLOGY_FIND_COMPLETE` | [ResearchInfo](systems/ResearchInfo.md) | ✅ | ✅ |
+| `ARCHAEOLOGY_SURVEY_CAST` | [ResearchInfo](systems/ResearchInfo.md) | ✅ | ✅ |
+| `ARCHAEOLOGY_TOGGLE` | [ResearchInfo](systems/ResearchInfo.md) | ✅ | ✅ |
+| `AREA_POIS_UPDATED` | [AreaPoiInfo](systems/AreaPoiInfo.md) | ✅ | ✅ |
+| `AREA_SPIRIT_HEALER_IN_RANGE` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `AREA_SPIRIT_HEALER_OUT_OF_RANGE` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `ARENA_COOLDOWNS_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `ARENA_CROWD_CONTROL_SPELL_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `ARENA_OPPONENT_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `ARENA_PREP_OPPONENT_SPECIALIZATIONS` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `ARENA_SEASON_WORLD_STATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `ARTIFACT_CLOSE` | [ArtifactUI](systems/ArtifactUI.md) | ✅ | ✅ |
+| `ARTIFACT_DIGSITE_COMPLETE` | [ResearchInfo](systems/ResearchInfo.md) | ✅ | ✅ |
+| `ARTIFACT_ENDGAME_REFUND` | [ArtifactUI](systems/ArtifactUI.md) | ✅ | ✅ |
+| `ARTIFACT_RELIC_FORGE_CLOSE` | [ArtifactUI](systems/ArtifactUI.md) | ✅ | ✅ |
+| `ARTIFACT_RELIC_FORGE_PREVIEW_RELIC_CHANGED` | [ArtifactUI](systems/ArtifactUI.md) | ✅ | ✅ |
+| `ARTIFACT_RELIC_FORGE_UPDATE` | [ArtifactUI](systems/ArtifactUI.md) | ✅ | ✅ |
+| `ARTIFACT_RELIC_INFO_RECEIVED` | [ArtifactUI](systems/ArtifactUI.md) | ✅ | ✅ |
+| `ARTIFACT_RESPEC_PROMPT` | [ArtifactUI](systems/ArtifactUI.md) | ✅ | ✅ |
+| `ARTIFACT_TIER_CHANGED` | [ArtifactUI](systems/ArtifactUI.md) | ✅ | ✅ |
+| `ARTIFACT_UPDATE` | [ArtifactUI](systems/ArtifactUI.md) | ✅ | ✅ |
+| `ARTIFACT_XP_UPDATE` | [ArtifactUI](systems/ArtifactUI.md) | ✅ | ✅ |
+| `ASSISTED_COMBAT_ACTION_SPELL_CAST` | [AssistedCombat](systems/AssistedCombat.md) | ✅ | ✅ |
+| `AUCTION_CANCELED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_AUCTIONS_EXPIRED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_AUCTION_CREATED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_BROWSE_FAILURE` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_BROWSE_RESULTS_ADDED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_BROWSE_RESULTS_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_CLOSED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_DISABLED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_FAVORITES_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_ITEM_DELIVERY_DELAY_UPDATE` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_NEW_BID_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_NEW_RESULTS_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_POST_ERROR` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_POST_WARNING` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_PURCHASE_COMPLETED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_SCRIPT_DEPRECATED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_SHOW` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_SHOW_COMMODITY_WON_NOTIFICATION` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_SHOW_ERROR` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_SHOW_FORMATTED_NOTIFICATION` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_SHOW_NOTIFICATION` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_THROTTLED_MESSAGE_DROPPED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_THROTTLED_MESSAGE_QUEUED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_THROTTLED_MESSAGE_RESPONSE_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_THROTTLED_MESSAGE_SENT` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_HOUSE_THROTTLED_SYSTEM_READY` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_MULTISELL_FAILURE` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_MULTISELL_START` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AUCTION_MULTISELL_UPDATE` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `AURA_DATA_PROVIDER_SWITCH` | [UnitAuras](systems/UnitAuras.md) | ✅ | ✅ |
+| `AUTOFOLLOW_BEGIN` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `AUTOFOLLOW_END` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `AVAILABLE_GAME_MODES_UPDATED` | [GameRules](systems/GameRules.md) | ✅ | ✅ |
+| `AVATAR_LIST_UPDATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `AVOIDANCE_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `AZERITE_EMPOWERED_ITEM_EQUIPPED_STATUS_CHANGED` | [AzeriteEmpoweredItem](systems/AzeriteEmpoweredItem.md) | ✅ | ✅ |
+| `AZERITE_EMPOWERED_ITEM_LOOTED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `AZERITE_EMPOWERED_ITEM_SELECTION_UPDATED` | [AzeriteEmpoweredItem](systems/AzeriteEmpoweredItem.md) | ✅ | ✅ |
+| `AZERITE_ESSENCE_ACTIVATED` | [AzeriteEssence](systems/AzeriteEssence.md) | ✅ | ✅ |
+| `AZERITE_ESSENCE_ACTIVATION_FAILED` | [AzeriteEssence](systems/AzeriteEssence.md) | ✅ | ✅ |
+| `AZERITE_ESSENCE_CHANGED` | [AzeriteEssence](systems/AzeriteEssence.md) | ✅ | ✅ |
+| `AZERITE_ESSENCE_FORGE_CLOSE` | [AzeriteEssence](systems/AzeriteEssence.md) | ✅ | ✅ |
+| `AZERITE_ESSENCE_FORGE_OPEN` | [AzeriteEssence](systems/AzeriteEssence.md) | ✅ | ✅ |
+| `AZERITE_ESSENCE_MILESTONE_UNLOCKED` | [AzeriteEssence](systems/AzeriteEssence.md) | ✅ | ✅ |
+| `AZERITE_ESSENCE_UPDATE` | [AzeriteEssence](systems/AzeriteEssence.md) | ✅ | ✅ |
+| `AZERITE_ITEM_ENABLED_STATE_CHANGED` | [AzeriteItem](systems/AzeriteItem.md) | ✅ | ✅ |
+| `AZERITE_ITEM_EXPERIENCE_CHANGED` | [AzeriteItem](systems/AzeriteItem.md) | ✅ | ✅ |
+| `AZERITE_ITEM_POWER_LEVEL_CHANGED` | [AzeriteItem](systems/AzeriteItem.md) | ✅ | ✅ |
+| `BAG_CLOSED` | [Container](systems/Container.md) | ✅ | ✅ |
+| `BAG_CONTAINER_UPDATE` | [Container](systems/Container.md) | ✅ | ✅ |
+| `BAG_NEW_ITEMS_UPDATED` | [Container](systems/Container.md) | ✅ | ✅ |
+| `BAG_OPEN` | [Container](systems/Container.md) | ✅ | ✅ |
+| `BAG_OVERFLOW_WITH_FULL_INVENTORY` | [Container](systems/Container.md) | ✅ | ✅ |
+| `BAG_SLOT_FLAGS_UPDATED` | [Container](systems/Container.md) | ✅ | ✅ |
+| `BAG_UPDATE` | [Container](systems/Container.md) | ✅ | ✅ |
+| `BAG_UPDATE_COOLDOWN` | [Container](systems/Container.md) | ✅ | ✅ |
+| `BAG_UPDATE_DELAYED` | [Container](systems/Container.md) | ✅ | ✅ |
+| `BANKFRAME_CLOSED` | [Bank](systems/Bank.md) | ✅ | ✅ |
+| `BANKFRAME_OPENED` | [Bank](systems/Bank.md) | ✅ | ✅ |
+| `BANK_BAG_SLOT_FLAGS_UPDATED` | [Bank](systems/Bank.md) | ✅ | ✅ |
+| `BANK_TABS_CHANGED` | [Bank](systems/Bank.md) | ✅ | ✅ |
+| `BANK_TAB_SETTINGS_UPDATED` | [Bank](systems/Bank.md) | ✅ | ✅ |
+| `BARBER_SHOP_APPEARANCE_APPLIED` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ✅ | ✅ |
+| `BARBER_SHOP_CAMERA_VALUES_UPDATED` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ✅ | ✅ |
+| `BARBER_SHOP_CLOSE` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ✅ | ✅ |
+| `BARBER_SHOP_COST_UPDATE` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ✅ | ✅ |
+| `BARBER_SHOP_FORCE_CUSTOMIZATIONS_UPDATE` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ✅ | ✅ |
+| `BARBER_SHOP_OPEN` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ✅ | ✅ |
+| `BARBER_SHOP_RESULT` | [BarberShop](systems/BarberShop-C_BarberShop.md) | ✅ | ✅ |
+| `BATTLEFIELDS_CLOSED` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `BATTLEFIELDS_SHOW` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `BATTLEFIELD_AUTO_QUEUE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `BATTLEFIELD_AUTO_QUEUE_EJECT` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `BATTLEFIELD_QUEUE_TIMEOUT` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `BATTLEGROUND_OBJECTIVES_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `BATTLEGROUND_POINTS_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `BATTLEPET_FORCE_NAME_DECLENSION` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `BATTLE_NET_FRIEND_TAG_ENABLED_STATUS_UPDATED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BATTLE_NET_TITLE_FRIEND_CUSTOM_NAME_ENABLED_STATUS_UPDATED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BATTLE_PET_CURSOR_CLEAR` | [Cursor](systems/Cursor.md) | ✅ | ✅ |
+| `BC_26_COLD_SWAP_FEATURE_ENABLED_CHANGED` | [BlizzCon2026Scripts](systems/BlizzCon2026Scripts.md) | ✅ | ✅ |
+| `BC_26_EXPERIENCE_CHANGED` | [BlizzCon2026Scripts](systems/BlizzCon2026Scripts.md) | ✅ | ✅ |
+| `BEHAVIORAL_NOTIFICATION` | [BehavioralMessaging](systems/BehavioralMessaging.md) | ✅ | ✅ |
+| `BIDS_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `BID_ADDED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `BINDINGS_LOADED` | [KeyBindings](systems/KeyBindings.md) | ✅ | ✅ |
+| `BIND_ENCHANT` | [Item](systems/Item.md) | ✅ | ✅ |
+| `BLACK_MARKET_BID_RESULT` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ✅ | ✅ |
+| `BLACK_MARKET_CLOSE` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ✅ | ✅ |
+| `BLACK_MARKET_ITEM_UPDATE` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ✅ | ✅ |
+| `BLACK_MARKET_OPEN` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ✅ | ✅ |
+| `BLACK_MARKET_OUTBID` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ✅ | ✅ |
+| `BLACK_MARKET_UNAVAILABLE` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ✅ | ✅ |
+| `BLACK_MARKET_WON` | [BlackMarketInfo](systems/BlackMarketInfo.md) | ✅ | ✅ |
+| `BNET_REQUEST_INVITE_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `BN_BLOCK_FAILED_TOO_MANY` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_BLOCK_LIST_UPDATED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_CHAT_MSG_ADDON` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `BN_CHAT_WHISPER_UNDELIVERABLE` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_CONNECTED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_CUSTOM_MESSAGE_CHANGED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_CUSTOM_MESSAGE_LOADED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_DISCONNECTED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_FRIEND_ACCOUNT_OFFLINE` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_FRIEND_ACCOUNT_ONLINE` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_FRIEND_INFO_CHANGED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_FRIEND_INVITE_ADDED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_FRIEND_INVITE_LIST_INITIALIZED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_FRIEND_INVITE_REMOVED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_FRIEND_LIST_SIZE_CHANGED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_INFO_CHANGED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BN_REQUEST_FOF_SUCCEEDED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `BONUS_ROLL_ACTIVATE` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `BONUS_ROLL_DEACTIVATE` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `BONUS_ROLL_FAILED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `BONUS_ROLL_RESULT` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `BONUS_ROLL_STARTED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `BOSS_KILL` | [EncounterInfo](systems/EncounterInfo.md) | ✅ | ✅ |
+| `BULK_PURCHASE_RESULT_RECEIVED` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `BULK_REFUND_RESULT_RECEIVED` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `B_NET_NEIGHBORHOOD_LIST_UPDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `CALENDAR_ACTION_PENDING` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_CLOSE_EVENT` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_EVENT_ALARM` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_NEW_EVENT` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_OPEN_EVENT` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_UPDATE_ERROR` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_UPDATE_ERROR_WITH_COUNT` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_UPDATE_ERROR_WITH_PLAYER_NAME` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_UPDATE_EVENT` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_UPDATE_EVENT_LIST` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_UPDATE_GUILD_EVENTS` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_UPDATE_INVITE_LIST` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CALENDAR_UPDATE_PENDING_INVITES` | [Calendar](systems/Calendar.md) | ✅ | ✅ |
+| `CANCEL_ALL_LOOT_ROLLS` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `CANCEL_GLYPH_CAST` | [GlyphInfo](systems/GlyphInfo.md) | ✅ | ✅ |
+| `CANCEL_LOOT_ROLL` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `CANCEL_NEIGHBORHOOD_INVITE_RESPONSE` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `CANCEL_PLAYER_COUNTDOWN` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ | ✅ |
+| `CANCEL_SUMMON` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `CAN_LOCAL_WHISPER_TARGET_RESPONSE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CAN_PLAYER_SPEAK_LANGUAGE_CHANGED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CAPTUREFRAMES_FAILED` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `CAPTUREFRAMES_SUCCEEDED` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `CATALOG_SHOP_ADD_PENDING_PRODUCT` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_DATA_REFRESH` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_DISABLED` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_FETCH_FAILURE` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_FETCH_SUCCESS` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_OPEN_SIMPLE_CHECKOUT` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_PURCHASE_SUCCESS` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_REBUILD_SCROLL_BOX` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_REFUNDABLE_DECORS_UPDATED` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_REMOVE_PENDING_PRODUCT` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_RESULT_ERROR` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_SPECIFIC_PRODUCT_REFRESH` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE_FAILURE` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `CAUTIONARY_CHANNEL_MESSAGE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CAUTIONARY_CHAT_MESSAGE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CEMETERY_PREFERENCE_UPDATED` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_COMPLETED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_COMPLETED_REWARDS` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_DEATH_COUNT_UPDATED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_KEYSTONE_RECEPTABLE_OPEN` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_KEYSTONE_SLOTTED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_LEADERBOARD_RESULT` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_LEADERS_UPDATE` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_LEAVER_TIMER_ENDED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_LEAVER_TIMER_STARTED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_MAPS_UPDATE` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_MEMBER_INFO_UPDATED` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_NEW_RECORD` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_RESET` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHALLENGE_MODE_START` | [ChallengeModeInfo](systems/ChallengeModeInfo.md) | ✅ | ✅ |
+| `CHANNEL_COUNT_UPDATE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHANNEL_FLAGS_UPDATED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHANNEL_INVITE_REQUEST` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHANNEL_LEFT` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHANNEL_PASSWORD_REQUEST` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHANNEL_ROSTER_UPDATE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHANNEL_UI_UPDATE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHARACTER_ITEM_FIXUP_NOTIFICATION` | [Item](systems/Item.md) | ✅ | ✅ |
+| `CHARACTER_POINTS_CHANGED` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `CHARACTER_UPGRADE_SPELL_TIER_SET` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `CHAT_COMBAT_MSG_ARENA_POINTS_GAIN` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_DISABLED_CHANGED` | [SocialRestrictions](systems/SocialRestrictions.md) | ✅ | ✅ |
+| `CHAT_DISABLED_CHANGE_FAILED` | [SocialRestrictions](systems/SocialRestrictions.md) | ✅ | ✅ |
+| `CHAT_LOGGING_CHANGED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_ACHIEVEMENT` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_ADDON` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_ADDON_LOGGED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_AFK` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BG_SYSTEM_ALLIANCE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BG_SYSTEM_HORDE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BG_SYSTEM_NEUTRAL` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BN` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BN_INLINE_TOAST_ALERT` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BN_INLINE_TOAST_BROADCAST` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BN_INLINE_TOAST_BROADCAST_INFORM` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BN_INLINE_TOAST_CONVERSATION` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BN_WHISPER` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BN_WHISPER_INFORM` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_BN_WHISPER_PLAYER_OFFLINE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_CHANNEL` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_CHANNEL_JOIN` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_CHANNEL_LEAVE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_CHANNEL_LEAVE_PREVENTED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_CHANNEL_LIST` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_CHANNEL_NOTICE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_CHANNEL_NOTICE_USER` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_COLLECTED_APPEARANCE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_COMBAT_FACTION_CHANGE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_COMBAT_HONOR_GAIN` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_COMBAT_MISC_INFO` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_COMBAT_XP_GAIN` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_COMMUNITIES_CHANNEL` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_CURRENCY` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_DND` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_FILTERED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_GUILD` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_GUILD_ACHIEVEMENT` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_GUILD_DISCORD` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_GUILD_ITEM_LOOTED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_IGNORED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_INSTANCE_CHAT` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_INSTANCE_CHAT_LEADER` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_LOOT` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_MONEY` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_MONSTER_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_MONSTER_PARTY` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_MONSTER_SAY` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_MONSTER_WHISPER` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_MONSTER_YELL` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_OFFICER` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_OPENING` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_PARTY` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_PARTY_LEADER` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_PET_BATTLE_COMBAT_LOG` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_PET_BATTLE_INFO` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_PET_INFO` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_PING` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_RAID` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_RAID_BOSS_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_RAID_BOSS_WHISPER` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_RAID_LEADER` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_RAID_WARNING` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_RESTRICTED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_SAY` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_SKILL` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_SYSTEM` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_TARGETICONS` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_TEXT_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_TRADESKILLS` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_VOICE_TEXT` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_WHISPER` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_WHISPER_INFORM` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_MSG_YELL` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_REGIONAL_SEND_FAILED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_REGIONAL_STATUS_CHANGED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_SERVER_DISCONNECTED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHAT_SERVER_RECONNECTED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CHEST_REWARDS_UPDATED_FROM_SERVER` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `CINEMATIC_START` | [Cinematic](systems/Cinematic.md) | ✅ | ✅ |
+| `CINEMATIC_STOP` | [Cinematic](systems/Cinematic.md) | ✅ | ✅ |
+| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_INDEX` | [ClassTalents](systems/ClassTalents.md) | ✅ | ✅ |
+| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME` | [ClassTalents](systems/ClassTalents.md) | ✅ | ✅ |
+| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX` | [ClassTalents](systems/ClassTalents.md) | ✅ | ✅ |
+| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME` | [ClassTalents](systems/ClassTalents.md) | ✅ | ✅ |
+| `CLASS_TRIAL_TIMER_START` | [ClassTrial](systems/ClassTrial.md) | ✅ | ✅ |
+| `CLASS_TRIAL_UPGRADE_COMPLETE` | [ClassTrial](systems/ClassTrial.md) | ✅ | ✅ |
+| `CLEAR_BOSS_EMOTES` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `CLICKBINDINGS_SET_HIGHLIGHTS_SHOWN` | [ClickBindings](systems/ClickBindings.md) | ✅ | ✅ |
+| `CLIENT_SCENE_CLOSED` | [ClientScene](systems/ClientScene.md) | ✅ | ✅ |
+| `CLIENT_SCENE_OPENED` | [ClientScene](systems/ClientScene.md) | ✅ | ✅ |
+| `CLOSE_CHARTER_CONFIRMATION_UI` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `CLOSE_CREATE_CHARTER_NEIGHBORHOOD_UI` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `CLOSE_CREATE_GUILD_NEIGHBORHOOD_UI` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `CLOSE_INBOX_ITEM` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `CLOSE_PLOT_CORNERSTONE` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `CLOSE_TABARD_FRAME` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `CLUB_ADDED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_ERROR` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_FINDER_APPLICANT_INVITE_RECIEVED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_APPLICATIONS_UPDATED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_CAN_WHISPER_APPLICANT` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_CLUB_LIST_RETURNED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_CLUB_REPORTED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_COMMUNITY_OFFLINE_JOIN` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_ENABLED_OR_DISABLED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_GUILD_REALM_NAME_UPDATED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_LINKED_CLUB_RETURNED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_MEMBERSHIP_LIST_CHANGED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_PLAYER_PENDING_LIST_RECIEVED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_POST_UPDATED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_RECRUITMENT_POST_RETURNED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_RECRUITS_UPDATED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_FINDER_RECRUIT_LIST_CHANGED` | [ClubFinderInfo](systems/ClubFinderInfo.md) | ✅ | ✅ |
+| `CLUB_INVITATIONS_RECEIVED_FOR_CLUB` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_INVITATION_ADDED_FOR_SELF` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_INVITATION_REMOVED_FOR_SELF` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_MEMBERS_UPDATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_MEMBER_ADDED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_MEMBER_PRESENCE_UPDATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_MEMBER_REMOVED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_MEMBER_ROLE_UPDATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_MEMBER_UPDATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_MESSAGE_ADDED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_MESSAGE_HISTORY_RECEIVED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_MESSAGE_UPDATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_REMOVED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_REMOVED_MESSAGE` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_SELF_MEMBER_ROLE_UPDATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_STREAMS_LOADED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_STREAM_ADDED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_STREAM_REMOVED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_STREAM_SUBSCRIBED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_STREAM_UNSUBSCRIBED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_STREAM_UPDATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_TICKETS_RECEIVED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_TICKET_CREATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_TICKET_RECEIVED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `CLUB_UPDATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `COLOR_OVERRIDES_RESET` | [ColorOverrides](systems/ColorOverrides.md) | ✅ | ✅ |
+| `COLOR_OVERRIDE_UPDATED` | [ColorOverrides](systems/ColorOverrides.md) | ✅ | ✅ |
+| `COMBAT_LOG_APPLY_FILTER_SETTINGS` | [CombatLogSecure](systems/CombatLogSecure.md) | ✅ | ✅ |
+| `COMBAT_LOG_ENTRIES_CLEARED` | [CombatLog](systems/CombatLog.md) | ✅ | ✅ |
+| `COMBAT_LOG_EVENT` | [CombatLog](systems/CombatLog.md) | ✅ | ✅ |
+| `COMBAT_LOG_EVENT_INTERNAL_UNFILTERED` | [CombatLogInternal](systems/CombatLogInternal.md) | ✅ | ✅ |
+| `COMBAT_LOG_EVENT_UNFILTERED` | [CombatLog](systems/CombatLog.md) | ✅ | ✅ |
+| `COMBAT_LOG_MESSAGE` | [CombatLogSecure](systems/CombatLogSecure.md) | ✅ | ✅ |
+| `COMBAT_LOG_MESSAGE_LIMIT_CHANGED` | [CombatLog](systems/CombatLog.md) | ✅ | ✅ |
+| `COMBAT_LOG_REFILTER_ENTRIES` | [CombatLogSecure](systems/CombatLogSecure.md) | ✅ | ✅ |
+| `COMBAT_RATING_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `COMBAT_TEXT_UPDATE` | [CombatText](systems/CombatText.md) | ✅ | ✅ |
+| `COMBO_TARGET_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `COMMENTATOR_COMBAT_EVENT` | [CommentatorFrame](systems/CommentatorFrame.md) | ✅ | ✅ |
+| `COMMENTATOR_ENTER_WORLD` | [CommentatorFrame](systems/CommentatorFrame.md) | ✅ | ✅ |
+| `COMMENTATOR_HISTORY_FLUSHED` | [CommentatorFrame](systems/CommentatorFrame.md) | ✅ | ✅ |
+| `COMMENTATOR_IMMEDIATE_FOV_UPDATE` | [CommentatorFrame](systems/CommentatorFrame.md) | ✅ | ✅ |
+| `COMMENTATOR_MAP_UPDATE` | [CommentatorFrame](systems/CommentatorFrame.md) | ✅ | ✅ |
+| `COMMENTATOR_PLAYER_NAME_OVERRIDE_UPDATE` | [CommentatorFrame](systems/CommentatorFrame.md) | ✅ | ✅ |
+| `COMMENTATOR_PLAYER_UPDATE` | [CommentatorFrame](systems/CommentatorFrame.md) | ✅ | ✅ |
+| `COMMENTATOR_RESET_SETTINGS` | [CommentatorFrame](systems/CommentatorFrame.md) | ✅ | ✅ |
+| `COMMENTATOR_TEAMS_SWAPPED` | [CommentatorFrame](systems/CommentatorFrame.md) | ✅ | ✅ |
+| `COMMENTATOR_TEAM_NAME_UPDATE` | [CommentatorFrame](systems/CommentatorFrame.md) | ✅ | ✅ |
+| `COMMODITY_PRICE_UNAVAILABLE` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `COMMODITY_PRICE_UNAVAILABLE_SELF_FOUND` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ❌ |
+| `COMMODITY_PRICE_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `COMMODITY_PURCHASED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `COMMODITY_PURCHASE_FAILED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `COMMODITY_PURCHASE_SUCCEEDED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `COMMODITY_SEARCH_RESULTS_ADDED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `COMMODITY_SEARCH_RESULTS_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `COMMODITY_SEARCH_RESULTS_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `COMPACT_UNIT_FRAME_PROFILES_LOADED` | [CompactUnitFrames](systems/CompactUnitFrames.md) | ✅ | ✅ |
+| `COMPANION_LEARNED` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `COMPANION_UNLEARNED` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `COMPANION_UPDATE` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `CONFIG_COMMIT_FAILED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `CONFIRM_BATTLE_NET_FRIEND_INVITE_SHOW` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `CONFIRM_BEFORE_USE` | [Item](systems/Item.md) | ✅ | ✅ |
+| `CONFIRM_BINDER` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `CONFIRM_DISENCHANT_ROLL` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `CONFIRM_LOOT_ROLL` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `CONFIRM_PET_UNLEARN` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ | ✅ |
+| `CONFIRM_SUMMON` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `CONFIRM_TALENT_WIPE` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ | ✅ |
+| `CONFIRM_XP_LOSS` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `CONSOLE_CLEAR` | [Console](systems/Console.md) | ✅ | ✅ |
+| `CONSOLE_COLORS_CHANGED` | [Console](systems/Console.md) | ✅ | ✅ |
+| `CONSOLE_FONT_SIZE_CHANGED` | [Console](systems/Console.md) | ✅ | ✅ |
+| `CONSOLE_LOG` | [Console](systems/Console.md) | ✅ | ✅ |
+| `CONSOLE_MESSAGE` | [Console](systems/Console.md) | ✅ | ✅ |
+| `CONTENT_TRACKING_IS_ENABLED_UPDATE` | [ContentTracking](systems/ContentTracking.md) | ✅ | ✅ |
+| `CONTENT_TRACKING_LIST_UPDATE` | [ContentTracking](systems/ContentTracking.md) | ✅ | ✅ |
+| `CONTENT_TRACKING_UPDATE` | [ContentTracking](systems/ContentTracking.md) | ✅ | ✅ |
+| `CONTRIBUTION_CHANGED` | [ContributionCollector](systems/ContributionCollector.md) | ✅ | ✅ |
+| `CONTRIBUTION_COLLECTOR_PENDING` | [ContributionCollector](systems/ContributionCollector.md) | ✅ | ✅ |
+| `CONTRIBUTION_COLLECTOR_UPDATE` | [ContributionCollector](systems/ContributionCollector.md) | ✅ | ✅ |
+| `CONTRIBUTION_COLLECTOR_UPDATE_SINGLE` | [ContributionCollector](systems/ContributionCollector.md) | ✅ | ✅ |
+| `CONVERT_TO_BIND_TO_ACCOUNT_CONFIRM` | [Item](systems/Item.md) | ✅ | ✅ |
+| `CONVERT_TO_RAID_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `COOLDOWN_VIEWER_DATA_LOADED` | [CooldownViewer](systems/CooldownViewer.md) | ✅ | ✅ |
+| `COOLDOWN_VIEWER_SPELL_OVERRIDE_UPDATED` | [CooldownViewer](systems/CooldownViewer.md) | ✅ | ✅ |
+| `COOLDOWN_VIEWER_TABLE_HOTFIXED` | [CooldownViewer](systems/CooldownViewer.md) | ✅ | ✅ |
+| `CORPSE_IN_INSTANCE` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `CORPSE_IN_RANGE` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `CORPSE_OUT_OF_RANGE` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `COVENANT_CALLINGS_UPDATED` | [CovenantCallings](systems/CovenantCallings.md) | ✅ | ✅ |
+| `COVENANT_CHOSEN` | [Covenant](systems/Covenant.md) | ✅ | ✅ |
+| `COVENANT_PREVIEW_CLOSE` | [CovenantPreview](systems/CovenantPreview.md) | ✅ | ✅ |
+| `COVENANT_PREVIEW_OPEN` | [CovenantPreview](systems/CovenantPreview.md) | ✅ | ✅ |
+| `COVENANT_RENOWN_CATCH_UP_STATE_UPDATE` | [CovenantSanctumUI](systems/CovenantSanctumUI.md) | ✅ | ✅ |
+| `COVENANT_SANCTUM_RENOWN_LEVEL_CHANGED` | [CovenantSanctumUI](systems/CovenantSanctumUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_CAN_REQUEST` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_CLAIMED_ORDER_ADDED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_CLAIMED_ORDER_REMOVED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_CLAIMED_ORDER_UPDATED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_CLAIM_ORDER_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_CRAFT_ORDER_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_CUSTOMER_FAVORITES_CHANGED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_CUSTOMER_OPTIONS_PARSED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_DISPLAY_CRAFTER_FULFILLED_MSG` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_FULFILL_ORDER_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_HIDE_CRAFTER` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_HIDE_CUSTOMER` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_ORDER_CANCEL_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_ORDER_PLACEMENT_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_REJECT_ORDER_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_RELEASE_ORDER_RESPONSE` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_SHOW_CRAFTER` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_SHOW_CUSTOMER` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_UNEXPECTED_ERROR` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_UPDATE_CUSTOMER_NAME` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_UPDATE_ORDER_COUNT` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_UPDATE_PERSONAL_ORDER_COUNTS` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTINGORDERS_UPDATE_REWARDS` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CRAFTING_DETAILS_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `CRAFTING_HOUSE_DISABLED` | [CraftingOrderUI](systems/CraftingOrderUI.md) | ✅ | ✅ |
+| `CREATE_NEIGHBORHOOD_RESULT` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `CRITERIA_COMPLETE` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `CRITERIA_EARNED` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `CRITERIA_UPDATE` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `CURRENCY_DISPLAY_UPDATE` | [CurrencySystem](systems/CurrencySystem.md) | ✅ | ✅ |
+| `CURRENCY_TRANSFER_FAILED` | [CurrencySystem](systems/CurrencySystem.md) | ✅ | ✅ |
+| `CURRENCY_TRANSFER_INITIATED` | [CurrencySystem](systems/CurrencySystem.md) | ✅ | ✅ |
+| `CURRENCY_TRANSFER_LOG_UPDATE` | [CurrencySystem](systems/CurrencySystem.md) | ✅ | ✅ |
+| `CURRENCY_TRANSFER_SUCCESS` | [CurrencySystem](systems/CurrencySystem.md) | ✅ | ✅ |
+| `CURRENT_HOUSE_INFO_RECIEVED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `CURRENT_HOUSE_INFO_UPDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `CURRENT_SPELL_CAST_CHANGED` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `CURSOR_CHANGED` | [Cursor](systems/Cursor.md) | ✅ | ✅ |
+| `CVAR_UPDATE` | [Console](systems/Console.md) | ✅ | ✅ |
+| `DAILY_RESET_INSTANCE_WELCOME` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `DAMAGE_METER_COMBAT_SESSION_UPDATED` | [DamageMeter](systems/DamageMeter.md) | ✅ | ✅ |
+| `DAMAGE_METER_CURRENT_SESSION_UPDATED` | [DamageMeter](systems/DamageMeter.md) | ✅ | ✅ |
+| `DAMAGE_METER_RESET` | [DamageMeter](systems/DamageMeter.md) | ✅ | ✅ |
+| `DECLINE_NEIGHBORHOOD_INVITATION_RESPONSE` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `DELETE_ITEM_CONFIRM` | [Item](systems/Item.md) | ✅ | ✅ |
+| `DELVES_ACCOUNT_DATA_ELEMENT_CHANGED` | [DelvesUI](systems/DelvesUI.md) | ✅ | ✅ |
+| `DELVE_ASSIST_ACTION` | [DelvesUI](systems/DelvesUI.md) | ✅ | ✅ |
+| `DIEL_CYCLE_CHANGED` | [DateAndTime](systems/DateAndTime.md) | ✅ | ✅ |
+| `DISABLE_DECLINE_GUILD_INVITE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `DISABLE_LOW_LEVEL_RAID` | [EncounterInfo](systems/EncounterInfo.md) | ✅ | ✅ |
+| `DISABLE_TAXI_BENCHMARK` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `DISABLE_XP_GAIN` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `DISCORD_GUILD_ACHIEVEMENT` | [Discord](systems/Discord.md) | ✅ | ✅ |
+| `DISCORD_GUILD_LOBBY_UPDATE` | [Discord](systems/Discord.md) | ✅ | ✅ |
+| `DISCORD_GUILD_SETTINGS_UPDATE` | [Discord](systems/Discord.md) | ✅ | ✅ |
+| `DISCORD_LINK_UPDATE` | [Discord](systems/Discord.md) | ✅ | ✅ |
+| `DISCORD_SERVER_LIST_UPDATE` | [Discord](systems/Discord.md) | ✅ | ✅ |
+| `DISCORD_STATUS_UPDATE` | [Discord](systems/Discord.md) | ✅ | ✅ |
+| `DISPLAY_EVENT_TOASTS` | [UIEventToastManagerInfo](systems/UIEventToastManagerInfo.md) | ✅ | ✅ |
+| `DISPLAY_EVENT_TOAST_LINK` | [UIEventToastManagerInfo](systems/UIEventToastManagerInfo.md) | ✅ | ✅ |
+| `DISPLAY_SIZE_CHANGED` | [Video](systems/Video.md) | ✅ | ✅ |
+| `DUEL_FINISHED` | [DuelInfo](systems/DuelInfo.md) | ✅ | ✅ |
+| `DUEL_INBOUNDS` | [DuelInfo](systems/DuelInfo.md) | ✅ | ✅ |
+| `DUEL_OUTOFBOUNDS` | [DuelInfo](systems/DuelInfo.md) | ✅ | ✅ |
+| `DUEL_REQUESTED` | [DuelInfo](systems/DuelInfo.md) | ✅ | ✅ |
+| `DUEL_TO_THE_DEATH_REQUESTED` | [DuelInfo](systems/DuelInfo.md) | ✅ | ✅ |
+| `DYE_COLOR_CATEGORY_UPDATED` | [DyeColorInfo](systems/DyeColorInfo.md) | ✅ | ✅ |
+| `DYE_COLOR_UPDATED` | [DyeColorInfo](systems/DyeColorInfo.md) | ✅ | ✅ |
+| `DYNAMIC_GOSSIP_POI_UPDATED` | [GossipInfo](systems/GossipInfo.md) | ✅ | ✅ |
+| `ECLIPSE_DIRECTION_CHANGE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `EDIT_MODE_LAYOUTS_UPDATED` | [EditModeManager](systems/EditModeManager.md) | ✅ | ✅ |
+| `EJ_DIFFICULTY_UPDATE` | [EncounterJournal](systems/EncounterJournal.md) | ✅ | ✅ |
+| `EJ_LOOT_DATA_RECIEVED` | [EncounterJournal](systems/EncounterJournal.md) | ✅ | ✅ |
+| `ENABLE_DECLINE_GUILD_INVITE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `ENABLE_LOW_LEVEL_RAID` | [EncounterInfo](systems/EncounterInfo.md) | ✅ | ✅ |
+| `ENABLE_TAXI_BENCHMARK` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `ENABLE_XP_GAIN` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `ENCHANT_SPELL_COMPLETED` | [Spell](systems/Spell.md) | ✅ | ✅ |
+| `ENCHANT_SPELL_SELECTED` | [Spell](systems/Spell.md) | ✅ | ✅ |
+| `ENCOUNTER_END` | [EncounterInfo](systems/EncounterInfo.md) | ✅ | ✅ |
+| `ENCOUNTER_LOOT_RECEIVED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `ENCOUNTER_START` | [EncounterInfo](systems/EncounterInfo.md) | ✅ | ✅ |
+| `ENCOUNTER_STATE_CHANGED` | [InstanceEncounter](systems/InstanceEncounter.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_EVENT_ADDED` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_EVENT_BLOCK_STATE_CHANGED` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_EVENT_COLOR_CHANGED` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_EVENT_HIGHLIGHT` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_EVENT_REMOVED` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_EVENT_STATE_CHANGED` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_EVENT_TRACK_CHANGED` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_LAYOUT_UPDATED` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_STATE_UPDATED` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_VIEW_ACTIVATED` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_TIMELINE_VIEW_DEACTIVATED` | [EncounterTimeline](systems/EncounterTimeline.md) | ✅ | ✅ |
+| `ENCOUNTER_WARNING` | [EncounterWarnings](systems/EncounterWarnings.md) | ✅ | ✅ |
+| `END_BOUND_TRADEABLE` | [Item](systems/Item.md) | ✅ | ✅ |
+| `ENTERED_DIFFERENT_INSTANCE_FROM_PARTY` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `ENTITLEMENT_DELIVERED` | [WowEntitlementInfo](systems/WowEntitlementInfo.md) | ✅ | ✅ |
+| `EQUIPMENT_SETS_CHANGED` | [EquipmentSet](systems/EquipmentSet.md) | ✅ | ✅ |
+| `EQUIPMENT_SWAP_FINISHED` | [EquipmentSet](systems/EquipmentSet.md) | ✅ | ✅ |
+| `EQUIPMENT_SWAP_PENDING` | [EquipmentSet](systems/EquipmentSet.md) | ✅ | ✅ |
+| `EQUIP_BIND_CONFIRM` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `EQUIP_BIND_REFUNDABLE_CONFIRM` | [Container](systems/Container.md) | ✅ | ✅ |
+| `EQUIP_BIND_TRADEABLE_CONFIRM` | [Container](systems/Container.md) | ✅ | ✅ |
+| `EVENT_REALM_QUEUES_UPDATED` | [GameRules](systems/GameRules.md) | ✅ | ✅ |
+| `EVENT_SCHEDULER_UPDATE` | [EventSchedulerUI](systems/EventSchedulerUI.md) | ✅ | ✅ |
+| `EXPAND_BAG_BAR_CHANGED` | [Container](systems/Container.md) | ✅ | ✅ |
+| `EXTERNAL_EVENT_LAUNCH_URL_RESULT` | [ExternalEventURL](systems/ExternalEventURL.md) | ✅ | ✅ |
+| `EXTERNAL_EVENT_URL_CHANGED` | [ExternalEventURL](systems/ExternalEventURL.md) | ✅ | ✅ |
+| `EXTRA_BROWSE_INFO_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `FACTION_STANDING_CHANGED` | [ReputationInfo](systems/ReputationInfo.md) | ✅ | ✅ |
+| `FIRST_FRAME_RENDERED` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `FOG_OF_WAR_UPDATED` | [FogOfWar](systems/FogOfWar.md) | ✅ | ✅ |
+| `FORBIDDEN_NAME_PLATE_CREATED` | [NamePlateManager](systems/NamePlateManager.md) | ✅ | ✅ |
+| `FORBIDDEN_NAME_PLATE_UNIT_ADDED` | [NamePlateManager](systems/NamePlateManager.md) | ✅ | ✅ |
+| `FORBIDDEN_NAME_PLATE_UNIT_REMOVED` | [NamePlateManager](systems/NamePlateManager.md) | ✅ | ✅ |
+| `FORCE_REFRESH_HOUSE_FINDER` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `FRAME_MANAGER_UPDATE_ALL` | [UIFrameManager](systems/UIFrameManager.md) | ✅ | ✅ |
+| `FRAME_MANAGER_UPDATE_FRAME` | [UIFrameManager](systems/UIFrameManager.md) | ✅ | ✅ |
+| `FRIENDLIST_UPDATE` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `FULLSCREEN_BROWSER_SPINNER_HIDE` | [Browser](systems/Browser.md) | ✅ | ✅ |
+| `FULLSCREEN_BROWSER_SPINNER_SHOW` | [Browser](systems/Browser.md) | ✅ | ✅ |
+| `GAMEPAD_POSSESS_BAR_OVERRIDE_CHANGED` | [GamepadUI](systems/GamepadUI.md) | ✅ | ✅ |
+| `GAMEPAD_STANCE_BAR_OVERRIDE_CHANGED` | [GamepadUI](systems/GamepadUI.md) | ✅ | ✅ |
+| `GAME_MODE_DISPLAY_INFO_UPDATED` | [GameRules](systems/GameRules.md) | ✅ | ✅ |
+| `GAME_MODE_DISPLAY_MODE_TOGGLE_DISABLED` | [GameRules](systems/GameRules.md) | ✅ | ✅ |
+| `GAME_MODE_EXP_BAR_DATA_UPDATED` | [GameModeExpBarUI](systems/GameModeExpBarUI.md) | ✅ | ❌ |
+| `GAME_PAD_ACTIVE_CHANGED` | [GamePad](systems/GamePad.md) | ✅ | ✅ |
+| `GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED` | [GamePad](systems/GamePad.md) | ✅ | ✅ |
+| `GAME_PAD_CONFIGS_CHANGED` | [GamePad](systems/GamePad.md) | ✅ | ✅ |
+| `GAME_PAD_CONNECTED` | [GamePad](systems/GamePad.md) | ✅ | ✅ |
+| `GAME_PAD_DISCONNECTED` | [GamePad](systems/GamePad.md) | ✅ | ✅ |
+| `GAME_PAD_POWER_CHANGED` | [GamePad](systems/GamePad.md) | ✅ | ✅ |
+| `GAME_RULES_CHANGED` | [GameRules](systems/GameRules.md) | ✅ | ✅ |
+| `GARRISON_ARCHITECT_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_ARCHITECT_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_BUILDING_ACTIVATABLE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_BUILDING_ACTIVATED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_BUILDING_ERROR` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_BUILDING_LIST_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_BUILDING_PLACED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_BUILDING_REMOVED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_BUILDING_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_FOLLOWER_ADDED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_FOLLOWER_CATEGORIES_UPDATED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_FOLLOWER_DURABILITY_CHANGED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_FOLLOWER_HEALED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_FOLLOWER_LIST_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_FOLLOWER_REMOVED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_FOLLOWER_UPGRADED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_FOLLOWER_XP_CHANGED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_HIDE_LANDING_PAGE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_INVASION_AVAILABLE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_INVASION_UNAVAILABLE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_LANDINGPAGE_SHIPMENTS` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MISSION_AREA_BONUS_ADDED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MISSION_BONUS_ROLL_COMPLETE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MISSION_BONUS_ROLL_LOOT` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `GARRISON_MISSION_COMPLETE_RESPONSE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MISSION_FINISHED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MISSION_LIST_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MISSION_NPC_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MISSION_NPC_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MISSION_REWARD_INFO` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MISSION_STARTED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MONUMENT_CLOSE_UI` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MONUMENT_LIST_LOADED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MONUMENT_REPLACED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MONUMENT_SELECTED_TROPHY_ID_LOADED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_MONUMENT_SHOW_UI` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_RANDOM_MISSION_ADDED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_RECALL_PORTAL_LAST_USED_TIME` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_RECALL_PORTAL_USED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_RECRUITMENT_FOLLOWERS_GENERATED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_RECRUITMENT_NPC_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_RECRUITMENT_NPC_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_RECRUITMENT_READY` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_RECRUIT_FOLLOWER_RESULT` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_SHIPMENT_RECEIVED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_SHIPYARD_NPC_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_SHIPYARD_NPC_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_SHOW_LANDING_PAGE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_SPEC_GROUPS_CLEARED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_SPEC_GROUP_UPDATED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_TALENT_COMPLETE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_TALENT_EVENT_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_TALENT_NPC_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_TALENT_NPC_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_TALENT_RESEARCH_STARTED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_TALENT_UNLOCKS_RESULT` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_TALENT_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_TRADESKILL_NPC_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_UPGRADEABLE_RESULT` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GARRISON_USE_PARTY_GARRISON_CHANGED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `GDF_SIM_COMPLETE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `GENERIC_ERROR` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `GENERIC_WIDGET_DISPLAY_SHOW` | [GenericWidgetDisplay](systems/GenericWidgetDisplay.md) | ✅ | ✅ |
+| `GET_ITEM_INFO_RECEIVED` | [Item](systems/Item.md) | ✅ | ✅ |
+| `GLOBAL_MOUSE_DOWN` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `GLOBAL_MOUSE_UP` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `GLOBAL_REGION_MOUSE_DOWN` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `GLOBAL_REGION_MOUSE_UP` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `GLUE_SCREENSHOT_FAILED` | [Video](systems/Video.md) | ✅ | ✅ |
+| `GLUE_SCREENSHOT_STARTED` | [Video](systems/Video.md) | ✅ | ✅ |
+| `GLUE_SCREENSHOT_SUCCEEDED` | [Video](systems/Video.md) | ✅ | ✅ |
+| `GM_PLAYER_INFO` | [GMTicketInfo](systems/GMTicketInfo.md) | ✅ | ✅ |
+| `GOSSIP_CLOSED` | [GossipInfo](systems/GossipInfo.md) | ✅ | ✅ |
+| `GOSSIP_CONFIRM` | [GossipInfo](systems/GossipInfo.md) | ✅ | ✅ |
+| `GOSSIP_CONFIRM_CANCEL` | [GossipInfo](systems/GossipInfo.md) | ✅ | ✅ |
+| `GOSSIP_ENTER_CODE` | [GossipInfo](systems/GossipInfo.md) | ✅ | ✅ |
+| `GOSSIP_OPTIONS_REFRESHED` | [GossipInfo](systems/GossipInfo.md) | ✅ | ✅ |
+| `GOSSIP_SHOW` | [GossipInfo](systems/GossipInfo.md) | ✅ | ✅ |
+| `GROUP_BUFF_VISUAL_ALERTS_CHANGED` | [UnitAuras](systems/UnitAuras.md) | ✅ | ✅ |
+| `GROUP_FORMED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `GROUP_INVITE_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `GROUP_JOINED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `GROUP_LEFT` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `GROUP_ROSTER_UPDATE` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `GUILDBANKBAGSLOTS_CHANGED` | [GuildBank](systems/GuildBank.md) | ✅ | ✅ |
+| `GUILDBANKFRAME_CLOSED` | [GuildBank](systems/GuildBank.md) | ✅ | ✅ |
+| `GUILDBANKFRAME_OPENED` | [GuildBank](systems/GuildBank.md) | ✅ | ✅ |
+| `GUILDBANKLOG_UPDATE` | [GuildBank](systems/GuildBank.md) | ✅ | ✅ |
+| `GUILDBANK_ITEM_LOCK_CHANGED` | [GuildBank](systems/GuildBank.md) | ✅ | ✅ |
+| `GUILDBANK_TEXT_CHANGED` | [GuildBank](systems/GuildBank.md) | ✅ | ✅ |
+| `GUILDBANK_UPDATE_MONEY` | [GuildBank](systems/GuildBank.md) | ✅ | ✅ |
+| `GUILDBANK_UPDATE_TABS` | [GuildBank](systems/GuildBank.md) | ✅ | ✅ |
+| `GUILDBANK_UPDATE_TEXT` | [GuildBank](systems/GuildBank.md) | ✅ | ✅ |
+| `GUILDBANK_UPDATE_WITHDRAWMONEY` | [GuildBank](systems/GuildBank.md) | ✅ | ✅ |
+| `GUILDTABARD_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_CHALLENGE_COMPLETED` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_CHALLENGE_UPDATED` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_EVENT_LOG_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_INVITE_CANCEL` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_INVITE_REQUEST` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_MOTD` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_NEWS_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_PARTY_STATE_UPDATED` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_PREFERRED_PLAY_SETTINGS_UPDATED` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_RANKS_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_RANKS_UPDATE_ACTIVE_PLAYER` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_RECIPE_KNOWN_BY_MEMBERS` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_REGISTRAR_CLOSED` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_REGISTRAR_SHOW` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_RENAME_NAME_CHECK` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_RENAME_REFUND_RESULT` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_RENAME_REQUIRED` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_RENAME_STATUS_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_REWARDS_LIST` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_REWARDS_LIST_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_ROSTER_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GUILD_TRADESKILL_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `GX_RESTARTED` | [Video](systems/Video.md) | ✅ | ✅ |
+| `HANDLE_UI_ACTION` | [UIActionHandlerSystem](systems/UIActionHandlerSystem.md) | ✅ | ✅ |
+| `HARDCORE_DEATHS` | [DeathAlert](systems/DeathAlert.md) | ✅ | ✅ |
+| `HEARTHSTONE_BOUND` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `HEIRLOOMS_UPDATED` | [HeirloomInfo](systems/HeirloomInfo.md) | ✅ | ✅ |
+| `HEIRLOOM_UPGRADE_TARGETING_CHANGED` | [HeirloomInfo](systems/HeirloomInfo.md) | ✅ | ✅ |
+| `HIDDEN_GROUP_BUFFS_CHANGED` | [UnitAuras](systems/UnitAuras.md) | ✅ | ✅ |
+| `HIDE_HYPERLINK_TOOLTIP` | [TooltipInfo](systems/TooltipInfo.md) | ✅ | ✅ |
+| `HIDE_SUBTITLE` | [Cinematic](systems/Cinematic.md) | ✅ | ✅ |
+| `HONOR_LEVEL_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `HONOR_XP_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `HOUSE_DECOR_ADDED_TO_CHEST` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSE_EDITOR_AVAILABILITY_CHANGED` | [HouseEditorUI](systems/HouseEditorUI.md) | ✅ | ✅ |
+| `HOUSE_EDITOR_MODE_CHANGED` | [HouseEditorUI](systems/HouseEditorUI.md) | ✅ | ✅ |
+| `HOUSE_EDITOR_MODE_CHANGE_FAILURE` | [HouseEditorUI](systems/HouseEditorUI.md) | ✅ | ✅ |
+| `HOUSE_EXTERIOR_DECOR_HIDDEN_CHANGED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSE_EXTERIOR_POSITION_FAILURE` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSE_EXTERIOR_POSITION_SUCCESS` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSE_EXTERIOR_TYPE_UNLOCKED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSE_FINDER_NEIGHBORHOOD_DATA_RECIEVED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSE_INFO_UPDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSE_LEVEL_CHANGED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSE_LEVEL_FAVOR_UPDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSE_PLOT_ENTERED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSE_PLOT_EXITED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSE_RESERVATION_RESPONSE_RECIEVED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSE_RESET_COMPLETED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSE_RESET_FAILED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSING_BASIC_MODE_HOVERED_TARGET_CHANGED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ✅ | ✅ |
+| `HOUSING_BASIC_MODE_PLACEMENT_FLAGS_UPDATED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ✅ | ✅ |
+| `HOUSING_BASIC_MODE_SELECTED_TARGET_CHANGED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINTS_AVAILABILITY_CHANGED` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_COLLECTION_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_COLLECTION_RECEIVED` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_CONTENTS_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_CONTENTS_RECEIVED` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_DELETE_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_DELETE_SUCCESS` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_EXPORT_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_EXPORT_SUCCESS` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_IMPORT_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_IMPORT_STARTED` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_IMPORT_SUCCESS` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_RENAME_FAILURE` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_BLUEPRINT_RENAME_SUCCESS` | [HousingBlueprintUI](systems/HousingBlueprintUI.md) | ✅ | ✅ |
+| `HOUSING_CATALOG_CATEGORY_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ✅ | ✅ |
+| `HOUSING_CATALOG_SUBCATEGORY_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ✅ | ✅ |
+| `HOUSING_CLEANUP_MODE_HOVERED_TARGET_CHANGED` | [HousingCleanupModeUI](systems/HousingCleanupModeUI.md) | ✅ | ✅ |
+| `HOUSING_CLEANUP_MODE_TARGET_SELECTED` | [HousingCleanupModeUI](systems/HousingCleanupModeUI.md) | ✅ | ✅ |
+| `HOUSING_CORE_FIXTURE_CHANGED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSING_CUSTOMIZE_MODE_HOVERED_TARGET_CHANGED` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ✅ | ✅ |
+| `HOUSING_CUSTOMIZE_MODE_SELECTED_TARGET_CHANGED` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_ADD_TO_PREVIEW_LIST` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_CUSTOMIZATION_CHANGED` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_DYE_FAILURE` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_FREE_PLACE_STATUS_CHANGED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_GRID_SNAP_OCCURRED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_GRID_SNAP_STATUS_CHANGED` | [HousingBasicModeUI](systems/HousingBasicModeUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_GRID_VISIBILITY_STATUS_CHANGED` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_PLACE_FAILURE` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_PLACE_SUCCESS` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_PRECISION_MANIPULATION_EVENT` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_PRECISION_MANIPULATION_STATUS_CHANGED` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_PRECISION_SUBMODE_CHANGED` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_PREVIEW_LIST_REMOVE_FROM_WORLD` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_PREVIEW_LIST_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_PREVIEW_STATE_CHANGED` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_REMOVED` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSING_DECOR_SELECT_RESPONSE` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSING_EXPERT_MODE_HOVERED_TARGET_CHANGED` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ✅ | ✅ |
+| `HOUSING_EXPERT_MODE_PLACEMENT_FLAGS_UPDATED` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ✅ | ✅ |
+| `HOUSING_EXPERT_MODE_SELECTED_TARGET_CHANGED` | [HousingExpertModeUI](systems/HousingExpertModeUI.md) | ✅ | ✅ |
+| `HOUSING_FIXTURE_HOVER_CHANGED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSING_FIXTURE_POINT_FRAMES_RELEASED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSING_FIXTURE_POINT_FRAME_ADDED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSING_FIXTURE_POINT_FRAME_RELEASED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSING_FIXTURE_POINT_SELECTION_CHANGED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSING_FIXTURE_UNLOCKED` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSING_INSPECT_MODE_DECOR_HOVERED_CHANGED` | [HousingInspectModeUI](systems/HousingInspectModeUI.md) | ✅ | ✅ |
+| `HOUSING_INSPECT_MODE_STATE_UPDATED` | [HousingInspectModeUI](systems/HousingInspectModeUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_DOOR_SELECTED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_DOOR_SELECTION_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_DRAG_TARGET_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_FLOORPLAN_SELECTION_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_OCCUPIED_FLOOR_RANGE_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_PIN_FRAMES_RELEASED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_PIN_FRAME_ADDED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_PIN_FRAME_RELEASED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_ROOM_COMPONENT_THEME_SET_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_ROOM_MOVED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_ROOM_MOVE_INVALID` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_ROOM_RECEIVED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_ROOM_REMOVED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_ROOM_RETURNED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_ROOM_SELECTION_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_ROOM_SNAPPED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_LAYOUT_VIEWED_FLOOR_CHANGED` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `HOUSING_MARKET_AVAILABILITY_UPDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSING_NEW_DECOR_PLACE_COMPLETE` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSING_NUM_DECOR_PLACED_CHANGED` | [HousingDecorUI](systems/HousingDecorUI.md) | ✅ | ✅ |
+| `HOUSING_REFUND_LIST_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ✅ | ✅ |
+| `HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGED` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ✅ | ✅ |
+| `HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGE_FAILED` | [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | ✅ | ✅ |
+| `HOUSING_SERVICES_AVAILABILITY_UPDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `HOUSING_SET_EXTERIOR_HOUSE_SIZE_RESPONSE` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSING_SET_EXTERIOR_HOUSE_TYPE_RESPONSE` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSING_SET_FIXTURE_RESPONSE` | [HouseExteriorUI](systems/HouseExteriorUI.md) | ✅ | ✅ |
+| `HOUSING_STORAGE_ENTRY_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ✅ | ✅ |
+| `HOUSING_STORAGE_UPDATED` | [HousingCatalogUI](systems/HousingCatalogUI.md) | ✅ | ✅ |
+| `IGNORELIST_UPDATE` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `IGNORE_NEIGHBORHOOD_RESPONSE` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `IMMERSIVE_INTERACTION_BEGIN` | [ImmersiveInteraction](systems/ImmersiveInteraction.md) | ✅ | ✅ |
+| `IMMERSIVE_INTERACTION_END` | [ImmersiveInteraction](systems/ImmersiveInteraction.md) | ✅ | ✅ |
+| `INCOMING_RESURRECT_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `INCOMING_SUMMON_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `INITIAL_CLUBS_LOADED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `INITIAL_HOTFIXES_APPLIED` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `INITIATIVE_ACTIVITY_LOG_UPDATED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ✅ | ✅ |
+| `INITIATIVE_COMPLETED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ✅ | ✅ |
+| `INITIATIVE_TASKS_TRACKED_LIST_CHANGED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ✅ | ✅ |
+| `INITIATIVE_TASKS_TRACKED_UPDATED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ✅ | ✅ |
+| `INITIATIVE_TASK_COMPLETED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ✅ | ✅ |
+| `INPUT_DEVICE_INTERFACE_TRANSITION` | [Input](systems/Input.md) | ✅ | ✅ |
+| `INSPECT_ACHIEVEMENT_READY` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `INSPECT_HONOR_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `INSPECT_READY` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `INSTANCE_ABANDON_VOTE_FINISHED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `INSTANCE_ABANDON_VOTE_STARTED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `INSTANCE_ABANDON_VOTE_UPDATED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `INSTANCE_BOOT_START` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `INSTANCE_BOOT_STOP` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `INSTANCE_ENCOUNTER_ADD_TIMER` | [InstanceEncounter](systems/InstanceEncounter.md) | ✅ | ✅ |
+| `INSTANCE_ENCOUNTER_ENGAGE_UNIT` | [InstanceEncounter](systems/InstanceEncounter.md) | ✅ | ✅ |
+| `INSTANCE_ENCOUNTER_OBJECTIVE_COMPLETE` | [InstanceEncounter](systems/InstanceEncounter.md) | ✅ | ✅ |
+| `INSTANCE_ENCOUNTER_OBJECTIVE_START` | [InstanceEncounter](systems/InstanceEncounter.md) | ✅ | ✅ |
+| `INSTANCE_ENCOUNTER_OBJECTIVE_UPDATE` | [InstanceEncounter](systems/InstanceEncounter.md) | ✅ | ✅ |
+| `INSTANCE_GROUP_SIZE_CHANGED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `INSTANCE_LEAVER_STATUS_CHANGED` | [InstanceLeaverInfo](systems/InstanceLeaverInfo.md) | ✅ | ✅ |
+| `INSTANCE_LOCK_START` | [EncounterInfo](systems/EncounterInfo.md) | ✅ | ✅ |
+| `INSTANCE_LOCK_STOP` | [EncounterInfo](systems/EncounterInfo.md) | ✅ | ✅ |
+| `INSTANCE_LOCK_WARNING` | [EncounterInfo](systems/EncounterInfo.md) | ✅ | ✅ |
+| `INSTANCE_RESET_WARNING` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `INVENTORY_SEARCH_UPDATE` | [Container](systems/Container.md) | ✅ | ✅ |
+| `INVITE_TO_PARTY_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `INVITE_TRAVEL_PASS_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `ISLANDS_QUEUE_CLOSE` | [IslandsQueue](systems/IslandsQueue.md) | ✅ | ✅ |
+| `ISLANDS_QUEUE_OPEN` | [IslandsQueue](systems/IslandsQueue.md) | ✅ | ✅ |
+| `ISLAND_AZERITE_GAIN` | [IslandsInfo](systems/IslandsInfo.md) | ✅ | ✅ |
+| `ISLAND_COMPLETED` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `ITEM_CHANGED` | [Item](systems/Item.md) | ✅ | ✅ |
+| `ITEM_CONVERSION_DATA_READY` | [Item](systems/Item.md) | ✅ | ✅ |
+| `ITEM_COUNT_CHANGED` | [Item](systems/Item.md) | ✅ | ✅ |
+| `ITEM_DATA_LOAD_RESULT` | [Item](systems/Item.md) | ✅ | ✅ |
+| `ITEM_INTERACTION_CHARGE_INFO_UPDATED` | [ItemInteractionUI](systems/ItemInteractionUI.md) | ✅ | ✅ |
+| `ITEM_INTERACTION_ITEM_SELECTION_UPDATED` | [ItemInteractionUI](systems/ItemInteractionUI.md) | ✅ | ✅ |
+| `ITEM_KEY_ITEM_INFO_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `ITEM_LOCKED` | [Container](systems/Container.md) | ✅ | ✅ |
+| `ITEM_LOCK_CHANGED` | [Container](systems/Container.md) | ✅ | ✅ |
+| `ITEM_PURCHASED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `ITEM_PUSH` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `ITEM_RESTORATION_BUTTON_STATUS` | [GMTicketInfo](systems/GMTicketInfo.md) | ✅ | ✅ |
+| `ITEM_SEARCH_RESULTS_ADDED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `ITEM_SEARCH_RESULTS_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `ITEM_TEXT_BEGIN` | [ItemText](systems/ItemText.md) | ✅ | ✅ |
+| `ITEM_TEXT_CLOSED` | [ItemText](systems/ItemText.md) | ✅ | ✅ |
+| `ITEM_TEXT_READY` | [ItemText](systems/ItemText.md) | ✅ | ✅ |
+| `ITEM_TEXT_TRANSLATION` | [ItemText](systems/ItemText.md) | ✅ | ✅ |
+| `ITEM_UNLOCKED` | [Container](systems/Container.md) | ✅ | ✅ |
+| `ITEM_UPGRADE_FAILED` | [ItemUpgrade](systems/ItemUpgrade.md) | ✅ | ✅ |
+| `ITEM_UPGRADE_MASTER_SET_ITEM` | [ItemUpgrade](systems/ItemUpgrade.md) | ✅ | ✅ |
+| `ITEM_UPGRADE_MASTER_UPDATE` | [ItemUpgrade](systems/ItemUpgrade.md) | ✅ | ✅ |
+| `JAILERS_TOWER_LEVEL_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ✅ | ✅ |
+| `KNOWN_TITLES_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `LANGUAGE_LIST_CHANGED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `LEARNED_SPELL_IN_SKILL_LINE` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `LEAVE_PARTY_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `LEAVING_TUTORIAL_AREA` | [Tutorial](systems/Tutorial.md) | ✅ | ✅ |
+| `LEGACY_FRIEND_SYSTEM_STATUS_UPDATED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `LEGACY_LOOT_RULES_CHANGED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `LET_RECENT_ALLIES_SEE_LOCATION_SETTING_UPDATED` | [RecentAllies](systems/RecentAllies.md) | ✅ | ✅ |
+| `LFG_BOOT_PROPOSAL_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_COMPLETION_REWARD` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_COOLDOWNS_UPDATED` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_ENABLED_STATE_CHANGED` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_GROUP_DELISTED_LEADERSHIP_CHANGE` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_INVALID_ERROR_MESSAGE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_LIST_ACTIVE_ENTRY_UPDATE` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_APPLICANT_LIST_UPDATED` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_APPLICANT_UPDATED` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_APPLICATION_STATUS_UPDATED` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_AVAILABILITY_UPDATE` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_CENSORED_ACTIVE_ENTRY_UPDATE` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_ENTRY_CREATION_FAILED` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_ENTRY_EXPIRED_TIMEOUT` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_ENTRY_EXPIRED_TOO_MANY_PLAYERS` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_JOINED_GROUP` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_REVEALED_CENSORED_ACTIVE_ENTRY` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_ROLE_UPDATE` | [LFGListRoles](systems/LFGListRoles.md) | ✅ | ✅ |
+| `LFG_LIST_SEARCH_FAILED` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_SEARCH_RESULTS_RECEIVED` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_SEARCH_RESULT_UPDATED` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_SHOW_SEARCH` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LIST_UPDATE_SEARCH_RESULTS` | [LFGList](systems/LFGList.md) | ✅ | ✅ |
+| `LFG_LOCK_INFO_RECEIVED` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_OFFER_CONTINUE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_OPEN_FROM_GOSSIP` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_PROPOSAL_DONE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_PROPOSAL_FAILED` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_PROPOSAL_SHOW` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_PROPOSAL_SUCCEEDED` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_PROPOSAL_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_QUEUE_STATUS_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_READY_CHECK_DECLINED` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_READY_CHECK_HIDE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_READY_CHECK_PLAYER_IS_READY` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_READY_CHECK_SHOW` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_READY_CHECK_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_ROLE_CHECK_DECLINED` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_ROLE_CHECK_HIDE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_ROLE_CHECK_ROLE_CHOSEN` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_ROLE_CHECK_SHOW` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_ROLE_CHECK_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_ROLE_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_UPDATE` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LFG_UPDATE_RANDOM_INFO` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `LIFESTEAL_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `LOADING_SCREEN_DISABLED` | [LoadingScreen](systems/LoadingScreen.md) | ✅ | ✅ |
+| `LOADING_SCREEN_ENABLED` | [LoadingScreen](systems/LoadingScreen.md) | ✅ | ✅ |
+| `LOBBY_MATCHMAKER_QUEUE_ABANDONED` | [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | ✅ | ✅ |
+| `LOBBY_MATCHMAKER_QUEUE_ERROR` | [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | ✅ | ✅ |
+| `LOBBY_MATCHMAKER_QUEUE_EXPIRED` | [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | ✅ | ✅ |
+| `LOBBY_MATCHMAKER_QUEUE_POPPED` | [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | ✅ | ✅ |
+| `LOBBY_MATCHMAKER_QUEUE_STATUS_UPDATE` | [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | ✅ | ✅ |
+| `LOCALPLAYER_PET_RENAMED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `LOC_RESULT` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `LOGOUT_CANCEL` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `LOOT_BIND_CONFIRM` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `LOOT_CLOSED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `LOOT_HISTORY_CLEAR_HISTORY` | [LootHistory](systems/LootHistory.md) | ✅ | ✅ |
+| `LOOT_HISTORY_GO_TO_ENCOUNTER` | [LootHistory](systems/LootHistory.md) | ✅ | ✅ |
+| `LOOT_HISTORY_ONE_HUNDRED_ROLL` | [LootHistory](systems/LootHistory.md) | ✅ | ✅ |
+| `LOOT_HISTORY_UPDATE_DROP` | [LootHistory](systems/LootHistory.md) | ✅ | ✅ |
+| `LOOT_HISTORY_UPDATE_ENCOUNTER` | [LootHistory](systems/LootHistory.md) | ✅ | ✅ |
+| `LOOT_ITEM_AVAILABLE` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `LOOT_ITEM_ROLL_WON` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `LOOT_JOURNAL_ITEM_UPDATE` | [LootJournal](systems/LootJournal.md) | ✅ | ✅ |
+| `LOOT_OPENED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `LOOT_READY` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `LOOT_ROLLS_COMPLETE` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `LOOT_SLOT_CHANGED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `LOOT_SLOT_CLEARED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `LORE_TEXT_UPDATED_CAMPAIGN` | [LoreText](systems/LoreText.md) | ✅ | ✅ |
+| `LOSS_OF_CONTROL_ADDED` | [LossOfControl](systems/LossOfControl.md) | ✅ | ✅ |
+| `LOSS_OF_CONTROL_COMMENTATOR_ADDED` | [LossOfControl](systems/LossOfControl.md) | ✅ | ✅ |
+| `LOSS_OF_CONTROL_COMMENTATOR_UPDATE` | [LossOfControl](systems/LossOfControl.md) | ✅ | ✅ |
+| `LOSS_OF_CONTROL_UPDATE` | [LossOfControl](systems/LossOfControl.md) | ✅ | ✅ |
+| `LUA_WARNING` | [ScriptWarnings](systems/ScriptWarnings.md) | ✅ | ✅ |
+| `MACRO_ACTION_BLOCKED` | [RestrictedActions](systems/RestrictedActions.md) | ✅ | ✅ |
+| `MACRO_ACTION_FORBIDDEN` | [RestrictedActions](systems/RestrictedActions.md) | ✅ | ✅ |
+| `MAIL_CLOSED` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `MAIL_FAILED` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `MAIL_INBOX_UPDATE` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `MAIL_LOCK_SEND_ITEMS` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `MAIL_OPEN_ALL_CANCELED` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `MAIL_SEND_INFO_UPDATE` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `MAIL_SEND_SUCCESS` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `MAIL_SHOW` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `MAIL_SUCCESS` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `MAIL_UNLOCK_SEND_ITEMS` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `MAIN_SPEC_NEED_ROLL` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `MAJOR_FACTION_INTERACTION_ENDED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ✅ | ✅ |
+| `MAJOR_FACTION_INTERACTION_STARTED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ✅ | ✅ |
+| `MAJOR_FACTION_RENOWN_LEVEL_CHANGED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ✅ | ✅ |
+| `MAJOR_FACTION_UNLOCKED` | [MajorFactionsUI](systems/MajorFactionsUI.md) | ✅ | ✅ |
+| `MAP_EXPLORATION_UPDATED` | [MapExplorationInfo](systems/MapExplorationInfo.md) | ✅ | ✅ |
+| `MASTERY_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `MAX_EXPANSION_LEVEL_UPDATED` | [Expansion](systems/Expansion.md) | ✅ | ✅ |
+| `MAX_SPELL_START_RECOVERY_OFFSET_CHANGED` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `MENTORSHIP_STATUS_CHANGED` | [PlayerMentorship](systems/PlayerMentorship.md) | ✅ | ✅ |
+| `MERCHANT_CLOSED` | [MerchantFrame](systems/MerchantFrame.md) | ✅ | ✅ |
+| `MERCHANT_CONFIRM_TRADE_TIMER_REMOVAL` | [Item](systems/Item.md) | ✅ | ✅ |
+| `MERCHANT_FILTER_ITEM_UPDATE` | [MerchantFrame](systems/MerchantFrame.md) | ✅ | ✅ |
+| `MERCHANT_SHOW` | [MerchantFrame](systems/MerchantFrame.md) | ✅ | ✅ |
+| `MERCHANT_UPDATE` | [MerchantFrame](systems/MerchantFrame.md) | ✅ | ✅ |
+| `MINIMAP_PING` | [Minimap](systems/Minimap.md) | ✅ | ✅ |
+| `MINIMAP_UPDATE_TRACKING` | [Minimap](systems/Minimap.md) | ✅ | ✅ |
+| `MINIMAP_UPDATE_ZOOM` | [Minimap](systems/Minimap.md) | ✅ | ✅ |
+| `MIN_EXPANSION_LEVEL_UPDATED` | [Expansion](systems/Expansion.md) | ✅ | ✅ |
+| `MIRROR_TIMER_PAUSE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `MIRROR_TIMER_START` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `MIRROR_TIMER_STOP` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `MODIFIER_STATE_CHANGED` | [KeyBindings](systems/KeyBindings.md) | ✅ | ✅ |
+| `MOUNT_CURSOR_CLEAR` | [Cursor](systems/Cursor.md) | ✅ | ✅ |
+| `MOUNT_EQUIPMENT_APPLY_RESULT` | [MountJournal](systems/MountJournal.md) | ✅ | ✅ |
+| `MOUNT_JOURNAL_SEARCH_UPDATED` | [MountJournal](systems/MountJournal.md) | ✅ | ✅ |
+| `MOUNT_JOURNAL_USABILITY_CHANGED` | [MountJournal](systems/MountJournal.md) | ✅ | ✅ |
+| `MOVE_OUT_RESERVATION_UPDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `MUTELIST_UPDATE` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `MYTHIC_PLUS_CURRENT_AFFIX_UPDATE` | [MythicPlusInfo](systems/MythicPlusInfo.md) | ✅ | ✅ |
+| `MYTHIC_PLUS_NEW_WEEKLY_RECORD` | [MythicPlusInfo](systems/MythicPlusInfo.md) | ✅ | ✅ |
+| `NAME_PLATE_CREATED` | [NamePlateManager](systems/NamePlateManager.md) | ✅ | ✅ |
+| `NAME_PLATE_UNIT_ADDED` | [NamePlateManager](systems/NamePlateManager.md) | ✅ | ✅ |
+| `NAME_PLATE_UNIT_BEHIND_CAMERA_CHANGED` | [NamePlateManager](systems/NamePlateManager.md) | ✅ | ✅ |
+| `NAME_PLATE_UNIT_REMOVED` | [NamePlateManager](systems/NamePlateManager.md) | ✅ | ✅ |
+| `NAVIGATION_DESTINATION_REACHED` | [InGameNavigation](systems/InGameNavigation.md) | ✅ | ✅ |
+| `NAVIGATION_FRAME_CREATED` | [InGameNavigation](systems/InGameNavigation.md) | ✅ | ✅ |
+| `NAVIGATION_FRAME_DESTROYED` | [InGameNavigation](systems/InGameNavigation.md) | ✅ | ✅ |
+| `NEIGHBORHOOD_GUILD_SIZE_VALIDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `NEIGHBORHOOD_INFO_UPDATED` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `NEIGHBORHOOD_INITIATIVE_UPDATED` | [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | ✅ | ✅ |
+| `NEIGHBORHOOD_INVITE_RESPONSE` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `NEIGHBORHOOD_LIST_UPDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `NEIGHBORHOOD_MAP_DATA_UPDATED` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `NEIGHBORHOOD_NAME_UPDATED` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `NEIGHBORHOOD_NAME_VALIDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `NEUTRAL_FACTION_SELECT_RESULT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `NEWCOMER_GRADUATION` | [PlayerMentorship](systems/PlayerMentorship.md) | ✅ | ✅ |
+| `NEW_HOUSING_ITEM_ACQUIRED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `NEW_MATCHMAKING_PARTY_INVITE` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `NEW_MOUNT_ADDED` | [MountJournal](systems/MountJournal.md) | ✅ | ✅ |
+| `NEW_PET_ADDED` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `NEW_RECIPE_LEARNED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `NEW_RUNEFORGE_POWER_ADDED` | [LegendaryCrafting](systems/LegendaryCrafting.md) | ✅ | ✅ |
+| `NEW_TOY_ADDED` | [ToyBoxInfo](systems/ToyBoxInfo.md) | ✅ | ✅ |
+| `NEW_WARBAND_SCENE_ADDED` | [WarbandSceneInfo](systems/WarbandSceneInfo.md) | ✅ | ✅ |
+| `NEW_WMO_CHUNK` | [MapUI](systems/MapUI.md) | ✅ | ✅ |
+| `NOTCHED_DISPLAY_MODE_CHANGED` | [UI](systems/UI.md) | ✅ | ✅ |
+| `NOTIFY_CHAT_SUPPRESSED` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `NOTIFY_PVP_AFK_RESULT` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `NOTIFY_TURN_STRAFE_CHANGE` | [KeyBindings](systems/KeyBindings.md) | ✅ | ✅ |
+| `NPE_TUTORIAL_UPDATE` | [Tutorial](systems/Tutorial.md) | ✅ | ✅ |
+| `OBJECT_ENTERED_AOI` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `OBJECT_LEFT_AOI` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `OBLITERUM_FORGE_PENDING_ITEM_CHANGED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `OPEN_CHARTER_CONFIRMATION_UI` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `OPEN_CREATE_CHARTER_NEIGHBORHOOD_UI` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `OPEN_CREATE_GUILD_NEIGHBORHOOD_UI` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `OPEN_MASTER_LOOT_LIST` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `OPEN_NEIGHBORHOOD_CHARTER` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `OPEN_NEIGHBORHOOD_CHARTER_SIGNATURE_REQUEST` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `OPEN_PLOT_CORNERSTONE` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `OPEN_RECIPE_RESPONSE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `OPEN_SPLASH_SCREEN` | [SplashScreen](systems/SplashScreen.md) | ✅ | ✅ |
+| `OPEN_TABARD_FRAME` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `OWNED_AUCTIONS_UPDATED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `OWNED_AUCTION_BIDDER_INFO_RECEIVED` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `PARTY_ELIGIBILITY_FOR_DELVE_TIERS_CHANGED` | [DelvesUI](systems/DelvesUI.md) | ✅ | ✅ |
+| `PARTY_INVITE_CANCEL` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `PARTY_INVITE_REQUEST` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `PARTY_KILL` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PARTY_LEADER_CHANGED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `PARTY_LFG_RESTRICTED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `PARTY_LOOT_METHOD_CHANGED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `PARTY_MEMBER_DISABLE` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `PARTY_MEMBER_ENABLE` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `PENDING_AZERITE_ESSENCE_CHANGED` | [AzeriteEssence](systems/AzeriteEssence.md) | ✅ | ✅ |
+| `PENDING_NEIGHBORHOOD_INVITES_RECIEVED` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `PERKS_ACTIVITIES_TRACKED_LIST_CHANGED` | [PerksActivities](systems/PerksActivities.md) | ✅ | ✅ |
+| `PERKS_ACTIVITIES_TRACKED_UPDATED` | [PerksActivities](systems/PerksActivities.md) | ✅ | ✅ |
+| `PERKS_ACTIVITIES_UPDATED` | [PerksActivities](systems/PerksActivities.md) | ✅ | ✅ |
+| `PERKS_ACTIVITY_COMPLETED` | [PerksActivities](systems/PerksActivities.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_ADD_PENDING_SHOP_ITEM` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_CLOSE` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_CURRENCY_AWARDED` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_CURRENCY_REFRESH` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_DATA_REFRESH` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_DATA_SPECIFIC_ITEM_REFRESH` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_DISABLED` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_OPEN` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_PURCHASE_CART_SUCCESS` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_PURCHASE_SUCCESS` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_REFUND_SUCCESS` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_REMOVE_PENDING_SHOP_ITEM` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_RESULT_ERROR` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PERKS_PROGRAM_SET_FROZEN_ITEM` | [PerksProgram](systems/PerksProgram.md) | ✅ | ✅ |
+| `PETITION_CLOSED` | [GMTicketInfo](systems/GMTicketInfo.md) | ✅ | ✅ |
+| `PETITION_SHOW` | [GMTicketInfo](systems/GMTicketInfo.md) | ✅ | ✅ |
+| `PET_ATTACK_START` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `PET_ATTACK_STOP` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `PET_BAR_HIDEGRID` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `PET_BAR_SHOWGRID` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `PET_BAR_UPDATE` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `PET_BAR_UPDATE_COOLDOWN` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `PET_BAR_UPDATE_USABLE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PET_BATTLE_ABILITY_CHANGED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_ACTION_SELECTED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_AURA_APPLIED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_AURA_CANCELED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_AURA_CHANGED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_CAPTURED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_CLOSE` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_FINAL_ROUND` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_HEALTH_CHANGED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_LEVEL_CHANGED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_LOOT_RECEIVED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `PET_BATTLE_MAX_HEALTH_CHANGED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_OPENING_DONE` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_OPENING_START` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_OVER` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_OVERRIDE_ABILITY` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_PET_CHANGED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_PET_ROUND_PLAYBACK_COMPLETE` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_PET_ROUND_RESULTS` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_PET_TYPE_CHANGED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_PVP_DUEL_REQUESTED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_PVP_DUEL_REQUEST_CANCEL` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_QUEUE_PROPOSAL_ACCEPTED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_QUEUE_PROPOSAL_DECLINED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_QUEUE_PROPOSE_MATCH` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_QUEUE_STATUS` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_BATTLE_XP_CHANGED` | [BattlePet](systems/BattlePet.md) | ✅ | ✅ |
+| `PET_DISMISS_START` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `PET_FORCE_NAME_DECLENSION` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `PET_INFO_UPDATE` | [StableInfo](systems/StableInfo.md) | ✅ | ✅ |
+| `PET_JOURNAL_AUTO_SLOTTED_PET` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `PET_JOURNAL_CAGE_FAILED` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `PET_JOURNAL_LIST_UPDATE` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `PET_JOURNAL_NEW_BATTLE_SLOT` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `PET_JOURNAL_PETS_HEALED` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `PET_JOURNAL_PET_DELETED` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `PET_JOURNAL_PET_RESTORED` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `PET_JOURNAL_PET_REVOKED` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `PET_JOURNAL_TRAP_LEVEL_SET` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `PET_ORDER_MOVE_TO_PENDING_CHANGED` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `PET_SPECIALIZATION_CHANGED` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ | ✅ |
+| `PET_STABLE_CLOSED` | [StableInfo](systems/StableInfo.md) | ✅ | ✅ |
+| `PET_STABLE_FAVORITES_UPDATED` | [StableInfo](systems/StableInfo.md) | ✅ | ✅ |
+| `PET_STABLE_SHOW` | [StableInfo](systems/StableInfo.md) | ✅ | ✅ |
+| `PET_STABLE_UPDATE` | [StableInfo](systems/StableInfo.md) | ✅ | ✅ |
+| `PET_STATS_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `PET_UI_CLOSE` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `PET_UI_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PHOTO_SHARING_AUTHORIZATION_NEEDED` | [PhotoSharingUI](systems/PhotoSharingUI.md) | ✅ | ✅ |
+| `PHOTO_SHARING_AUTHORIZATION_UPDATED` | [PhotoSharingUI](systems/PhotoSharingUI.md) | ✅ | ✅ |
+| `PHOTO_SHARING_PHOTO_UPLOAD_STATUS` | [PhotoSharingUI](systems/PhotoSharingUI.md) | ✅ | ✅ |
+| `PHOTO_SHARING_SCREENSHOT_READY` | [PhotoSharingUI](systems/PhotoSharingUI.md) | ✅ | ✅ |
+| `PHOTO_SHARING_THIRD_PARTY_AUTHORIZATION_NEEDED` | [PhotoSharingUI](systems/PhotoSharingUI.md) | ✅ | ✅ |
+| `PING_SYSTEM_ERROR` | [PingManager](systems/PingManager.md) | ✅ | ✅ |
+| `PLAYERBANKSLOTS_CHANGED` | [Bank](systems/Bank.md) | ✅ | ✅ |
+| `PLAYER_ACCOUNT_BANK_TAB_SLOTS_CHANGED` | [Bank](systems/Bank.md) | ✅ | ✅ |
+| `PLAYER_ALIVE` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `PLAYER_AVG_ITEM_LEVEL_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `PLAYER_CAMPING` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `PLAYER_CAN_GLIDE_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_CHARACTER_LIST_UPDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `PLAYER_CHOICE_CLOSE` | [PlayerChoice](systems/PlayerChoice.md) | ✅ | ✅ |
+| `PLAYER_CHOICE_UPDATE` | [PlayerChoice](systems/PlayerChoice.md) | ✅ | ✅ |
+| `PLAYER_CONTROL_GAINED` | [LossOfControl](systems/LossOfControl.md) | ✅ | ✅ |
+| `PLAYER_CONTROL_LOST` | [LossOfControl](systems/LossOfControl.md) | ✅ | ✅ |
+| `PLAYER_DAMAGE_DONE_MODS` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_DEAD` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `PLAYER_DIFFICULTY_CHANGED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `PLAYER_ENTERING_BATTLEGROUND` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PLAYER_ENTERING_WORLD` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `PLAYER_ENTER_COMBAT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_EQUIPMENT_CHANGED` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `PLAYER_FARSIGHT_FOCUS_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_FLAGS_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_FOCUS_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_GAINS_VEHICLE_DATA` | [Vehicle](systems/Vehicle.md) | ✅ | ✅ |
+| `PLAYER_GUILD_UPDATE` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `PLAYER_HOUSE_LIST_UPDATED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `PLAYER_IMPULSE_APPLIED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_INSIDE_QUEST_BLOB_STATE_CHANGED` | [Minimap](systems/Minimap.md) | ✅ | ✅ |
+| `PLAYER_INTERACTION_MANAGER_FRAME_HIDE` | [PlayerInteractionManager](systems/PlayerInteractionManager.md) | ✅ | ✅ |
+| `PLAYER_INTERACTION_MANAGER_FRAME_SHOW` | [PlayerInteractionManager](systems/PlayerInteractionManager.md) | ✅ | ✅ |
+| `PLAYER_IN_COMBAT_CHANGED` | [PlayerScript](systems/PlayerScript.md) | ✅ | ✅ |
+| `PLAYER_IS_GLIDING_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_JOINED_PVP_MATCH` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PLAYER_LEARN_PVP_TALENT_FAILED` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ | ✅ |
+| `PLAYER_LEARN_TALENT_FAILED` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ | ✅ |
+| `PLAYER_LEAVE_COMBAT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_LEAVING_WORLD` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `PLAYER_LEVEL_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_LEVEL_UP` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_LOGIN` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `PLAYER_LOGOUT` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `PLAYER_LOOT_SPEC_UPDATED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `PLAYER_LOSES_VEHICLE_DATA` | [Vehicle](systems/Vehicle.md) | ✅ | ✅ |
+| `PLAYER_MAP_CHANGED` | [MapUI](systems/MapUI.md) | ✅ | ✅ |
+| `PLAYER_MAX_LEVEL_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_MONEY` | [CurrencySystem](systems/CurrencySystem.md) | ✅ | ✅ |
+| `PLAYER_MOUNT_DISPLAY_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_PVP_FLAG_CHANGED` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PLAYER_PVP_KILLS_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_PVP_RANK_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_PVP_TALENT_UPDATE` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ | ✅ |
+| `PLAYER_QUITING` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `PLAYER_REGEN_DISABLED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_REGEN_ENABLED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_REPORT_SUBMITTED` | [GMTicketInfo](systems/GMTicketInfo.md) | ✅ | ✅ |
+| `PLAYER_ROLES_ASSIGNED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `PLAYER_SKINNED` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `PLAYER_SOFT_ENEMY_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_SOFT_FRIEND_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_SOFT_INTERACT_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_SOFT_TARGET_INTERACTION` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_SPECIALIZATION_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_STARTED_LOOKING` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_STARTED_MOVING` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_STARTED_TURNING` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_STOPPED_LOOKING` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_STOPPED_MOVING` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_STOPPED_TURNING` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_SWING` | [SwingTimer](systems/SwingTimer.md) | ❌ | ✅ |
+| `PLAYER_SWING_RANGE_UPDATE` | [SwingTimer](systems/SwingTimer.md) | ❌ | ✅ |
+| `PLAYER_TALENT_UPDATE` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ | ✅ |
+| `PLAYER_TARGET_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_TARGET_DIED` | [PlayerScript](systems/PlayerScript.md) | ✅ | ✅ |
+| `PLAYER_TOTEM_UPDATE` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `PLAYER_TRADE_CURRENCY` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `PLAYER_TRADE_MONEY` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `PLAYER_TRIAL_XP_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_UNGHOST` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `PLAYER_UPDATE_RESTING` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAYER_XP_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PLAY_MOVIE` | [Cinematic](systems/Cinematic.md) | ✅ | ✅ |
+| `PORTRAITS_UPDATED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `POST_MATCH_CURRENCY_REWARD_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `POST_MATCH_ITEM_REWARD_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PROFESSION_EQUIPMENT_CHANGED` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `PROFESSION_RESPEC_CONFIRMATION` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `PROVING_GROUNDS_SCORE_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PURCHASE_PLOT_RESULT` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `PVPQUEUE_ANYWHERE_SHOW` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVPQUEUE_ANYWHERE_UPDATE_AVAILABLE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_BRAWL_INFO_UPDATED` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_MATCH_ACTIVE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_MATCH_COMPLETE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_MATCH_INACTIVE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_MATCH_STATE_CHANGED` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_POWER_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `PVP_RATED_STATS_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_REWARDS_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_ROLE_POPUP_HIDE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_ROLE_POPUP_SHOW` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_ROLE_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_SPECIAL_EVENT_INFO_UPDATED` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_TIMER_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `PVP_TYPES_ENABLED` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_VEHICLE_INFO_UPDATED` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `PVP_WORLDSTATE_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `QUESTLINE_UPDATE` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_ACCEPTED` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_ACCEPT_CONFIRM` | [QuestOffer](systems/QuestOffer.md) | ✅ | ✅ |
+| `QUEST_AUTOCOMPLETE` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_BOSS_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `QUEST_COMPLETE` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_CURRENCY_LOOT_RECEIVED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `QUEST_DATA_LOAD_RESULT` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_DETAIL` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_FINISHED` | [QuestOffer](systems/QuestOffer.md) | ✅ | ✅ |
+| `QUEST_GREETING` | [QuestOffer](systems/QuestOffer.md) | ✅ | ✅ |
+| `QUEST_ITEM_UPDATE` | [QuestOffer](systems/QuestOffer.md) | ✅ | ✅ |
+| `QUEST_LOG_CRITERIA_UPDATE` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_LOG_UPDATE` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_LOOT_RECEIVED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `QUEST_POI_UPDATE` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_PROGRESS` | [QuestOffer](systems/QuestOffer.md) | ✅ | ✅ |
+| `QUEST_REMOVED` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_SESSION_CREATED` | [QuestSession](systems/QuestSession.md) | ✅ | ✅ |
+| `QUEST_SESSION_DESTROYED` | [QuestSession](systems/QuestSession.md) | ✅ | ✅ |
+| `QUEST_SESSION_ENABLED_STATE_CHANGED` | [QuestSession](systems/QuestSession.md) | ✅ | ✅ |
+| `QUEST_SESSION_JOINED` | [QuestSession](systems/QuestSession.md) | ✅ | ✅ |
+| `QUEST_SESSION_LEFT` | [QuestSession](systems/QuestSession.md) | ✅ | ✅ |
+| `QUEST_SESSION_MEMBER_CONFIRM` | [QuestSession](systems/QuestSession.md) | ✅ | ✅ |
+| `QUEST_SESSION_MEMBER_START_RESPONSE` | [QuestSession](systems/QuestSession.md) | ✅ | ✅ |
+| `QUEST_SESSION_NOTIFICATION` | [QuestSession](systems/QuestSession.md) | ✅ | ✅ |
+| `QUEST_TURNED_IN` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_WATCH_LIST_CHANGED` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUEST_WATCH_UPDATE` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `QUICK_TICKET_SYSTEM_STATUS` | [GMTicketInfo](systems/GMTicketInfo.md) | ✅ | ✅ |
+| `QUICK_TICKET_THROTTLE_CHANGED` | [GMTicketInfo](systems/GMTicketInfo.md) | ✅ | ✅ |
+| `RAF_ENTITLEMENT_DELIVERED` | [WowEntitlementInfo](systems/WowEntitlementInfo.md) | ✅ | ✅ |
+| `RAF_INFO_UPDATED` | [RecruitAFriend](systems/RecruitAFriend.md) | ✅ | ✅ |
+| `RAF_RECRUITING_ENABLED_STATUS` | [RecruitAFriend](systems/RecruitAFriend.md) | ✅ | ✅ |
+| `RAF_REWARD_CLAIM_FAILED` | [RecruitAFriend](systems/RecruitAFriend.md) | ✅ | ✅ |
+| `RAF_SYSTEM_ENABLED_STATUS` | [RecruitAFriend](systems/RecruitAFriend.md) | ✅ | ✅ |
+| `RAF_SYSTEM_INFO_UPDATED` | [RecruitAFriend](systems/RecruitAFriend.md) | ✅ | ✅ |
+| `RAID_BOSS_EMOTE` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `RAID_BOSS_WHISPER` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `RAID_INSTANCE_WELCOME` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `RAID_ROSTER_UPDATE` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `RAID_TARGET_UPDATE` | [EncounterInfo](systems/EncounterInfo.md) | ✅ | ✅ |
+| `RAISED_AS_GHOUL` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `READY_CHECK` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `READY_CHECK_CONFIRM` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `READY_CHECK_FINISHED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `RECEIVED_ACHIEVEMENT_LIST` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `RECEIVED_ACHIEVEMENT_MEMBER_LIST` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `RECEIVED_HOUSE_LEVEL_REWARDS` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `RECENT_ALLIES_CACHE_UPDATE` | [RecentAllies](systems/RecentAllies.md) | ✅ | ✅ |
+| `RECENT_ALLIES_DATA_READY` | [RecentAllies](systems/RecentAllies.md) | ✅ | ✅ |
+| `RECENT_ALLIES_SYSTEM_STATUS_UPDATED` | [RecentAllies](systems/RecentAllies.md) | ✅ | ✅ |
+| `RECENT_ALLY_DATA_UPDATED` | [RecentAllies](systems/RecentAllies.md) | ✅ | ✅ |
+| `REJECTED_MATCHMAKING_PARTY_INVITE` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `REMIX_ARTIFACT_ITEM_SPECS_LOADED` | [RemixArtifactUI](systems/RemixArtifactUI.md) | ✅ | ✅ |
+| `REMIX_ARTIFACT_UPDATE` | [RemixArtifactUI](systems/RemixArtifactUI.md) | ✅ | ✅ |
+| `REMIX_END_OF_EVENT` | [TimerunningUI](systems/TimerunningUI.md) | ✅ | ✅ |
+| `REMOVE_NEIGHBORHOOD_CHARTER_SIGNATURE` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `REPLACE_ENCHANT` | [Item](systems/Item.md) | ✅ | ✅ |
+| `REPLACE_TRADESKILL_ENCHANT` | [Item](systems/Item.md) | ✅ | ✅ |
+| `REPLICATE_ITEM_LIST_UPDATE` | [AuctionHouse](systems/AuctionHouse.md) | ✅ | ✅ |
+| `REPORT_PLAYER_RESULT` | [ReportSystem](systems/ReportSystem.md) | ✅ | ✅ |
+| `REPORT_SCREENSHOT_READY` | [ReportSystem](systems/ReportSystem.md) | ✅ | ✅ |
+| `REQUESTED_GUILD_RENAME_RESULT` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `REQUEST_CEMETERY_LIST_RESPONSE` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `REQUEST_INVITE_CONFIRMATION` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `REQUIRED_GUILD_RENAME_RESULT` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `RESEARCH_ARTIFACT_COMPLETE` | [ResearchInfo](systems/ResearchInfo.md) | ✅ | ✅ |
+| `RESEARCH_ARTIFACT_DIG_SITE_UPDATED` | [ResearchInfo](systems/ResearchInfo.md) | ✅ | ✅ |
+| `RESEARCH_ARTIFACT_UPDATE` | [ResearchInfo](systems/ResearchInfo.md) | ✅ | ✅ |
+| `RESURRECT_REQUEST` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `ROLE_CHANGED_INFORM` | [UnitRole](systems/UnitRole.md) | ✅ | ✅ |
+| `ROLE_POLL_BEGIN` | [UnitRole](systems/UnitRole.md) | ✅ | ✅ |
+| `RUNEFORGE_LEGENDARY_CRAFTING_CLOSED` | [LegendaryCrafting](systems/LegendaryCrafting.md) | ✅ | ✅ |
+| `RUNEFORGE_LEGENDARY_CRAFTING_OPENED` | [LegendaryCrafting](systems/LegendaryCrafting.md) | ✅ | ✅ |
+| `RUNEFORGE_POWER_INFO_UPDATED` | [LegendaryCrafting](systems/LegendaryCrafting.md) | ✅ | ✅ |
+| `RUNE_POWER_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `RUNE_TYPE_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `SAVED_VARIABLES_TOO_LARGE` | [AddOns](systems/AddOns.md) | ✅ | ✅ |
+| `SCENARIO_BONUS_OBJECTIVE_COMPLETE` | [ScenarioInfo](systems/ScenarioInfo.md) | ✅ | ✅ |
+| `SCENARIO_BONUS_VISIBILITY_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ✅ | ✅ |
+| `SCENARIO_COMPLETED` | [ScenarioInfo](systems/ScenarioInfo.md) | ✅ | ✅ |
+| `SCENARIO_CRITERIA_SHOW_STATE_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ✅ | ✅ |
+| `SCENARIO_CRITERIA_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ✅ | ✅ |
+| `SCENARIO_POI_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ✅ | ✅ |
+| `SCENARIO_SPELL_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ✅ | ✅ |
+| `SCENARIO_UPDATE` | [ScenarioInfo](systems/ScenarioInfo.md) | ✅ | ✅ |
+| `SCRAPPING_MACHINE_ITEM_ADDED` | [ScrappingMachineUI](systems/ScrappingMachineUI.md) | ✅ | ✅ |
+| `SCRAPPING_MACHINE_ITEM_REMOVED` | [ScrappingMachineUI](systems/ScrappingMachineUI.md) | ✅ | ✅ |
+| `SCRAPPING_MACHINE_PENDING_ITEM_CHANGED` | [ScrappingMachineUI](systems/ScrappingMachineUI.md) | ✅ | ✅ |
+| `SCRAPPING_MACHINE_SCRAPPING_FINISHED` | [ScrappingMachineUI](systems/ScrappingMachineUI.md) | ✅ | ✅ |
+| `SCREENSHOT_FAILED` | [Video](systems/Video.md) | ✅ | ✅ |
+| `SCREENSHOT_STARTED` | [Video](systems/Video.md) | ✅ | ✅ |
+| `SCREENSHOT_SUCCEEDED` | [Video](systems/Video.md) | ✅ | ✅ |
+| `SCRIBE_CLASS_CHANGED` | [ScribeUI](systems/ScribeUI.md) | ✅ | ❌ |
+| `SCRIPTED_ANIMATIONS_UPDATE` | [ScriptedAnimations](systems/ScriptedAnimations.md) | ✅ | ✅ |
+| `SEARCH_DB_LOADED` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `SECURE_TRANSFER_CANCEL` | [SecureTransfer](systems/SecureTransfer.md) | ✅ | ✅ |
+| `SECURE_TRANSFER_CONFIRM_HOUSING_PURCHASE` | [SecureTransfer](systems/SecureTransfer.md) | ❌ | ✅ |
+| `SECURE_TRANSFER_CONFIRM_SEND_MAIL` | [SecureTransfer](systems/SecureTransfer.md) | ✅ | ✅ |
+| `SECURE_TRANSFER_CONFIRM_TAKE_MAIL_MONEY` | [SecureTransfer](systems/SecureTransfer.md) | ✅ | ✅ |
+| `SECURE_TRANSFER_CONFIRM_TRADE_ACCEPT` | [SecureTransfer](systems/SecureTransfer.md) | ✅ | ✅ |
+| `SECURE_TRANSFER_CONFIRM_VC_PRODUCT_PURCHASE` | [SecureTransfer](systems/SecureTransfer.md) | ✅ | ❌ |
+| `SECURE_TRANSFER_HOUSING_CURRENCY_PURCHASE_CONFIRMATION` | [SecureTransfer](systems/SecureTransfer.md) | ✅ | ✅ |
+| `SELECTED_LOADOUT_CHANGED` | [ClassTalents](systems/ClassTalents.md) | ✅ | ✅ |
+| `SELF_RES_SPELL_CHANGED` | [DeathInfo](systems/DeathInfo.md) | ✅ | ✅ |
+| `SEND_MAIL_COD_CHANGED` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `SEND_MAIL_MONEY_CHANGED` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `SETTINGS_HEADER_TEXT_UPDATE` | [GameRules](systems/GameRules.md) | ✅ | ✅ |
+| `SETTINGS_LOADED` | [SettingsUtil](systems/SettingsUtil.md) | ✅ | ✅ |
+| `SETTINGS_PANEL_OPEN` | [SettingsUtil](systems/SettingsUtil.md) | ✅ | ✅ |
+| `SET_SEEN_PRODUCTS` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `SHARD_TRANSFER` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `SHARD_TRANSFER_CANCELLED` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `SHARD_TRANSFER_IMMINENT` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `SHIPMENT_CRAFTER_CLOSED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `SHIPMENT_CRAFTER_INFO` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `SHIPMENT_CRAFTER_OPENED` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `SHIPMENT_CRAFTER_REAGENT_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `SHIPMENT_UPDATE` | [GarrisonInfo](systems/GarrisonInfo.md) | ✅ | ✅ |
+| `SHOW_DELVES_COMPANION_CONFIGURATION_UI` | [DelvesUI](systems/DelvesUI.md) | ✅ | ✅ |
+| `SHOW_END_OF_MATCH_UI` | [EndOfMatchUI](systems/EndOfMatchUI.md) | ✅ | ✅ |
+| `SHOW_FACTION_SELECT_UI` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `SHOW_HYPERLINK_TOOLTIP` | [TooltipInfo](systems/TooltipInfo.md) | ✅ | ✅ |
+| `SHOW_JOURNEYS_UI` | [EncounterJournal](systems/EncounterJournal.md) | ✅ | ✅ |
+| `SHOW_LFG_EXPAND_SEARCH_PROMPT` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `SHOW_LOOT_TOAST` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `SHOW_LOOT_TOAST_LEGENDARY_LOOTED` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `SHOW_LOOT_TOAST_UPGRADE` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `SHOW_NEIGHBORHOOD_OWNERSHIP_TRANSFER_DIALOG` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `SHOW_NEW_PRODUCT_NOTIFICATION` | [CatalogShop](systems/CatalogShop.md) | ✅ | ✅ |
+| `SHOW_PARTY_POSE_UI` | [PartyPose](systems/PartyPose.md) | ✅ | ✅ |
+| `SHOW_PLAYER_EVICTED_DIALOG` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `SHOW_PVP_FACTION_LOOT_TOAST` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `SHOW_RATED_PVP_REWARD_TOAST` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `SHOW_STAIR_DIRECTION_CONFIRMATION` | [HousingLayoutUI](systems/HousingLayoutUI.md) | ✅ | ✅ |
+| `SHOW_SUBSCRIPTION_INTERSTITIAL` | [Expansion](systems/Expansion.md) | ✅ | ✅ |
+| `SHOW_SUBTITLE` | [Cinematic](systems/Cinematic.md) | ✅ | ✅ |
+| `SIMPLE_BROWSER_POPUP` | [Browser](systems/Browser.md) | ✅ | ✅ |
+| `SIMPLE_BROWSER_SOCIAL_CALLBACK_INVOKED` | [Browser](systems/Browser.md) | ✅ | ✅ |
+| `SIMPLE_BROWSER_WEB_ERROR` | [Browser](systems/Browser.md) | ✅ | ✅ |
+| `SIMPLE_BROWSER_WEB_PROXY_FAILED` | [Browser](systems/Browser.md) | ✅ | ✅ |
+| `SIMPLE_CHECKOUT_CLOSED` | [Browser](systems/Browser.md) | ✅ | ✅ |
+| `SKILL_LINES_CHANGED` | [SkillInfo](systems/SkillInfo.md) | ✅ | ✅ |
+| `SKILL_LINE_SPECS_RANKS_CHANGED` | [ProfessionSpecUI](systems/ProfessionSpecUI.md) | ✅ | ✅ |
+| `SKILL_LINE_SPECS_UNLOCKED` | [ProfessionSpecUI](systems/ProfessionSpecUI.md) | ✅ | ✅ |
+| `SOCIAL_QUEUE_CONFIG_UPDATED` | [SocialQueue](systems/SocialQueue.md) | ✅ | ✅ |
+| `SOCIAL_QUEUE_UPDATE` | [SocialQueue](systems/SocialQueue.md) | ✅ | ✅ |
+| `SOCIAL_UI_FRIENDS_LIST_SYSTEM_STATUS_UPDATED` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `SOCIAL_UI_RAID_LIST_SYSTEM_STATUS_UPDATED` | [PartyInfoSystemStatus](systems/PartyInfoSystemStatus.md) | ✅ | ✅ |
+| `SOCIAL_UI_SOCIAL_QUEUE_SYSTEM_STATUS_UPDATED` | [SocialQueueSystemStatus](systems/SocialQueueSystemStatus.md) | ✅ | ✅ |
+| `SOCIAL_UI_SYSTEM_STATUS_UPDATED` | [SocialUI](systems/SocialUI.md) | ✅ | ✅ |
+| `SOCKET_INFO_ACCEPT` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ✅ | ✅ |
+| `SOCKET_INFO_BIND_CONFIRM` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ✅ | ✅ |
+| `SOCKET_INFO_CLOSE` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ✅ | ✅ |
+| `SOCKET_INFO_FAILURE` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ✅ | ✅ |
+| `SOCKET_INFO_REFUNDABLE_CONFIRM` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ✅ | ✅ |
+| `SOCKET_INFO_SUCCESS` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ✅ | ✅ |
+| `SOCKET_INFO_UI_EVENT_REGISTRATION_UPDATE` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ✅ | ✅ |
+| `SOCKET_INFO_UPDATE` | [ItemSocketInfo](systems/ItemSocketInfo.md) | ✅ | ✅ |
+| `SOULBIND_ACTIVATED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_CONDUIT_COLLECTION_CLEARED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_CONDUIT_COLLECTION_REMOVED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_CONDUIT_COLLECTION_UPDATED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_CONDUIT_INSTALLED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_CONDUIT_UNINSTALLED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_FORGE_INTERACTION_ENDED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_FORGE_INTERACTION_STARTED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_NODE_LEARNED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_NODE_UNLEARNED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_NODE_UPDATED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_PATH_CHANGED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOULBIND_PENDING_CONDUIT_CHANGED` | [Soulbinds](systems/Soulbinds.md) | ✅ | ✅ |
+| `SOUNDKIT_FINISHED` | [Sound](systems/Sound.md) | ✅ | ✅ |
+| `SOUND_DEVICE_UPDATE` | [Sound](systems/Sound.md) | ✅ | ✅ |
+| `SPECIALIZATION_CHANGE_CAST_FAILED` | [ClassTalents](systems/ClassTalents.md) | ✅ | ✅ |
+| `SPEC_INVOLUNTARILY_CHANGED` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ | ✅ |
+| `SPEED_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `SPELLS_CHANGED` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `SPELL_ACTIVATION_OVERLAY_GLOW_HIDE` | [SpellActivationOverlay](systems/SpellActivationOverlay.md) | ✅ | ✅ |
+| `SPELL_ACTIVATION_OVERLAY_GLOW_SHOW` | [SpellActivationOverlay](systems/SpellActivationOverlay.md) | ✅ | ✅ |
+| `SPELL_ACTIVATION_OVERLAY_HIDE` | [SpellActivationOverlay](systems/SpellActivationOverlay.md) | ✅ | ✅ |
+| `SPELL_ACTIVATION_OVERLAY_SHOW` | [SpellActivationOverlay](systems/SpellActivationOverlay.md) | ✅ | ✅ |
+| `SPELL_CONFIRMATION_PROMPT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `SPELL_CONFIRMATION_TIMEOUT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `SPELL_DATA_LOAD_RESULT` | [Spell](systems/Spell.md) | ✅ | ✅ |
+| `SPELL_FLYOUT_UPDATE` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `SPELL_POWER_CHANGED` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `SPELL_PUSHED_TO_ACTIONBAR` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `SPELL_PUSHED_TO_FLYOUT_ON_ACTIONBAR` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `SPELL_RANGE_CHECK_UPDATE` | [Spell](systems/Spell.md) | ✅ | ✅ |
+| `SPELL_TEXT_UPDATE` | [Spell](systems/Spell.md) | ✅ | ✅ |
+| `SPELL_UPDATE_CHARGES` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `SPELL_UPDATE_COOLDOWN` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `SPELL_UPDATE_ICON` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `SPELL_UPDATE_USABLE` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `SPELL_UPDATE_USES` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `STARTER_BUILD_ACTIVATION_FAILED` | [ClassTalents](systems/ClassTalents.md) | ✅ | ✅ |
+| `START_AUTOREPEAT_SPELL` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `START_LOOT_ROLL` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `START_PLAYER_COUNTDOWN` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ | ✅ |
+| `START_TIMER` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ | ✅ |
+| `STOP_AUTOREPEAT_SPELL` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `STOP_MOVIE` | [Cinematic](systems/Cinematic.md) | ✅ | ✅ |
+| `STOP_TIMER_OF_TYPE` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ | ✅ |
+| `STORE_FRONT_STATE_UPDATED` | [AccountStore](systems/AccountStore.md) | ✅ | ✅ |
+| `STREAMING_ICON` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `STREAM_VIEW_MARKER_UPDATED` | [Club](systems/Club.md) | ✅ | ✅ |
+| `STURDINESS_UPDATE` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `SUPER_TRACKING_CHANGED` | [SuperTrackManager](systems/SuperTrackManager.md) | ✅ | ✅ |
+| `SUPER_TRACKING_PATH_UPDATED` | [SuperTrackManager](systems/SuperTrackManager.md) | ✅ | ✅ |
+| `SURVEY_DELIVERED` | [WowSurvey](systems/WowSurvey.md) | ✅ | ✅ |
+| `SYSMSG` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `SYSTEM_VISIBILITY_CHANGED` | [UISystemVisibilityManager](systems/UISystemVisibilityManager.md) | ✅ | ✅ |
+| `TABARD_CANSAVE_CHANGED` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `TABARD_SAVE_PENDING` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `TALENTS_INVOLUNTARILY_RESET` | [SpecializationInfo](systems/SpecializationInfo.md) | ✅ | ✅ |
+| `TALE_RUN_CLEAR_RESULT` | [DelvesUI](systems/DelvesUI.md) | ✅ | ❌ |
+| `TALKINGHEAD_CLOSE` | [TalkingHead](systems/TalkingHead.md) | ✅ | ✅ |
+| `TALKINGHEAD_REQUESTED` | [TalkingHead](systems/TalkingHead.md) | ✅ | ✅ |
+| `TASK_PROGRESS_UPDATE` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `TAXIMAP_CLOSED` | [TaxiMap](systems/TaxiMap.md) | ✅ | ✅ |
+| `TAXIMAP_OPENED` | [TaxiMap](systems/TaxiMap.md) | ✅ | ✅ |
+| `TAXI_NODE_STATUS_CHANGED` | [TaxiMap](systems/TaxiMap.md) | ✅ | ✅ |
+| `TIME_PLAYED_MSG` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `TOGGLE_CONSOLE` | [Console](systems/Console.md) | ✅ | ✅ |
+| `TOKEN_AUCTION_SOLD` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_BUY_CONFIRM_REQUIRED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_BUY_RESULT` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_CAN_VETERAN_BUY_UPDATE` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_DISTRIBUTIONS_UPDATED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_MARKET_PRICE_UPDATED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_REDEEM_BALANCE_UPDATED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_REDEEM_CONFIRM_REQUIRED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_REDEEM_FRAME_SHOW` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_REDEEM_GAME_TIME_UPDATED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_REDEEM_RESULT` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_SELL_CONFIRMED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_SELL_CONFIRM_REQUIRED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_SELL_RESULT` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOKEN_STATUS_CHANGED` | [WowTokenUI](systems/WowTokenUI.md) | ✅ | ✅ |
+| `TOOLTIP_DATA_UPDATE` | [TooltipInfo](systems/TooltipInfo.md) | ✅ | ✅ |
+| `TOOLTIP_SHOW_ITEM_COMPARISON` | [TooltipComparison](systems/TooltipComparison.md) | ✅ | ✅ |
+| `TOYS_UPDATED` | [ToyBoxInfo](systems/ToyBoxInfo.md) | ✅ | ✅ |
+| `TRACKABLE_INFO_UPDATE` | [ContentTracking](systems/ContentTracking.md) | ✅ | ✅ |
+| `TRACKED_ACHIEVEMENT_LIST_CHANGED` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `TRACKED_ACHIEVEMENT_UPDATE` | [AchievementInfo](systems/AchievementInfo.md) | ✅ | ✅ |
+| `TRACKED_HOUSE_CHANGED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `TRACKED_RECIPE_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRACKING_TARGET_INFO_UPDATE` | [ContentTracking](systems/ContentTracking.md) | ✅ | ✅ |
+| `TRADE_ACCEPT_UPDATE` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_CLOSED` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_CURRENCY_CHANGED` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_MONEY_CHANGED` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_PLAYER_ITEM_CHANGED` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_POTENTIAL_BIND_ENCHANT` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_POTENTIAL_REMOVE_TRANSMOG` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_REPLACE_ENCHANT` | [Item](systems/Item.md) | ✅ | ✅ |
+| `TRADE_REQUEST` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_REQUEST_CANCEL` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_SHOW` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_SKILL_CLOSE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_CRAFTING_REAGENT_BONUS_TEXT_UPDATED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_CRAFT_BEGIN` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_CURRENCY_REWARD_RESULT` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_DATA_SOURCE_CHANGED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_DATA_SOURCE_CHANGING` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_DETAILS_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_FAVORITES_CHANGED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_ITEM_CRAFTED_RESULT` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_ITEM_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_LIST_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_NAME_UPDATE` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_SKILL_SHOW` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `TRADE_TARGET_ITEM_CHANGED` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_UPDATE` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRADE_UPDATE_WARNINGS` | [TradeInfo](systems/TradeInfo.md) | ✅ | ✅ |
+| `TRAINER_CLOSED` | [Trainer](systems/Trainer.md) | ✅ | ✅ |
+| `TRAINER_DESCRIPTION_UPDATE` | [Trainer](systems/Trainer.md) | ✅ | ✅ |
+| `TRAINER_SERVICE_INFO_NAME_UPDATE` | [Trainer](systems/Trainer.md) | ✅ | ✅ |
+| `TRAINER_SHOW` | [Trainer](systems/Trainer.md) | ✅ | ✅ |
+| `TRAINER_UPDATE` | [Trainer](systems/Trainer.md) | ✅ | ✅ |
+| `TRAINING_GROUNDS_ENABLED_STATUS_UPDATED` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `TRAIT_COND_INFO_CHANGED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_CONFIG_CREATED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_CONFIG_DELETED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_CONFIG_LIST_UPDATED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_CONFIG_UPDATED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_NODE_CHANGED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_NODE_CHANGED_PARTIAL` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_NODE_ENTRY_UPDATED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_SUB_TREE_CHANGED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_SYSTEM_INTERACTION_STARTED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_SYSTEM_NPC_CLOSED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_TREE_CHANGED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRAIT_TREE_CURRENCY_INFO_UPDATED` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TRANSMOGRIFY_CLOSE` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOGRIFY_ITEM_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOGRIFY_OPEN` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOGRIFY_SUCCESS` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOGRIFY_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOG_COLLECTION_CAMERA_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOG_COLLECTION_ITEM_FAVORITE_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOG_COLLECTION_ITEM_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOG_COLLECTION_SOURCE_ADDED` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOG_COLLECTION_SOURCE_REMOVED` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOG_COLLECTION_UPDATED` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOG_COSMETIC_COLLECTION_SOURCE_ADDED` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOG_CUSTOM_SETS_CHANGED` | [EquipmentSet](systems/EquipmentSet.md) | ✅ | ✅ |
+| `TRANSMOG_DISPLAYED_OUTFIT_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ | ✅ |
+| `TRANSMOG_OUTFITS_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ | ✅ |
+| `TRANSMOG_SEARCH_UPDATED` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOG_SETS_UPDATE_FAVORITE` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TRANSMOG_SOURCE_COLLECTABILITY_UPDATE` | [Transmogrify](systems/Transmogrify.md) | ✅ | ✅ |
+| `TREASURE_PICKER_CACHE_FLUSH` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `TRIAL_CAP_REACHED_MONEY` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `TRY_PURCHASE_TO_NODE_PARTIAL_SUCCESS` | [SharedTraits](systems/SharedTraits.md) | ✅ | ✅ |
+| `TUTORIAL_COMBAT_EVENT` | [Tutorial](systems/Tutorial.md) | ✅ | ✅ |
+| `TUTORIAL_HIGHLIGHT_SPELL` | [Tutorial](systems/Tutorial.md) | ✅ | ✅ |
+| `TUTORIAL_TRIGGER` | [Tutorial](systems/Tutorial.md) | ✅ | ✅ |
+| `TUTORIAL_UNHIGHLIGHT_SPELL` | [Tutorial](systems/Tutorial.md) | ✅ | ✅ |
+| `UI_ERROR_MESSAGE` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `UI_ERROR_POPUP` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `UI_INFO_MESSAGE` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `UI_MODEL_SCENE_INFO_UPDATED` | [ModelInfo](systems/ModelInfo.md) | ✅ | ✅ |
+| `UI_SCALE_CHANGED` | [UI](systems/UI.md) | ✅ | ✅ |
+| `ULTIMATE_PROGRESS_CHANGED` | [ActionBar](systems/ActionBar.md) | ✅ | ❌ |
+| `UNIT_ABSORB_AMOUNT_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_AREA_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_ARENA_COOLDOWNS_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_ATTACK` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_ATTACK_POWER` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_ATTACK_SPEED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_AURA` | [UnitAuras](systems/UnitAuras.md) | ✅ | ✅ |
+| `UNIT_AURA_BLOCKED` | [UnitAuras](systems/UnitAuras.md) | ✅ | ✅ |
+| `UNIT_AURA_BLOCK_LIST_CLEARED` | [UnitAuras](systems/UnitAuras.md) | ✅ | ✅ |
+| `UNIT_CHEAT_TOGGLE_EVENT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_CLASSIFICATION_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_COMBAT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_CONNECTION` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_CTR_OPTIONS` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_DAMAGE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_DEFENSE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_DIED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_DISPLAYPOWER` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_DISTANCE_CHECK_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_ENTERED_VEHICLE` | [Vehicle](systems/Vehicle.md) | ✅ | ✅ |
+| `UNIT_ENTERING_VEHICLE` | [Vehicle](systems/Vehicle.md) | ✅ | ✅ |
+| `UNIT_EXITED_VEHICLE` | [Vehicle](systems/Vehicle.md) | ✅ | ✅ |
+| `UNIT_EXITING_VEHICLE` | [Vehicle](systems/Vehicle.md) | ✅ | ✅ |
+| `UNIT_FACTION` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_FLAGS` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_FORM_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_GUILD_LEVEL` | [GuildInfo](systems/GuildInfo.md) | ✅ | ✅ |
+| `UNIT_HAPPINESS` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_HEALTH` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_HEAL_ABSORB_AMOUNT_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_HEAL_PREDICTION` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_INVENTORY_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_IN_RANGE_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_LEVEL` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_LOOT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_MANA` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_MAXHEALTH` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_MAXPOWER` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_MAX_HEALTH_MODIFIERS_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_MODEL_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_NAME_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_OTHER_PARTY_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_PET` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_PET_EXPERIENCE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_PET_TRAINING_POINTS` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_PHASE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_PING_PIN_ADDED` | [PingManagerSecure](systems/PingManagerSecure.md) | ✅ | ✅ |
+| `UNIT_PING_PIN_REMOVED` | [PingManagerSecure](systems/PingManagerSecure.md) | ✅ | ✅ |
+| `UNIT_PORTRAIT_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_POWER_BAR_HIDE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_POWER_BAR_SHOW` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_POWER_BAR_TIMER_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_POWER_FREQUENT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_POWER_POINT_CHARGE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_POWER_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_QUEST_LOG_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_RANGEDDAMAGE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_RANGED_ATTACK_POWER` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_RESISTANCES` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_CHANNEL_START` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_CHANNEL_STOP` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_CHANNEL_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_DELAYED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_EMPOWER_START` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_EMPOWER_STOP` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_EMPOWER_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_FAILED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_FAILED_QUIET` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_INTERRUPTED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_INTERRUPTIBLE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_NOT_INTERRUPTIBLE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_RETICLE_CLEAR` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_RETICLE_TARGET` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_SENT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_START` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_STOP` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELLCAST_SUCCEEDED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_SPELL_DIMINISH_CATEGORY_STATE_UPDATED` | [SpellDiminishUI](systems/SpellDiminishUI.md) | ✅ | ✅ |
+| `UNIT_SPELL_HASTE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_STATS` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_TARGET` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_TARGETABLE_CHANGED` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_THREAT_LIST_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UNIT_THREAT_SITUATION_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UPDATE_ACTIVE_BATTLEFIELD` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `UPDATE_ALL_UI_WIDGETS` | [UIWidgetManager](systems/UIWidgetManager.md) | ✅ | ✅ |
+| `UPDATE_BATTLEFIELD_SCORE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `UPDATE_BATTLEFIELD_STATUS` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `UPDATE_BINDINGS` | [KeyBindings](systems/KeyBindings.md) | ✅ | ✅ |
+| `UPDATE_BONUS_ACTIONBAR` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `UPDATE_BULLETIN_BOARD_MEMBER_TYPE` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `UPDATE_BULLETIN_BOARD_ROSTER` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `UPDATE_BULLETIN_BOARD_ROSTER_STATUSES` | [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | ✅ | ✅ |
+| `UPDATE_CHAT_COLOR` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `UPDATE_CHAT_COLOR_NAME_BY_CLASS` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `UPDATE_CHAT_WINDOWS` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `UPDATE_EXHAUSTION` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UPDATE_EXTRA_ACTIONBAR` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `UPDATE_FACTION` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `UPDATE_FLOATING_CHAT_WINDOWS` | [ChatInfo](systems/ChatInfo.md) | ✅ | ✅ |
+| `UPDATE_INSTANCE_INFO` | [EncounterInfo](systems/EncounterInfo.md) | ✅ | ✅ |
+| `UPDATE_INVENTORY_ALERTS` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `UPDATE_INVENTORY_DURABILITY` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `UPDATE_LFG_LIST` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `UPDATE_MACROS` | [UIMacros](systems/UIMacros.md) | ✅ | ✅ |
+| `UPDATE_MASTER_LOOT_LIST` | [Loot](systems/Loot.md) | ✅ | ✅ |
+| `UPDATE_MOUSEOVER_UNIT` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UPDATE_MULTI_CAST_ACTIONBAR` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `UPDATE_OVERRIDE_ACTIONBAR` | [ActionBar](systems/ActionBar.md) | ✅ | ✅ |
+| `UPDATE_PENDING_MAIL` | [MailInfo](systems/MailInfo.md) | ✅ | ✅ |
+| `UPDATE_POSSESS_BAR` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `UPDATE_SHAPESHIFT_COOLDOWN` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `UPDATE_SHAPESHIFT_FORM` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `UPDATE_SHAPESHIFT_FORMS` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `UPDATE_SHAPESHIFT_USABLE` | [SpellBook](systems/SpellBook.md) | ✅ | ✅ |
+| `UPDATE_SPELL_TARGET_ITEM_CONTEXT` | [Spell](systems/Spell.md) | ✅ | ✅ |
+| `UPDATE_STEALTH` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `UPDATE_SUMMONPETS_ACTION` | [PetJournalInfo](systems/PetJournalInfo.md) | ✅ | ✅ |
+| `UPDATE_TRADESKILL_CAST_STOPPED` | [TradeSkillUI](systems/TradeSkillUI.md) | ✅ | ✅ |
+| `UPDATE_UI_WIDGET` | [UIWidgetManager](systems/UIWidgetManager.md) | ✅ | ✅ |
+| `UPDATE_VEHICLE_ACTIONBAR` | [PetInfo](systems/PetInfo.md) | ✅ | ✅ |
+| `UPDATE_WEB_TICKET` | [GMTicketInfo](systems/GMTicketInfo.md) | ✅ | ✅ |
+| `URL_TEXTURE_REQUEST_RESULT` | [TextureUtils](systems/TextureUtils.md) | ✅ | ✅ |
+| `USER_WAYPOINT_UPDATED` | [MapUI](systems/MapUI.md) | ✅ | ✅ |
+| `USE_BIND_CONFIRM` | [Item](systems/Item.md) | ✅ | ✅ |
+| `USE_COMBINED_BAGS_CHANGED` | [Container](systems/Container.md) | ✅ | ✅ |
+| `USE_GLYPH` | [GlyphInfo](systems/GlyphInfo.md) | ✅ | ✅ |
+| `USE_NO_REFUND_CONFIRM` | [Item](systems/Item.md) | ✅ | ✅ |
+| `VARIABLES_LOADED` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `VEHICLE_ANGLE_SHOW` | [Vehicle](systems/Vehicle.md) | ✅ | ✅ |
+| `VEHICLE_ANGLE_UPDATE` | [Unit](systems/Unit.md) | ✅ | ✅ |
+| `VEHICLE_PASSENGERS_CHANGED` | [Vehicle](systems/Vehicle.md) | ✅ | ✅ |
+| `VEHICLE_POWER_SHOW` | [Vehicle](systems/Vehicle.md) | ✅ | ✅ |
+| `VEHICLE_UPDATE` | [Vehicle](systems/Vehicle.md) | ✅ | ✅ |
+| `VIEWED_TRANSMOG_OUTFIT_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ | ✅ |
+| `VIEWED_TRANSMOG_OUTFIT_SECONDARY_SLOTS_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ | ✅ |
+| `VIEWED_TRANSMOG_OUTFIT_SITUATIONS_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ | ✅ |
+| `VIEWED_TRANSMOG_OUTFIT_SLOT_OPTION_CHANGED` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ | ✅ |
+| `VIEWED_TRANSMOG_OUTFIT_SLOT_REFRESH` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ | ✅ |
+| `VIEWED_TRANSMOG_OUTFIT_SLOT_SAVE_SUCCESS` | [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | ✅ | ✅ |
+| `VIEW_HOUSES_LIST_RECIEVED` | [HousingUI](systems/HousingUI.md) | ✅ | ✅ |
+| `VIGNETTES_UPDATED` | [Vignette](systems/Vignette.md) | ✅ | ✅ |
+| `VIGNETTE_MINIMAP_UPDATED` | [Vignette](systems/Vignette.md) | ✅ | ✅ |
+| `VOICE_CHAT_ACTIVE_INPUT_DEVICE_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_ACTIVE_OUTPUT_DEVICE_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_ACTIVE_VOICE_PROVIDER_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_AUDIO_CAPTURE_ENERGY` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_AUDIO_CAPTURE_STARTED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_AUDIO_CAPTURE_STOPPED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_ACTIVATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_DEACTIVATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_DISPLAY_NAME_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_JOINED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_ACTIVE_STATE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_ADDED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_ENERGY_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_GUID_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ALL_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ME_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_REMOVED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_SILENCED_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_SPEAKING_STATE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_STT_MESSAGE` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MEMBER_VOLUME_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_MUTE_STATE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_PTT_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_REMOVED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_TRANSCRIBING_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_TRANSMIT_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CHANNEL_VOLUME_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_COMMUNICATION_MODE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_CONNECTION_SUCCESS` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_DEAFENED_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_DISCORD_SETTINGS_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_ERROR` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_INPUT_DEVICES_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_LOGIN` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_LOGOUT` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_MUTED_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_OUTPUT_DEVICES_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_PENDING_CHANNEL_JOIN_STATE` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_PTT_BUTTON_PRESSED_STATE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_SILENCED_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_SPEAK_FOR_ME_ACTIVE_STATUS_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_SPEAK_FOR_ME_FEATURE_STATUS_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_TTS_PLAYBACK_BOOKMARK` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_TTS_PLAYBACK_FAILED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_TTS_PLAYBACK_FINISHED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_TTS_PLAYBACK_STARTED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_TTS_SPEAK_TEXT_UPDATE` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_TTS_VOICES_UPDATE` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_VAD_SETTINGS_UPDATED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_VOICE_PROVIDERS_AVAILABLE_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOICE_CHAT_VOICE_PROVIDER_CHANGED` | [VoiceChat](systems/VoiceChat.md) | ✅ | ✅ |
+| `VOTE_KICK_REASON_NEEDED` | [PartyInfo](systems/PartyInfo.md) | ✅ | ✅ |
+| `WALK_IN_DATA_UPDATE` | [DelvesUI](systems/DelvesUI.md) | ✅ | ✅ |
+| `WARBAND_SCENE_FAVORITES_UPDATED` | [WarbandSceneInfo](systems/WarbandSceneInfo.md) | ✅ | ✅ |
+| `WARFRONT_COMPLETED` | [LFGInfo](systems/LFGInfo.md) | ✅ | ✅ |
+| `WARGAME_INVITE_SENT` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `WARGAME_REQUESTED` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `WARGAME_REQUEST_RESPONSE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `WAR_MODE_STATUS_UPDATE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `WAYPOINT_UPDATE` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `WEAPON_ENCHANT_CHANGED` | [Item](systems/Item.md) | ✅ | ✅ |
+| `WEAPON_SLOT_CHANGED` | [PaperDollInfo](systems/PaperDollInfo.md) | ✅ | ✅ |
+| `WEATHER_CHANGED` | [WeatherScript](systems/WeatherScript.md) | ✅ | ✅ |
+| `WEEKLY_REWARDS_ITEM_CHANGED` | [WeeklyRewards](systems/WeeklyRewards.md) | ✅ | ✅ |
+| `WEEKLY_REWARDS_UPDATE` | [WeeklyRewards](systems/WeeklyRewards.md) | ✅ | ✅ |
+| `WHO_LIST_UPDATE` | [FriendList](systems/FriendList.md) | ✅ | ✅ |
+| `WORLD_CURSOR_TOOLTIP_UPDATE` | [Cursor](systems/Cursor.md) | ✅ | ✅ |
+| `WORLD_LOOT_OBJECT_INFO_UPDATED` | [WorldLootObject](systems/WorldLootObject.md) | ✅ | ✅ |
+| `WORLD_MAP_OPEN` | [MapUI](systems/MapUI.md) | ✅ | ✅ |
+| `WORLD_PVP_QUEUE` | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `WORLD_QUEST_COMPLETED_BY_SPELL` | [QuestLog](systems/QuestLog.md) | ✅ | ✅ |
+| `WORLD_STATE_TIMER_START` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ | ✅ |
+| `WORLD_STATE_TIMER_STOP` | [WorldStateInfo](systems/WorldStateInfo.md) | ✅ | ✅ |
+| `WOW_HACK_STAT_POINTS_CHANGED` | [WoWHackCharacterStats](systems/WoWHackCharacterStats.md) | ✅ | ❌ |
+| `WOW_MOUSE_NOT_FOUND` | [SystemInfo](systems/SystemInfo.md) | ✅ | ✅ |
+| `ZONE_CHANGED` | [MapUI](systems/MapUI.md) | ✅ | ✅ |
+| `ZONE_CHANGED_INDOORS` | [MapUI](systems/MapUI.md) | ✅ | ✅ |
+| `ZONE_CHANGED_NEW_AREA` | [MapUI](systems/MapUI.md) | ✅ | ✅ |

@@ -1,41 +1,43 @@
 # BarberShop (`C_BarberShop`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_BarberShop.ApplyCustomizationChoices()` | success |  |
-| `C_BarberShop.Cancel()` |  |  |
-| `C_BarberShop.ClearPreviewChoices(clearSavedChoices)` |  |  |
-| `C_BarberShop.GetAvailableCustomizations()` | categories |  |
-| `C_BarberShop.GetCurrentCameraZoom()` | zoomLevel |  |
-| `C_BarberShop.GetCurrentCharacterData()` | characterData |  |
-| `C_BarberShop.GetCurrentCost()` | cost |  |
-| `C_BarberShop.GetViewingChrModel()` | chrModelID |  |
-| `C_BarberShop.HasAlteredForm()` | hasAlteredForm |  |
-| `C_BarberShop.HasAnyChanges()` | hasChanges |  |
-| `C_BarberShop.HasCustomizationFeature(featureMask)` | hasCustomizationFeature |  |
-| `C_BarberShop.IsViewingAlteredForm()` | isViewingAlteredForm |  |
-| `C_BarberShop.MarkCustomizationChoiceAsSeen(choiceID)` |  |  |
-| `C_BarberShop.MarkCustomizationOptionAsSeen(optionID)` |  |  |
-| `C_BarberShop.PreviewCustomizationChoice(optionID, choiceID)` |  |  |
-| `C_BarberShop.RandomizeCustomizationChoices()` |  |  |
-| `C_BarberShop.ResetCameraRotation()` |  |  |
-| `C_BarberShop.ResetCustomizationChoices()` |  |  |
-| `C_BarberShop.RotateCamera(diffDegrees)` |  |  |
-| `C_BarberShop.SaveSeenChoices()` |  |  |
-| `C_BarberShop.SetCameraDistanceOffset(offset)` |  |  |
-| `C_BarberShop.SetCameraZoomLevel(zoomLevel, [keepCustomZoom])` |  |  |
-| `C_BarberShop.SetCustomizationChoice(optionID, choiceID)` |  |  |
-| `C_BarberShop.SetModelDressState(dressedState)` |  |  |
-| `C_BarberShop.SetSelectedSex(sex)` |  |  |
-| `C_BarberShop.SetViewingAlteredForm(isViewingAlteredForm)` |  |  |
-| `C_BarberShop.SetViewingChrModel([chrModelID], [spellShapeshiftFormID])` |  |  |
-| `C_BarberShop.SetViewingShapeshiftForm([shapeshiftFormID])` |  |  |
-| `C_BarberShop.ZoomCamera(zoomAmount)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_BarberShop.ApplyCustomizationChoices()` | success | ✅ | ✅ |  |
+| `C_BarberShop.Cancel()` |  | ✅ | ✅ |  |
+| `C_BarberShop.ClearPreviewChoices(clearSavedChoices)` |  | ✅ | ✅ |  |
+| `C_BarberShop.GetAvailableCustomizations()` | categories | ✅ | ✅ |  |
+| `C_BarberShop.GetCurrentCameraZoom()` | zoomLevel | ✅ | ✅ |  |
+| `C_BarberShop.GetCurrentCharacterData()` | characterData | ✅ | ✅ |  |
+| `C_BarberShop.GetCurrentCost()` | cost | ✅ | ✅ |  |
+| `C_BarberShop.GetViewingChrModel()` | chrModelID | ✅ | ✅ |  |
+| `C_BarberShop.HasAlteredForm()` | hasAlteredForm | ✅ | ✅ |  |
+| `C_BarberShop.HasAnyChanges()` | hasChanges | ✅ | ✅ |  |
+| `C_BarberShop.HasCustomizationFeature(featureMask)` | hasCustomizationFeature | ✅ | ✅ |  |
+| `C_BarberShop.IsViewingAlteredForm()` | isViewingAlteredForm | ✅ | ✅ |  |
+| `C_BarberShop.MarkCustomizationChoiceAsSeen(choiceID)` |  | ✅ | ✅ |  |
+| `C_BarberShop.MarkCustomizationOptionAsSeen(optionID)` |  | ✅ | ✅ |  |
+| `C_BarberShop.PreviewCustomizationChoice(optionID, choiceID)` |  | ✅ | ✅ |  |
+| `C_BarberShop.RandomizeCustomizationChoices()` |  | ✅ | ✅ |  |
+| `C_BarberShop.ResetCameraRotation()` |  | ✅ | ✅ |  |
+| `C_BarberShop.ResetCustomizationChoices()` |  | ✅ | ✅ |  |
+| `C_BarberShop.RotateCamera(diffDegrees)` |  | ✅ | ✅ |  |
+| `C_BarberShop.SaveSeenChoices()` |  | ✅ | ✅ |  |
+| `C_BarberShop.SetCameraDistanceOffset(offset)` |  | ✅ | ✅ |  |
+| `C_BarberShop.SetCameraZoomLevel(zoomLevel, [keepCustomZoom])` |  | ✅ | ✅ |  |
+| `C_BarberShop.SetCustomizationChoice(optionID, choiceID)` |  | ✅ | ✅ |  |
+| `C_BarberShop.SetModelDressState(dressedState)` |  | ✅ | ✅ |  |
+| `C_BarberShop.SetSelectedSex(sex)` |  | ✅ | ✅ |  |
+| `C_BarberShop.SetViewingAlteredForm(isViewingAlteredForm)` |  | ✅ | ✅ |  |
+| `C_BarberShop.SetViewingChrModel([chrModelID], [spellShapeshiftFormID])` |  | ✅ | ✅ |  |
+| `C_BarberShop.SetViewingShapeshiftForm([shapeshiftFormID])` |  | ✅ | ✅ |  |
+| `C_BarberShop.ZoomCamera(zoomAmount)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -201,13 +203,13 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `BARBER_SHOP_APPEARANCE_APPLIED` |  | unique |
-| `BARBER_SHOP_CAMERA_VALUES_UPDATED` |  |  |
-| `BARBER_SHOP_CLOSE` |  |  |
-| `BARBER_SHOP_COST_UPDATE` |  |  |
-| `BARBER_SHOP_FORCE_CUSTOMIZATIONS_UPDATE` |  |  |
-| `BARBER_SHOP_OPEN` |  |  |
-| `BARBER_SHOP_RESULT` | success |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `BARBER_SHOP_APPEARANCE_APPLIED` |  | ✅ | ✅ | unique |
+| `BARBER_SHOP_CAMERA_VALUES_UPDATED` |  | ✅ | ✅ |  |
+| `BARBER_SHOP_CLOSE` |  | ✅ | ✅ |  |
+| `BARBER_SHOP_COST_UPDATE` |  | ✅ | ✅ |  |
+| `BARBER_SHOP_FORCE_CUSTOMIZATIONS_UPDATE` |  | ✅ | ✅ |  |
+| `BARBER_SHOP_OPEN` |  | ✅ | ✅ |  |
+| `BARBER_SHOP_RESULT` | success | ✅ | ✅ |  |
 

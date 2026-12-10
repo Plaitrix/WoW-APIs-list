@@ -1,33 +1,35 @@
 # PaperDollInfo (`C_PaperDollInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PaperDollInfo.AmmoNeeded()` | ammoNeeded |  |
-| `C_PaperDollInfo.CanAutoEquipCursorItem()` | canAutoEquip |  |
-| `C_PaperDollInfo.CancelTemporaryEnchantment(slot)` |  | restricted |
-| `C_PaperDollInfo.CursorCanGoInSlot(slotIndex)` | canOccupySlot |  |
-| `C_PaperDollInfo.GetArmorEffectiveness(armor, attackerLevel)` | effectiveness |  |
-| `C_PaperDollInfo.GetArmorEffectivenessAgainstTarget(armor)` | effectiveness |  |
-| `C_PaperDollInfo.GetInspectAzeriteItemEmpoweredChoices(unit, equipmentSlotIndex)` | azeritePowerIDs |  |
-| `C_PaperDollInfo.GetInspectGuildInfo(unitString)` | achievementPoints, numMembers, guildName, realmName |  |
-| `C_PaperDollInfo.GetInspectItemLevel(unit)` | equippedItemLevel |  |
-| `C_PaperDollInfo.GetInspectRatedBGBlitzData()` | ratedBGBlitzData |  |
-| `C_PaperDollInfo.GetInspectRatedBGData()` | ratedBGData |  |
-| `C_PaperDollInfo.GetInspectRatedSoloShuffleData()` | ratedSoloShuffleData |  |
-| `C_PaperDollInfo.GetInventorySlotInfo(slotName)` | invSlot, slotTexture, checkRelic |  |
-| `C_PaperDollInfo.GetInventorySlotInfoForInvSlot(invSlotValue)` | invSlot, slotTexture, checkRelic, slotName |  |
-| `C_PaperDollInfo.GetMinItemLevel()` | minItemLevel |  |
-| `C_PaperDollInfo.GetStaggerPercentage(unit)` | stagger, staggerAgainstTarget |  |
-| `C_PaperDollInfo.GetTemporaryEnchantmentInfo(slot)` | enchantInfo |  |
-| `C_PaperDollInfo.IsInventorySlotEnabled(slotName)` | isEnabled |  |
-| `C_PaperDollInfo.IsRangedSlotShown()` | isShown |  |
-| `C_PaperDollInfo.OffhandHasShield()` | offhandHasShield |  |
-| `C_PaperDollInfo.OffhandHasWeapon()` | offhandHasWeapon |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PaperDollInfo.AmmoNeeded()` | ammoNeeded | ✅ | ✅ |  |
+| `C_PaperDollInfo.CanAutoEquipCursorItem()` | canAutoEquip | ✅ | ✅ |  |
+| `C_PaperDollInfo.CancelTemporaryEnchantment(slot)` |  | ✅ | ✅ | restricted |
+| `C_PaperDollInfo.CursorCanGoInSlot(slotIndex)` | canOccupySlot | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetArmorEffectiveness(armor, attackerLevel)` | effectiveness | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetArmorEffectivenessAgainstTarget(armor)` | effectiveness | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetInspectAzeriteItemEmpoweredChoices(unit, equipmentSlotIndex)` | azeritePowerIDs | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetInspectGuildInfo(unitString)` | achievementPoints, numMembers, guildName, realmName | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetInspectItemLevel(unit)` | equippedItemLevel | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetInspectRatedBGBlitzData()` | ratedBGBlitzData | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetInspectRatedBGData()` | ratedBGData | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetInspectRatedSoloShuffleData()` | ratedSoloShuffleData | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetInventorySlotInfo(slotName)` | invSlot, slotTexture, checkRelic | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetInventorySlotInfoForInvSlot(invSlotValue)` | invSlot, slotTexture, checkRelic, slotName | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetMinItemLevel()` | minItemLevel | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetStaggerPercentage(unit)` | stagger, staggerAgainstTarget | ✅ | ✅ |  |
+| `C_PaperDollInfo.GetTemporaryEnchantmentInfo(slot)` | enchantInfo | ✅ | ✅ |  |
+| `C_PaperDollInfo.IsInventorySlotEnabled(slotName)` | isEnabled | ✅ | ✅ |  |
+| `C_PaperDollInfo.IsRangedSlotShown()` | isShown | ✅ | ✅ |  |
+| `C_PaperDollInfo.OffhandHasShield()` | offhandHasShield | ✅ | ✅ |  |
+| `C_PaperDollInfo.OffhandHasWeapon()` | offhandHasWeapon | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -152,31 +154,31 @@ C_PaperDollInfo.OffhandHasWeapon() -> offhandHasWeapon: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `AVOIDANCE_UPDATE` |  |  |
-| `CHARACTER_POINTS_CHANGED` | change |  |
-| `CHARACTER_UPGRADE_SPELL_TIER_SET` | tierIndex |  |
-| `COMBAT_RATING_UPDATE` |  |  |
-| `DISABLE_XP_GAIN` |  |  |
-| `ENABLE_XP_GAIN` |  |  |
-| `EQUIP_BIND_CONFIRM` | slot, itemLocation |  |
-| `INSPECT_HONOR_UPDATE` |  |  |
-| `INSPECT_READY` | inspecteeGUID |  |
-| `LIFESTEAL_UPDATE` |  |  |
-| `MASTERY_UPDATE` |  |  |
-| `PET_STATS_UPDATE` |  |  |
-| `PLAYER_AVG_ITEM_LEVEL_UPDATE` |  |  |
-| `PLAYER_EQUIPMENT_CHANGED` | equipmentSlot, hasCurrent |  |
-| `PROFESSION_EQUIPMENT_CHANGED` | skillLineID, isTool |  |
-| `PVP_POWER_UPDATE` |  |  |
-| `SPEED_UPDATE` |  |  |
-| `SPELL_POWER_CHANGED` |  |  |
-| `STURDINESS_UPDATE` |  |  |
-| `UPDATE_FACTION` |  |  |
-| `UPDATE_INVENTORY_ALERTS` |  |  |
-| `UPDATE_INVENTORY_DURABILITY` |  |  |
-| `WEAPON_SLOT_CHANGED` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `AVOIDANCE_UPDATE` |  | ✅ | ✅ |  |
+| `CHARACTER_POINTS_CHANGED` | change | ✅ | ✅ |  |
+| `CHARACTER_UPGRADE_SPELL_TIER_SET` | tierIndex | ✅ | ✅ |  |
+| `COMBAT_RATING_UPDATE` |  | ✅ | ✅ |  |
+| `DISABLE_XP_GAIN` |  | ✅ | ✅ |  |
+| `ENABLE_XP_GAIN` |  | ✅ | ✅ |  |
+| `EQUIP_BIND_CONFIRM` | slot, itemLocation | ✅ | ✅ |  |
+| `INSPECT_HONOR_UPDATE` |  | ✅ | ✅ |  |
+| `INSPECT_READY` | inspecteeGUID | ✅ | ✅ |  |
+| `LIFESTEAL_UPDATE` |  | ✅ | ✅ |  |
+| `MASTERY_UPDATE` |  | ✅ | ✅ |  |
+| `PET_STATS_UPDATE` |  | ✅ | ✅ |  |
+| `PLAYER_AVG_ITEM_LEVEL_UPDATE` |  | ✅ | ✅ |  |
+| `PLAYER_EQUIPMENT_CHANGED` | equipmentSlot, hasCurrent | ✅ | ✅ |  |
+| `PROFESSION_EQUIPMENT_CHANGED` | skillLineID, isTool | ✅ | ✅ |  |
+| `PVP_POWER_UPDATE` |  | ✅ | ✅ |  |
+| `SPEED_UPDATE` |  | ✅ | ✅ |  |
+| `SPELL_POWER_CHANGED` |  | ✅ | ✅ |  |
+| `STURDINESS_UPDATE` |  | ✅ | ✅ |  |
+| `UPDATE_FACTION` |  | ✅ | ✅ |  |
+| `UPDATE_INVENTORY_ALERTS` |  | ✅ | ✅ |  |
+| `UPDATE_INVENTORY_DURABILITY` |  | ✅ | ✅ |  |
+| `WEAPON_SLOT_CHANGED` |  | ✅ | ✅ | unique |
 
 ## Tables (enums and structures)
 

@@ -1,18 +1,20 @@
 # AchievementInfo (`C_AchievementInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AchievementInfo.AreGuildAchievementsEnabled()` | enabled |  |
-| `C_AchievementInfo.GetRewardItemID(achievementID)` | rewardItemID |  |
-| `C_AchievementInfo.GetSupercedingAchievements(achievementID)` | supercedingAchievements |  |
-| `C_AchievementInfo.IsGuildAchievement(achievementId)` | isGuild |  |
-| `C_AchievementInfo.IsValidAchievement(achievementId)` | isValidAchievement |  |
-| `C_AchievementInfo.SetPortraitTexture(textureObject)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AchievementInfo.AreGuildAchievementsEnabled()` | enabled | ✅ | ✅ |  |
+| `C_AchievementInfo.GetRewardItemID(achievementID)` | rewardItemID | ✅ | ✅ |  |
+| `C_AchievementInfo.GetSupercedingAchievements(achievementID)` | supercedingAchievements | ✅ | ✅ |  |
+| `C_AchievementInfo.IsGuildAchievement(achievementId)` | isGuild | ✅ | ✅ |  |
+| `C_AchievementInfo.IsValidAchievement(achievementId)` | isValidAchievement | ✅ | ✅ |  |
+| `C_AchievementInfo.SetPortraitTexture(textureObject)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -53,17 +55,17 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ACHIEVEMENT_EARNED` | achievementID, alreadyEarned |  |
-| `ACHIEVEMENT_PLAYER_NAME` | achievementID |  |
-| `ACHIEVEMENT_SEARCH_UPDATED` |  |  |
-| `CRITERIA_COMPLETE` | criteriaID |  |
-| `CRITERIA_EARNED` | achievementID, description, achievementAlreadyEarnedOnAccount |  |
-| `CRITERIA_UPDATE` |  |  |
-| `INSPECT_ACHIEVEMENT_READY` | guid |  |
-| `RECEIVED_ACHIEVEMENT_LIST` |  | unique |
-| `RECEIVED_ACHIEVEMENT_MEMBER_LIST` | achievementID |  |
-| `TRACKED_ACHIEVEMENT_LIST_CHANGED` | achievementID, added |  |
-| `TRACKED_ACHIEVEMENT_UPDATE` | achievementID, criteriaID, elapsed, duration |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ACHIEVEMENT_EARNED` | achievementID, alreadyEarned | ✅ | ✅ |  |
+| `ACHIEVEMENT_PLAYER_NAME` | achievementID | ✅ | ✅ |  |
+| `ACHIEVEMENT_SEARCH_UPDATED` |  | ✅ | ✅ |  |
+| `CRITERIA_COMPLETE` | criteriaID | ✅ | ✅ |  |
+| `CRITERIA_EARNED` | achievementID, description, achievementAlreadyEarnedOnAccount | ✅ | ✅ |  |
+| `CRITERIA_UPDATE` |  | ✅ | ✅ |  |
+| `INSPECT_ACHIEVEMENT_READY` | guid | ✅ | ✅ |  |
+| `RECEIVED_ACHIEVEMENT_LIST` |  | ✅ | ✅ | unique |
+| `RECEIVED_ACHIEVEMENT_MEMBER_LIST` | achievementID | ✅ | ✅ |  |
+| `TRACKED_ACHIEVEMENT_LIST_CHANGED` | achievementID, added | ✅ | ✅ |  |
+| `TRACKED_ACHIEVEMENT_UPDATE` | achievementID, criteriaID, elapsed, duration | ✅ | ✅ |  |
 

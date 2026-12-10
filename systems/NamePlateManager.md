@@ -1,16 +1,18 @@
 # NamePlateManager (`C_NamePlateManager`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_NamePlateManager.GetNamePlateHitTestInsets(type)` | left, right, top, bottom |  |
-| `C_NamePlateManager.IsNamePlateUnitBehindCamera(unitToken)` | isBehindCamera |  |
-| `C_NamePlateManager.SetNamePlateHitTestInsets(type, left, right, top, bottom)` |  | no secret args, restricted |
-| `C_NamePlateManager.SetNamePlateSimplified(unitToken, isSimplified)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_NamePlateManager.GetNamePlateHitTestInsets(type)` | left, right, top, bottom | ✅ | ✅ |  |
+| `C_NamePlateManager.IsNamePlateUnitBehindCamera(unitToken)` | isBehindCamera | ✅ | ✅ |  |
+| `C_NamePlateManager.SetNamePlateHitTestInsets(type, left, right, top, bottom)` |  | ✅ | ✅ | no secret args, restricted |
+| `C_NamePlateManager.SetNamePlateSimplified(unitToken, isSimplified)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -44,13 +46,13 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `FORBIDDEN_NAME_PLATE_CREATED` | namePlateFrame |  |
-| `FORBIDDEN_NAME_PLATE_UNIT_ADDED` | unitToken |  |
-| `FORBIDDEN_NAME_PLATE_UNIT_REMOVED` | unitToken |  |
-| `NAME_PLATE_CREATED` | namePlateFrame |  |
-| `NAME_PLATE_UNIT_ADDED` | unitToken |  |
-| `NAME_PLATE_UNIT_BEHIND_CAMERA_CHANGED` | unitTarget, isBehindCamera |  |
-| `NAME_PLATE_UNIT_REMOVED` | unitToken |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `FORBIDDEN_NAME_PLATE_CREATED` | namePlateFrame | ✅ | ✅ |  |
+| `FORBIDDEN_NAME_PLATE_UNIT_ADDED` | unitToken | ✅ | ✅ |  |
+| `FORBIDDEN_NAME_PLATE_UNIT_REMOVED` | unitToken | ✅ | ✅ |  |
+| `NAME_PLATE_CREATED` | namePlateFrame | ✅ | ✅ |  |
+| `NAME_PLATE_UNIT_ADDED` | unitToken | ✅ | ✅ |  |
+| `NAME_PLATE_UNIT_BEHIND_CAMERA_CHANGED` | unitTarget, isBehindCamera | ✅ | ✅ |  |
+| `NAME_PLATE_UNIT_REMOVED` | unitToken | ✅ | ✅ |  |
 

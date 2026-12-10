@@ -1,32 +1,34 @@
 # NeighborhoodInitiative (`C_NeighborhoodInitiative`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_NeighborhoodInitiative.AddTrackedInitiativeTask(initiativeTaskID)` |  |  |
-| `C_NeighborhoodInitiative.GetActiveNeighborhood()` | neighborhoodGUID |  |
-| `C_NeighborhoodInitiative.GetAvailableHouseXP()` | availabeXP |  |
-| `C_NeighborhoodInitiative.GetInitiativeActivityLogInfo()` | info |  |
-| `C_NeighborhoodInitiative.GetInitiativeTaskChatLink(initiativeTaskID)` | link |  |
-| `C_NeighborhoodInitiative.GetInitiativeTaskInfo(initiativeTaskID)` | info |  |
-| `C_NeighborhoodInitiative.GetInitiativeTaskRewardScaling(taskID, numItems)` | scaledAmount |  |
-| `C_NeighborhoodInitiative.GetNeighborhoodInitiativeInfo()` | info |  |
-| `C_NeighborhoodInitiative.GetRequiredLevel()` | reqLevel |  |
-| `C_NeighborhoodInitiative.GetTrackedInitiativeTasks()` | trackedInitiativeTasks |  |
-| `C_NeighborhoodInitiative.IsInitiativeEnabled()` | enabled |  |
-| `C_NeighborhoodInitiative.IsPlayerInNeighborhoodGroup()` | inValidGroup |  |
-| `C_NeighborhoodInitiative.IsViewingActiveNeighborhood()` | isViewingActiveNeighborhood |  |
-| `C_NeighborhoodInitiative.PlayerHasInitiativeAccess()` | success |  |
-| `C_NeighborhoodInitiative.PlayerMeetsRequiredLevel()` | success |  |
-| `C_NeighborhoodInitiative.RemoveTrackedInitiativeTask(initiativeTaskID)` |  |  |
-| `C_NeighborhoodInitiative.RequestInitiativeActivityLog()` |  |  |
-| `C_NeighborhoodInitiative.RequestNeighborhoodInitiativeInfo()` |  |  |
-| `C_NeighborhoodInitiative.SetActiveNeighborhood(neighborhoodGUID)` |  |  |
-| `C_NeighborhoodInitiative.SetViewingNeighborhood(neighborhoodGUID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_NeighborhoodInitiative.AddTrackedInitiativeTask(initiativeTaskID)` |  | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.GetActiveNeighborhood()` | neighborhoodGUID | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.GetAvailableHouseXP()` | availabeXP | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.GetInitiativeActivityLogInfo()` | info | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.GetInitiativeTaskChatLink(initiativeTaskID)` | link | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.GetInitiativeTaskInfo(initiativeTaskID)` | info | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.GetInitiativeTaskRewardScaling(taskID, numItems)` | scaledAmount | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.GetNeighborhoodInitiativeInfo()` | info | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.GetRequiredLevel()` | reqLevel | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.GetTrackedInitiativeTasks()` | trackedInitiativeTasks | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.IsInitiativeEnabled()` | enabled | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.IsPlayerInNeighborhoodGroup()` | inValidGroup | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.IsViewingActiveNeighborhood()` | isViewingActiveNeighborhood | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.PlayerHasInitiativeAccess()` | success | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.PlayerMeetsRequiredLevel()` | success | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.RemoveTrackedInitiativeTask(initiativeTaskID)` |  | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.RequestInitiativeActivityLog()` |  | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.RequestNeighborhoodInitiativeInfo()` |  | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.SetActiveNeighborhood(neighborhoodGUID)` |  | ✅ | ✅ |  |
+| `C_NeighborhoodInitiative.SetViewingNeighborhood(neighborhoodGUID)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -139,14 +141,14 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `INITIATIVE_ACTIVITY_LOG_UPDATED` |  |  |
-| `INITIATIVE_COMPLETED` | initiativeTitle |  |
-| `INITIATIVE_TASKS_TRACKED_LIST_CHANGED` | initiativeTaskID, added |  |
-| `INITIATIVE_TASKS_TRACKED_UPDATED` |  | unique |
-| `INITIATIVE_TASK_COMPLETED` | taskName |  |
-| `NEIGHBORHOOD_INITIATIVE_UPDATED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `INITIATIVE_ACTIVITY_LOG_UPDATED` |  | ✅ | ✅ |  |
+| `INITIATIVE_COMPLETED` | initiativeTitle | ✅ | ✅ |  |
+| `INITIATIVE_TASKS_TRACKED_LIST_CHANGED` | initiativeTaskID, added | ✅ | ✅ |  |
+| `INITIATIVE_TASKS_TRACKED_UPDATED` |  | ✅ | ✅ | unique |
+| `INITIATIVE_TASK_COMPLETED` | taskName | ✅ | ✅ |  |
+| `NEIGHBORHOOD_INITIATIVE_UPDATED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,30 +1,32 @@
 # ContentTracking (`C_ContentTracking`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ContentTracking.GetBestMapForTrackable(trackableType, trackableID, ignoreWaypoint)` | result, mapID |  |
-| `C_ContentTracking.GetCollectableSourceTrackingEnabled()` | isEnabled |  |
-| `C_ContentTracking.GetCollectableSourceTypes()` | collectableSourceTypes |  |
-| `C_ContentTracking.GetCurrentTrackingTarget(type, id)` | targetType, targetID |  |
-| `C_ContentTracking.GetEncounterTrackingInfo(journalEncounterID)` | trackingInfo |  |
-| `C_ContentTracking.GetNextWaypointForTrackable(trackableType, trackableID, uiMapID)` | result, mapInfo |  |
-| `C_ContentTracking.GetObjectiveText(targetType, targetID, includeHyperlinks)` | objectiveText |  |
-| `C_ContentTracking.GetTitle(trackableType, trackableID)` | title |  |
-| `C_ContentTracking.GetTrackablesOnMap(trackableType, uiMapID)` | result, trackableMapInfos |  |
-| `C_ContentTracking.GetTrackedIDs(trackableType)` | entryIDs |  |
-| `C_ContentTracking.GetVendorTrackingInfo(collectableEntryID)` | vendorTrackingInfo |  |
-| `C_ContentTracking.GetWaypointText(trackableType, trackableID)` | waypointText |  |
-| `C_ContentTracking.IsNavigable(trackableType, trackableID)` | result, isNavigable |  |
-| `C_ContentTracking.IsTrackable(type, id)` | isTrackable |  |
-| `C_ContentTracking.IsTracking(type, id)` | isTracking |  |
-| `C_ContentTracking.StartTracking(type, id)` | error |  |
-| `C_ContentTracking.StopTracking(type, id, stopType)` |  |  |
-| `C_ContentTracking.ToggleTracking(type, id, stopType)` | error |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ContentTracking.GetBestMapForTrackable(trackableType, trackableID, ignoreWaypoint)` | result, mapID | ✅ | ✅ |  |
+| `C_ContentTracking.GetCollectableSourceTrackingEnabled()` | isEnabled | ✅ | ✅ |  |
+| `C_ContentTracking.GetCollectableSourceTypes()` | collectableSourceTypes | ✅ | ✅ |  |
+| `C_ContentTracking.GetCurrentTrackingTarget(type, id)` | targetType, targetID | ✅ | ✅ |  |
+| `C_ContentTracking.GetEncounterTrackingInfo(journalEncounterID)` | trackingInfo | ✅ | ✅ |  |
+| `C_ContentTracking.GetNextWaypointForTrackable(trackableType, trackableID, uiMapID)` | result, mapInfo | ✅ | ✅ |  |
+| `C_ContentTracking.GetObjectiveText(targetType, targetID, includeHyperlinks)` | objectiveText | ✅ | ✅ |  |
+| `C_ContentTracking.GetTitle(trackableType, trackableID)` | title | ✅ | ✅ |  |
+| `C_ContentTracking.GetTrackablesOnMap(trackableType, uiMapID)` | result, trackableMapInfos | ✅ | ✅ |  |
+| `C_ContentTracking.GetTrackedIDs(trackableType)` | entryIDs | ✅ | ✅ |  |
+| `C_ContentTracking.GetVendorTrackingInfo(collectableEntryID)` | vendorTrackingInfo | ✅ | ✅ |  |
+| `C_ContentTracking.GetWaypointText(trackableType, trackableID)` | waypointText | ✅ | ✅ |  |
+| `C_ContentTracking.IsNavigable(trackableType, trackableID)` | result, isNavigable | ✅ | ✅ |  |
+| `C_ContentTracking.IsTrackable(type, id)` | isTrackable | ✅ | ✅ |  |
+| `C_ContentTracking.IsTracking(type, id)` | isTracking | ✅ | ✅ |  |
+| `C_ContentTracking.StartTracking(type, id)` | error | ✅ | ✅ |  |
+| `C_ContentTracking.StopTracking(type, id, stopType)` |  | ✅ | ✅ |  |
+| `C_ContentTracking.ToggleTracking(type, id, stopType)` | error | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -137,11 +139,11 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CONTENT_TRACKING_IS_ENABLED_UPDATE` | isEnabled |  |
-| `CONTENT_TRACKING_LIST_UPDATE` |  |  |
-| `CONTENT_TRACKING_UPDATE` | type, id, isTracked |  |
-| `TRACKABLE_INFO_UPDATE` | type, id |  |
-| `TRACKING_TARGET_INFO_UPDATE` | targetType, targetID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CONTENT_TRACKING_IS_ENABLED_UPDATE` | isEnabled | ✅ | ✅ |  |
+| `CONTENT_TRACKING_LIST_UPDATE` |  | ✅ | ✅ |  |
+| `CONTENT_TRACKING_UPDATE` | type, id, isTracked | ✅ | ✅ |  |
+| `TRACKABLE_INFO_UPDATE` | type, id | ✅ | ✅ |  |
+| `TRACKING_TARGET_INFO_UPDATE` | targetType, targetID | ✅ | ✅ |  |
 

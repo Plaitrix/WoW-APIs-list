@@ -1,96 +1,98 @@
 # TransmogrifyCollection (`C_TransmogCollection`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_TransmogCollection.AccountCanCollectSource(sourceID)` | hasItemData, canCollect |  |
-| `C_TransmogCollection.AreAllCollectionTypeFiltersChecked()` | areAllCollectionTypeFiltersChecked |  |
-| `C_TransmogCollection.AreAllSourceTypeFiltersChecked()` | areAllSourceTypeFiltersChecked |  |
-| `C_TransmogCollection.CanAppearanceHaveIllusion(appearanceID)` | canHaveIllusion |  |
-| `C_TransmogCollection.ClearNewAppearance(visualID)` |  |  |
-| `C_TransmogCollection.ClearSearch(searchType)` | completed |  |
-| `C_TransmogCollection.DeleteCustomSet(customSetID)` |  |  |
-| `C_TransmogCollection.EndSearch()` |  |  |
-| `C_TransmogCollection.GetAllAppearanceSources(itemAppearanceID)` | itemModifiedAppearanceIDs |  |
-| `C_TransmogCollection.GetAllFactionsShown()` | shown |  |
-| `C_TransmogCollection.GetAllRacesShown()` | shown |  |
-| `C_TransmogCollection.GetAppearanceCameraID(itemAppearanceID, [variation])` | cameraID |  |
-| `C_TransmogCollection.GetAppearanceCameraIDBySource(itemModifiedAppearanceID, [variation])` | cameraID |  |
-| `C_TransmogCollection.GetAppearanceInfoBySource(itemModifiedAppearanceID)` | info |  |
-| `C_TransmogCollection.GetAppearanceSourceDrops(itemModifiedAppearanceID)` | encounterInfo |  |
-| `C_TransmogCollection.GetAppearanceSourceInfo(itemModifiedAppearanceID)` | info |  |
-| `C_TransmogCollection.GetAppearanceSources(appearanceID, [categoryType], [transmogLocation])` | sources |  |
-| `C_TransmogCollection.GetArtifactAppearanceStrings(appearanceID)` | name, hyperlink |  |
-| `C_TransmogCollection.GetCategoryAppearances(category, [transmogLocation], [option])` | appearances |  |
-| `C_TransmogCollection.GetCategoryCollectedCount(category)` | count |  |
-| `C_TransmogCollection.GetCategoryForItem(itemModifiedAppearanceID)` | collectionCategory |  |
-| `C_TransmogCollection.GetCategoryInfo(category)` | name, isWeapon, canHaveIllusions, canMainHand, canOffHand, canRanged |  |
-| `C_TransmogCollection.GetCategoryTotal(category)` | total |  |
-| `C_TransmogCollection.GetClassFilter()` | classID |  |
-| `C_TransmogCollection.GetCollectedShown()` | shown |  |
-| `C_TransmogCollection.GetCustomSetHyperlinkFromItemTransmogInfoList(itemTransmogInfoList)` | hyperlink |  |
-| `C_TransmogCollection.GetCustomSetInfo(customSetID)` | name, icon |  |
-| `C_TransmogCollection.GetCustomSetItemTransmogInfoList(customSetID)` | list |  |
-| `C_TransmogCollection.GetCustomSets()` | customSetID |  |
-| `C_TransmogCollection.GetFallbackWeaponAppearance()` | appearanceID |  |
-| `C_TransmogCollection.GetFilteredCategoryCollectedCount(category)` | count |  |
-| `C_TransmogCollection.GetFilteredCategoryTotal(category)` | total |  |
-| `C_TransmogCollection.GetIllusionInfo(illusionID)` | info |  |
-| `C_TransmogCollection.GetIllusionStrings(illusionID)` | name, hyperlink, sourceText |  |
-| `C_TransmogCollection.GetIllusions([category])` | illusions |  |
-| `C_TransmogCollection.GetInspectItemTransmogInfoList()` | list |  |
-| `C_TransmogCollection.GetIsAppearanceFavorite(itemAppearanceID)` | isFavorite |  |
-| `C_TransmogCollection.GetItemInfo(itemInfo)` | itemAppearanceID, itemModifiedAppearanceID |  |
-| `C_TransmogCollection.GetItemTransmogInfoListFromCustomSetHyperlink(hyperlink)` | list |  |
-| `C_TransmogCollection.GetLatestAppearance()` | visualID, category |  |
-| `C_TransmogCollection.GetNumMaxCustomSets()` | maxCustomSets |  |
-| `C_TransmogCollection.GetNumTransmogSources()` | count |  |
-| `C_TransmogCollection.GetPairedArtifactAppearance(itemModifiedAppearanceID)` | pairedItemModifiedAppearanceID |  |
-| `C_TransmogCollection.GetSourceIcon(itemModifiedAppearanceID)` | icon |  |
-| `C_TransmogCollection.GetSourceInfo(sourceID)` | sourceInfo |  |
-| `C_TransmogCollection.GetSourceItemID(itemModifiedAppearanceID)` | itemID |  |
-| `C_TransmogCollection.GetSourceRequiredHoliday(itemModifiedAppearanceID)` | holidayName |  |
-| `C_TransmogCollection.GetUncollectedShown()` | shown |  |
-| `C_TransmogCollection.GetValidAppearanceSourcesForClass(appearanceID, classID, [categoryType], [transmogLocation])` | sources |  |
-| `C_TransmogCollection.HasAnyAppearance()` | hasAnyAppearance |  |
-| `C_TransmogCollection.HasFavorites()` | hasFavorites |  |
-| `C_TransmogCollection.IsAppearanceHiddenVisual(appearanceID)` | isHiddenVisual |  |
-| `C_TransmogCollection.IsCategoryValidForItem(category, itemInfo)` | isValid |  |
-| `C_TransmogCollection.IsNewAppearance(visualID)` | isNew |  |
-| `C_TransmogCollection.IsSearchDBLoading()` | isLoading |  |
-| `C_TransmogCollection.IsSearchInProgress(searchType)` | inProgress |  |
-| `C_TransmogCollection.IsSourceTypeFilterChecked(index)` | checked |  |
-| `C_TransmogCollection.IsSpellItemEnchantmentHiddenVisual(spellItemEnchantmentID)` | isHiddenVisual |  |
-| `C_TransmogCollection.IsUsingDefaultFilters()` | isUsingDefaultFilters |  |
-| `C_TransmogCollection.IsValidCustomSetName(name)` | isApproved |  |
-| `C_TransmogCollection.IsValidTransmogSource(source)` | valid |  |
-| `C_TransmogCollection.ModifyCustomSet(customSetID, itemTransmogInfoList)` |  |  |
-| `C_TransmogCollection.NewCustomSet(name, icon, itemTransmogInfoList)` | customSetID |  |
-| `C_TransmogCollection.PlayerCanCollectSource(sourceID)` | hasItemData, canCollect |  |
-| `C_TransmogCollection.PlayerHasTransmog(itemID, itemAppearanceModID)` | hasTransmog |  |
-| `C_TransmogCollection.PlayerHasTransmogByItemInfo(itemInfo)` | hasTransmog |  |
-| `C_TransmogCollection.PlayerHasTransmogItemModifiedAppearance(itemModifiedAppearanceID)` | hasTransmog |  |
-| `C_TransmogCollection.PlayerKnowsSource(sourceID)` | isKnown |  |
-| `C_TransmogCollection.RenameCustomSet(customSetID, name)` |  |  |
-| `C_TransmogCollection.SearchProgress(searchType)` | progress |  |
-| `C_TransmogCollection.SearchSize(searchType)` | size |  |
-| `C_TransmogCollection.SetAllCollectionTypeFilters(checked)` |  |  |
-| `C_TransmogCollection.SetAllFactionsShown(shown)` |  |  |
-| `C_TransmogCollection.SetAllRacesShown(shown)` |  |  |
-| `C_TransmogCollection.SetAllSourceTypeFilters(checked)` |  |  |
-| `C_TransmogCollection.SetClassFilter(classID)` |  |  |
-| `C_TransmogCollection.SetCollectedShown(shown)` |  |  |
-| `C_TransmogCollection.SetDefaultFilters()` |  |  |
-| `C_TransmogCollection.SetIsAppearanceFavorite(itemAppearanceID, isFavorite)` |  |  |
-| `C_TransmogCollection.SetSearch(searchType, searchText)` | completed |  |
-| `C_TransmogCollection.SetSearchAndFilterCategory(category)` |  |  |
-| `C_TransmogCollection.SetSourceTypeFilter(index, checked)` |  |  |
-| `C_TransmogCollection.SetUncollectedShown(shown)` |  |  |
-| `C_TransmogCollection.UpdateUsableAppearances()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_TransmogCollection.AccountCanCollectSource(sourceID)` | hasItemData, canCollect | ✅ | ✅ |  |
+| `C_TransmogCollection.AreAllCollectionTypeFiltersChecked()` | areAllCollectionTypeFiltersChecked | ✅ | ✅ |  |
+| `C_TransmogCollection.AreAllSourceTypeFiltersChecked()` | areAllSourceTypeFiltersChecked | ✅ | ✅ |  |
+| `C_TransmogCollection.CanAppearanceHaveIllusion(appearanceID)` | canHaveIllusion | ✅ | ✅ |  |
+| `C_TransmogCollection.ClearNewAppearance(visualID)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.ClearSearch(searchType)` | completed | ✅ | ✅ |  |
+| `C_TransmogCollection.DeleteCustomSet(customSetID)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.EndSearch()` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.GetAllAppearanceSources(itemAppearanceID)` | itemModifiedAppearanceIDs | ✅ | ✅ |  |
+| `C_TransmogCollection.GetAllFactionsShown()` | shown | ✅ | ✅ |  |
+| `C_TransmogCollection.GetAllRacesShown()` | shown | ✅ | ✅ |  |
+| `C_TransmogCollection.GetAppearanceCameraID(itemAppearanceID, [variation])` | cameraID | ✅ | ✅ |  |
+| `C_TransmogCollection.GetAppearanceCameraIDBySource(itemModifiedAppearanceID, [variation])` | cameraID | ✅ | ✅ |  |
+| `C_TransmogCollection.GetAppearanceInfoBySource(itemModifiedAppearanceID)` | info | ✅ | ✅ |  |
+| `C_TransmogCollection.GetAppearanceSourceDrops(itemModifiedAppearanceID)` | encounterInfo | ✅ | ✅ |  |
+| `C_TransmogCollection.GetAppearanceSourceInfo(itemModifiedAppearanceID)` | info | ✅ | ✅ |  |
+| `C_TransmogCollection.GetAppearanceSources(appearanceID, [categoryType], [transmogLocation])` | sources | ✅ | ✅ |  |
+| `C_TransmogCollection.GetArtifactAppearanceStrings(appearanceID)` | name, hyperlink | ✅ | ✅ |  |
+| `C_TransmogCollection.GetCategoryAppearances(category, [transmogLocation], [option])` | appearances | ✅ | ✅ |  |
+| `C_TransmogCollection.GetCategoryCollectedCount(category)` | count | ✅ | ✅ |  |
+| `C_TransmogCollection.GetCategoryForItem(itemModifiedAppearanceID)` | collectionCategory | ✅ | ✅ |  |
+| `C_TransmogCollection.GetCategoryInfo(category)` | name, isWeapon, canHaveIllusions, canMainHand, canOffHand, canRanged | ✅ | ✅ |  |
+| `C_TransmogCollection.GetCategoryTotal(category)` | total | ✅ | ✅ |  |
+| `C_TransmogCollection.GetClassFilter()` | classID | ✅ | ✅ |  |
+| `C_TransmogCollection.GetCollectedShown()` | shown | ✅ | ✅ |  |
+| `C_TransmogCollection.GetCustomSetHyperlinkFromItemTransmogInfoList(itemTransmogInfoList)` | hyperlink | ✅ | ✅ |  |
+| `C_TransmogCollection.GetCustomSetInfo(customSetID)` | name, icon | ✅ | ✅ |  |
+| `C_TransmogCollection.GetCustomSetItemTransmogInfoList(customSetID)` | list | ✅ | ✅ |  |
+| `C_TransmogCollection.GetCustomSets()` | customSetID | ✅ | ✅ |  |
+| `C_TransmogCollection.GetFallbackWeaponAppearance()` | appearanceID | ✅ | ✅ |  |
+| `C_TransmogCollection.GetFilteredCategoryCollectedCount(category)` | count | ✅ | ✅ |  |
+| `C_TransmogCollection.GetFilteredCategoryTotal(category)` | total | ✅ | ✅ |  |
+| `C_TransmogCollection.GetIllusionInfo(illusionID)` | info | ✅ | ✅ |  |
+| `C_TransmogCollection.GetIllusionStrings(illusionID)` | name, hyperlink, sourceText | ✅ | ✅ |  |
+| `C_TransmogCollection.GetIllusions([category])` | illusions | ✅ | ✅ |  |
+| `C_TransmogCollection.GetInspectItemTransmogInfoList()` | list | ✅ | ✅ |  |
+| `C_TransmogCollection.GetIsAppearanceFavorite(itemAppearanceID)` | isFavorite | ✅ | ✅ |  |
+| `C_TransmogCollection.GetItemInfo(itemInfo)` | itemAppearanceID, itemModifiedAppearanceID | ✅ | ✅ |  |
+| `C_TransmogCollection.GetItemTransmogInfoListFromCustomSetHyperlink(hyperlink)` | list | ✅ | ✅ |  |
+| `C_TransmogCollection.GetLatestAppearance()` | visualID, category | ✅ | ✅ |  |
+| `C_TransmogCollection.GetNumMaxCustomSets()` | maxCustomSets | ✅ | ✅ |  |
+| `C_TransmogCollection.GetNumTransmogSources()` | count | ✅ | ✅ |  |
+| `C_TransmogCollection.GetPairedArtifactAppearance(itemModifiedAppearanceID)` | pairedItemModifiedAppearanceID | ✅ | ✅ |  |
+| `C_TransmogCollection.GetSourceIcon(itemModifiedAppearanceID)` | icon | ✅ | ✅ |  |
+| `C_TransmogCollection.GetSourceInfo(sourceID)` | sourceInfo | ✅ | ✅ |  |
+| `C_TransmogCollection.GetSourceItemID(itemModifiedAppearanceID)` | itemID | ✅ | ✅ |  |
+| `C_TransmogCollection.GetSourceRequiredHoliday(itemModifiedAppearanceID)` | holidayName | ✅ | ✅ |  |
+| `C_TransmogCollection.GetUncollectedShown()` | shown | ✅ | ✅ |  |
+| `C_TransmogCollection.GetValidAppearanceSourcesForClass(appearanceID, classID, [categoryType], [transmogLocation])` | sources | ✅ | ✅ |  |
+| `C_TransmogCollection.HasAnyAppearance()` | hasAnyAppearance | ✅ | ✅ |  |
+| `C_TransmogCollection.HasFavorites()` | hasFavorites | ✅ | ✅ |  |
+| `C_TransmogCollection.IsAppearanceHiddenVisual(appearanceID)` | isHiddenVisual | ✅ | ✅ |  |
+| `C_TransmogCollection.IsCategoryValidForItem(category, itemInfo)` | isValid | ✅ | ✅ |  |
+| `C_TransmogCollection.IsNewAppearance(visualID)` | isNew | ✅ | ✅ |  |
+| `C_TransmogCollection.IsSearchDBLoading()` | isLoading | ✅ | ✅ |  |
+| `C_TransmogCollection.IsSearchInProgress(searchType)` | inProgress | ✅ | ✅ |  |
+| `C_TransmogCollection.IsSourceTypeFilterChecked(index)` | checked | ✅ | ✅ |  |
+| `C_TransmogCollection.IsSpellItemEnchantmentHiddenVisual(spellItemEnchantmentID)` | isHiddenVisual | ✅ | ✅ |  |
+| `C_TransmogCollection.IsUsingDefaultFilters()` | isUsingDefaultFilters | ✅ | ✅ |  |
+| `C_TransmogCollection.IsValidCustomSetName(name)` | isApproved | ✅ | ✅ |  |
+| `C_TransmogCollection.IsValidTransmogSource(source)` | valid | ✅ | ✅ |  |
+| `C_TransmogCollection.ModifyCustomSet(customSetID, itemTransmogInfoList)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.NewCustomSet(name, icon, itemTransmogInfoList)` | customSetID | ✅ | ✅ |  |
+| `C_TransmogCollection.PlayerCanCollectSource(sourceID)` | hasItemData, canCollect | ✅ | ✅ |  |
+| `C_TransmogCollection.PlayerHasTransmog(itemID, itemAppearanceModID)` | hasTransmog | ✅ | ✅ |  |
+| `C_TransmogCollection.PlayerHasTransmogByItemInfo(itemInfo)` | hasTransmog | ✅ | ✅ |  |
+| `C_TransmogCollection.PlayerHasTransmogItemModifiedAppearance(itemModifiedAppearanceID)` | hasTransmog | ✅ | ✅ |  |
+| `C_TransmogCollection.PlayerKnowsSource(sourceID)` | isKnown | ✅ | ✅ |  |
+| `C_TransmogCollection.RenameCustomSet(customSetID, name)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SearchProgress(searchType)` | progress | ✅ | ✅ |  |
+| `C_TransmogCollection.SearchSize(searchType)` | size | ✅ | ✅ |  |
+| `C_TransmogCollection.SetAllCollectionTypeFilters(checked)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SetAllFactionsShown(shown)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SetAllRacesShown(shown)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SetAllSourceTypeFilters(checked)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SetClassFilter(classID)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SetCollectedShown(shown)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SetDefaultFilters()` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SetIsAppearanceFavorite(itemAppearanceID, isFavorite)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SetSearch(searchType, searchText)` | completed | ✅ | ✅ |  |
+| `C_TransmogCollection.SetSearchAndFilterCategory(category)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SetSourceTypeFilter(index, checked)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.SetUncollectedShown(shown)` |  | ✅ | ✅ |  |
+| `C_TransmogCollection.UpdateUsableAppearances()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

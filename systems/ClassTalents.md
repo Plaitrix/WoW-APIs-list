@@ -1,43 +1,45 @@
 # ClassTalents (`C_ClassTalents`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ClassTalents.CanChangeTalents()` | canChange, canAdd, changeError |  |
-| `C_ClassTalents.CanCreateNewConfig()` | canCreate |  |
-| `C_ClassTalents.CanEditTalents()` | canEdit, changeError |  |
-| `C_ClassTalents.CommitConfig([savedConfigID])` | success |  |
-| `C_ClassTalents.DeleteConfig(configID)` | success |  |
-| `C_ClassTalents.GetActiveConfigID()` | activeConfigID |  |
-| `C_ClassTalents.GetActiveHeroTalentSpec()` | heroSpecID |  |
-| `C_ClassTalents.GetConfigIDsBySpecID([specID])` | configIDs |  |
-| `C_ClassTalents.GetHasStarterBuild()` | hasStarterBuild |  |
-| `C_ClassTalents.GetHeroTalentSpecsForClassSpec([configID], [classSpecID])` | subTreeIDs, requiredPlayerLevel |  |
-| `C_ClassTalents.GetLastSelectedSavedConfigID(specID)` | configID |  |
-| `C_ClassTalents.GetNextStarterBuildPurchase()` | nodeID, entryID |  |
-| `C_ClassTalents.GetStarterBuildActive()` | isActive |  |
-| `C_ClassTalents.GetTraitTreeForSpec(specID)` | treeID |  |
-| `C_ClassTalents.HasUnspentHeroTalentPoints()` | hasUnspentPoints, numHeroPoints |  |
-| `C_ClassTalents.HasUnspentTalentPoints()` | hasUnspentPoints, numClassPoints, numSpecPoints |  |
-| `C_ClassTalents.ImportLoadout(configID, entries, name, [importString])` | success, importError |  |
-| `C_ClassTalents.InitializeViewLoadout(specID, level)` |  |  |
-| `C_ClassTalents.IsConfigPopulated(configID)` | isPopulated |  |
-| `C_ClassTalents.LoadConfig(configID, autoApply)` | result, changeError, newLearnedNodeIDs |  |
-| `C_ClassTalents.RenameConfig(configID, name)` | success |  |
-| `C_ClassTalents.RequestNewConfig(name)` | success |  |
-| `C_ClassTalents.SaveConfig(configID)` | success |  |
-| `C_ClassTalents.SetStarterBuildActive(active)` | result |  |
-| `C_ClassTalents.SetUsesSharedActionBars(configID, usesShared)` |  |  |
-| `C_ClassTalents.SwitchToLoadoutByIndex(loadoutIndex)` |  | restricted |
-| `C_ClassTalents.SwitchToLoadoutByName(loadoutName)` |  | restricted |
-| `C_ClassTalents.SwitchToSpecializationByIndex(specIndex)` |  | restricted |
-| `C_ClassTalents.SwitchToSpecializationByName(specName)` |  | restricted |
-| `C_ClassTalents.UpdateLastSelectedSavedConfigID(specID, [configID])` |  |  |
-| `C_ClassTalents.ViewLoadout(entries, [importString])` | success |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ClassTalents.CanChangeTalents()` | canChange, canAdd, changeError | ✅ | ✅ |  |
+| `C_ClassTalents.CanCreateNewConfig()` | canCreate | ✅ | ✅ |  |
+| `C_ClassTalents.CanEditTalents()` | canEdit, changeError | ✅ | ✅ |  |
+| `C_ClassTalents.CommitConfig([savedConfigID])` | success | ✅ | ✅ |  |
+| `C_ClassTalents.DeleteConfig(configID)` | success | ✅ | ✅ |  |
+| `C_ClassTalents.GetActiveConfigID()` | activeConfigID | ✅ | ✅ |  |
+| `C_ClassTalents.GetActiveHeroTalentSpec()` | heroSpecID | ✅ | ✅ |  |
+| `C_ClassTalents.GetConfigIDsBySpecID([specID])` | configIDs | ✅ | ✅ |  |
+| `C_ClassTalents.GetHasStarterBuild()` | hasStarterBuild | ✅ | ✅ |  |
+| `C_ClassTalents.GetHeroTalentSpecsForClassSpec([configID], [classSpecID])` | subTreeIDs, requiredPlayerLevel | ✅ | ✅ |  |
+| `C_ClassTalents.GetLastSelectedSavedConfigID(specID)` | configID | ✅ | ✅ |  |
+| `C_ClassTalents.GetNextStarterBuildPurchase()` | nodeID, entryID | ✅ | ✅ |  |
+| `C_ClassTalents.GetStarterBuildActive()` | isActive | ✅ | ✅ |  |
+| `C_ClassTalents.GetTraitTreeForSpec(specID)` | treeID | ✅ | ✅ |  |
+| `C_ClassTalents.HasUnspentHeroTalentPoints()` | hasUnspentPoints, numHeroPoints | ✅ | ✅ |  |
+| `C_ClassTalents.HasUnspentTalentPoints()` | hasUnspentPoints, numClassPoints, numSpecPoints | ✅ | ✅ |  |
+| `C_ClassTalents.ImportLoadout(configID, entries, name, [importString])` | success, importError | ✅ | ✅ |  |
+| `C_ClassTalents.InitializeViewLoadout(specID, level)` |  | ✅ | ✅ |  |
+| `C_ClassTalents.IsConfigPopulated(configID)` | isPopulated | ✅ | ✅ |  |
+| `C_ClassTalents.LoadConfig(configID, autoApply)` | result, changeError, newLearnedNodeIDs | ✅ | ✅ |  |
+| `C_ClassTalents.RenameConfig(configID, name)` | success | ✅ | ✅ |  |
+| `C_ClassTalents.RequestNewConfig(name)` | success | ✅ | ✅ |  |
+| `C_ClassTalents.SaveConfig(configID)` | success | ✅ | ✅ |  |
+| `C_ClassTalents.SetStarterBuildActive(active)` | result | ✅ | ✅ |  |
+| `C_ClassTalents.SetUsesSharedActionBars(configID, usesShared)` |  | ✅ | ✅ |  |
+| `C_ClassTalents.SwitchToLoadoutByIndex(loadoutIndex)` |  | ✅ | ✅ | restricted |
+| `C_ClassTalents.SwitchToLoadoutByName(loadoutName)` |  | ✅ | ✅ | restricted |
+| `C_ClassTalents.SwitchToSpecializationByIndex(specIndex)` |  | ✅ | ✅ | restricted |
+| `C_ClassTalents.SwitchToSpecializationByName(specName)` |  | ✅ | ✅ | restricted |
+| `C_ClassTalents.UpdateLastSelectedSavedConfigID(specID, [configID])` |  | ✅ | ✅ |  |
+| `C_ClassTalents.ViewLoadout(entries, [importString])` | success | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -230,16 +232,16 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ACTIVE_COMBAT_CONFIG_CHANGED` | configID |  |
-| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_INDEX` | loadoutIndex | callback |
-| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME` | loadoutName | callback |
-| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX` | specIndex | callback |
-| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME` | specName | callback |
-| `SELECTED_LOADOUT_CHANGED` |  |  |
-| `SPECIALIZATION_CHANGE_CAST_FAILED` |  |  |
-| `STARTER_BUILD_ACTIVATION_FAILED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ACTIVE_COMBAT_CONFIG_CHANGED` | configID | ✅ | ✅ |  |
+| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_INDEX` | loadoutIndex | ✅ | ✅ | callback |
+| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME` | loadoutName | ✅ | ✅ | callback |
+| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX` | specIndex | ✅ | ✅ | callback |
+| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME` | specName | ✅ | ✅ | callback |
+| `SELECTED_LOADOUT_CHANGED` |  | ✅ | ✅ |  |
+| `SPECIALIZATION_CHANGE_CAST_FAILED` |  | ✅ | ✅ |  |
+| `STARTER_BUILD_ACTIVATION_FAILED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,45 +1,47 @@
 # PlayerInfo (`C_PlayerInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PlayerInfo.CanPlayerEnterChromieTime()` | canEnter |  |
-| `C_PlayerInfo.CanPlayerUseAreaLoot()` | canUseAreaLoot |  |
-| `C_PlayerInfo.CanPlayerUseMountEquipment()` | canUseMountEquipment, failureReason |  |
-| `C_PlayerInfo.CanUseItem(itemID)` | isUseable |  |
-| `C_PlayerInfo.GetAlternateFormInfo()` | hasAlternateForm, inAlternateForm |  |
-| `C_PlayerInfo.GetContentDifficultyCreatureForPlayer(unitToken)` | difficulty |  |
-| `C_PlayerInfo.GetContentDifficultyQuestForPlayer(questID)` | difficulty |  |
-| `C_PlayerInfo.GetDisplayID()` | displayID |  |
-| `C_PlayerInfo.GetGlidingInfo()` | isGliding, canGlide, forwardSpeed |  |
-| `C_PlayerInfo.GetInstancesUnlockedAtLevel(level, isRaid)` | dungeonID |  |
-| `C_PlayerInfo.GetNativeDisplayID()` | nativeDisplayID |  |
-| `C_PlayerInfo.GetPetStableCreatureDisplayInfoID(index)` | creatureDisplayInfoID |  |
-| `C_PlayerInfo.GetPlayerCharacterData()` | characterData |  |
-| `C_PlayerInfo.GetPlayerMythicPlusRatingSummary(playerToken)` | ratingSummary |  |
-| `C_PlayerInfo.HasAccountInventoryLock()` | hasAccountInventoryLock |  |
-| `C_PlayerInfo.HasVisibleInvSlot(slot)` | isVisible |  |
-| `C_PlayerInfo.IsAccountBankEnabled()` | isAccountBankEnabled |  |
-| `C_PlayerInfo.IsCharacterBankEnabled()` | isCharacterBankEnabled |  |
-| `C_PlayerInfo.IsDisplayRaceNative()` | isDisplayRaceNative |  |
-| `C_PlayerInfo.IsExpansionLandingPageUnlockedForPlayer(expansionID)` | isUnlocked |  |
-| `C_PlayerInfo.IsMirrorImage()` | isMirrorImage |  |
-| `C_PlayerInfo.IsPlayerEligibleForNPE()` | isEligible, failureReason |  |
-| `C_PlayerInfo.IsPlayerEligibleForNPEv2()` | isEligible, failureReason |  |
-| `C_PlayerInfo.IsPlayerInChromieTime()` | inChromieTime |  |
-| `C_PlayerInfo.IsPlayerInRPE()` | isInRPE |  |
-| `C_PlayerInfo.IsPlayerInTimerunningHeroicWorldTier()` | inTimerunningHeroicWorldTier |  |
-| `C_PlayerInfo.IsPlayerNPERestricted()` | isRestricted |  |
-| `C_PlayerInfo.IsReturningCharacter()` | isReturning |  |
-| `C_PlayerInfo.IsSelfFoundActive()` | active |  |
-| `C_PlayerInfo.IsTradingPostAvailable()` | isAvailable |  |
-| `C_PlayerInfo.IsTravelersLogAvailable()` | isAvailable |  |
-| `C_PlayerInfo.IsTutorialsTabAvailable()` | isAvailable |  |
-| `C_PlayerInfo.ShouldDisplaySurname()` | display |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PlayerInfo.CanPlayerEnterChromieTime()` | canEnter | ✅ | ✅ |  |
+| `C_PlayerInfo.CanPlayerUseAreaLoot()` | canUseAreaLoot | ✅ | ✅ |  |
+| `C_PlayerInfo.CanPlayerUseMountEquipment()` | canUseMountEquipment, failureReason | ✅ | ✅ |  |
+| `C_PlayerInfo.CanUseItem(itemID)` | isUseable | ✅ | ✅ |  |
+| `C_PlayerInfo.GetAlternateFormInfo()` | hasAlternateForm, inAlternateForm | ✅ | ✅ |  |
+| `C_PlayerInfo.GetContentDifficultyCreatureForPlayer(unitToken)` | difficulty | ✅ | ✅ |  |
+| `C_PlayerInfo.GetContentDifficultyQuestForPlayer(questID)` | difficulty | ✅ | ✅ |  |
+| `C_PlayerInfo.GetDisplayID()` | displayID | ✅ | ✅ |  |
+| `C_PlayerInfo.GetGlidingInfo()` | isGliding, canGlide, forwardSpeed | ✅ | ✅ |  |
+| `C_PlayerInfo.GetInstancesUnlockedAtLevel(level, isRaid)` | dungeonID | ✅ | ✅ |  |
+| `C_PlayerInfo.GetNativeDisplayID()` | nativeDisplayID | ✅ | ✅ |  |
+| `C_PlayerInfo.GetPetStableCreatureDisplayInfoID(index)` | creatureDisplayInfoID | ✅ | ✅ |  |
+| `C_PlayerInfo.GetPlayerCharacterData()` | characterData | ✅ | ✅ |  |
+| `C_PlayerInfo.GetPlayerMythicPlusRatingSummary(playerToken)` | ratingSummary | ✅ | ✅ |  |
+| `C_PlayerInfo.HasAccountInventoryLock()` | hasAccountInventoryLock | ✅ | ✅ |  |
+| `C_PlayerInfo.HasVisibleInvSlot(slot)` | isVisible | ✅ | ✅ |  |
+| `C_PlayerInfo.IsAccountBankEnabled()` | isAccountBankEnabled | ✅ | ✅ |  |
+| `C_PlayerInfo.IsCharacterBankEnabled()` | isCharacterBankEnabled | ✅ | ✅ |  |
+| `C_PlayerInfo.IsDisplayRaceNative()` | isDisplayRaceNative | ✅ | ✅ |  |
+| `C_PlayerInfo.IsExpansionLandingPageUnlockedForPlayer(expansionID)` | isUnlocked | ✅ | ✅ |  |
+| `C_PlayerInfo.IsMirrorImage()` | isMirrorImage | ✅ | ✅ |  |
+| `C_PlayerInfo.IsPlayerEligibleForNPE()` | isEligible, failureReason | ✅ | ✅ |  |
+| `C_PlayerInfo.IsPlayerEligibleForNPEv2()` | isEligible, failureReason | ✅ | ✅ |  |
+| `C_PlayerInfo.IsPlayerInChromieTime()` | inChromieTime | ✅ | ✅ |  |
+| `C_PlayerInfo.IsPlayerInRPE()` | isInRPE | ✅ | ✅ |  |
+| `C_PlayerInfo.IsPlayerInTimerunningHeroicWorldTier()` | inTimerunningHeroicWorldTier | ✅ | ✅ |  |
+| `C_PlayerInfo.IsPlayerNPERestricted()` | isRestricted | ✅ | ✅ |  |
+| `C_PlayerInfo.IsReturningCharacter()` | isReturning | ✅ | ✅ |  |
+| `C_PlayerInfo.IsSelfFoundActive()` | active | ✅ | ✅ |  |
+| `C_PlayerInfo.IsTradingPostAvailable()` | isAvailable | ✅ | ✅ |  |
+| `C_PlayerInfo.IsTravelersLogAvailable()` | isAvailable | ✅ | ✅ |  |
+| `C_PlayerInfo.IsTutorialsTabAvailable()` | isAvailable | ✅ | ✅ |  |
+| `C_PlayerInfo.ShouldDisplaySurname()` | display | ✅ | ✅ |  |
 
 ### Signatures
 

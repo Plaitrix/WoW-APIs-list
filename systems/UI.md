@@ -1,19 +1,21 @@
 # UI (`C_UI`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_UI.DoesAnyDisplayHaveNotch()` | notchPresent |  |
-| `C_UI.GetTopLeftNotchSafeRegion()` | left, right, top, bottom |  |
-| `C_UI.GetTopRightNotchSafeRegion()` | left, right, top, bottom |  |
-| `C_UI.GetUIParent()` | uiParent |  |
-| `C_UI.GetWorldFrame()` | worldFrame |  |
-| `C_UI.Reload()` |  |  |
-| `C_UI.ShouldUIParentAvoidNotch()` | willAvoidNotch |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_UI.DoesAnyDisplayHaveNotch()` | notchPresent | ✅ | ✅ |  |
+| `C_UI.GetTopLeftNotchSafeRegion()` | left, right, top, bottom | ✅ | ✅ |  |
+| `C_UI.GetTopRightNotchSafeRegion()` | left, right, top, bottom | ✅ | ✅ |  |
+| `C_UI.GetUIParent()` | uiParent | ✅ | ✅ |  |
+| `C_UI.GetWorldFrame()` | worldFrame | ✅ | ✅ |  |
+| `C_UI.Reload()` |  | ✅ | ✅ |  |
+| `C_UI.ShouldUIParentAvoidNotch()` | willAvoidNotch | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -58,8 +60,8 @@ C_UI.ShouldUIParentAvoidNotch() -> willAvoidNotch: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `NOTCHED_DISPLAY_MODE_CHANGED` |  |  |
-| `UI_SCALE_CHANGED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `NOTCHED_DISPLAY_MODE_CHANGED` |  | ✅ | ✅ |  |
+| `UI_SCALE_CHANGED` |  | ✅ | ✅ |  |
 

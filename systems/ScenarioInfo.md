@@ -1,22 +1,24 @@
 # ScenarioInfo (`C_ScenarioInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ScenarioInfo.GetCriteriaInfo(criteriaIndex)` | scenarioCriteriaInfo |  |
-| `C_ScenarioInfo.GetCriteriaInfoByStep(stepID, criteriaIndex)` | scenarioCriteriaInfo |  |
-| `C_ScenarioInfo.GetDisplayInfo()` | info |  |
-| `C_ScenarioInfo.GetJailersTowerTypeString(runType)` | typeString |  |
-| `C_ScenarioInfo.GetScenarioIconInfo(uiMapID)` | scenarioInfos |  |
-| `C_ScenarioInfo.GetScenarioInfo()` | scenarioInfo |  |
-| `C_ScenarioInfo.GetScenarioStepInfo([scenarioStepID])` | scenarioStepInfo |  |
-| `C_ScenarioInfo.GetTieredEntranceActiveSpells()` | spellIDs |  |
-| `C_ScenarioInfo.GetUnitCriteriaProgressValues(unit)` | actualValue, percentValue, percentValueString | secret when unit identity restricted |
-| `C_ScenarioInfo.IsTieredEntranceScenario()` | isTieredEntrance |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ScenarioInfo.GetCriteriaInfo(criteriaIndex)` | scenarioCriteriaInfo | ✅ | ✅ |  |
+| `C_ScenarioInfo.GetCriteriaInfoByStep(stepID, criteriaIndex)` | scenarioCriteriaInfo | ✅ | ✅ |  |
+| `C_ScenarioInfo.GetDisplayInfo()` | info | ✅ | ✅ |  |
+| `C_ScenarioInfo.GetJailersTowerTypeString(runType)` | typeString | ✅ | ✅ |  |
+| `C_ScenarioInfo.GetScenarioIconInfo(uiMapID)` | scenarioInfos | ✅ | ✅ |  |
+| `C_ScenarioInfo.GetScenarioInfo()` | scenarioInfo | ✅ | ✅ |  |
+| `C_ScenarioInfo.GetScenarioStepInfo([scenarioStepID])` | scenarioStepInfo | ✅ | ✅ |  |
+| `C_ScenarioInfo.GetTieredEntranceActiveSpells()` | spellIDs | ✅ | ✅ |  |
+| `C_ScenarioInfo.GetUnitCriteriaProgressValues(unit)` | actualValue, percentValue, percentValueString | ✅ | ✅ | secret when unit identity restricted |
+| `C_ScenarioInfo.IsTieredEntranceScenario()` | isTieredEntrance | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -79,17 +81,17 @@ C_ScenarioInfo.IsTieredEntranceScenario() -> isTieredEntrance: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `JAILERS_TOWER_LEVEL_UPDATE` | level, type |  |
-| `SCENARIO_BONUS_OBJECTIVE_COMPLETE` | bonusObjectiveID |  |
-| `SCENARIO_BONUS_VISIBILITY_UPDATE` |  |  |
-| `SCENARIO_COMPLETED` | questID, xp, money |  |
-| `SCENARIO_CRITERIA_SHOW_STATE_UPDATE` | show |  |
-| `SCENARIO_CRITERIA_UPDATE` | criteriaID |  |
-| `SCENARIO_POI_UPDATE` |  |  |
-| `SCENARIO_SPELL_UPDATE` |  |  |
-| `SCENARIO_UPDATE` | newStep |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `JAILERS_TOWER_LEVEL_UPDATE` | level, type | ✅ | ✅ |  |
+| `SCENARIO_BONUS_OBJECTIVE_COMPLETE` | bonusObjectiveID | ✅ | ✅ |  |
+| `SCENARIO_BONUS_VISIBILITY_UPDATE` |  | ✅ | ✅ |  |
+| `SCENARIO_COMPLETED` | questID, xp, money | ✅ | ✅ |  |
+| `SCENARIO_CRITERIA_SHOW_STATE_UPDATE` | show | ✅ | ✅ |  |
+| `SCENARIO_CRITERIA_UPDATE` | criteriaID | ✅ | ✅ |  |
+| `SCENARIO_POI_UPDATE` |  | ✅ | ✅ |  |
+| `SCENARIO_SPELL_UPDATE` |  | ✅ | ✅ |  |
+| `SCENARIO_UPDATE` | newStep | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

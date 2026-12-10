@@ -1,33 +1,35 @@
 # Discord (`C_Discord`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Discord.Authorize()` |  | restricted |
-| `C_Discord.GetDiscordChannelName(serverIndex, channelIndex)` | name | restricted |
-| `C_Discord.GetDiscordUserID()` | userID | restricted |
-| `C_Discord.GetDiscordUserName(userID)` | userName | restricted |
-| `C_Discord.GetDisplayNameType()` | type | restricted |
-| `C_Discord.GetGuildLinkStatus()` | isFullyLinked, linkedChannelName, linkedServerName | restricted |
-| `C_Discord.GetNumDiscordChannels(serverIndex)` | count, valid | restricted |
-| `C_Discord.GetNumDiscordServers()` | count | restricted |
-| `C_Discord.GetServerLinkableChannels(index)` |  | restricted |
-| `C_Discord.GetServerName(index)` | name | restricted |
-| `C_Discord.GuildLink(serverIndex, channelIndex)` |  | restricted |
-| `C_Discord.GuildUnlink()` |  | restricted |
-| `C_Discord.IsEnabled()` | enabled |  |
-| `C_Discord.IsGuildChannelLinked()` | isLinked | restricted |
-| `C_Discord.IsGuildSettingSet(setting)` | isSet | restricted |
-| `C_Discord.IsUserOAuthed()` | hasOAuth | restricted |
-| `C_Discord.IsVoiceEnabled()` | enabled |  |
-| `C_Discord.RefreshAuth()` |  | restricted |
-| `C_Discord.SetGuildSetting(setting, set)` |  | restricted |
-| `C_Discord.UpdateDiscordServers()` |  | restricted |
-| `C_Discord.UpdateGuildLobby()` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Discord.Authorize()` |  | ✅ | ✅ | restricted |
+| `C_Discord.GetDiscordChannelName(serverIndex, channelIndex)` | name | ✅ | ✅ | restricted |
+| `C_Discord.GetDiscordUserID()` | userID | ✅ | ✅ | restricted |
+| `C_Discord.GetDiscordUserName(userID)` | userName | ✅ | ✅ | restricted |
+| `C_Discord.GetDisplayNameType()` | type | ✅ | ✅ | restricted |
+| `C_Discord.GetGuildLinkStatus()` | isFullyLinked, linkedChannelName, linkedServerName | ✅ | ✅ | restricted |
+| `C_Discord.GetNumDiscordChannels(serverIndex)` | count, valid | ✅ | ✅ | restricted |
+| `C_Discord.GetNumDiscordServers()` | count | ✅ | ✅ | restricted |
+| `C_Discord.GetServerLinkableChannels(index)` |  | ✅ | ✅ | restricted |
+| `C_Discord.GetServerName(index)` | name | ✅ | ✅ | restricted |
+| `C_Discord.GuildLink(serverIndex, channelIndex)` |  | ✅ | ✅ | restricted |
+| `C_Discord.GuildUnlink()` |  | ✅ | ✅ | restricted |
+| `C_Discord.IsEnabled()` | enabled | ✅ | ✅ |  |
+| `C_Discord.IsGuildChannelLinked()` | isLinked | ✅ | ✅ | restricted |
+| `C_Discord.IsGuildSettingSet(setting)` | isSet | ✅ | ✅ | restricted |
+| `C_Discord.IsUserOAuthed()` | hasOAuth | ✅ | ✅ | restricted |
+| `C_Discord.IsVoiceEnabled()` | enabled | ✅ | ✅ |  |
+| `C_Discord.RefreshAuth()` |  | ✅ | ✅ | restricted |
+| `C_Discord.SetGuildSetting(setting, set)` |  | ✅ | ✅ | restricted |
+| `C_Discord.UpdateDiscordServers()` |  | ✅ | ✅ | restricted |
+| `C_Discord.UpdateGuildLobby()` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -157,12 +159,12 @@ Flags: restricted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `DISCORD_GUILD_ACHIEVEMENT` | achievementID |  |
-| `DISCORD_GUILD_LOBBY_UPDATE` |  |  |
-| `DISCORD_GUILD_SETTINGS_UPDATE` |  |  |
-| `DISCORD_LINK_UPDATE` |  |  |
-| `DISCORD_SERVER_LIST_UPDATE` |  |  |
-| `DISCORD_STATUS_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `DISCORD_GUILD_ACHIEVEMENT` | achievementID | ✅ | ✅ |  |
+| `DISCORD_GUILD_LOBBY_UPDATE` |  | ✅ | ✅ |  |
+| `DISCORD_GUILD_SETTINGS_UPDATE` |  | ✅ | ✅ |  |
+| `DISCORD_LINK_UPDATE` |  | ✅ | ✅ |  |
+| `DISCORD_SERVER_LIST_UPDATE` |  | ✅ | ✅ |  |
+| `DISCORD_STATUS_UPDATE` |  | ✅ | ✅ |  |
 

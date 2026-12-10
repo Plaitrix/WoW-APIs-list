@@ -1,38 +1,40 @@
 # Bank (`C_Bank`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Bank.AreAnyBankTypesViewable()` | areAnyBankTypesViewable |  |
-| `C_Bank.AutoDepositItemsIntoBank(bankType)` |  |  |
-| `C_Bank.BankBagTypeAndIDToInvSlot(bankType, slotIndex)` | slot |  |
-| `C_Bank.CanDepositMoney(bankType)` | canDepositMoney |  |
-| `C_Bank.CanPurchaseBankTab(bankType)` | canPurchaseBankTab |  |
-| `C_Bank.CanUseBank(bankType)` | canUseBank |  |
-| `C_Bank.CanViewBank(bankType)` | canViewBank |  |
-| `C_Bank.CanWithdrawMoney(bankType)` | canWithdrawMoney |  |
-| `C_Bank.CloseBankFrame()` |  |  |
-| `C_Bank.DepositMoney(bankType, amount)` |  |  |
-| `C_Bank.DoesBankTypeSupportAutoDeposit(bankType)` | doesBankTypeSupportAutoDeposit |  |
-| `C_Bank.DoesBankTypeSupportMoneyTransfer(bankType)` | doesBankTypeSupportMoneyTransfer |  |
-| `C_Bank.FetchBankLockedReason(bankType)` | reason |  |
-| `C_Bank.FetchDepositedMoney(bankType)` | amount |  |
-| `C_Bank.FetchMaxNumBankTabs(bankType)` | numPurchasedBankTabs |  |
-| `C_Bank.FetchNextPurchasableBankTabData(bankType)` | nextPurchasableTabData |  |
-| `C_Bank.FetchNumPurchasedBankTabs(bankType)` | numPurchasedBankTabs |  |
-| `C_Bank.FetchPurchasedBankTabData(bankType)` | purchasedBankTabData |  |
-| `C_Bank.FetchPurchasedBankTabIDs(bankType)` | purchasedBankTabIDs |  |
-| `C_Bank.FetchViewableBankTypes()` | viewableBankTypes |  |
-| `C_Bank.HasMaxBankTabs(bankType)` | hasMaxBankTabs |  |
-| `C_Bank.IsItemAllowedInBankType(bankType, itemLocation)` | isItemAllowedInBankType |  |
-| `C_Bank.PurchaseBankTab(bankType)` |  | restricted |
-| `C_Bank.ShouldUsePlayerBagsInBank()` | shouldUsePlayerBagsInBank |  |
-| `C_Bank.UpdateBankTabSettings(bankType, tabID, tabName, tabIcon, depositFlags)` |  |  |
-| `C_Bank.WithdrawMoney(bankType, amount)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Bank.AreAnyBankTypesViewable()` | areAnyBankTypesViewable | ✅ | ✅ |  |
+| `C_Bank.AutoDepositItemsIntoBank(bankType)` |  | ✅ | ✅ |  |
+| `C_Bank.BankBagTypeAndIDToInvSlot(bankType, slotIndex)` | slot | ✅ | ✅ |  |
+| `C_Bank.CanDepositMoney(bankType)` | canDepositMoney | ✅ | ✅ |  |
+| `C_Bank.CanPurchaseBankTab(bankType)` | canPurchaseBankTab | ✅ | ✅ |  |
+| `C_Bank.CanUseBank(bankType)` | canUseBank | ✅ | ✅ |  |
+| `C_Bank.CanViewBank(bankType)` | canViewBank | ✅ | ✅ |  |
+| `C_Bank.CanWithdrawMoney(bankType)` | canWithdrawMoney | ✅ | ✅ |  |
+| `C_Bank.CloseBankFrame()` |  | ✅ | ✅ |  |
+| `C_Bank.DepositMoney(bankType, amount)` |  | ✅ | ✅ |  |
+| `C_Bank.DoesBankTypeSupportAutoDeposit(bankType)` | doesBankTypeSupportAutoDeposit | ✅ | ✅ |  |
+| `C_Bank.DoesBankTypeSupportMoneyTransfer(bankType)` | doesBankTypeSupportMoneyTransfer | ✅ | ✅ |  |
+| `C_Bank.FetchBankLockedReason(bankType)` | reason | ✅ | ✅ |  |
+| `C_Bank.FetchDepositedMoney(bankType)` | amount | ✅ | ✅ |  |
+| `C_Bank.FetchMaxNumBankTabs(bankType)` | numPurchasedBankTabs | ✅ | ✅ |  |
+| `C_Bank.FetchNextPurchasableBankTabData(bankType)` | nextPurchasableTabData | ✅ | ✅ |  |
+| `C_Bank.FetchNumPurchasedBankTabs(bankType)` | numPurchasedBankTabs | ✅ | ✅ |  |
+| `C_Bank.FetchPurchasedBankTabData(bankType)` | purchasedBankTabData | ✅ | ✅ |  |
+| `C_Bank.FetchPurchasedBankTabIDs(bankType)` | purchasedBankTabIDs | ✅ | ✅ |  |
+| `C_Bank.FetchViewableBankTypes()` | viewableBankTypes | ✅ | ✅ |  |
+| `C_Bank.HasMaxBankTabs(bankType)` | hasMaxBankTabs | ✅ | ✅ |  |
+| `C_Bank.IsItemAllowedInBankType(bankType, itemLocation)` | isItemAllowedInBankType | ✅ | ✅ |  |
+| `C_Bank.PurchaseBankTab(bankType)` |  | ✅ | ✅ | restricted |
+| `C_Bank.ShouldUsePlayerBagsInBank()` | shouldUsePlayerBagsInBank | ✅ | ✅ |  |
+| `C_Bank.UpdateBankTabSettings(bankType, tabID, tabName, tabIcon, depositFlags)` |  | ✅ | ✅ |  |
+| `C_Bank.WithdrawMoney(bankType, amount)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -190,15 +192,15 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `BANKFRAME_CLOSED` |  |  |
-| `BANKFRAME_OPENED` |  |  |
-| `BANK_BAG_SLOT_FLAGS_UPDATED` | slot |  |
-| `BANK_TABS_CHANGED` | bankType |  |
-| `BANK_TAB_SETTINGS_UPDATED` | bankType |  |
-| `PLAYERBANKSLOTS_CHANGED` | slot |  |
-| `PLAYER_ACCOUNT_BANK_TAB_SLOTS_CHANGED` | slot |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `BANKFRAME_CLOSED` |  | ✅ | ✅ |  |
+| `BANKFRAME_OPENED` |  | ✅ | ✅ |  |
+| `BANK_BAG_SLOT_FLAGS_UPDATED` | slot | ✅ | ✅ |  |
+| `BANK_TABS_CHANGED` | bankType | ✅ | ✅ |  |
+| `BANK_TAB_SETTINGS_UPDATED` | bankType | ✅ | ✅ |  |
+| `PLAYERBANKSLOTS_CHANGED` | slot | ✅ | ✅ |  |
+| `PLAYER_ACCOUNT_BANK_TAB_SLOTS_CHANGED` | slot | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

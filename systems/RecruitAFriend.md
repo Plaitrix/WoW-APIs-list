@@ -1,28 +1,30 @@
 # RecruitAFriend (`C_RecruitAFriend`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_RecruitAFriend.CanSummonFriend(guid)` | canSummon, reason |  |
-| `C_RecruitAFriend.ClaimActivityReward(activityID, acceptanceID)` | success | restricted |
-| `C_RecruitAFriend.ClaimNextReward([rafVersion])` | success | restricted |
-| `C_RecruitAFriend.GenerateRecruitmentLink()` | success | restricted |
-| `C_RecruitAFriend.GetRAFInfo()` | info |  |
-| `C_RecruitAFriend.GetRAFSystemInfo()` | systemInfo |  |
-| `C_RecruitAFriend.GetRecruitActivityRequirementsText(activityID, acceptanceID)` | requirementsText |  |
-| `C_RecruitAFriend.GetRecruitInfo()` | active, faction |  |
-| `C_RecruitAFriend.GetSummonFriendCooldown()` | startTimeSeconds, durationSeconds, enableCooldownTimer |  |
-| `C_RecruitAFriend.IsRecruitAFriendLinked(guid)` | result |  |
-| `C_RecruitAFriend.IsRecruitingEnabled()` | enabled |  |
-| `C_RecruitAFriend.IsSystemEnabled()` | isSystemEnabled |  |
-| `C_RecruitAFriend.IsSystemSupported()` | isSystemSupported |  |
-| `C_RecruitAFriend.RemoveRAFRecruit(wowAccountGUID)` | success | restricted |
-| `C_RecruitAFriend.RequestUpdatedRecruitmentInfo()` | success | restricted |
-| `C_RecruitAFriend.SummonFriend(target, name)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_RecruitAFriend.CanSummonFriend(guid)` | canSummon, reason | ✅ | ✅ |  |
+| `C_RecruitAFriend.ClaimActivityReward(activityID, acceptanceID)` | success | ✅ | ✅ | restricted |
+| `C_RecruitAFriend.ClaimNextReward([rafVersion])` | success | ✅ | ✅ | restricted |
+| `C_RecruitAFriend.GenerateRecruitmentLink()` | success | ✅ | ✅ | restricted |
+| `C_RecruitAFriend.GetRAFInfo()` | info | ✅ | ✅ |  |
+| `C_RecruitAFriend.GetRAFSystemInfo()` | systemInfo | ✅ | ✅ |  |
+| `C_RecruitAFriend.GetRecruitActivityRequirementsText(activityID, acceptanceID)` | requirementsText | ✅ | ✅ |  |
+| `C_RecruitAFriend.GetRecruitInfo()` | active, faction | ✅ | ✅ |  |
+| `C_RecruitAFriend.GetSummonFriendCooldown()` | startTimeSeconds, durationSeconds, enableCooldownTimer | ✅ | ✅ |  |
+| `C_RecruitAFriend.IsRecruitAFriendLinked(guid)` | result | ✅ | ✅ |  |
+| `C_RecruitAFriend.IsRecruitingEnabled()` | enabled | ✅ | ✅ |  |
+| `C_RecruitAFriend.IsSystemEnabled()` | isSystemEnabled | ✅ | ✅ |  |
+| `C_RecruitAFriend.IsSystemSupported()` | isSystemSupported | ✅ | ✅ |  |
+| `C_RecruitAFriend.RemoveRAFRecruit(wowAccountGUID)` | success | ✅ | ✅ | restricted |
+| `C_RecruitAFriend.RequestUpdatedRecruitmentInfo()` | success | ✅ | ✅ | restricted |
+| `C_RecruitAFriend.SummonFriend(target, name)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -117,13 +119,13 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `RAF_INFO_UPDATED` | info |  |
-| `RAF_RECRUITING_ENABLED_STATUS` | enabled |  |
-| `RAF_REWARD_CLAIM_FAILED` |  |  |
-| `RAF_SYSTEM_ENABLED_STATUS` | enabled |  |
-| `RAF_SYSTEM_INFO_UPDATED` | systemInfo |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `RAF_INFO_UPDATED` | info | ✅ | ✅ |  |
+| `RAF_RECRUITING_ENABLED_STATUS` | enabled | ✅ | ✅ |  |
+| `RAF_REWARD_CLAIM_FAILED` |  | ✅ | ✅ |  |
+| `RAF_SYSTEM_ENABLED_STATUS` | enabled | ✅ | ✅ |  |
+| `RAF_SYSTEM_INFO_UPDATED` | systemInfo | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,40 +1,42 @@
 # SimpleAnimGroupAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CreateAnimation([animationType], [name], [templateName])` | anim | no secret args |
-| `Finish()` |  |  |
-| `GetAnimationSpeedMultiplier()` | animationSpeedMultiplier |  |
-| `GetAnimations()` | anims |  |
-| `GetDuration()` | durationSec |  |
-| `GetElapsed()` | elapsedSec |  |
-| `GetLoopState()` | loopState |  |
-| `GetLooping()` | loopType |  |
-| `GetProgress()` | progress |  |
-| `GetScript(scriptTypeName, bindingType)` | script |  |
-| `HasScript(scriptName)` | hasScript | secret for aspect: Enum.SecretAspect.ObjectType |
-| `HookScript(scriptTypeName, script, bindingType)` | success |  |
-| `IsDone()` | isDone |  |
-| `IsPaused()` | isPaused |  |
-| `IsPendingFinish()` | isPendingFinish |  |
-| `IsPlaying()` | isPlaying |  |
-| `IsReverse()` | isReverse |  |
-| `IsSetToFinalAlpha()` | isSetToFinalAlpha |  |
-| `Pause()` |  |  |
-| `Play(reverse, offset)` |  |  |
-| `RemoveAnimations()` |  |  |
-| `Restart(reverse, offset)` |  |  |
-| `SetAnimationSpeedMultiplier(animationSpeedMultiplier)` |  |  |
-| `SetLooping(loopType)` |  | no secret args |
-| `SetPlaying(play)` |  |  |
-| `SetScript(scriptTypeName, [script])` |  |  |
-| `SetToFinalAlpha(setToFinalAlpha)` |  |  |
-| `Stop()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CreateAnimation([animationType], [name], [templateName])` | anim | ✅ | ✅ | no secret args |
+| `Finish()` |  | ✅ | ✅ |  |
+| `GetAnimationSpeedMultiplier()` | animationSpeedMultiplier | ✅ | ✅ |  |
+| `GetAnimations()` | anims | ✅ | ✅ |  |
+| `GetDuration()` | durationSec | ✅ | ✅ |  |
+| `GetElapsed()` | elapsedSec | ✅ | ✅ |  |
+| `GetLoopState()` | loopState | ✅ | ✅ |  |
+| `GetLooping()` | loopType | ✅ | ✅ |  |
+| `GetProgress()` | progress | ✅ | ✅ |  |
+| `GetScript(scriptTypeName, bindingType)` | script | ✅ | ✅ |  |
+| `HasScript(scriptName)` | hasScript | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectType |
+| `HookScript(scriptTypeName, script, bindingType)` | success | ✅ | ✅ |  |
+| `IsDone()` | isDone | ✅ | ✅ |  |
+| `IsPaused()` | isPaused | ✅ | ✅ |  |
+| `IsPendingFinish()` | isPendingFinish | ✅ | ✅ |  |
+| `IsPlaying()` | isPlaying | ✅ | ✅ |  |
+| `IsReverse()` | isReverse | ✅ | ✅ |  |
+| `IsSetToFinalAlpha()` | isSetToFinalAlpha | ✅ | ✅ |  |
+| `Pause()` |  | ✅ | ✅ |  |
+| `Play(reverse, offset)` |  | ✅ | ✅ |  |
+| `RemoveAnimations()` |  | ✅ | ✅ |  |
+| `Restart(reverse, offset)` |  | ✅ | ✅ |  |
+| `SetAnimationSpeedMultiplier(animationSpeedMultiplier)` |  | ✅ | ✅ |  |
+| `SetLooping(loopType)` |  | ✅ | ✅ | no secret args |
+| `SetPlaying(play)` |  | ✅ | ✅ |  |
+| `SetScript(scriptTypeName, [script])` |  | ✅ | ✅ |  |
+| `SetToFinalAlpha(setToFinalAlpha)` |  | ✅ | ✅ |  |
+| `Stop()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

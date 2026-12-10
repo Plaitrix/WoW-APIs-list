@@ -1,22 +1,24 @@
 # AzeriteItem (`C_AzeriteItem`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AzeriteItem.FindActiveAzeriteItem()` | activeAzeriteItemLocation |  |
-| `C_AzeriteItem.GetAzeriteItemXPInfo(azeriteItemLocation)` | xp, totalLevelXP |  |
-| `C_AzeriteItem.GetPowerLevel(azeriteItemLocation)` | powerLevel |  |
-| `C_AzeriteItem.GetUnlimitedPowerLevel(azeriteItemLocation)` | powerLevel |  |
-| `C_AzeriteItem.HasActiveAzeriteItem()` | hasActiveAzeriteItem |  |
-| `C_AzeriteItem.IsAzeriteItem(itemLocation)` | isAzeriteItem |  |
-| `C_AzeriteItem.IsAzeriteItemAtMaxLevel()` | isAtMax |  |
-| `C_AzeriteItem.IsAzeriteItemByID(itemInfo)` | isAzeriteItem |  |
-| `C_AzeriteItem.IsAzeriteItemEnabled(azeriteItemLocation)` | isEnabled |  |
-| `C_AzeriteItem.IsUnlimitedLevelingUnlocked()` | isUnlimitedLevelingUnlocked |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AzeriteItem.FindActiveAzeriteItem()` | activeAzeriteItemLocation | ✅ | ✅ |  |
+| `C_AzeriteItem.GetAzeriteItemXPInfo(azeriteItemLocation)` | xp, totalLevelXP | ✅ | ✅ |  |
+| `C_AzeriteItem.GetPowerLevel(azeriteItemLocation)` | powerLevel | ✅ | ✅ |  |
+| `C_AzeriteItem.GetUnlimitedPowerLevel(azeriteItemLocation)` | powerLevel | ✅ | ✅ |  |
+| `C_AzeriteItem.HasActiveAzeriteItem()` | hasActiveAzeriteItem | ✅ | ✅ |  |
+| `C_AzeriteItem.IsAzeriteItem(itemLocation)` | isAzeriteItem | ✅ | ✅ |  |
+| `C_AzeriteItem.IsAzeriteItemAtMaxLevel()` | isAtMax | ✅ | ✅ |  |
+| `C_AzeriteItem.IsAzeriteItemByID(itemInfo)` | isAzeriteItem | ✅ | ✅ |  |
+| `C_AzeriteItem.IsAzeriteItemEnabled(azeriteItemLocation)` | isEnabled | ✅ | ✅ |  |
+| `C_AzeriteItem.IsUnlimitedLevelingUnlocked()` | isUnlimitedLevelingUnlocked | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -78,11 +80,11 @@ C_AzeriteItem.IsUnlimitedLevelingUnlocked() -> isUnlimitedLevelingUnlocked: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `AZERITE_ITEM_ENABLED_STATE_CHANGED` | enabled |  |
-| `AZERITE_ITEM_EXPERIENCE_CHANGED` | azeriteItemLocation, oldExperienceAmount, newExperienceAmount |  |
-| `AZERITE_ITEM_POWER_LEVEL_CHANGED` | azeriteItemLocation, oldPowerLevel, newPowerLevel, unlockedEmpoweredItemsInfo, azeriteItemID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `AZERITE_ITEM_ENABLED_STATE_CHANGED` | enabled | ✅ | ✅ |  |
+| `AZERITE_ITEM_EXPERIENCE_CHANGED` | azeriteItemLocation, oldExperienceAmount, newExperienceAmount | ✅ | ✅ |  |
+| `AZERITE_ITEM_POWER_LEVEL_CHANGED` | azeriteItemLocation, oldPowerLevel, newPowerLevel, unlockedEmpoweredItemsInfo, azeriteItemID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

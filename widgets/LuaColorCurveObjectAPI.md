@@ -1,23 +1,25 @@
 # LuaColorCurveObjectAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AddPoint(x, y)` |  |  |
-| `ClearPoints()` |  |  |
-| `Copy()` | curve | never secret |
-| `Evaluate(x)` | y |  |
-| `EvaluateUnpacked(x)` | yR, yG, yB, yA |  |
-| `GetPoint(index)` | point |  |
-| `GetPointCount()` | count |  |
-| `GetPoints()` | point |  |
-| `RemovePoint(index)` |  |  |
-| `SetPoints(point)` |  |  |
-| `SetToDefaults()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AddPoint(x, y)` |  | ✅ | ✅ |  |
+| `ClearPoints()` |  | ✅ | ✅ |  |
+| `Copy()` | curve | ✅ | ✅ | never secret |
+| `Evaluate(x)` | y | ✅ | ✅ |  |
+| `EvaluateUnpacked(x)` | yR, yG, yB, yA | ✅ | ✅ |  |
+| `GetPoint(index)` | point | ✅ | ✅ |  |
+| `GetPointCount()` | count | ✅ | ✅ |  |
+| `GetPoints()` | point | ✅ | ✅ |  |
+| `RemovePoint(index)` |  | ✅ | ✅ |  |
+| `SetPoints(point)` |  | ✅ | ✅ |  |
+| `SetToDefaults()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

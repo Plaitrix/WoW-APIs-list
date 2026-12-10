@@ -1,32 +1,34 @@
 # HouseExteriorUI (`C_HouseExterior`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HouseExterior.CancelActiveExteriorEditing()` |  |  |
-| `C_HouseExterior.GetCoreFixtureOptionsInfo(coreFixtureType)` | coreFixtureOptionsInfo |  |
-| `C_HouseExterior.GetCurrentHouseExteriorSize()` | houseExteriorSize |  |
-| `C_HouseExterior.GetCurrentHouseExteriorType()` | houseExteriorTypeID, houseExteriorTypeName |  |
-| `C_HouseExterior.GetHouseExteriorSizeOptions()` | options |  |
-| `C_HouseExterior.GetHouseExteriorTypeOptions()` | options |  |
-| `C_HouseExterior.GetSelectedFixturePointInfo()` | fixturePointInfo |  |
-| `C_HouseExterior.HasHoveredFixture()` | anyHoveredFixture |  |
-| `C_HouseExterior.HasSelectedFixturePoint()` | anySelectedFixturePoint |  |
-| `C_HouseExterior.IsAnyDecorAttachedToCoreFixture(coreFixtureType)` | anyAttachedDecor |  |
-| `C_HouseExterior.IsAnyDecorAttachedToDoor()` | anyAttachedDecor |  |
-| `C_HouseExterior.IsAnyDecorAttachedToHouseExterior()` | anyAttachedDecor |  |
-| `C_HouseExterior.IsAnyDecorAttachedToSelectedFixturePoint()` | anyAttachedDecor |  |
-| `C_HouseExterior.IsExteriorDecorHidden()` | decorHidden |  |
-| `C_HouseExterior.RemoveFixtureFromSelectedPoint(attachedDecorAction)` |  |  |
-| `C_HouseExterior.SelectCoreFixtureOption(fixtureID, attachedDecorAction)` |  |  |
-| `C_HouseExterior.SelectFixtureOption(fixtureID, attachedDecorAction)` |  |  |
-| `C_HouseExterior.SetExteriorDecorHidden(decorHidden)` |  |  |
-| `C_HouseExterior.SetHouseExteriorSize(size, attachedDecorAction)` |  |  |
-| `C_HouseExterior.SetHouseExteriorType(houseExteriorTypeID, attachedDecorAction)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HouseExterior.CancelActiveExteriorEditing()` |  | ✅ | ✅ |  |
+| `C_HouseExterior.GetCoreFixtureOptionsInfo(coreFixtureType)` | coreFixtureOptionsInfo | ✅ | ✅ |  |
+| `C_HouseExterior.GetCurrentHouseExteriorSize()` | houseExteriorSize | ✅ | ✅ |  |
+| `C_HouseExterior.GetCurrentHouseExteriorType()` | houseExteriorTypeID, houseExteriorTypeName | ✅ | ✅ |  |
+| `C_HouseExterior.GetHouseExteriorSizeOptions()` | options | ✅ | ✅ |  |
+| `C_HouseExterior.GetHouseExteriorTypeOptions()` | options | ✅ | ✅ |  |
+| `C_HouseExterior.GetSelectedFixturePointInfo()` | fixturePointInfo | ✅ | ✅ |  |
+| `C_HouseExterior.HasHoveredFixture()` | anyHoveredFixture | ✅ | ✅ |  |
+| `C_HouseExterior.HasSelectedFixturePoint()` | anySelectedFixturePoint | ✅ | ✅ |  |
+| `C_HouseExterior.IsAnyDecorAttachedToCoreFixture(coreFixtureType)` | anyAttachedDecor | ✅ | ✅ |  |
+| `C_HouseExterior.IsAnyDecorAttachedToDoor()` | anyAttachedDecor | ✅ | ✅ |  |
+| `C_HouseExterior.IsAnyDecorAttachedToHouseExterior()` | anyAttachedDecor | ✅ | ✅ |  |
+| `C_HouseExterior.IsAnyDecorAttachedToSelectedFixturePoint()` | anyAttachedDecor | ✅ | ✅ |  |
+| `C_HouseExterior.IsExteriorDecorHidden()` | decorHidden | ✅ | ✅ |  |
+| `C_HouseExterior.RemoveFixtureFromSelectedPoint(attachedDecorAction)` |  | ✅ | ✅ |  |
+| `C_HouseExterior.SelectCoreFixtureOption(fixtureID, attachedDecorAction)` |  | ✅ | ✅ |  |
+| `C_HouseExterior.SelectFixtureOption(fixtureID, attachedDecorAction)` |  | ✅ | ✅ |  |
+| `C_HouseExterior.SetExteriorDecorHidden(decorHidden)` |  | ✅ | ✅ |  |
+| `C_HouseExterior.SetHouseExteriorSize(size, attachedDecorAction)` |  | ✅ | ✅ |  |
+| `C_HouseExterior.SetHouseExteriorType(houseExteriorTypeID, attachedDecorAction)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -145,18 +147,18 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `HOUSE_EXTERIOR_DECOR_HIDDEN_CHANGED` | isDecorHidden |  |
-| `HOUSE_EXTERIOR_TYPE_UNLOCKED` | fixtureID | unique |
-| `HOUSING_CORE_FIXTURE_CHANGED` | coreFixtureType | unique |
-| `HOUSING_FIXTURE_HOVER_CHANGED` | anyHovered |  |
-| `HOUSING_FIXTURE_POINT_FRAMES_RELEASED` |  |  |
-| `HOUSING_FIXTURE_POINT_FRAME_ADDED` | pointFrame |  |
-| `HOUSING_FIXTURE_POINT_FRAME_RELEASED` | pointFrame |  |
-| `HOUSING_FIXTURE_POINT_SELECTION_CHANGED` | hasSelection |  |
-| `HOUSING_FIXTURE_UNLOCKED` | fixtureID | unique |
-| `HOUSING_SET_EXTERIOR_HOUSE_SIZE_RESPONSE` | result |  |
-| `HOUSING_SET_EXTERIOR_HOUSE_TYPE_RESPONSE` | result |  |
-| `HOUSING_SET_FIXTURE_RESPONSE` | result |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `HOUSE_EXTERIOR_DECOR_HIDDEN_CHANGED` | isDecorHidden | ✅ | ✅ |  |
+| `HOUSE_EXTERIOR_TYPE_UNLOCKED` | fixtureID | ✅ | ✅ | unique |
+| `HOUSING_CORE_FIXTURE_CHANGED` | coreFixtureType | ✅ | ✅ | unique |
+| `HOUSING_FIXTURE_HOVER_CHANGED` | anyHovered | ✅ | ✅ |  |
+| `HOUSING_FIXTURE_POINT_FRAMES_RELEASED` |  | ✅ | ✅ |  |
+| `HOUSING_FIXTURE_POINT_FRAME_ADDED` | pointFrame | ✅ | ✅ |  |
+| `HOUSING_FIXTURE_POINT_FRAME_RELEASED` | pointFrame | ✅ | ✅ |  |
+| `HOUSING_FIXTURE_POINT_SELECTION_CHANGED` | hasSelection | ✅ | ✅ |  |
+| `HOUSING_FIXTURE_UNLOCKED` | fixtureID | ✅ | ✅ | unique |
+| `HOUSING_SET_EXTERIOR_HOUSE_SIZE_RESPONSE` | result | ✅ | ✅ |  |
+| `HOUSING_SET_EXTERIOR_HOUSE_TYPE_RESPONSE` | result | ✅ | ✅ |  |
+| `HOUSING_SET_FIXTURE_RESPONSE` | result | ✅ | ✅ |  |
 

@@ -1,26 +1,28 @@
 # QuestSession (`C_QuestSession`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_QuestSession.CanStart()` | allowed |  |
-| `C_QuestSession.CanStop()` | allowed |  |
-| `C_QuestSession.Exists()` | exists |  |
-| `C_QuestSession.GetAvailableSessionCommand()` | command |  |
-| `C_QuestSession.GetPendingCommand()` | command |  |
-| `C_QuestSession.GetProposedMaxLevelForSession()` | proposedMaxLevel |  |
-| `C_QuestSession.GetSessionBeginDetails()` | details |  |
-| `C_QuestSession.GetSuperTrackedQuest()` | questID |  |
-| `C_QuestSession.HasJoined()` | hasJoined |  |
-| `C_QuestSession.HasPendingCommand()` | hasPendingCommand |  |
-| `C_QuestSession.RequestSessionStart()` |  |  |
-| `C_QuestSession.RequestSessionStop()` |  |  |
-| `C_QuestSession.SendSessionBeginResponse(beginSession)` |  |  |
-| `C_QuestSession.SetQuestIsSuperTracked(questID, superTrack)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_QuestSession.CanStart()` | allowed | ✅ | ✅ |  |
+| `C_QuestSession.CanStop()` | allowed | ✅ | ✅ |  |
+| `C_QuestSession.Exists()` | exists | ✅ | ✅ |  |
+| `C_QuestSession.GetAvailableSessionCommand()` | command | ✅ | ✅ |  |
+| `C_QuestSession.GetPendingCommand()` | command | ✅ | ✅ |  |
+| `C_QuestSession.GetProposedMaxLevelForSession()` | proposedMaxLevel | ✅ | ✅ |  |
+| `C_QuestSession.GetSessionBeginDetails()` | details | ✅ | ✅ |  |
+| `C_QuestSession.GetSuperTrackedQuest()` | questID | ✅ | ✅ |  |
+| `C_QuestSession.HasJoined()` | hasJoined | ✅ | ✅ |  |
+| `C_QuestSession.HasPendingCommand()` | hasPendingCommand | ✅ | ✅ |  |
+| `C_QuestSession.RequestSessionStart()` |  | ✅ | ✅ |  |
+| `C_QuestSession.RequestSessionStop()` |  | ✅ | ✅ |  |
+| `C_QuestSession.SendSessionBeginResponse(beginSession)` |  | ✅ | ✅ |  |
+| `C_QuestSession.SetQuestIsSuperTracked(questID, superTrack)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -98,16 +100,16 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `QUEST_SESSION_CREATED` |  | unique |
-| `QUEST_SESSION_DESTROYED` |  | unique |
-| `QUEST_SESSION_ENABLED_STATE_CHANGED` | enabled |  |
-| `QUEST_SESSION_JOINED` |  | unique |
-| `QUEST_SESSION_LEFT` |  | unique |
-| `QUEST_SESSION_MEMBER_CONFIRM` |  |  |
-| `QUEST_SESSION_MEMBER_START_RESPONSE` | guid, response |  |
-| `QUEST_SESSION_NOTIFICATION` | result, guid |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `QUEST_SESSION_CREATED` |  | ✅ | ✅ | unique |
+| `QUEST_SESSION_DESTROYED` |  | ✅ | ✅ | unique |
+| `QUEST_SESSION_ENABLED_STATE_CHANGED` | enabled | ✅ | ✅ |  |
+| `QUEST_SESSION_JOINED` |  | ✅ | ✅ | unique |
+| `QUEST_SESSION_LEFT` |  | ✅ | ✅ | unique |
+| `QUEST_SESSION_MEMBER_CONFIRM` |  | ✅ | ✅ |  |
+| `QUEST_SESSION_MEMBER_START_RESPONSE` | guid, response | ✅ | ✅ |  |
+| `QUEST_SESSION_NOTIFICATION` | result, guid | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

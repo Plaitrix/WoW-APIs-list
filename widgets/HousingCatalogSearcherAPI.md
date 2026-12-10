@@ -1,58 +1,60 @@
 # HousingCatalogSearcherAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `GetAllSearchItems()` | matchingEntryVariantIDs |  |
-| `GetCatalogSearchResults()` | matchingEntryVariantIDs |  |
-| `GetEditorModeContext()` | editorModeContext |  |
-| `GetFilterTagStatus(groupID, tagID)` | active |  |
-| `GetFilteredCategoryID()` | categoryID |  |
-| `GetFilteredSubcategoryID()` | subcategoryID |  |
-| `GetNumSearchItems()` | numSearchItems |  |
-| `GetSearchCount()` | searchCount |  |
-| `GetSearchText()` | searchText |  |
-| `GetSortType()` | sortType |  |
-| `IsAllowedIndoorsActive()` | isActive |  |
-| `IsAllowedOutdoorsActive()` | isActive |  |
-| `IsBaseVariantOnlyActive()` | isActive |  |
-| `IsCollectedActive()` | isActive |  |
-| `IsCustomizableOnlyActive()` | isActive |  |
-| `IsFirstAcquisitionBonusOnlyActive()` | isActive |  |
-| `IsSearchInProgress()` | isSearchInProgress |  |
-| `IsStoredOnlyActive()` | isActive |  |
-| `IsUncollectedActive()` | isActive |  |
-| `RunSearch()` |  |  |
-| `SetAllInFilterTagGroup(groupID, active)` |  |  |
-| `SetAllowedIndoors(isActive)` |  |  |
-| `SetAllowedOutdoors(isActive)` |  |  |
-| `SetAutoUpdateOnParamChanges(autoUpdateActive)` |  |  |
-| `SetBaseVariantOnly(isActive)` |  |  |
-| `SetCollected(isActive)` |  |  |
-| `SetCustomizableOnly(isActive)` |  |  |
-| `SetEditorModeContext([editorModeContext])` |  |  |
-| `SetFilterTagStatus(groupID, tagID, active)` |  |  |
-| `SetFilteredCategoryID([categoryID])` |  |  |
-| `SetFilteredSubcategoryID([subcategoryID])` |  |  |
-| `SetFirstAcquisitionBonusOnly(isActive)` |  |  |
-| `SetResultsUpdatedCallback(callback)` |  |  |
-| `SetSearchText([searchText])` |  |  |
-| `SetSortType(sortType)` |  |  |
-| `SetStoredOnly(isActive)` |  |  |
-| `SetUncollected(isActive)` |  |  |
-| `ToggleAllowedIndoors()` |  |  |
-| `ToggleAllowedOutdoors()` |  |  |
-| `ToggleBaseVariantOnly()` |  |  |
-| `ToggleCollected()` |  |  |
-| `ToggleCustomizableOnly()` |  |  |
-| `ToggleFilterTag(groupID, tagID)` |  |  |
-| `ToggleFirstAcquisitionBonusOnly()` |  |  |
-| `ToggleStoredOnly()` |  |  |
-| `ToggleUncollected()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `GetAllSearchItems()` | matchingEntryVariantIDs | ✅ | ✅ |  |
+| `GetCatalogSearchResults()` | matchingEntryVariantIDs | ✅ | ✅ |  |
+| `GetEditorModeContext()` | editorModeContext | ✅ | ✅ |  |
+| `GetFilterTagStatus(groupID, tagID)` | active | ✅ | ✅ |  |
+| `GetFilteredCategoryID()` | categoryID | ✅ | ✅ |  |
+| `GetFilteredSubcategoryID()` | subcategoryID | ✅ | ✅ |  |
+| `GetNumSearchItems()` | numSearchItems | ✅ | ✅ |  |
+| `GetSearchCount()` | searchCount | ✅ | ✅ |  |
+| `GetSearchText()` | searchText | ✅ | ✅ |  |
+| `GetSortType()` | sortType | ✅ | ✅ |  |
+| `IsAllowedIndoorsActive()` | isActive | ✅ | ✅ |  |
+| `IsAllowedOutdoorsActive()` | isActive | ✅ | ✅ |  |
+| `IsBaseVariantOnlyActive()` | isActive | ✅ | ✅ |  |
+| `IsCollectedActive()` | isActive | ✅ | ✅ |  |
+| `IsCustomizableOnlyActive()` | isActive | ✅ | ✅ |  |
+| `IsFirstAcquisitionBonusOnlyActive()` | isActive | ✅ | ✅ |  |
+| `IsSearchInProgress()` | isSearchInProgress | ✅ | ✅ |  |
+| `IsStoredOnlyActive()` | isActive | ✅ | ✅ |  |
+| `IsUncollectedActive()` | isActive | ✅ | ✅ |  |
+| `RunSearch()` |  | ✅ | ✅ |  |
+| `SetAllInFilterTagGroup(groupID, active)` |  | ✅ | ✅ |  |
+| `SetAllowedIndoors(isActive)` |  | ✅ | ✅ |  |
+| `SetAllowedOutdoors(isActive)` |  | ✅ | ✅ |  |
+| `SetAutoUpdateOnParamChanges(autoUpdateActive)` |  | ✅ | ✅ |  |
+| `SetBaseVariantOnly(isActive)` |  | ✅ | ✅ |  |
+| `SetCollected(isActive)` |  | ✅ | ✅ |  |
+| `SetCustomizableOnly(isActive)` |  | ✅ | ✅ |  |
+| `SetEditorModeContext([editorModeContext])` |  | ✅ | ✅ |  |
+| `SetFilterTagStatus(groupID, tagID, active)` |  | ✅ | ✅ |  |
+| `SetFilteredCategoryID([categoryID])` |  | ✅ | ✅ |  |
+| `SetFilteredSubcategoryID([subcategoryID])` |  | ✅ | ✅ |  |
+| `SetFirstAcquisitionBonusOnly(isActive)` |  | ✅ | ✅ |  |
+| `SetResultsUpdatedCallback(callback)` |  | ✅ | ✅ |  |
+| `SetSearchText([searchText])` |  | ✅ | ✅ |  |
+| `SetSortType(sortType)` |  | ✅ | ✅ |  |
+| `SetStoredOnly(isActive)` |  | ✅ | ✅ |  |
+| `SetUncollected(isActive)` |  | ✅ | ✅ |  |
+| `ToggleAllowedIndoors()` |  | ✅ | ✅ |  |
+| `ToggleAllowedOutdoors()` |  | ✅ | ✅ |  |
+| `ToggleBaseVariantOnly()` |  | ✅ | ✅ |  |
+| `ToggleCollected()` |  | ✅ | ✅ |  |
+| `ToggleCustomizableOnly()` |  | ✅ | ✅ |  |
+| `ToggleFilterTag(groupID, tagID)` |  | ✅ | ✅ |  |
+| `ToggleFirstAcquisitionBonusOnly()` |  | ✅ | ✅ |  |
+| `ToggleStoredOnly()` |  | ✅ | ✅ |  |
+| `ToggleUncollected()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

@@ -1,47 +1,49 @@
 # UnitHealPredictionCalculatorAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `EvaluateCurrentHealthPercent(curve)` | result |  |
-| `EvaluateMissingHealthPercent(curve)` | result |  |
-| `GetCurrentHealth()` | currentHealth |  |
-| `GetCurrentHealthPercent()` | currentHealthPercent |  |
-| `GetDamageAbsorbClampMode()` | damageAbsorbClampMode | never secret |
-| `GetDamageAbsorbs()` | amount, clamped |  |
-| `GetHealAbsorbClampMode()` | healAbsorbClampMode | never secret |
-| `GetHealAbsorbMode()` | healAbsorbMode | never secret |
-| `GetHealAbsorbs()` | amount, clamped |  |
-| `GetIncomingHealClampMode()` | incomingHealClampMode | never secret |
-| `GetIncomingHealOverflowPercent()` | incomingHealOverflowPercent | never secret |
-| `GetIncomingHeals()` | amount, amountFromHealer, amountFromOthers, clamped |  |
-| `GetMaximumDamageAbsorbs()` | maximumDamageAbsorbs |  |
-| `GetMaximumHealAbsorbs()` | maximumHealAbsorbs |  |
-| `GetMaximumHealth()` | maximumHealth |  |
-| `GetMaximumHealthMode()` | maximumHealthMode | never secret |
-| `GetMaximumIncomingHeals()` | maximumIncomingHeals |  |
-| `GetMissingHealth()` | missingHealth |  |
-| `GetMissingHealthPercent()` | missingHealthPercent |  |
-| `GetPredictedValues()` | predictedValues |  |
-| `GetTotalDamageAbsorbs()` | totalDamageAbsorbs |  |
-| `GetTotalHealAbsorbs()` | totalHealAbsorbs |  |
-| `GetTotalIncomingHeals()` | totalIncomingHeals |  |
-| `GetTotalIncomingHealsFromHealer()` | totalIncomingHealsFromHealer |  |
-| `HasSecretValues()` | hasSecretValues | never secret |
-| `Reset()` |  |  |
-| `ResetPredictedValues()` |  |  |
-| `SetDamageAbsorbClampMode(damageAbsorbClampMode)` |  | no secret args |
-| `SetHealAbsorbClampMode(healAbsorbClampMode)` |  | no secret args |
-| `SetHealAbsorbMode(healAbsorbMode)` |  | no secret args |
-| `SetIncomingHealClampMode(incomingHealClampMode)` |  | no secret args |
-| `SetIncomingHealOverflowPercent(incomingHealOverflowPercent)` |  | no secret args |
-| `SetMaximumHealthMode(maximumHealthMode)` |  | no secret args |
-| `SetPredictedValues(predictedValues)` |  |  |
-| `SetToDefaults()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `EvaluateCurrentHealthPercent(curve)` | result | ✅ | ✅ |  |
+| `EvaluateMissingHealthPercent(curve)` | result | ✅ | ✅ |  |
+| `GetCurrentHealth()` | currentHealth | ✅ | ✅ |  |
+| `GetCurrentHealthPercent()` | currentHealthPercent | ✅ | ✅ |  |
+| `GetDamageAbsorbClampMode()` | damageAbsorbClampMode | ✅ | ✅ | never secret |
+| `GetDamageAbsorbs()` | amount, clamped | ✅ | ✅ |  |
+| `GetHealAbsorbClampMode()` | healAbsorbClampMode | ✅ | ✅ | never secret |
+| `GetHealAbsorbMode()` | healAbsorbMode | ✅ | ✅ | never secret |
+| `GetHealAbsorbs()` | amount, clamped | ✅ | ✅ |  |
+| `GetIncomingHealClampMode()` | incomingHealClampMode | ✅ | ✅ | never secret |
+| `GetIncomingHealOverflowPercent()` | incomingHealOverflowPercent | ✅ | ✅ | never secret |
+| `GetIncomingHeals()` | amount, amountFromHealer, amountFromOthers, clamped | ✅ | ✅ |  |
+| `GetMaximumDamageAbsorbs()` | maximumDamageAbsorbs | ✅ | ✅ |  |
+| `GetMaximumHealAbsorbs()` | maximumHealAbsorbs | ✅ | ✅ |  |
+| `GetMaximumHealth()` | maximumHealth | ✅ | ✅ |  |
+| `GetMaximumHealthMode()` | maximumHealthMode | ✅ | ✅ | never secret |
+| `GetMaximumIncomingHeals()` | maximumIncomingHeals | ✅ | ✅ |  |
+| `GetMissingHealth()` | missingHealth | ✅ | ✅ |  |
+| `GetMissingHealthPercent()` | missingHealthPercent | ✅ | ✅ |  |
+| `GetPredictedValues()` | predictedValues | ✅ | ✅ |  |
+| `GetTotalDamageAbsorbs()` | totalDamageAbsorbs | ✅ | ✅ |  |
+| `GetTotalHealAbsorbs()` | totalHealAbsorbs | ✅ | ✅ |  |
+| `GetTotalIncomingHeals()` | totalIncomingHeals | ✅ | ✅ |  |
+| `GetTotalIncomingHealsFromHealer()` | totalIncomingHealsFromHealer | ✅ | ✅ |  |
+| `HasSecretValues()` | hasSecretValues | ✅ | ✅ | never secret |
+| `Reset()` |  | ✅ | ✅ |  |
+| `ResetPredictedValues()` |  | ✅ | ✅ |  |
+| `SetDamageAbsorbClampMode(damageAbsorbClampMode)` |  | ✅ | ✅ | no secret args |
+| `SetHealAbsorbClampMode(healAbsorbClampMode)` |  | ✅ | ✅ | no secret args |
+| `SetHealAbsorbMode(healAbsorbMode)` |  | ✅ | ✅ | no secret args |
+| `SetIncomingHealClampMode(incomingHealClampMode)` |  | ✅ | ✅ | no secret args |
+| `SetIncomingHealOverflowPercent(incomingHealOverflowPercent)` |  | ✅ | ✅ | no secret args |
+| `SetMaximumHealthMode(maximumHealthMode)` |  | ✅ | ✅ | no secret args |
+| `SetPredictedValues(predictedValues)` |  | ✅ | ✅ |  |
+| `SetToDefaults()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

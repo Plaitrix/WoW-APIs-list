@@ -1,33 +1,35 @@
 # MythicPlusInfo (`C_MythicPlus`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_MythicPlus.GetCurrentAffixes()` | affixIDs |  |
-| `C_MythicPlus.GetCurrentSeason()` | seasonID |  |
-| `C_MythicPlus.GetCurrentSeasonValues()` | displaySeasonID, milestoneSeasonID, rewardSeasonID |  |
-| `C_MythicPlus.GetCurrentUIDisplaySeason()` | seasonID |  |
-| `C_MythicPlus.GetEndOfRunGearSequenceLevel(keystoneLevel)` | sequenceLevel |  |
-| `C_MythicPlus.GetLastWeeklyBestInformation()` | challengeMapId, level |  |
-| `C_MythicPlus.GetOwnedKeystoneChallengeMapID()` | challengeMapID |  |
-| `C_MythicPlus.GetOwnedKeystoneLevel()` | keyStoneLevel |  |
-| `C_MythicPlus.GetOwnedKeystoneMapID()` | mapID |  |
-| `C_MythicPlus.GetRewardLevelForDifficultyLevel(difficultyLevel)` | weeklyRewardLevel, endOfRunRewardLevel |  |
-| `C_MythicPlus.GetRewardLevelFromKeystoneLevel(keystoneLevel)` | rewardLevel |  |
-| `C_MythicPlus.GetRunHistory(includePreviousWeeks, includeIncompleteRuns, currentSeasonOnly)` | runs |  |
-| `C_MythicPlus.GetSeasonBestAffixScoreInfoForMap(mapChallengeModeID)` | affixScores, bestOverAllScore |  |
-| `C_MythicPlus.GetSeasonBestForMap(mapChallengeModeID)` | intimeInfo, overtimeInfo |  |
-| `C_MythicPlus.GetSeasonBestMythicRatingFromThisExpansion()` | bestSeasonScore, bestSeason |  |
-| `C_MythicPlus.GetWeeklyBestForMap(mapChallengeModeID)` | durationSec, level, completionDate, affixIDs, members, dungeonScore |  |
-| `C_MythicPlus.GetWeeklyChestRewardLevel()` | currentWeekBestLevel, weeklyRewardLevel, nextDifficultyWeeklyRewardLevel, nextBestLevel |  |
-| `C_MythicPlus.IsMythicPlusActive()` | isMythicPlusActive |  |
-| `C_MythicPlus.RequestCurrentAffixes()` |  |  |
-| `C_MythicPlus.RequestMapInfo()` |  |  |
-| `C_MythicPlus.RequestRewards()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_MythicPlus.GetCurrentAffixes()` | affixIDs | ✅ | ✅ |  |
+| `C_MythicPlus.GetCurrentSeason()` | seasonID | ✅ | ✅ |  |
+| `C_MythicPlus.GetCurrentSeasonValues()` | displaySeasonID, milestoneSeasonID, rewardSeasonID | ✅ | ✅ |  |
+| `C_MythicPlus.GetCurrentUIDisplaySeason()` | seasonID | ✅ | ✅ |  |
+| `C_MythicPlus.GetEndOfRunGearSequenceLevel(keystoneLevel)` | sequenceLevel | ✅ | ✅ |  |
+| `C_MythicPlus.GetLastWeeklyBestInformation()` | challengeMapId, level | ✅ | ✅ |  |
+| `C_MythicPlus.GetOwnedKeystoneChallengeMapID()` | challengeMapID | ✅ | ✅ |  |
+| `C_MythicPlus.GetOwnedKeystoneLevel()` | keyStoneLevel | ✅ | ✅ |  |
+| `C_MythicPlus.GetOwnedKeystoneMapID()` | mapID | ✅ | ✅ |  |
+| `C_MythicPlus.GetRewardLevelForDifficultyLevel(difficultyLevel)` | weeklyRewardLevel, endOfRunRewardLevel | ✅ | ✅ |  |
+| `C_MythicPlus.GetRewardLevelFromKeystoneLevel(keystoneLevel)` | rewardLevel | ✅ | ✅ |  |
+| `C_MythicPlus.GetRunHistory(includePreviousWeeks, includeIncompleteRuns, currentSeasonOnly)` | runs | ✅ | ✅ |  |
+| `C_MythicPlus.GetSeasonBestAffixScoreInfoForMap(mapChallengeModeID)` | affixScores, bestOverAllScore | ✅ | ✅ |  |
+| `C_MythicPlus.GetSeasonBestForMap(mapChallengeModeID)` | intimeInfo, overtimeInfo | ✅ | ✅ |  |
+| `C_MythicPlus.GetSeasonBestMythicRatingFromThisExpansion()` | bestSeasonScore, bestSeason | ✅ | ✅ |  |
+| `C_MythicPlus.GetWeeklyBestForMap(mapChallengeModeID)` | durationSec, level, completionDate, affixIDs, members, dungeonScore | ✅ | ✅ |  |
+| `C_MythicPlus.GetWeeklyChestRewardLevel()` | currentWeekBestLevel, weeklyRewardLevel, nextDifficultyWeeklyRewardLevel, nextBestLevel | ✅ | ✅ |  |
+| `C_MythicPlus.IsMythicPlusActive()` | isMythicPlusActive | ✅ | ✅ |  |
+| `C_MythicPlus.RequestCurrentAffixes()` |  | ✅ | ✅ |  |
+| `C_MythicPlus.RequestMapInfo()` |  | ✅ | ✅ |  |
+| `C_MythicPlus.RequestRewards()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -146,10 +148,10 @@ C_MythicPlus.RequestRewards()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `MYTHIC_PLUS_CURRENT_AFFIX_UPDATE` |  |  |
-| `MYTHIC_PLUS_NEW_WEEKLY_RECORD` | mapChallengeModeID, completionMilliseconds, level |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `MYTHIC_PLUS_CURRENT_AFFIX_UPDATE` |  | ✅ | ✅ |  |
+| `MYTHIC_PLUS_NEW_WEEKLY_RECORD` | mapChallengeModeID, completionMilliseconds, level | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

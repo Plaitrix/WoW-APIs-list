@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Markdown reference from Blizzard_APIDocumentationGenerated.
+"""Build the Markdown reference from two clients' API docs (Retail and Forever).
 
 Usage:
   python tools/build.py <path-to-Blizzard_APIDocumentationGenerated> [--label "Retail 12.1.7 (71401)"]
@@ -141,18 +141,20 @@ def flags(fn):
             out.append(lbl if v is True else f"{lbl}: {v if not isinstance(v, list) else ', '.join(map(str, v))}")
     return out
 
-def forever_status(name, fs):
-    if name in fs["seen"]: return "yes"
-    if name in fs.get("absent", []): return "no"
-    lo, hi = fs["covered_range"]
-    if lo <= name <= hi: return "not seen"
-    return "unverified"
-
 FS = {}
-BADGE = {"yes": "✅ yes", "no": "❌ no", "not seen": "⚠️ not seen", "unverified": "❔ unverified"}
+YES, NO, DIFF = "✅", "❌", "⚠️"
 
 def esc(s):
     return str(s).replace("|", "\\|").replace("\n", " ")
+
+def sig(fn):
+    part = lambda xs: [(x.get("Name"), x.get("Type"), x.get("InnerType"), bool(x.get("Nilable"))) for x in xs or []]
+    return part(fn.get("Arguments")), part(fn.get("Returns"))
+
+def sig_text(prefix, f):
+    a = ", ".join(f"{x['Name']}: {type_str(x)}" for x in (f.get("Arguments") or []))
+    r = ", ".join(f"{x['Name']}: {type_str(x)}" for x in (f.get("Returns") or []))
+    return f"{prefix}{f['Name']}({a})" + (f" -> {r}" if r else "")
 
 def render_fields(lines, fields):
     lines.append("| Field | Type | Notes |")
@@ -164,141 +166,202 @@ def render_fields(lines, fields):
         if f.get("Documentation"): note.append(" ".join(f["Documentation"]))
         lines.append(f"| `{f['Name']}` | {esc(type_str(f))} | {esc('; '.join(map(str, note)))} |")
 
-def render_system(t, label, fs_status, kind, full=None):
+def merge(rt, ft, src):
+    """Items of one kind from both clients: list of (name, retail_item, forever_item)."""
+    r = {x["Name"]: x for x in (rt or {}).get(src) or []}
+    f = {x["Name"]: x for x in (ft or {}).get(src) or []}
+    return [(n, r.get(n), f.get(n)) for n in sorted(set(r) | set(f))]
+
+def item_status(r, f, compare=None):
+    """Returns (retail mark, forever mark)."""
+    if r and f:
+        return YES, (DIFF + " differs" if compare and compare(r) != compare(f) else YES)
+    return (YES if r else NO), (YES if f else NO)
+
+def system_status(rt, ft):
+    if not ft: return NO + " missing"
+    if not rt: return YES + " Forever only"
+    for src, cmp in (("Functions", sig), ("Events", lambda e: [p["Name"] for p in e.get("Payload") or []]), ("Tables", None)):
+        for n, r, f in merge(rt, ft, src):
+            if not (r and f) or (cmp and cmp(r) != cmp(f)): return DIFF + " differs"
+    return YES + " same"
+
+def render_system(rt, ft, labels):
+    t = rt or ft
     ns = t.get("Namespace")
     prefix = (ns + ".") if ns else ""
     L = [f"# {t['Name']}" + (f" (`{ns}`)" if ns else " (global functions)" if t.get("Functions") else ""), ""]
-    L.append(f"- **Retail:** ✅ in {label}")
-    L.append(f"- **Forever:** {BADGE[fs_status]}" + (" (system listed by `/api` in Forever)" if fs_status == "yes" and not full else ""))
-    if full:
-        L.append(f"- **Forever full check ({full['date']}):** {full['functions']} functions, {full['events']} events" + (f", {full['tables']} tables" if full.get('tables') else "") + f". {full['result']}")
+    L.append(f"- **Retail** ({labels['retail']}): " + ("✅ yes" if rt else "❌ not in Retail"))
+    L.append(f"- **Forever** ({labels['forever']}): " + {"✅ same": "✅ yes, identical to Retail", "❌ missing": "❌ not in Forever",
+              "✅ Forever only": "✅ yes (Forever only)", "⚠️ differs": "⚠️ yes, but differs from Retail (see marks below)"}[system_status(rt, ft)])
     if t.get("Environment") and t["Environment"] != "All": L.append(f"- **Environment:** {t['Environment']}")
-    L.append("")
-    fns = t.get("Functions") or []
-    evs = t.get("Events") or []
-    tabs = t.get("Tables") or []
+    L += ["", "Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.", ""]
+    fns = merge(rt, ft, "Functions")
     if fns:
-        L += ["## Functions", "", "| Function | Returns | Flags |", "|---|---|---|"]
-        for f in sorted(fns, key=lambda x: x["Name"]):
-            call = f"{prefix}{f['Name']}({args_str(f.get('Arguments'))})"
-            rets = ", ".join(r["Name"] for r in (f.get("Returns") or []))
-            L.append(f"| `{call}` | {esc(rets)} | {esc(', '.join(flags(f)))} |")
-        L.append("")
-        L += ["### Signatures", ""]
-        for f in sorted(fns, key=lambda x: x["Name"]):
-            L.append(f"#### {prefix}{f['Name']}")
-            if f.get("Documentation"): L.append("> " + " ".join(f["Documentation"]))
-            L.append("```lua")
-            a = ", ".join(f"{x['Name']}: {type_str(x)}" for x in (f.get("Arguments") or []))
-            r = ", ".join(f"{x['Name']}: {type_str(x)}" for x in (f.get("Returns") or []))
-            L.append(f"{prefix}{f['Name']}({a})" + (f" -> {r}" if r else ""))
-            L.append("```")
-            fl = flags(f)
-            if f.get("SecretArguments") == "AllowedWhenUntainted": fl.append("secret args only when untainted")
+        L += ["## Functions", "", "| Function | Returns | Retail | Forever | Flags |", "|---|---|---|---|---|"]
+        for n, r, f in fns:
+            x = r or f
+            rm, fm = item_status(r, f, sig)
+            call = f"{prefix}{n}({args_str(x.get('Arguments'))})"
+            rets = ", ".join(y["Name"] for y in (x.get("Returns") or []))
+            L.append(f"| `{call}` | {esc(rets)} | {rm} | {fm} | {esc(', '.join(flags(x)))} |")
+        L += ["", "### Signatures", ""]
+        for n, r, f in fns:
+            x = r or f
+            L.append(f"#### {prefix}{n}")
+            if x.get("Documentation"): L.append("> " + " ".join(x["Documentation"]))
+            L += ["```lua", sig_text(prefix, x), "```"]
+            if r and f and sig(r) != sig(f):
+                L += ["Forever signature differs:", "```lua", sig_text(prefix, f), "```"]
+            elif not f: L.append("Not in Forever.")
+            elif not r: L.append("Forever only (not in Retail).")
+            fl = flags(x)
+            if x.get("SecretArguments") == "AllowedWhenUntainted": fl.append("secret args only when untainted")
             if fl: L.append("Flags: " + ", ".join(fl))
             L.append("")
+    evs = merge(rt, ft, "Events")
     if evs:
-        L += ["## Events", "", "| Event | Payload | Notes |", "|---|---|---|"]
-        for e in sorted(evs, key=lambda x: x["LiteralName"]):
+        L += ["## Events", "", "| Event | Payload | Retail | Forever | Notes |", "|---|---|---|---|---|"]
+        for n, r, f in sorted(evs, key=lambda e: (e[1] or e[2])["LiteralName"]):
+            e = r or f
+            rm, fm = item_status(r, f, lambda v: [p["Name"] for p in v.get("Payload") or []])
             pl = ", ".join(p["Name"] + (" (never secret)" if p.get("NeverSecret") else "") for p in (e.get("Payload") or []))
+            if r and f and fm != YES:
+                pl += " · Forever: " + ", ".join(p["Name"] for p in (f.get("Payload") or []))
             note = []
             if e.get("SecretInChatMessagingLockdown"): note.append("secret in chat lockdown")
             if e.get("HasRestrictions"): note.append("restricted")
             if e.get("UniqueEvent"): note.append("unique")
             if e.get("CallbackEvent"): note.append("callback")
-            L.append(f"| `{e['LiteralName']}` | {esc(pl)} | {esc(', '.join(note))} |")
+            L.append(f"| `{e['LiteralName']}` | {esc(pl)} | {rm} | {fm} | {esc(', '.join(note))} |")
         L.append("")
+    tabs = merge(rt, ft, "Tables")
     if tabs:
         L += ["## Tables (enums and structures)", ""]
-        for tb in sorted(tabs, key=lambda x: x["Name"]):
-            L.append(f"### {tb['Name']} ({tb.get('Type')})")
+        for n, r, f in tabs:
+            tb = r or f
+            rm, fm = item_status(r, f)
+            L.append(f"### {n} ({tb.get('Type')})")
+            if rm != YES or fm != YES: L.append(f"Retail {rm} · Forever {fm}")
             fields = tb.get("Fields") or tb.get("Values") or []
             if fields: render_fields(L, fields)
             L.append("")
     return "\n".join(L) + "\n"
 
-def write_essentials(all_fns, all_evs, label):
+def write_essentials(lookup, labels):
     path = os.path.join(ROOT, "data", "essentials.json")
     if not os.path.exists(path): return
     groups = json.load(open(path, encoding="utf-8"))
-    lookup = {n: (s, p, st, "function") for n, s, p, st in all_fns}
-    lookup.update({n: (s, p, st, "event") for n, s, p, st in all_evs})
     L = ["# Tracker essentials", "",
-         "The APIs a loot, gold and farming tracker actually needs, grouped by feature. A good starting point for any tracker addon.",
-         f"Links go to the full system page ({label}).", "",
+         "The APIs a loot, gold and farming tracker actually needs, grouped by feature. A good starting point for any tracker addon.", "",
          "📜 = not in Blizzard's generated docs (an older global). Its signature is in [LEGACY_GLOBALS.md](LEGACY_GLOBALS.md).", ""]
     for group, items in groups.items():
         if group.startswith("_"): continue
-        L += [f"## {group}", "", "| API | Kind | System | Forever |", "|---|---|---|---|"]
+        L += [f"## {group}", "", "| API | Kind | System | Retail | Forever |", "|---|---|---|---|---|"]
         for n in items:
             if n in lookup:
-                s, p, st, kind = lookup[n]
-                L.append(f"| `{n}` | {kind} | [{s}]({p}) | {BADGE[st]} |")
+                kind, sname, p, rm, fm = lookup[n]
+                L.append(f"| `{n}` | {kind} | [{sname}]({p}) | {rm} | {fm} |")
             else:
                 kind = "event" if n.isupper() else "function"
                 ok = n in FS.get("function_level_verified", {})
-                L.append(f"| `{n}` | {kind} | 📜 [legacy global](LEGACY_GLOBALS.md#{n.lower()}) | {'✅ yes' if ok else '❔ unverified'} |")
+                L.append(f"| `{n}` | {kind} | 📜 [legacy global](LEGACY_GLOBALS.md#{n.lower()}) | ❔ | {'✅' if ok else '❔'} |")
         L.append("")
     open(os.path.join(ROOT, "ESSENTIALS.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
+def load_any(src):
+    if os.path.isfile(src):
+        docs, m = load_savedvars(src)
+        return docs, f"{m.get('version')}, build {m.get('build')}, interface {m.get('interface')}"
+    return load_docs(src), None
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("src")
-    ap.add_argument("--label", default="Retail")
+    ap.add_argument("--retail", required=True, help="Blizzard_APIDocumentationGenerated folder or an APIDump.lua")
+    ap.add_argument("--forever", required=True, help="APIDump.lua SavedVariables from WoW Forever")
+    ap.add_argument("--retail-label", default=None)
     a = ap.parse_args()
-    docs = load_docs(a.src)
-    if os.path.isfile(a.src) and a.label == "Retail":
-        m = load_savedvars(a.src)[1]
-        a.label = f"client {m.get('version')} (build {m.get('build')}, interface {m.get('interface')})"
-    with open(os.path.join(ROOT, "data", "forever-status.json"), encoding="utf-8") as f:
-        fs = json.load(f)
-    FS.update(fs)
+    rdocs, rlabel = load_any(a.retail)
+    fdocs, flabel = load_any(a.forever)
+    labels = {"retail": a.retail_label or rlabel or "Retail", "forever": flabel or "Forever"}
+    p = os.path.join(ROOT, "data", "forever-status.json")
+    if os.path.exists(p): FS.update(json.load(open(p, encoding="utf-8")))
     for d in ("systems", "widgets"):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
         os.makedirs(os.path.join(ROOT, d))
-    systems = [t for t in docs if t.get("Type") == "System"]
-    widgets = [t for t in docs if t.get("Type") == "ScriptObject"]
-    idx_rows, all_fns, all_evs = [], [], []
-    names = [t["Name"] for t in systems + widgets]
-    for t in sorted(systems + widgets, key=lambda x: (x["Name"].lower(), x.get("Namespace") or "")):
+    key = lambda t: (t["Name"], t.get("Namespace") or "")
+    keep = lambda docs: {key(t): t for t in docs if t.get("Type") in ("System", "ScriptObject")}
+    R, F = keep(rdocs), keep(fdocs)
+    keys = sorted(set(R) | set(F), key=lambda k: (k[0].lower(), k[1]))
+    names = [k[0] for k in keys]
+    idx_rows, wid_rows, fn_rows, ev_rows, lookup = [], [], [], [], {}
+    counts = {}
+    for k in keys:
+        rt, ft = R.get(k), F.get(k)
+        t = rt or ft
         kind = "widgets" if t["Type"] == "ScriptObject" else "systems"
-        st = forever_status(t["Name"], fs)
-        fname = slug(t["Name"]) if names.count(t["Name"]) == 1 else f"{slug(t['Name'])}-{slug(t.get('Namespace') or 'global')}"
+        fname = slug(k[0]) if names.count(k[0]) == 1 else f"{slug(k[0])}-{slug(k[1] or 'global')}"
         path = f"{kind}/{fname}.md"
-        with open(os.path.join(ROOT, path), "w", encoding="utf-8") as f:
-            f.write(render_system(t, a.label, st, kind, fs.get("systems_checked_in_full", {}).get(t["Name"])))
-        nf, ne = len(t.get("Functions") or []), len(t.get("Events") or [])
-        if kind == "systems":
-            full = fs.get("systems_checked_in_full", {}).get(t["Name"])
-            mark = BADGE[st] + ((" (full list checked)" if full["result"].startswith("Identical") else " (full list checked, differs)") if full else "")
-            idx_rows.append(f"| [{t['Name']}]({path}) | {('`'+t['Namespace']+'`') if t.get('Namespace') else '_global_'} | {nf} | {ne} | {mark} |")
+        with open(os.path.join(ROOT, path), "w", encoding="utf-8") as fh:
+            fh.write(render_system(rt, ft, labels))
+        st = system_status(rt, ft)
+        counts[st] = counts.get(st, 0) + (kind == "systems")
         ns = t.get("Namespace")
-        for fn in t.get("Functions") or []:
-            all_fns.append((f"{ns+'.' if ns else ''}{fn['Name']}", t["Name"], path, st))
-        for ev in t.get("Events") or []:
-            all_evs.append((ev["LiteralName"], t["Name"], path, st))
-    known = {t["Name"] for t in docs}
-    forever_only = sorted(n for n in fs["seen"] if n not in known)
-    stats = {k: sum(1 for r in idx_rows if BADGE[k] in r) for k in BADGE}
-    L = ["# System index", "",
-         f"Source: Blizzard's generated API docs, {a.label}. Forever status comes from `/api` lists checked in game ({fs['client']}).", "",
-         "Legend: ✅ yes = listed by `/api` in Forever. ❌ no = confirmed missing. ⚠️ not seen = inside the range checked in game but not listed, so probably missing. ❔ unverified = not checked yet.", "",
-         f"Forever: {stats['yes']} confirmed, {stats['not seen']} not seen, {stats['no']} missing, {stats['unverified']} unverified.", "",
-         "Widget (frame/region) APIs are in [widgets/](widgets/).", "",
-         "| System | Namespace | Functions | Events | Forever |", "|---|---|---|---|---|"] + idx_rows
-    if forever_only:
-        L += ["", "## Listed in Forever but not in the Retail docs", ""] + [f"- {n}" for n in forever_only]
+        nf = len(merge(rt, ft, "Functions")); ne = len(merge(rt, ft, "Events"))
+        row = f"| [{k[0]}]({path}) | {('`' + ns + '`') if ns else '_global_'} | {nf} | {ne} | {YES if rt else NO} | {st} |"
+        (idx_rows if kind == "systems" else wid_rows).append(row)
+        for n, r, f in merge(rt, ft, "Functions"):
+            rm, fm = item_status(r, f, sig)
+            full = f"{ns + '.' if ns else ''}{n}"
+            fn_rows.append((full, k[0], path, rm, fm)); lookup[full] = ("function", k[0], path, rm, fm)
+        for n, r, f in merge(rt, ft, "Events"):
+            rm, fm = item_status(r, f, lambda v: [x["Name"] for x in v.get("Payload") or []])
+            lit = (r or f)["LiteralName"]
+            ev_rows.append((lit, k[0], path, rm, fm)); lookup[lit] = ("event", k[0], path, rm, fm)
+    head_note = [f"Retail: {labels['retail']}. Forever: {labels['forever']}. Both come from the game's own API documentation (the data behind `/api`).", "",
+                 "Marks: ✅ available, ❌ not available, ⚠️ exists in both but differs (signature, payload or members).", ""]
+    summary = ", ".join(f"{v} {k}" for k, v in sorted(counts.items()))
+    L = ["# System index", ""] + head_note + [f"Forever vs Retail: {summary}.", "", "Widget (frame/region) APIs are listed at the bottom.", "",
+         "| System | Namespace | Functions | Events | Retail | Forever |", "|---|---|---|---|---|---|"] + idx_rows
+    L += ["", "## Widget APIs", "", "| Widget API | Namespace | Functions | Events | Retail | Forever |", "|---|---|---|---|---|---|"] + wid_rows
     open(os.path.join(ROOT, "INDEX.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
-    L = ["# All functions (A–Z)", "", f"{len(all_fns)} functions, {a.label}. Ctrl+F friendly.", "", "| Function | System | Forever |", "|---|---|---|"]
-    L += [f"| `{n}` | [{s}]({p}) | {BADGE[st]} |" for n, s, p, st in sorted(all_fns, key=lambda x: x[0].lower())]
+    L = ["# All functions (A–Z)", ""] + head_note + [f"{len(fn_rows)} functions. Ctrl+F friendly.", "", "| Function | System | Retail | Forever |", "|---|---|---|---|"]
+    L += [f"| `{n}` | [{s_}]({p_}) | {rm} | {fm} |" for n, s_, p_, rm, fm in sorted(fn_rows, key=lambda x: x[0].lower())]
     open(os.path.join(ROOT, "FUNCTIONS.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
-    L = ["# All events (A–Z)", "", f"{len(all_evs)} events, {a.label}.", "", "| Event | System | Forever |", "|---|---|---|"]
-    L += [f"| `{n}` | [{s}]({p}) | {BADGE[st]} |" for n, s, p, st in sorted(all_evs)]
+    L = ["# All events (A–Z)", ""] + head_note + [f"{len(ev_rows)} events.", "", "| Event | System | Retail | Forever |", "|---|---|---|---|"]
+    L += [f"| `{n}` | [{s_}]({p_}) | {rm} | {fm} |" for n, s_, p_, rm, fm in sorted(ev_rows)]
     open(os.path.join(ROOT, "EVENTS.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
-    write_essentials(all_fns, all_evs, a.label)
-    with open(os.path.join(ROOT, "data", "api.json"), "w", encoding="utf-8") as f:
-        json.dump({"source": a.label, "tables": docs}, f, indent=1, sort_keys=True)
-    print(f"{len(systems)} systems, {len(widgets)} widget APIs, {len(all_fns)} functions, {len(all_evs)} events; forever-only: {forever_only}")
+    write_diff(R, F, labels)
+    write_essentials(lookup, labels)
+    for name, docs, lab in (("retail", rdocs, labels["retail"]), ("forever", fdocs, labels["forever"])):
+        with open(os.path.join(ROOT, "data", f"{name}.json"), "w", encoding="utf-8") as fh:
+            json.dump({"source": lab, "tables": docs}, fh, indent=1, sort_keys=True)
+    print(f"{len(keys)} systems+widgets, {len(fn_rows)} functions, {len(ev_rows)} events. Forever: {counts}")
+
+def write_diff(R, F, labels):
+    L = ["# Forever vs Retail differences", "", f"Retail: {labels['retail']}. Forever: {labels['forever']}.", "",
+         "Everything not listed here is identical in both clients.", ""]
+    only_r = [k for k in R if k not in F]; only_f = [k for k in F if k not in R]
+    fmt = lambda k: f"{k[0]}" + (f" (`{k[1]}`)" if k[1] else "")
+    L += ["## Systems only in Retail", ""] + [f"- {fmt(k)}" for k in sorted(only_r)] + [""]
+    L += ["## Systems only in Forever", ""] + [f"- {fmt(k)}" for k in sorted(only_f)] + [""]
+    L += ["## Systems in both that differ", ""]
+    for k in sorted(set(R) & set(F), key=lambda k: k[0].lower()):
+        rt, ft = R[k], F[k]
+        if system_status(rt, ft).startswith(YES): continue
+        L.append(f"### {fmt(k)}")
+        ns = rt.get("Namespace"); prefix = ns + "." if ns else ""
+        for src, label in (("Functions", "function"), ("Events", "event"), ("Tables", "table")):
+            for n, r, f in merge(rt, ft, src):
+                show = (r or f).get("LiteralName", n) if src == "Events" else (prefix + n if src == "Functions" else n)
+                if not f: L.append(f"- ❌ {label} `{show}` not in Forever")
+                elif not r: L.append(f"- ✅ {label} `{show}` only in Forever")
+                elif src == "Functions" and sig(r) != sig(f):
+                    L.append(f"- ⚠️ `{show}` signature differs. Retail: `{sig_text(prefix, r)}` · Forever: `{sig_text(prefix, f)}`")
+                elif src == "Events" and [p["Name"] for p in r.get("Payload") or []] != [p["Name"] for p in f.get("Payload") or []]:
+                    L.append(f"- ⚠️ event `{show}` payload differs")
+        L.append("")
+    open(os.path.join(ROOT, "DIFF.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
 if __name__ == "__main__":
     main()

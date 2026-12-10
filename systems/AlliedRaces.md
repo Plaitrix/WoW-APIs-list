@@ -1,14 +1,16 @@
 # AlliedRaces (`C_AlliedRaces`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AlliedRaces.GetAllRacialAbilitiesFromID(raceID)` | allDisplayInfo |  |
-| `C_AlliedRaces.GetRaceInfoByID(raceID)` | info |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AlliedRaces.GetAllRacialAbilitiesFromID(raceID)` | allDisplayInfo | ✅ | ✅ |  |
+| `C_AlliedRaces.GetRaceInfoByID(raceID)` | info | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -26,10 +28,10 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ALLIED_RACE_CLOSE` |  |  |
-| `ALLIED_RACE_OPEN` | raceID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ALLIED_RACE_CLOSE` |  | ✅ | ✅ |  |
+| `ALLIED_RACE_OPEN` | raceID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

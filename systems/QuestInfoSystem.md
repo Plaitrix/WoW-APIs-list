@@ -1,21 +1,23 @@
 # QuestInfoSystem (`C_QuestInfoSystem`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_QuestInfoSystem.GetQuestClassification([questID], [questInfoID])` | classification |  |
-| `C_QuestInfoSystem.GetQuestHasShortExpirationWarning([questID])` | hasShortExpirationWarning |  |
-| `C_QuestInfoSystem.GetQuestLogRewardFavor([questID], [clampFavorToCycleCap])` | amount |  |
-| `C_QuestInfoSystem.GetQuestRewardCurrencies([questID])` | questRewardCurrencyInfo |  |
-| `C_QuestInfoSystem.GetQuestRewardSpellInfo([questID], spellID)` | info |  |
-| `C_QuestInfoSystem.GetQuestRewardSpells([questID])` | spellIDs |  |
-| `C_QuestInfoSystem.GetQuestShouldToastCompletion([questID])` | shouldToast |  |
-| `C_QuestInfoSystem.HasQuestRewardCurrencies([questID])` | hasQuestRewardCurrencies |  |
-| `C_QuestInfoSystem.HasQuestRewardSpells([questID])` | hasRewardSpells |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_QuestInfoSystem.GetQuestClassification([questID], [questInfoID])` | classification | ✅ | ✅ |  |
+| `C_QuestInfoSystem.GetQuestHasShortExpirationWarning([questID])` | hasShortExpirationWarning | ✅ | ✅ |  |
+| `C_QuestInfoSystem.GetQuestLogRewardFavor([questID], [clampFavorToCycleCap])` | amount | ✅ | ✅ |  |
+| `C_QuestInfoSystem.GetQuestRewardCurrencies([questID])` | questRewardCurrencyInfo | ✅ | ✅ |  |
+| `C_QuestInfoSystem.GetQuestRewardSpellInfo([questID], spellID)` | info | ✅ | ✅ |  |
+| `C_QuestInfoSystem.GetQuestRewardSpells([questID])` | spellIDs | ✅ | ✅ |  |
+| `C_QuestInfoSystem.GetQuestShouldToastCompletion([questID])` | shouldToast | ✅ | ✅ |  |
+| `C_QuestInfoSystem.HasQuestRewardCurrencies([questID])` | hasQuestRewardCurrencies | ✅ | ✅ |  |
+| `C_QuestInfoSystem.HasQuestRewardSpells([questID])` | hasRewardSpells | ✅ | ✅ |  |
 
 ### Signatures
 

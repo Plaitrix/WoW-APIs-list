@@ -1,14 +1,16 @@
 # SettingsUtil (`C_SettingsUtil`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_SettingsUtil.NotifySettingsLoaded()` |  |  |
-| `C_SettingsUtil.OpenSettingsPanel([openToCategoryID], [scrollToElementName])` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_SettingsUtil.NotifySettingsLoaded()` |  | ✅ | ✅ |  |
+| `C_SettingsUtil.OpenSettingsPanel([openToCategoryID], [scrollToElementName])` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -25,8 +27,8 @@ Flags: restricted, secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `SETTINGS_LOADED` |  |  |
-| `SETTINGS_PANEL_OPEN` | openToCategoryID, scrollToElementName |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `SETTINGS_LOADED` |  | ✅ | ✅ |  |
+| `SETTINGS_PANEL_OPEN` | openToCategoryID, scrollToElementName | ✅ | ✅ |  |
 

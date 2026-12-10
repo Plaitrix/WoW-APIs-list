@@ -1,230 +1,232 @@
 # Unit (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CanEjectPassengerFromSeat(virtualSeatIndex)` | result |  |
-| `CanSwitchVehicleSeat()` | result |  |
-| `ClosestGameObjectPosition(gameObjectID)` | xPos, yPos, distance | secret returns |
-| `ClosestUnitPosition(creatureID)` | xPos, yPos, distance | secret returns |
-| `CreateUnitHealPredictionCalculator()` | healPredictionCalculator |  |
-| `EjectPassengerFromSeat(virtualSeatIndex)` |  |  |
-| `GetComboPoints(unit, target)` | result |  |
-| `GetNegativeCorruptionEffectInfo()` | corruptionEffects |  |
-| `GetUnitChargedPowerPoints(unit)` | pointIndices |  |
-| `GetUnitEmpowerHoldAtMaxTime(unit)` | holdAtMaxTime | secret when spellcast restricted |
-| `GetUnitEmpowerMinHoldTime(unit)` | minHoldTime | secret when spellcast restricted |
-| `GetUnitEmpowerStageDuration(unit, index)` | duration | secret when spellcast restricted |
-| `GetUnitHealthModifier(unit)` | result |  |
-| `GetUnitMaxHealthModifier(unit)` | result |  |
-| `GetUnitPowerBarInfo(unitToken)` | info |  |
-| `GetUnitPowerBarInfoByID(barID)` | info |  |
-| `GetUnitPowerBarStrings(unitToken)` | name, tooltip, cost |  |
-| `GetUnitPowerBarStringsByID(barID)` | name, tooltip, cost |  |
-| `GetUnitPowerBarTextureInfo(unitToken, textureIndex, [timerIndex])` | texture, colorR, colorG, colorB, colorA |  |
-| `GetUnitPowerBarTextureInfoByID(barID, textureIndex)` | texture, colorR, colorG, colorB, colorA |  |
-| `GetUnitPowerModifier(unit)` | result |  |
-| `GetUnitSpeed(unit)` | currentSpeed, runSpeed, flightSpeed, swimSpeed | secret when unit stats restricted |
-| `GetUnitTotalModifiedMaxHealthPercent(unit)` | result |  |
-| `GetVehicleUIIndicator(vehicleIndicatorID)` | backgroundTextureID, numSeatIndicators |  |
-| `GetVehicleUIIndicatorSeat(vehicleIndicatorID, indicatorSeatIndex)` | virtualSeatIndex, xPos, yPos |  |
-| `IsFalling([unit])` | result |  |
-| `IsFlying([unit])` | result |  |
-| `IsPlayerInGuildFromGUID(playerGUID)` | IsInGuild |  |
-| `IsSubmerged([unit])` | result |  |
-| `IsSwimming([unit])` | result |  |
-| `IsUnitModelReadyForUI(unitToken)` | isReady |  |
-| `PlayerIsPVPInactive(unit)` | result |  |
-| `PlayerIsSpellTarget(unit)` | result | secret returns |
-| `PlayerVehicleHasComboPoints()` | vehicleHasComboPoints |  |
-| `RegionalUniqueNamesEnabled()` | result |  |
-| `ReportPlayerIsPVPAFK(unit)` |  | restricted |
-| `ResistancePercent(resistance, casterLevel)` | result |  |
-| `SetPortraitTexture(textureObject, unitToken, disableMasking)` |  |  |
-| `SetPortraitTextureFromCreatureDisplayID(textureObject, creatureDisplayID)` |  |  |
-| `SetUnitCursorTexture(textureObject, unit, [style], [includeLowPriority], [preferGamepadIcon])` | hasCursor |  |
-| `UnitAffectingCombat(unit)` | result |  |
-| `UnitAlliedRaceInfo(unit)` | isAlliedRace, hasHeritageArmorUnlocked |  |
-| `UnitArmor(unit)` | base, effective, real, bonus | secret when unit stats restricted |
-| `UnitAttackPower(unit)` | attackPower, posBuff, negBuff | secret when unit stats restricted |
-| `UnitAttackSpeed(unit)` | attackSpeed, offhandAttackSpeed, rangedAttackSpeed | secret when unit stats restricted |
-| `UnitBattlePetLevel(unit)` | result |  |
-| `UnitBattlePetSpeciesID(unit)` | result |  |
-| `UnitBattlePetType(unit)` | result |  |
-| `UnitCanAssist(unit, target, canAssistImmunePC, canAssistUninteractable)` | result |  |
-| `UnitCanAttack(unit, target)` | result |  |
-| `UnitCanCooperate(unit, target)` | result |  |
-| `UnitCanPetBattle(unit, target)` | result |  |
-| `UnitCastingDuration(unit)` | duration | secret returns |
-| `UnitCastingInfo(unit)` | name, displayName, textureID, startTimeMs, endTimeMs, isTradeskill, castID, notInterruptible, castingSpellID, castBarID, delayTimeMs | secret when spellcast restricted |
-| `UnitChannelDuration(unit)` | duration |  |
-| `UnitChannelInfo(unit)` | name, displayName, textureID, startTimeMs, endTimeMs, isTradeskill, notInterruptible, spellID, isEmpowered, numEmpowerStages, castBarID | secret when spellcast restricted |
-| `UnitChromieTimeID(unit)` | ID |  |
-| `UnitClass(unit)` | className, classFilename, classID | secret when unit identity restricted |
-| `UnitClassBase(unit)` | classFilename, classID | secret when unit identity restricted |
-| `UnitClassFromGUID(unitGUID)` | className, classFilename, classID | secret args ok |
-| `UnitClassification(unit)` | result |  |
-| `UnitControllingVehicle(unit)` | result |  |
-| `UnitCreatureFamily(unit)` | name, id | secret when unit identity restricted |
-| `UnitCreatureID(unit)` | creatureID | secret when unit identity restricted |
-| `UnitCreatureType(unit)` | name, id | secret when unit identity restricted |
-| `UnitDamage(unit)` | minDamage, maxDamage, offhandMinDamage, offhandMaxDamage, posBuff, negBuff, percent | secret when unit stats restricted |
-| `UnitDefenseSkill(unit)` | base, modifier | secret when unit stats restricted |
-| `UnitDetailedThreatSituation(unit, mobGUID)` | isTanking, status, scaledPercentage, rawPercentage, rawThreat |  |
-| `UnitDistanceSquared(unit)` | distance, checkedDistance |  |
-| `UnitEffectiveLevel(name)` | result |  |
-| `UnitEmpoweredChannelDuration(unit, includeHoldAtMaxTime)` | duration |  |
-| `UnitEmpoweredStageDurations(unit)` | duration |  |
-| `UnitEmpoweredStagePercentages(unit, includeHoldAtMaxTime)` | percentages |  |
-| `UnitExists([unit])` | result |  |
-| `UnitFactionGroup(unitName, checkDisplayRace)` | factionGroupTag, localized |  |
-| `UnitFullName(unit)` | unitName, unitServer | secret when unit identity restricted |
-| `UnitGUID(unit)` | result | secret when unit identity restricted |
-| `UnitGetDetailedHealPrediction(unit, [healerUnit], healPredictionCalculator)` |  |  |
-| `UnitGetIncomingHeals(unit, [healerGUID])` | result | secret returns |
-| `UnitGetTotalAbsorbs(unit)` | result | secret returns |
-| `UnitGetTotalHealAbsorbs(unit)` | result | secret returns |
-| `UnitGroupRolesAssigned([unit])` | result | secret when unit identity restricted |
-| `UnitGroupRolesAssignedEnum([unit])` | result | secret when unit identity restricted |
-| `UnitHPPerStamina(unit)` | result |  |
-| `UnitHasEffectivelyTankAura([unit])` | result | secret when unit identity restricted |
-| `UnitHasLootInteraction(unit)` | result |  |
-| `UnitHasMouseoverHighlight(unit)` | result |  |
-| `UnitHasPowerType(unitToken, powerType)` | hasPower |  |
-| `UnitHasRelicSlot(unit)` | result |  |
-| `UnitHasVehiclePlayerFrameUI([unit])` | result |  |
-| `UnitHasVehicleUI([unit])` | result |  |
-| `UnitHealth(unit, usePredicted)` | result | secret returns |
-| `UnitHealthMax(unit)` | result |  |
-| `UnitHealthMissing(unit, usePredicted)` | result | secret returns |
-| `UnitHealthPercent(unit, usePredicted, [curve])` | result | secret returns |
-| `UnitHonor(unit)` | result |  |
-| `UnitHonorLevel(unit)` | result | secret when unit identity restricted |
-| `UnitHonorMax(unit)` | result |  |
-| `UnitInAnyGroup([unit], [partyIndex])` | result |  |
-| `UnitInBattleground([unit], [partyIndex])` | result |  |
-| `UnitInOtherParty(unit)` | inOtherParty |  |
-| `UnitInParty([unit], [partyIndex])` | result |  |
-| `UnitInPartyIsAI([unit])` | result |  |
-| `UnitInPartyShard(unit)` | inPartyShard |  |
-| `UnitInRaid([unit], [partyIndex])` | result | secret when unit identity restricted |
-| `UnitInRange(unit)` | inRange, checkedRange | secret returns |
-| `UnitInSubgroup([unit], [partyIndex])` | result |  |
-| `UnitInVehicle(unit)` | result |  |
-| `UnitInVehicleControlSeat([unit])` | result |  |
-| `UnitInVehicleHidesPetFrame([unit])` | result |  |
-| `UnitIsAFK(unit)` | result | secret in chat lockdown |
-| `UnitIsBattlePet(unit)` | result |  |
-| `UnitIsBattlePetCompanion(unit)` | result |  |
-| `UnitIsBossMob(unit)` | result |  |
-| `UnitIsCharmed([unit])` | result |  |
-| `UnitIsConnected(unit)` | isConnected |  |
-| `UnitIsControlling(unit)` | result |  |
-| `UnitIsCorpse([unit])` | result |  |
-| `UnitIsDND(unit)` | result | secret in chat lockdown |
-| `UnitIsDead(unit)` | result |  |
-| `UnitIsDeadOrGhost(unit)` | result |  |
-| `UnitIsEnemy(unit, target)` | result |  |
-| `UnitIsFeignDeath(unit)` | result |  |
-| `UnitIsFriend(unit, target)` | result |  |
-| `UnitIsGameObject([unit])` | result |  |
-| `UnitIsGhost(unit)` | result |  |
-| `UnitIsGroupAssistant(unit)` | isAssistant | secret when unit identity restricted |
-| `UnitIsGroupLeader(unit, [partyCategory])` | isLeader | secret when unit identity restricted |
-| `UnitIsHumanPlayer([unit], [partyIndex])` | result |  |
-| `UnitIsInInteractRange(unit)` | result |  |
-| `UnitIsInMyGuild(unit)` | result |  |
-| `UnitIsInteractable([unit])` | result |  |
-| `UnitIsLieutenant(unit)` | result |  |
-| `UnitIsMercenary(name)` | result |  |
-| `UnitIsMinion(unit)` | result |  |
-| `UnitIsNPCAsPlayer([unit])` | result |  |
-| `UnitIsOtherPlayersBattlePet([unit])` | result |  |
-| `UnitIsOtherPlayersPet([unit])` | result |  |
-| `UnitIsOwnerOrControllerOfUnit(controllingUnit, controlledUnit)` | unitIsOwnerOrControllerOfUnit | secret when unit identity restricted |
-| `UnitIsPVP(unit)` | result | secret when unit identity restricted |
-| `UnitIsPVPFreeForAll(unit)` | result |  |
-| `UnitIsPVPSanctuary([unit])` | result |  |
-| `UnitIsPlayer([unit], [partyIndex])` | result |  |
-| `UnitIsPlayerControlledOrGroupMember(unit)` | result |  |
-| `UnitIsPossessed([unit])` | result |  |
-| `UnitIsQuestBoss(unit)` | result |  |
-| `UnitIsRaidOfficer([unit])` | result | secret when unit identity restricted |
-| `UnitIsSameServer(unitName)` | result |  |
-| `UnitIsTapDenied(unit)` | result |  |
-| `UnitIsTrivial(unit)` | result |  |
-| `UnitIsUnconscious(unit)` | result |  |
-| `UnitIsUnit(unit1, unit2)` | result |  |
-| `UnitIsVisible([unit])` | result |  |
-| `UnitIsWildBattlePet(unit)` | result |  |
-| `UnitLeadsAnyGroup(unit)` | isLeader | secret when unit identity restricted |
-| `UnitLevel(name)` | result |  |
-| `UnitName(unit)` | unitName, unitServer | secret args ok |
-| `UnitNameFromGUID(unitGUID)` | unitName, unitServer | secret args ok, secret when unit identity restricted |
-| `UnitNameUnmodified(unit)` | unitName, unitServer | secret when unit identity restricted |
-| `UnitNameplateShowsWidgetsOnly(unit)` | nameplateShowsWidgetsOnly |  |
-| `UnitNumPowerBarTimers(unit)` | result |  |
-| `UnitOnTaxi(unit)` | result |  |
-| `UnitOwnerGUID(unit)` | ownerGUID | secret when unit identity restricted |
-| `UnitPVPName(unit)` | result | secret when unit identity restricted |
-| `UnitPartialPower(unitToken, [powerType], unmodified)` | partialPower |  |
-| `UnitPercentHealthFromGUID(unitGUID)` | percentHealth | secret args ok, secret returns |
-| `UnitPhaseReason(unit)` | reason | secret when unit identity restricted |
-| `UnitPlayerControlled([unit])` | result |  |
-| `UnitPlayerOrPetInParty([unit], [partyIndex])` | result |  |
-| `UnitPlayerOrPetInRaid([unit], [partyIndex])` | result |  |
-| `UnitPosition(unit)` | positionX, positionY, positionZ, mapID |  |
-| `UnitPower(unitToken, [powerType], unmodified)` | power |  |
-| `UnitPowerBarID(unitToken)` | barID |  |
-| `UnitPowerBarTimerInfo(unit, index)` | duration, expiration, barID, auraID | secret returns |
-| `UnitPowerDisplayMod(powerType)` | displayMod |  |
-| `UnitPowerMax(unitToken, [powerType], unmodified)` | maxPower |  |
-| `UnitPowerMissing(unitToken, [powerType], unmodified)` | result |  |
-| `UnitPowerPercent(unitToken, [powerType], unmodified, [curve])` | result |  |
-| `UnitPowerType(unit, index)` | powerType, powerTypeToken, rgbX, rgbY, rgbZ |  |
-| `UnitPvpClassification(unit)` | classification |  |
-| `UnitQuestTrivialLevelRange(unit)` | levelRange |  |
-| `UnitQuestTrivialLevelRangeScaling(unit)` | levelRange |  |
-| `UnitRace(unit)` | localizedRaceName, englishRaceName, raceID | secret when unit identity restricted |
-| `UnitRangedAttackPower(unit)` | attackPower, posBuff, negBuff | secret when unit stats restricted |
-| `UnitRangedDamage(unit)` | speed, minDamage, maxDamage, posBuff, negBuff, percent | secret when unit stats restricted |
-| `UnitReaction(unit, target)` | result |  |
-| `UnitRealmRelationship(unit)` | realmRelationship |  |
-| `UnitResistance(unit, damageClass)` | baseResistance, realResistance, effectiveResistance, bonusResistance | secret when unit identity restricted |
-| `UnitSelectionColor(unit, useExtendedColors)` | resultR, resultG, resultB, resultA |  |
-| `UnitSelectionType(unit, useExtendedColors)` | result |  |
-| `UnitSex(unit)` | sex | secret when unit identity restricted |
-| `UnitSexBase(unit)` | sex | secret when unit identity restricted |
-| `UnitShouldDisplayName(unit)` | result |  |
-| `UnitShouldDisplaySpellTargetName(unit)` | result |  |
-| `UnitSpellHaste(unit)` | result | secret when unit stats restricted |
-| `UnitSpellTargetClass(unit)` | classFilename | secret returns |
-| `UnitSpellTargetName(unit)` | targetName | secret returns |
-| `UnitStagger(unit)` | result |  |
-| `UnitStat(unit, index)` | currentStat, effectiveStat, statPositiveBuff, statNegativeBuff | secret when unit stats restricted |
-| `UnitSwitchToVehicleSeat(unit, virtualSeatIndex)` |  |  |
-| `UnitTargetsVehicleInRaidUI([unit])` | result |  |
-| `UnitThreatLeadSituation(unit, mobGUID)` | result |  |
-| `UnitThreatPercentageOfLead(unit, mobGUID)` | result |  |
-| `UnitThreatSituation(unit, [mobGUID])` | result |  |
-| `UnitTokenFromGUID(unitGUID)` | unitToken | secret args ok, secret when unit identity restricted |
-| `UnitTreatAsPlayerForDisplay(unit)` | treatAsPlayer |  |
-| `UnitTrialBankedLevels(unit)` | bankedLevels, xpIntoCurrentLevel, xpForNextLevel |  |
-| `UnitTrialXP(unit)` | result |  |
-| `UnitUsesAmmo(unit)` | result |  |
-| `UnitUsingVehicle(unit)` | result |  |
-| `UnitVehicleSeatCount(unit)` | result |  |
-| `UnitVehicleSeatInfo(unit, virtualSeatIndex)` | controlType, occupantName, serverName, ejectable, canSwitchSeats |  |
-| `UnitVehicleSkin([unit])` | result |  |
-| `UnitWeaponAttackPower(unit)` | mainHandWeaponAttackPower, offHandWeaponAttackPower, rangedWeaponAttackPower | secret when unit stats restricted |
-| `UnitWidgetSet(unit)` | uiWidgetSet |  |
-| `UnitXP(unit)` | result |  |
-| `UnitXPMax(unit)` | result |  |
-| `WorldLootObjectExists([unit])` | result |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CanEjectPassengerFromSeat(virtualSeatIndex)` | result | ✅ | ✅ |  |
+| `CanSwitchVehicleSeat()` | result | ✅ | ✅ |  |
+| `ClosestGameObjectPosition(gameObjectID)` | xPos, yPos, distance | ✅ | ✅ | secret returns |
+| `ClosestUnitPosition(creatureID)` | xPos, yPos, distance | ✅ | ✅ | secret returns |
+| `CreateUnitHealPredictionCalculator()` | healPredictionCalculator | ✅ | ✅ |  |
+| `EjectPassengerFromSeat(virtualSeatIndex)` |  | ✅ | ✅ |  |
+| `GetComboPoints(unit, target)` | result | ✅ | ✅ |  |
+| `GetNegativeCorruptionEffectInfo()` | corruptionEffects | ✅ | ✅ |  |
+| `GetUnitChargedPowerPoints(unit)` | pointIndices | ✅ | ✅ |  |
+| `GetUnitEmpowerHoldAtMaxTime(unit)` | holdAtMaxTime | ✅ | ✅ | secret when spellcast restricted |
+| `GetUnitEmpowerMinHoldTime(unit)` | minHoldTime | ✅ | ✅ | secret when spellcast restricted |
+| `GetUnitEmpowerStageDuration(unit, index)` | duration | ✅ | ✅ | secret when spellcast restricted |
+| `GetUnitHealthModifier(unit)` | result | ✅ | ✅ |  |
+| `GetUnitMaxHealthModifier(unit)` | result | ✅ | ✅ |  |
+| `GetUnitPowerBarInfo(unitToken)` | info | ✅ | ✅ |  |
+| `GetUnitPowerBarInfoByID(barID)` | info | ✅ | ✅ |  |
+| `GetUnitPowerBarStrings(unitToken)` | name, tooltip, cost | ✅ | ✅ |  |
+| `GetUnitPowerBarStringsByID(barID)` | name, tooltip, cost | ✅ | ✅ |  |
+| `GetUnitPowerBarTextureInfo(unitToken, textureIndex, [timerIndex])` | texture, colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetUnitPowerBarTextureInfoByID(barID, textureIndex)` | texture, colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetUnitPowerModifier(unit)` | result | ✅ | ✅ |  |
+| `GetUnitSpeed(unit)` | currentSpeed, runSpeed, flightSpeed, swimSpeed | ✅ | ✅ | secret when unit stats restricted |
+| `GetUnitTotalModifiedMaxHealthPercent(unit)` | result | ✅ | ✅ |  |
+| `GetVehicleUIIndicator(vehicleIndicatorID)` | backgroundTextureID, numSeatIndicators | ✅ | ✅ |  |
+| `GetVehicleUIIndicatorSeat(vehicleIndicatorID, indicatorSeatIndex)` | virtualSeatIndex, xPos, yPos | ✅ | ✅ |  |
+| `IsFalling([unit])` | result | ✅ | ✅ |  |
+| `IsFlying([unit])` | result | ✅ | ✅ |  |
+| `IsPlayerInGuildFromGUID(playerGUID)` | IsInGuild | ✅ | ✅ |  |
+| `IsSubmerged([unit])` | result | ✅ | ✅ |  |
+| `IsSwimming([unit])` | result | ✅ | ✅ |  |
+| `IsUnitModelReadyForUI(unitToken)` | isReady | ✅ | ✅ |  |
+| `PlayerIsPVPInactive(unit)` | result | ✅ | ✅ |  |
+| `PlayerIsSpellTarget(unit)` | result | ✅ | ✅ | secret returns |
+| `PlayerVehicleHasComboPoints()` | vehicleHasComboPoints | ✅ | ✅ |  |
+| `RegionalUniqueNamesEnabled()` | result | ✅ | ✅ |  |
+| `ReportPlayerIsPVPAFK(unit)` |  | ✅ | ✅ | restricted |
+| `ResistancePercent(resistance, casterLevel)` | result | ✅ | ✅ |  |
+| `SetPortraitTexture(textureObject, unitToken, disableMasking)` |  | ✅ | ✅ |  |
+| `SetPortraitTextureFromCreatureDisplayID(textureObject, creatureDisplayID)` |  | ✅ | ✅ |  |
+| `SetUnitCursorTexture(textureObject, unit, [style], [includeLowPriority], [preferGamepadIcon])` | hasCursor | ✅ | ✅ |  |
+| `UnitAffectingCombat(unit)` | result | ✅ | ✅ |  |
+| `UnitAlliedRaceInfo(unit)` | isAlliedRace, hasHeritageArmorUnlocked | ✅ | ✅ |  |
+| `UnitArmor(unit)` | base, effective, real, bonus | ✅ | ✅ | secret when unit stats restricted |
+| `UnitAttackPower(unit)` | attackPower, posBuff, negBuff | ✅ | ✅ | secret when unit stats restricted |
+| `UnitAttackSpeed(unit)` | attackSpeed, offhandAttackSpeed, rangedAttackSpeed | ✅ | ✅ | secret when unit stats restricted |
+| `UnitBattlePetLevel(unit)` | result | ✅ | ✅ |  |
+| `UnitBattlePetSpeciesID(unit)` | result | ✅ | ✅ |  |
+| `UnitBattlePetType(unit)` | result | ✅ | ✅ |  |
+| `UnitCanAssist(unit, target, canAssistImmunePC, canAssistUninteractable)` | result | ✅ | ✅ |  |
+| `UnitCanAttack(unit, target)` | result | ✅ | ✅ |  |
+| `UnitCanCooperate(unit, target)` | result | ✅ | ✅ |  |
+| `UnitCanPetBattle(unit, target)` | result | ✅ | ✅ |  |
+| `UnitCastingDuration(unit)` | duration | ✅ | ✅ | secret returns |
+| `UnitCastingInfo(unit)` | name, displayName, textureID, startTimeMs, endTimeMs, isTradeskill, castID, notInterruptible, castingSpellID, castBarID, delayTimeMs | ✅ | ✅ | secret when spellcast restricted |
+| `UnitChannelDuration(unit)` | duration | ✅ | ✅ |  |
+| `UnitChannelInfo(unit)` | name, displayName, textureID, startTimeMs, endTimeMs, isTradeskill, notInterruptible, spellID, isEmpowered, numEmpowerStages, castBarID | ✅ | ✅ | secret when spellcast restricted |
+| `UnitChromieTimeID(unit)` | ID | ✅ | ✅ |  |
+| `UnitClass(unit)` | className, classFilename, classID | ✅ | ✅ | secret when unit identity restricted |
+| `UnitClassBase(unit)` | classFilename, classID | ✅ | ✅ | secret when unit identity restricted |
+| `UnitClassFromGUID(unitGUID)` | className, classFilename, classID | ✅ | ✅ | secret args ok |
+| `UnitClassification(unit)` | result | ✅ | ✅ |  |
+| `UnitControllingVehicle(unit)` | result | ✅ | ✅ |  |
+| `UnitCreatureFamily(unit)` | name, id | ✅ | ✅ | secret when unit identity restricted |
+| `UnitCreatureID(unit)` | creatureID | ✅ | ✅ | secret when unit identity restricted |
+| `UnitCreatureType(unit)` | name, id | ✅ | ✅ | secret when unit identity restricted |
+| `UnitDamage(unit)` | minDamage, maxDamage, offhandMinDamage, offhandMaxDamage, posBuff, negBuff, percent | ✅ | ✅ | secret when unit stats restricted |
+| `UnitDefenseSkill(unit)` | base, modifier | ✅ | ✅ | secret when unit stats restricted |
+| `UnitDetailedThreatSituation(unit, mobGUID)` | isTanking, status, scaledPercentage, rawPercentage, rawThreat | ✅ | ✅ |  |
+| `UnitDistanceSquared(unit)` | distance, checkedDistance | ✅ | ✅ |  |
+| `UnitEffectiveLevel(name)` | result | ✅ | ✅ |  |
+| `UnitEmpoweredChannelDuration(unit, includeHoldAtMaxTime)` | duration | ✅ | ✅ |  |
+| `UnitEmpoweredStageDurations(unit)` | duration | ✅ | ✅ |  |
+| `UnitEmpoweredStagePercentages(unit, includeHoldAtMaxTime)` | percentages | ✅ | ✅ |  |
+| `UnitExists([unit])` | result | ✅ | ✅ |  |
+| `UnitFactionGroup(unitName, checkDisplayRace)` | factionGroupTag, localized | ✅ | ✅ |  |
+| `UnitFullName(unit)` | unitName, unitServer | ✅ | ✅ | secret when unit identity restricted |
+| `UnitGUID(unit)` | result | ✅ | ✅ | secret when unit identity restricted |
+| `UnitGetDetailedHealPrediction(unit, [healerUnit], healPredictionCalculator)` |  | ✅ | ✅ |  |
+| `UnitGetIncomingHeals(unit, [healerGUID])` | result | ✅ | ✅ | secret returns |
+| `UnitGetTotalAbsorbs(unit)` | result | ✅ | ✅ | secret returns |
+| `UnitGetTotalHealAbsorbs(unit)` | result | ✅ | ✅ | secret returns |
+| `UnitGroupRolesAssigned([unit])` | result | ✅ | ✅ | secret when unit identity restricted |
+| `UnitGroupRolesAssignedEnum([unit])` | result | ✅ | ✅ | secret when unit identity restricted |
+| `UnitHPPerStamina(unit)` | result | ✅ | ✅ |  |
+| `UnitHasEffectivelyTankAura([unit])` | result | ✅ | ✅ | secret when unit identity restricted |
+| `UnitHasLootInteraction(unit)` | result | ✅ | ✅ |  |
+| `UnitHasMouseoverHighlight(unit)` | result | ✅ | ✅ |  |
+| `UnitHasPowerType(unitToken, powerType)` | hasPower | ✅ | ✅ |  |
+| `UnitHasRelicSlot(unit)` | result | ✅ | ✅ |  |
+| `UnitHasVehiclePlayerFrameUI([unit])` | result | ✅ | ✅ |  |
+| `UnitHasVehicleUI([unit])` | result | ✅ | ✅ |  |
+| `UnitHealth(unit, usePredicted)` | result | ✅ | ✅ | secret returns |
+| `UnitHealthMax(unit)` | result | ✅ | ✅ |  |
+| `UnitHealthMissing(unit, usePredicted)` | result | ✅ | ✅ | secret returns |
+| `UnitHealthPercent(unit, usePredicted, [curve])` | result | ✅ | ✅ | secret returns |
+| `UnitHonor(unit)` | result | ✅ | ✅ |  |
+| `UnitHonorLevel(unit)` | result | ✅ | ✅ | secret when unit identity restricted |
+| `UnitHonorMax(unit)` | result | ✅ | ✅ |  |
+| `UnitInAnyGroup([unit], [partyIndex])` | result | ✅ | ✅ |  |
+| `UnitInBattleground([unit], [partyIndex])` | result | ✅ | ✅ |  |
+| `UnitInOtherParty(unit)` | inOtherParty | ✅ | ✅ |  |
+| `UnitInParty([unit], [partyIndex])` | result | ✅ | ✅ |  |
+| `UnitInPartyIsAI([unit])` | result | ✅ | ✅ |  |
+| `UnitInPartyShard(unit)` | inPartyShard | ✅ | ✅ |  |
+| `UnitInRaid([unit], [partyIndex])` | result | ✅ | ✅ | secret when unit identity restricted |
+| `UnitInRange(unit)` | inRange, checkedRange | ✅ | ✅ | secret returns |
+| `UnitInSubgroup([unit], [partyIndex])` | result | ✅ | ✅ |  |
+| `UnitInVehicle(unit)` | result | ✅ | ✅ |  |
+| `UnitInVehicleControlSeat([unit])` | result | ✅ | ✅ |  |
+| `UnitInVehicleHidesPetFrame([unit])` | result | ✅ | ✅ |  |
+| `UnitIsAFK(unit)` | result | ✅ | ✅ | secret in chat lockdown |
+| `UnitIsBattlePet(unit)` | result | ✅ | ✅ |  |
+| `UnitIsBattlePetCompanion(unit)` | result | ✅ | ✅ |  |
+| `UnitIsBossMob(unit)` | result | ✅ | ✅ |  |
+| `UnitIsCharmed([unit])` | result | ✅ | ✅ |  |
+| `UnitIsConnected(unit)` | isConnected | ✅ | ✅ |  |
+| `UnitIsControlling(unit)` | result | ✅ | ✅ |  |
+| `UnitIsCorpse([unit])` | result | ✅ | ✅ |  |
+| `UnitIsDND(unit)` | result | ✅ | ✅ | secret in chat lockdown |
+| `UnitIsDead(unit)` | result | ✅ | ✅ |  |
+| `UnitIsDeadOrGhost(unit)` | result | ✅ | ✅ |  |
+| `UnitIsEnemy(unit, target)` | result | ✅ | ✅ |  |
+| `UnitIsFeignDeath(unit)` | result | ✅ | ✅ |  |
+| `UnitIsFriend(unit, target)` | result | ✅ | ✅ |  |
+| `UnitIsGameObject([unit])` | result | ✅ | ✅ |  |
+| `UnitIsGhost(unit)` | result | ✅ | ✅ |  |
+| `UnitIsGroupAssistant(unit)` | isAssistant | ✅ | ✅ | secret when unit identity restricted |
+| `UnitIsGroupLeader(unit, [partyCategory])` | isLeader | ✅ | ✅ | secret when unit identity restricted |
+| `UnitIsHumanPlayer([unit], [partyIndex])` | result | ✅ | ✅ |  |
+| `UnitIsInInteractRange(unit)` | result | ✅ | ✅ |  |
+| `UnitIsInMyGuild(unit)` | result | ✅ | ✅ |  |
+| `UnitIsInteractable([unit])` | result | ✅ | ✅ |  |
+| `UnitIsLieutenant(unit)` | result | ✅ | ✅ |  |
+| `UnitIsMercenary(name)` | result | ✅ | ✅ |  |
+| `UnitIsMinion(unit)` | result | ✅ | ✅ |  |
+| `UnitIsNPCAsPlayer([unit])` | result | ✅ | ✅ |  |
+| `UnitIsOtherPlayersBattlePet([unit])` | result | ✅ | ✅ |  |
+| `UnitIsOtherPlayersPet([unit])` | result | ✅ | ✅ |  |
+| `UnitIsOwnerOrControllerOfUnit(controllingUnit, controlledUnit)` | unitIsOwnerOrControllerOfUnit | ✅ | ✅ | secret when unit identity restricted |
+| `UnitIsPVP(unit)` | result | ✅ | ✅ | secret when unit identity restricted |
+| `UnitIsPVPFreeForAll(unit)` | result | ✅ | ✅ |  |
+| `UnitIsPVPSanctuary([unit])` | result | ✅ | ✅ |  |
+| `UnitIsPlayer([unit], [partyIndex])` | result | ✅ | ✅ |  |
+| `UnitIsPlayerControlledOrGroupMember(unit)` | result | ✅ | ✅ |  |
+| `UnitIsPossessed([unit])` | result | ✅ | ✅ |  |
+| `UnitIsQuestBoss(unit)` | result | ✅ | ✅ |  |
+| `UnitIsRaidOfficer([unit])` | result | ✅ | ✅ | secret when unit identity restricted |
+| `UnitIsSameServer(unitName)` | result | ✅ | ✅ |  |
+| `UnitIsTapDenied(unit)` | result | ✅ | ✅ |  |
+| `UnitIsTrivial(unit)` | result | ✅ | ✅ |  |
+| `UnitIsUnconscious(unit)` | result | ✅ | ✅ |  |
+| `UnitIsUnit(unit1, unit2)` | result | ✅ | ✅ |  |
+| `UnitIsVisible([unit])` | result | ✅ | ✅ |  |
+| `UnitIsWildBattlePet(unit)` | result | ✅ | ✅ |  |
+| `UnitLeadsAnyGroup(unit)` | isLeader | ✅ | ✅ | secret when unit identity restricted |
+| `UnitLevel(name)` | result | ✅ | ✅ |  |
+| `UnitName(unit)` | unitName, unitServer | ✅ | ✅ | secret args ok |
+| `UnitNameFromGUID(unitGUID)` | unitName, unitServer | ✅ | ✅ | secret args ok, secret when unit identity restricted |
+| `UnitNameUnmodified(unit)` | unitName, unitServer | ✅ | ✅ | secret when unit identity restricted |
+| `UnitNameplateShowsWidgetsOnly(unit)` | nameplateShowsWidgetsOnly | ✅ | ✅ |  |
+| `UnitNumPowerBarTimers(unit)` | result | ✅ | ✅ |  |
+| `UnitOnTaxi(unit)` | result | ✅ | ✅ |  |
+| `UnitOwnerGUID(unit)` | ownerGUID | ✅ | ✅ | secret when unit identity restricted |
+| `UnitPVPName(unit)` | result | ✅ | ✅ | secret when unit identity restricted |
+| `UnitPartialPower(unitToken, [powerType], unmodified)` | partialPower | ✅ | ✅ |  |
+| `UnitPercentHealthFromGUID(unitGUID)` | percentHealth | ✅ | ✅ | secret args ok, secret returns |
+| `UnitPhaseReason(unit)` | reason | ✅ | ✅ | secret when unit identity restricted |
+| `UnitPlayerControlled([unit])` | result | ✅ | ✅ |  |
+| `UnitPlayerOrPetInParty([unit], [partyIndex])` | result | ✅ | ✅ |  |
+| `UnitPlayerOrPetInRaid([unit], [partyIndex])` | result | ✅ | ✅ |  |
+| `UnitPosition(unit)` | positionX, positionY, positionZ, mapID | ✅ | ✅ |  |
+| `UnitPower(unitToken, [powerType], unmodified)` | power | ✅ | ✅ |  |
+| `UnitPowerBarID(unitToken)` | barID | ✅ | ✅ |  |
+| `UnitPowerBarTimerInfo(unit, index)` | duration, expiration, barID, auraID | ✅ | ✅ | secret returns |
+| `UnitPowerDisplayMod(powerType)` | displayMod | ✅ | ✅ |  |
+| `UnitPowerMax(unitToken, [powerType], unmodified)` | maxPower | ✅ | ✅ |  |
+| `UnitPowerMissing(unitToken, [powerType], unmodified)` | result | ✅ | ✅ |  |
+| `UnitPowerPercent(unitToken, [powerType], unmodified, [curve])` | result | ✅ | ✅ |  |
+| `UnitPowerType(unit, index)` | powerType, powerTypeToken, rgbX, rgbY, rgbZ | ✅ | ✅ |  |
+| `UnitPvpClassification(unit)` | classification | ✅ | ✅ |  |
+| `UnitQuestTrivialLevelRange(unit)` | levelRange | ✅ | ✅ |  |
+| `UnitQuestTrivialLevelRangeScaling(unit)` | levelRange | ✅ | ✅ |  |
+| `UnitRace(unit)` | localizedRaceName, englishRaceName, raceID | ✅ | ✅ | secret when unit identity restricted |
+| `UnitRangedAttackPower(unit)` | attackPower, posBuff, negBuff | ✅ | ✅ | secret when unit stats restricted |
+| `UnitRangedDamage(unit)` | speed, minDamage, maxDamage, posBuff, negBuff, percent | ✅ | ✅ | secret when unit stats restricted |
+| `UnitReaction(unit, target)` | result | ✅ | ✅ |  |
+| `UnitRealmRelationship(unit)` | realmRelationship | ✅ | ✅ |  |
+| `UnitResistance(unit, damageClass)` | baseResistance, realResistance, effectiveResistance, bonusResistance | ✅ | ✅ | secret when unit identity restricted |
+| `UnitSelectionColor(unit, useExtendedColors)` | resultR, resultG, resultB, resultA | ✅ | ✅ |  |
+| `UnitSelectionType(unit, useExtendedColors)` | result | ✅ | ✅ |  |
+| `UnitSex(unit)` | sex | ✅ | ✅ | secret when unit identity restricted |
+| `UnitSexBase(unit)` | sex | ✅ | ✅ | secret when unit identity restricted |
+| `UnitShouldDisplayName(unit)` | result | ✅ | ✅ |  |
+| `UnitShouldDisplaySpellTargetName(unit)` | result | ✅ | ✅ |  |
+| `UnitSpellHaste(unit)` | result | ✅ | ✅ | secret when unit stats restricted |
+| `UnitSpellTargetClass(unit)` | classFilename | ✅ | ✅ | secret returns |
+| `UnitSpellTargetName(unit)` | targetName | ✅ | ✅ | secret returns |
+| `UnitStagger(unit)` | result | ✅ | ✅ |  |
+| `UnitStat(unit, index)` | currentStat, effectiveStat, statPositiveBuff, statNegativeBuff | ✅ | ✅ | secret when unit stats restricted |
+| `UnitSwitchToVehicleSeat(unit, virtualSeatIndex)` |  | ✅ | ✅ |  |
+| `UnitTargetsVehicleInRaidUI([unit])` | result | ✅ | ✅ |  |
+| `UnitThreatLeadSituation(unit, mobGUID)` | result | ✅ | ✅ |  |
+| `UnitThreatPercentageOfLead(unit, mobGUID)` | result | ✅ | ✅ |  |
+| `UnitThreatSituation(unit, [mobGUID])` | result | ✅ | ✅ |  |
+| `UnitTokenFromGUID(unitGUID)` | unitToken | ✅ | ✅ | secret args ok, secret when unit identity restricted |
+| `UnitTreatAsPlayerForDisplay(unit)` | treatAsPlayer | ✅ | ✅ |  |
+| `UnitTrialBankedLevels(unit)` | bankedLevels, xpIntoCurrentLevel, xpForNextLevel | ✅ | ✅ |  |
+| `UnitTrialXP(unit)` | result | ✅ | ✅ |  |
+| `UnitUsesAmmo(unit)` | result | ✅ | ✅ |  |
+| `UnitUsingVehicle(unit)` | result | ✅ | ✅ |  |
+| `UnitVehicleSeatCount(unit)` | result | ✅ | ✅ |  |
+| `UnitVehicleSeatInfo(unit, virtualSeatIndex)` | controlType, occupantName, serverName, ejectable, canSwitchSeats | ✅ | ✅ |  |
+| `UnitVehicleSkin([unit])` | result | ✅ | ✅ |  |
+| `UnitWeaponAttackPower(unit)` | mainHandWeaponAttackPower, offHandWeaponAttackPower, rangedWeaponAttackPower | ✅ | ✅ | secret when unit stats restricted |
+| `UnitWidgetSet(unit)` | uiWidgetSet | ✅ | ✅ |  |
+| `UnitXP(unit)` | result | ✅ | ✅ |  |
+| `UnitXPMax(unit)` | result | ✅ | ✅ |  |
+| `WorldLootObjectExists([unit])` | result | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -1548,150 +1550,150 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ACTIVE_PLAYER_SPECIALIZATION_CHANGED` |  |  |
-| `ARENA_COOLDOWNS_UPDATE` |  |  |
-| `ARENA_CROWD_CONTROL_SPELL_UPDATE` | unitTarget, spellID |  |
-| `AUTOFOLLOW_BEGIN` | name |  |
-| `AUTOFOLLOW_END` |  |  |
-| `CANCEL_SUMMON` |  |  |
-| `COMBO_TARGET_CHANGED` |  |  |
-| `CONFIRM_BINDER` | areaName |  |
-| `CONFIRM_SUMMON` | summonReason, skippingStartExperience |  |
-| `ECLIPSE_DIRECTION_CHANGE` | direction |  |
-| `HEARTHSTONE_BOUND` |  |  |
-| `HONOR_XP_UPDATE` | unitTarget |  |
-| `INCOMING_RESURRECT_CHANGED` | unitTarget |  |
-| `INCOMING_SUMMON_CHANGED` | unitTarget |  |
-| `KNOWN_TITLES_UPDATE` | unitTarget |  |
-| `LOCALPLAYER_PET_RENAMED` |  |  |
-| `MIRROR_TIMER_PAUSE` | timerName, paused |  |
-| `MIRROR_TIMER_START` | timerName, value, maxValue, scale, paused, timerLabel |  |
-| `MIRROR_TIMER_STOP` | timerName |  |
-| `NEUTRAL_FACTION_SELECT_RESULT` | success |  |
-| `OBJECT_ENTERED_AOI` | guid |  |
-| `OBJECT_LEFT_AOI` | guid |  |
-| `PARTY_KILL` | attackerGUID, targetGUID |  |
-| `PET_BAR_UPDATE_USABLE` |  |  |
-| `PET_UI_UPDATE` |  |  |
-| `PLAYER_CAN_GLIDE_CHANGED` | canGlide |  |
-| `PLAYER_DAMAGE_DONE_MODS` | unitTarget |  |
-| `PLAYER_ENTER_COMBAT` |  |  |
-| `PLAYER_FARSIGHT_FOCUS_CHANGED` |  |  |
-| `PLAYER_FLAGS_CHANGED` | unitTarget |  |
-| `PLAYER_FOCUS_CHANGED` |  |  |
-| `PLAYER_IMPULSE_APPLIED` |  |  |
-| `PLAYER_IS_GLIDING_CHANGED` | isGliding |  |
-| `PLAYER_LEAVE_COMBAT` |  |  |
-| `PLAYER_LEVEL_CHANGED` | oldLevel, newLevel, real |  |
-| `PLAYER_LEVEL_UP` | level, healthDelta, powerDelta, numNewTalents, numNewPvpTalentSlots, strengthDelta, agilityDelta, staminaDelta, intellectDelta, spiritDelta |  |
-| `PLAYER_MAX_LEVEL_UPDATE` | unitTarget |  |
-| `PLAYER_MOUNT_DISPLAY_CHANGED` |  |  |
-| `PLAYER_PVP_KILLS_CHANGED` | unitTarget |  |
-| `PLAYER_PVP_RANK_CHANGED` | unitTarget |  |
-| `PLAYER_REGEN_DISABLED` |  |  |
-| `PLAYER_REGEN_ENABLED` |  |  |
-| `PLAYER_SOFT_ENEMY_CHANGED` |  |  |
-| `PLAYER_SOFT_FRIEND_CHANGED` |  |  |
-| `PLAYER_SOFT_INTERACT_CHANGED` | oldTarget, newTarget |  |
-| `PLAYER_SOFT_TARGET_INTERACTION` |  |  |
-| `PLAYER_SPECIALIZATION_CHANGED` | unitTarget | unique |
-| `PLAYER_STARTED_LOOKING` |  |  |
-| `PLAYER_STARTED_MOVING` |  |  |
-| `PLAYER_STARTED_TURNING` |  |  |
-| `PLAYER_STOPPED_LOOKING` |  |  |
-| `PLAYER_STOPPED_MOVING` |  |  |
-| `PLAYER_STOPPED_TURNING` |  |  |
-| `PLAYER_TARGET_CHANGED` |  |  |
-| `PLAYER_TRIAL_XP_UPDATE` | unitTarget |  |
-| `PLAYER_UPDATE_RESTING` |  |  |
-| `PLAYER_XP_UPDATE` | unitTarget |  |
-| `PORTRAITS_UPDATED` |  | unique |
-| `PROVING_GROUNDS_SCORE_UPDATE` | points |  |
-| `PVP_TIMER_UPDATE` | unitTarget |  |
-| `RUNE_POWER_UPDATE` | runeIndex, added |  |
-| `RUNE_TYPE_UPDATE` | runeIndex |  |
-| `SHOW_FACTION_SELECT_UI` |  |  |
-| `SPELL_CONFIRMATION_PROMPT` | spellID, effectValue, message, duration, currencyTypesID, currencyCost, currentDifficulty, displayItemID, itemContext, treasureContextLevel |  |
-| `SPELL_CONFIRMATION_TIMEOUT` | spellID, effectValue |  |
-| `UNIT_ABSORB_AMOUNT_CHANGED` | unitTarget |  |
-| `UNIT_AREA_CHANGED` | unitTarget |  |
-| `UNIT_ARENA_COOLDOWNS_UPDATE` | unitTarget | unique |
-| `UNIT_ATTACK` | unitTarget |  |
-| `UNIT_ATTACK_POWER` | unitTarget |  |
-| `UNIT_ATTACK_SPEED` | unitTarget |  |
-| `UNIT_CHEAT_TOGGLE_EVENT` |  |  |
-| `UNIT_CLASSIFICATION_CHANGED` | unitTarget |  |
-| `UNIT_COMBAT` | unitTarget, event, flagText, amount, schoolMask |  |
-| `UNIT_CONNECTION` | unitTarget, isConnected |  |
-| `UNIT_CTR_OPTIONS` | unitTarget |  |
-| `UNIT_DAMAGE` | unitTarget |  |
-| `UNIT_DEFENSE` | unitTarget |  |
-| `UNIT_DIED` | unitGUID |  |
-| `UNIT_DISPLAYPOWER` | unitTarget |  |
-| `UNIT_DISTANCE_CHECK_UPDATE` | unitTarget, isInDistance |  |
-| `UNIT_FACTION` | unitTarget |  |
-| `UNIT_FLAGS` | unitTarget |  |
-| `UNIT_FORM_CHANGED` | unitTarget | unique |
-| `UNIT_HAPPINESS` | unitTarget |  |
-| `UNIT_HEALTH` | unitTarget | unique |
-| `UNIT_HEAL_ABSORB_AMOUNT_CHANGED` | unitTarget |  |
-| `UNIT_HEAL_PREDICTION` | unitTarget |  |
-| `UNIT_INVENTORY_CHANGED` | unitTarget |  |
-| `UNIT_IN_RANGE_UPDATE` | unitTarget, isInRange |  |
-| `UNIT_LEVEL` | unitTarget | unique |
-| `UNIT_LOOT` | unitGUID, hasLoot |  |
-| `UNIT_MANA` | unitTarget |  |
-| `UNIT_MAXHEALTH` | unitTarget | unique |
-| `UNIT_MAXPOWER` | unitTarget, powerType |  |
-| `UNIT_MAX_HEALTH_MODIFIERS_CHANGED` | unitTarget, percentMaxHealthAdjusted | unique |
-| `UNIT_MODEL_CHANGED` | unitTarget | unique |
-| `UNIT_NAME_UPDATE` | unitTarget |  |
-| `UNIT_OTHER_PARTY_CHANGED` | unitTarget |  |
-| `UNIT_PET` | unitTarget |  |
-| `UNIT_PET_EXPERIENCE` | unitTarget |  |
-| `UNIT_PET_TRAINING_POINTS` | unitTarget |  |
-| `UNIT_PHASE` | unitTarget |  |
-| `UNIT_PORTRAIT_UPDATE` | unitTarget | unique |
-| `UNIT_POWER_BAR_HIDE` | unitTarget |  |
-| `UNIT_POWER_BAR_SHOW` | unitTarget |  |
-| `UNIT_POWER_BAR_TIMER_UPDATE` | unitTarget | unique |
-| `UNIT_POWER_FREQUENT` | unitTarget, powerType |  |
-| `UNIT_POWER_POINT_CHARGE` | unitTarget | unique |
-| `UNIT_POWER_UPDATE` | unitTarget, powerType |  |
-| `UNIT_QUEST_LOG_CHANGED` | unitTarget |  |
-| `UNIT_RANGEDDAMAGE` | unitTarget |  |
-| `UNIT_RANGED_ATTACK_POWER` | unitTarget |  |
-| `UNIT_RESISTANCES` | unitTarget |  |
-| `UNIT_SPELLCAST_CHANNEL_START` | unitTarget, castGUID, spellID, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_CHANNEL_STOP` | unitTarget, castGUID, spellID, interruptedBy, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_CHANNEL_UPDATE` | unitTarget, castGUID, spellID, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_DELAYED` | unitTarget, castGUID, spellID, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_EMPOWER_START` | unitTarget, castGUID, spellID, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_EMPOWER_STOP` | unitTarget, castGUID, spellID, complete, interruptedBy, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_EMPOWER_UPDATE` | unitTarget, castGUID, spellID, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_FAILED` | unitTarget, castGUID, spellID, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_FAILED_QUIET` | unitTarget, castGUID, spellID, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_INTERRUPTED` | unitTarget, castGUID, spellID, interruptedBy, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_INTERRUPTIBLE` | unitTarget |  |
-| `UNIT_SPELLCAST_NOT_INTERRUPTIBLE` | unitTarget |  |
-| `UNIT_SPELLCAST_RETICLE_CLEAR` | unitTarget, castGUID, spellID |  |
-| `UNIT_SPELLCAST_RETICLE_TARGET` | unitTarget, castGUID, spellID |  |
-| `UNIT_SPELLCAST_SENT` | unitTarget, target, castGUID, spellID |  |
-| `UNIT_SPELLCAST_START` | unitTarget, castGUID, spellID, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_STOP` | unitTarget, castGUID, spellID, castBarID (never secret) |  |
-| `UNIT_SPELLCAST_SUCCEEDED` | unitTarget, castGUID, spellID, castBarID (never secret) |  |
-| `UNIT_SPELL_HASTE` | unitTarget |  |
-| `UNIT_STATS` | unitTarget |  |
-| `UNIT_TARGET` | unitTarget |  |
-| `UNIT_TARGETABLE_CHANGED` | unitTarget | unique |
-| `UNIT_THREAT_LIST_UPDATE` | unitTarget | unique |
-| `UNIT_THREAT_SITUATION_UPDATE` | unitTarget | unique |
-| `UPDATE_EXHAUSTION` |  |  |
-| `UPDATE_MOUSEOVER_UNIT` |  |  |
-| `UPDATE_STEALTH` |  |  |
-| `VEHICLE_ANGLE_UPDATE` | normalizedPitch, radians |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ACTIVE_PLAYER_SPECIALIZATION_CHANGED` |  | ✅ | ✅ |  |
+| `ARENA_COOLDOWNS_UPDATE` |  | ✅ | ✅ |  |
+| `ARENA_CROWD_CONTROL_SPELL_UPDATE` | unitTarget, spellID | ✅ | ✅ |  |
+| `AUTOFOLLOW_BEGIN` | name | ✅ | ✅ |  |
+| `AUTOFOLLOW_END` |  | ✅ | ✅ |  |
+| `CANCEL_SUMMON` |  | ✅ | ✅ |  |
+| `COMBO_TARGET_CHANGED` |  | ✅ | ✅ |  |
+| `CONFIRM_BINDER` | areaName | ✅ | ✅ |  |
+| `CONFIRM_SUMMON` | summonReason, skippingStartExperience | ✅ | ✅ |  |
+| `ECLIPSE_DIRECTION_CHANGE` | direction | ✅ | ✅ |  |
+| `HEARTHSTONE_BOUND` |  | ✅ | ✅ |  |
+| `HONOR_XP_UPDATE` | unitTarget | ✅ | ✅ |  |
+| `INCOMING_RESURRECT_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `INCOMING_SUMMON_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `KNOWN_TITLES_UPDATE` | unitTarget | ✅ | ✅ |  |
+| `LOCALPLAYER_PET_RENAMED` |  | ✅ | ✅ |  |
+| `MIRROR_TIMER_PAUSE` | timerName, paused | ✅ | ✅ |  |
+| `MIRROR_TIMER_START` | timerName, value, maxValue, scale, paused, timerLabel | ✅ | ✅ |  |
+| `MIRROR_TIMER_STOP` | timerName | ✅ | ✅ |  |
+| `NEUTRAL_FACTION_SELECT_RESULT` | success | ✅ | ✅ |  |
+| `OBJECT_ENTERED_AOI` | guid | ✅ | ✅ |  |
+| `OBJECT_LEFT_AOI` | guid | ✅ | ✅ |  |
+| `PARTY_KILL` | attackerGUID, targetGUID | ✅ | ✅ |  |
+| `PET_BAR_UPDATE_USABLE` |  | ✅ | ✅ |  |
+| `PET_UI_UPDATE` |  | ✅ | ✅ |  |
+| `PLAYER_CAN_GLIDE_CHANGED` | canGlide | ✅ | ✅ |  |
+| `PLAYER_DAMAGE_DONE_MODS` | unitTarget | ✅ | ✅ |  |
+| `PLAYER_ENTER_COMBAT` |  | ✅ | ✅ |  |
+| `PLAYER_FARSIGHT_FOCUS_CHANGED` |  | ✅ | ✅ |  |
+| `PLAYER_FLAGS_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `PLAYER_FOCUS_CHANGED` |  | ✅ | ✅ |  |
+| `PLAYER_IMPULSE_APPLIED` |  | ✅ | ✅ |  |
+| `PLAYER_IS_GLIDING_CHANGED` | isGliding | ✅ | ✅ |  |
+| `PLAYER_LEAVE_COMBAT` |  | ✅ | ✅ |  |
+| `PLAYER_LEVEL_CHANGED` | oldLevel, newLevel, real | ✅ | ✅ |  |
+| `PLAYER_LEVEL_UP` | level, healthDelta, powerDelta, numNewTalents, numNewPvpTalentSlots, strengthDelta, agilityDelta, staminaDelta, intellectDelta, spiritDelta | ✅ | ✅ |  |
+| `PLAYER_MAX_LEVEL_UPDATE` | unitTarget | ✅ | ✅ |  |
+| `PLAYER_MOUNT_DISPLAY_CHANGED` |  | ✅ | ✅ |  |
+| `PLAYER_PVP_KILLS_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `PLAYER_PVP_RANK_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `PLAYER_REGEN_DISABLED` |  | ✅ | ✅ |  |
+| `PLAYER_REGEN_ENABLED` |  | ✅ | ✅ |  |
+| `PLAYER_SOFT_ENEMY_CHANGED` |  | ✅ | ✅ |  |
+| `PLAYER_SOFT_FRIEND_CHANGED` |  | ✅ | ✅ |  |
+| `PLAYER_SOFT_INTERACT_CHANGED` | oldTarget, newTarget | ✅ | ✅ |  |
+| `PLAYER_SOFT_TARGET_INTERACTION` |  | ✅ | ✅ |  |
+| `PLAYER_SPECIALIZATION_CHANGED` | unitTarget | ✅ | ✅ | unique |
+| `PLAYER_STARTED_LOOKING` |  | ✅ | ✅ |  |
+| `PLAYER_STARTED_MOVING` |  | ✅ | ✅ |  |
+| `PLAYER_STARTED_TURNING` |  | ✅ | ✅ |  |
+| `PLAYER_STOPPED_LOOKING` |  | ✅ | ✅ |  |
+| `PLAYER_STOPPED_MOVING` |  | ✅ | ✅ |  |
+| `PLAYER_STOPPED_TURNING` |  | ✅ | ✅ |  |
+| `PLAYER_TARGET_CHANGED` |  | ✅ | ✅ |  |
+| `PLAYER_TRIAL_XP_UPDATE` | unitTarget | ✅ | ✅ |  |
+| `PLAYER_UPDATE_RESTING` |  | ✅ | ✅ |  |
+| `PLAYER_XP_UPDATE` | unitTarget | ✅ | ✅ |  |
+| `PORTRAITS_UPDATED` |  | ✅ | ✅ | unique |
+| `PROVING_GROUNDS_SCORE_UPDATE` | points | ✅ | ✅ |  |
+| `PVP_TIMER_UPDATE` | unitTarget | ✅ | ✅ |  |
+| `RUNE_POWER_UPDATE` | runeIndex, added | ✅ | ✅ |  |
+| `RUNE_TYPE_UPDATE` | runeIndex | ✅ | ✅ |  |
+| `SHOW_FACTION_SELECT_UI` |  | ✅ | ✅ |  |
+| `SPELL_CONFIRMATION_PROMPT` | spellID, effectValue, message, duration, currencyTypesID, currencyCost, currentDifficulty, displayItemID, itemContext, treasureContextLevel | ✅ | ✅ |  |
+| `SPELL_CONFIRMATION_TIMEOUT` | spellID, effectValue | ✅ | ✅ |  |
+| `UNIT_ABSORB_AMOUNT_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `UNIT_AREA_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `UNIT_ARENA_COOLDOWNS_UPDATE` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_ATTACK` | unitTarget | ✅ | ✅ |  |
+| `UNIT_ATTACK_POWER` | unitTarget | ✅ | ✅ |  |
+| `UNIT_ATTACK_SPEED` | unitTarget | ✅ | ✅ |  |
+| `UNIT_CHEAT_TOGGLE_EVENT` |  | ✅ | ✅ |  |
+| `UNIT_CLASSIFICATION_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `UNIT_COMBAT` | unitTarget, event, flagText, amount, schoolMask | ✅ | ✅ |  |
+| `UNIT_CONNECTION` | unitTarget, isConnected | ✅ | ✅ |  |
+| `UNIT_CTR_OPTIONS` | unitTarget | ✅ | ✅ |  |
+| `UNIT_DAMAGE` | unitTarget | ✅ | ✅ |  |
+| `UNIT_DEFENSE` | unitTarget | ✅ | ✅ |  |
+| `UNIT_DIED` | unitGUID | ✅ | ✅ |  |
+| `UNIT_DISPLAYPOWER` | unitTarget | ✅ | ✅ |  |
+| `UNIT_DISTANCE_CHECK_UPDATE` | unitTarget, isInDistance | ✅ | ✅ |  |
+| `UNIT_FACTION` | unitTarget | ✅ | ✅ |  |
+| `UNIT_FLAGS` | unitTarget | ✅ | ✅ |  |
+| `UNIT_FORM_CHANGED` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_HAPPINESS` | unitTarget | ✅ | ✅ |  |
+| `UNIT_HEALTH` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_HEAL_ABSORB_AMOUNT_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `UNIT_HEAL_PREDICTION` | unitTarget | ✅ | ✅ |  |
+| `UNIT_INVENTORY_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `UNIT_IN_RANGE_UPDATE` | unitTarget, isInRange | ✅ | ✅ |  |
+| `UNIT_LEVEL` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_LOOT` | unitGUID, hasLoot | ✅ | ✅ |  |
+| `UNIT_MANA` | unitTarget | ✅ | ✅ |  |
+| `UNIT_MAXHEALTH` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_MAXPOWER` | unitTarget, powerType | ✅ | ✅ |  |
+| `UNIT_MAX_HEALTH_MODIFIERS_CHANGED` | unitTarget, percentMaxHealthAdjusted | ✅ | ✅ | unique |
+| `UNIT_MODEL_CHANGED` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_NAME_UPDATE` | unitTarget | ✅ | ✅ |  |
+| `UNIT_OTHER_PARTY_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `UNIT_PET` | unitTarget | ✅ | ✅ |  |
+| `UNIT_PET_EXPERIENCE` | unitTarget | ✅ | ✅ |  |
+| `UNIT_PET_TRAINING_POINTS` | unitTarget | ✅ | ✅ |  |
+| `UNIT_PHASE` | unitTarget | ✅ | ✅ |  |
+| `UNIT_PORTRAIT_UPDATE` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_POWER_BAR_HIDE` | unitTarget | ✅ | ✅ |  |
+| `UNIT_POWER_BAR_SHOW` | unitTarget | ✅ | ✅ |  |
+| `UNIT_POWER_BAR_TIMER_UPDATE` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_POWER_FREQUENT` | unitTarget, powerType | ✅ | ✅ |  |
+| `UNIT_POWER_POINT_CHARGE` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_POWER_UPDATE` | unitTarget, powerType | ✅ | ✅ |  |
+| `UNIT_QUEST_LOG_CHANGED` | unitTarget | ✅ | ✅ |  |
+| `UNIT_RANGEDDAMAGE` | unitTarget | ✅ | ✅ |  |
+| `UNIT_RANGED_ATTACK_POWER` | unitTarget | ✅ | ✅ |  |
+| `UNIT_RESISTANCES` | unitTarget | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_CHANNEL_START` | unitTarget, castGUID, spellID, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_CHANNEL_STOP` | unitTarget, castGUID, spellID, interruptedBy, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_CHANNEL_UPDATE` | unitTarget, castGUID, spellID, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_DELAYED` | unitTarget, castGUID, spellID, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_EMPOWER_START` | unitTarget, castGUID, spellID, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_EMPOWER_STOP` | unitTarget, castGUID, spellID, complete, interruptedBy, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_EMPOWER_UPDATE` | unitTarget, castGUID, spellID, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_FAILED` | unitTarget, castGUID, spellID, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_FAILED_QUIET` | unitTarget, castGUID, spellID, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_INTERRUPTED` | unitTarget, castGUID, spellID, interruptedBy, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_INTERRUPTIBLE` | unitTarget | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_NOT_INTERRUPTIBLE` | unitTarget | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_RETICLE_CLEAR` | unitTarget, castGUID, spellID | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_RETICLE_TARGET` | unitTarget, castGUID, spellID | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_SENT` | unitTarget, target, castGUID, spellID | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_START` | unitTarget, castGUID, spellID, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_STOP` | unitTarget, castGUID, spellID, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELLCAST_SUCCEEDED` | unitTarget, castGUID, spellID, castBarID (never secret) | ✅ | ✅ |  |
+| `UNIT_SPELL_HASTE` | unitTarget | ✅ | ✅ |  |
+| `UNIT_STATS` | unitTarget | ✅ | ✅ |  |
+| `UNIT_TARGET` | unitTarget | ✅ | ✅ |  |
+| `UNIT_TARGETABLE_CHANGED` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_THREAT_LIST_UPDATE` | unitTarget | ✅ | ✅ | unique |
+| `UNIT_THREAT_SITUATION_UPDATE` | unitTarget | ✅ | ✅ | unique |
+| `UPDATE_EXHAUSTION` |  | ✅ | ✅ |  |
+| `UPDATE_MOUSEOVER_UNIT` |  | ✅ | ✅ |  |
+| `UPDATE_STEALTH` |  | ✅ | ✅ |  |
+| `VEHICLE_ANGLE_UPDATE` | normalizedPitch, radians | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

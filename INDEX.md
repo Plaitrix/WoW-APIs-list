@@ -1,350 +1,433 @@
 # System index
 
-Source: Blizzard's generated API docs, Retail 12.1.7 (build 71401). Forever status comes from `/api` lists checked in game (WoW Forever 1.60.1, interface 16001).
+Retail: 12.1.7, build 71401, interface 120107. Forever: 1.60.1, build 71346, interface 16001. Both come from the game's own API documentation (the data behind `/api`).
 
-Legend: ✅ yes = listed by `/api` in Forever. ❌ no = confirmed missing. ⚠️ not seen = inside the range checked in game but not listed, so probably missing. ❔ unverified = not checked yet.
+Marks: ✅ available, ❌ not available, ⚠️ exists in both but differs (signature, payload or members).
 
-Forever: 90 confirmed, 0 not seen, 2 missing, 242 unverified.
+Forever vs Retail: 21 ⚠️ differs, 1 ✅ Forever only, 307 ✅ same, 6 ❌ missing.
 
-Widget (frame/region) APIs are in [widgets/](widgets/).
+Widget (frame/region) APIs are listed at the bottom.
 
-| System | Namespace | Functions | Events | Forever |
-|---|---|---|---|---|
-| [AccessibilityOptions](systems/AccessibilityOptions.md) | `C_AccessibilityOptions` | 0 | 0 | ❔ unverified |
-| [AccountInfo](systems/AccountInfo.md) | `C_AccountInfo` | 3 | 0 | ❔ unverified |
-| [AccountStore](systems/AccountStore.md) | `C_AccountStore` | 11 | 5 | ❔ unverified |
-| [AchievementInfo](systems/AchievementInfo.md) | `C_AchievementInfo` | 6 | 11 | ❔ unverified |
-| [AchievementTelemetry](systems/AchievementTelemetry.md) | `C_AchievementTelemetry` | 3 | 0 | ❔ unverified |
-| [ActionBar](systems/ActionBar.md) | `C_ActionBar` | 79 | 17 | ❔ unverified |
-| [AddOnProfiler](systems/AddOnProfiler.md) | `C_AddOnProfiler` | 10 | 0 | ❔ unverified |
-| [AddOns](systems/AddOns.md) | `C_AddOns` | 29 | 3 | ❔ unverified |
-| [AdventureJournal](systems/AdventureJournal.md) | `C_AdventureJournal` | 0 | 14 | ❔ unverified |
-| [AdventureMap](systems/AdventureMap.md) | `C_AdventureMap` | 5 | 5 | ❔ unverified |
-| [AlliedRaces](systems/AlliedRaces.md) | `C_AlliedRaces` | 2 | 2 | ❔ unverified |
-| [AnimaDiversionInfo](systems/AnimaDiversionInfo.md) | `C_AnimaDiversion` | 7 | 3 | ❔ unverified |
-| [ArdenwealdGardening](systems/ArdenwealdGardening.md) | `C_ArdenwealdGardening` | 2 | 0 | ❔ unverified |
-| [AreaPoiInfo](systems/AreaPoiInfo.md) | `C_AreaPoiInfo` | 9 | 1 | ❔ unverified |
-| [ArtifactUI](systems/ArtifactUI.md) | `C_ArtifactUI` | 62 | 10 | ❔ unverified |
-| [AssistedCombat](systems/AssistedCombat.md) | `C_AssistedCombat` | 4 | 1 | ❔ unverified |
-| [AuctionHouse](systems/AuctionHouse.md) | `C_AuctionHouse` | 86 | 48 | ❔ unverified |
-| [AuraContainerUtil](systems/AuraContainerUtil.md) | `C_AuraContainerUtil` | 10 | 0 | ❔ unverified |
-| [AutoComplete](systems/AutoComplete.md) | `C_AutoComplete` | 4 | 0 | ❔ unverified |
-| [AutoLoot](systems/AutoLoot.md) | `C_AutoLoot` | 1 | 0 | ❔ unverified |
-| [AzeriteEmpoweredItem](systems/AzeriteEmpoweredItem.md) | `C_AzeriteEmpoweredItem` | 18 | 2 | ❔ unverified |
-| [AzeriteEssence](systems/AzeriteEssence.md) | `C_AzeriteEssence` | 21 | 8 | ❔ unverified |
-| [AzeriteItem](systems/AzeriteItem.md) | `C_AzeriteItem` | 10 | 3 | ❔ unverified |
-| [BagIndexConstants](systems/BagIndexConstants.md) | _global_ | 0 | 0 | ❔ unverified |
-| [Bank](systems/Bank.md) | `C_Bank` | 26 | 7 | ❔ unverified |
-| [BarberShop](systems/BarberShop-C_BarberShop.md) | `C_BarberShop` | 29 | 7 | ❔ unverified |
-| [BarberShop](systems/BarberShop-C_BarberShopInternal.md) | `C_BarberShopInternal` | 1 | 0 | ❔ unverified |
-| [BattleNet](systems/BattleNet.md) | `C_BattleNet` | 37 | 0 | ❔ unverified |
-| [BattlePet](systems/BattlePet.md) | `C_BattlePet` | 0 | 26 | ❔ unverified |
-| [BehavioralMessaging](systems/BehavioralMessaging.md) | `C_BehavioralMessaging` | 1 | 1 | ❔ unverified |
-| [BlackMarketInfo](systems/BlackMarketInfo.md) | `C_BlackMarketInfo` | 0 | 7 | ❔ unverified |
-| [BlizzCon2026Scripts](systems/BlizzCon2026Scripts.md) | `C_BlizzCon2026` | 4 | 2 | ❔ unverified |
-| [BNetOutage](systems/BNetOutage.md) | _global_ | 2 | 0 | ❔ unverified |
-| [Browser](systems/Browser.md) | `C_Browser` | 1 | 7 | ❔ unverified |
-| [Build](systems/Build.md) | _global_ | 14 | 0 | ❔ unverified |
-| [Calendar](systems/Calendar.md) | `C_Calendar` | 90 | 13 | ❔ unverified |
-| [Camera](systems/Camera.md) | _global_ | 3 | 0 | ❔ unverified |
-| [CatalogShop](systems/CatalogShop.md) | `C_CatalogShop` | 45 | 18 | ❔ unverified |
-| [ChallengeModeInfo](systems/ChallengeModeInfo.md) | `C_ChallengeMode` | 29 | 14 | ❔ unverified |
-| [ChatBubbles](systems/ChatBubbles.md) | `C_ChatBubbles` | 1 | 0 | ❔ unverified |
-| [ChatInfo](systems/ChatInfo.md) | `C_ChatInfo` | 45 | 102 | ❔ unverified |
-| [ChromieTimeInfo](systems/ChromieTimeInfo.md) | `C_ChromieTime` | 4 | 0 | ❔ unverified |
-| [Cinematic](systems/Cinematic.md) | _global_ | 7 | 6 | ❔ unverified |
-| [CinematicList](systems/CinematicList.md) | `C_CinematicList` | 1 | 0 | ❔ unverified |
-| [ClassColor](systems/ClassColor.md) | `C_ClassColor` | 1 | 0 | ❔ unverified |
-| [ClassTalents](systems/ClassTalents.md) | `C_ClassTalents` | 31 | 8 | ❔ unverified |
-| [ClassTrial](systems/ClassTrial.md) | `C_ClassTrial` | 0 | 2 | ❔ unverified |
-| [ClickBindings](systems/ClickBindings.md) | `C_ClickBindings` | 9 | 1 | ❔ unverified |
-| [Client](systems/Client.md) | _global_ | 12 | 0 | ❔ unverified |
-| [ClientScene](systems/ClientScene.md) | `C_ClientScene` | 1 | 2 | ❔ unverified |
-| [Club](systems/Club.md) | `C_Club` | 84 | 30 | ❔ unverified |
-| [ClubFinderInfo](systems/ClubFinderInfo.md) | `C_ClubFinder` | 55 | 15 | ❔ unverified |
-| [ColorOverrides](systems/ColorOverrides.md) | `C_ColorOverrides` | 6 | 2 | ❔ unverified |
-| [ColorUtil](systems/ColorUtil.md) | `C_ColorUtil` | 7 | 0 | ❔ unverified |
-| [CombatAudioAlert](systems/CombatAudioAlert.md) | `C_CombatAudioAlert` | 16 | 0 | ❔ unverified |
-| [CombatLog](systems/CombatLog.md) | `C_CombatLog` | 11 | 4 | ❔ unverified |
-| [CombatLogInternal](systems/CombatLogInternal.md) | `C_CombatLogInternal` | 1 | 1 | ❔ unverified |
-| [CombatLogSecure](systems/CombatLogSecure.md) | `C_CombatLogSecure` | 9 | 3 | ❔ unverified |
-| [CombatText](systems/CombatText.md) | `C_CombatText` | 3 | 1 | ❔ unverified |
-| [CommentatorFrame](systems/CommentatorFrame.md) | `C_Commentator` | 144 | 10 | ❔ unverified |
-| [CompactUnitFrames](systems/CompactUnitFrames.md) | `C_CompactUnitFrames` | 0 | 1 | ❔ unverified |
-| [ConfigurationWarnings](systems/ConfigurationWarnings.md) | `C_ConfigurationWarnings` | 4 | 0 | ❔ unverified |
-| [ConnectionScript](systems/ConnectionScript.md) | _global_ | 13 | 0 | ❔ unverified |
-| [Console](systems/Console.md) | _global_ | 10 | 7 | ❔ unverified |
-| [ConsoleScriptCollection](systems/ConsoleScriptCollection.md) | `C_ConsoleScriptCollection` | 4 | 0 | ❔ unverified |
-| [Container](systems/Container.md) | `C_Container` | 47 | 17 | ✅ yes (full list checked) |
-| [ContentTracking](systems/ContentTracking.md) | `C_ContentTracking` | 18 | 5 | ❔ unverified |
-| [ContributionCollector](systems/ContributionCollector.md) | `C_ContributionCollector` | 18 | 4 | ❔ unverified |
-| [CooldownViewer](systems/CooldownViewer.md) | `C_CooldownViewer` | 7 | 3 | ❔ unverified |
-| [Covenant](systems/Covenant.md) | `C_Covenants` | 3 | 1 | ❔ unverified |
-| [CovenantCallings](systems/CovenantCallings.md) | `C_CovenantCallings` | 2 | 1 | ❔ unverified |
-| [CovenantPreview](systems/CovenantPreview.md) | `C_CovenantPreview` | 2 | 2 | ❔ unverified |
-| [CovenantSanctumUI](systems/CovenantSanctumUI.md) | `C_CovenantSanctumUI` | 16 | 2 | ❔ unverified |
-| [CraftingOrderUI](systems/CraftingOrderUI.md) | `C_CraftingOrders` | 36 | 24 | ❔ unverified |
-| [CreatureInfo](systems/CreatureInfo.md) | `C_CreatureInfo` | 8 | 0 | ❔ unverified |
-| [CurrencySystem](systems/CurrencySystem.md) | `C_CurrencyInfo` | 44 | 8 | ❔ unverified |
-| [Cursor](systems/Cursor.md) | `C_Cursor` | 1 | 4 | ❔ unverified |
-| [CursorUtil](systems/CursorUtil.md) | `C_CursorUtil` | 0 | 0 | ❔ unverified |
-| [CurveUtil](systems/CurveUtil.md) | `C_CurveUtil` | 5 | 0 | ❔ unverified |
-| [CVarScripts](systems/CVarScripts.md) | `C_CVar` | 12 | 0 | ❔ unverified |
-| [DamageMeter](systems/DamageMeter.md) | `C_DamageMeter` | 8 | 3 | ❔ unverified |
-| [DateAndTime](systems/DateAndTime.md) | `C_DateAndTime` | 11 | 1 | ❔ unverified |
-| [DeathAlert](systems/DeathAlert.md) | `C_DeathAlert` | 0 | 1 | ❔ unverified |
-| [DeathInfo](systems/DeathInfo.md) | `C_DeathInfo` | 5 | 14 | ❔ unverified |
-| [DeathRecap](systems/DeathRecap.md) | `C_DeathRecap` | 4 | 0 | ❔ unverified |
-| [DebugToggle](systems/DebugToggle.md) | _global_ | 9 | 0 | ❔ unverified |
-| [DelvesUI](systems/DelvesUI.md) | `C_DelvesUI` | 44 | 7 | ❔ unverified |
-| [Discord](systems/Discord.md) | `C_Discord` | 21 | 6 | ❔ unverified |
-| [DuelInfo](systems/DuelInfo.md) | `C_DuelInfo` | 1 | 5 | ❔ unverified |
-| [DurationUtil](systems/DurationUtil.md) | `C_DurationUtil` | 3 | 0 | ❔ unverified |
-| [DyeColorInfo](systems/DyeColorInfo.md) | `C_DyeColor` | 8 | 2 | ❔ unverified |
-| [EditModeManager](systems/EditModeManager.md) | `C_EditMode` | 12 | 1 | ❔ unverified |
-| [EncodingUtil](systems/EncodingUtil.md) | `C_EncodingUtil` | 10 | 0 | ❔ unverified |
-| [EncounterEvents](systems/EncounterEvents.md) | `C_EncounterEvents` | 8 | 0 | ❔ unverified |
-| [EncounterInfo](systems/EncounterInfo.md) | `C_EncounterInfo` | 0 | 10 | ❔ unverified |
-| [EncounterJournal](systems/EncounterJournal.md) | `C_EncounterJournal` | 22 | 3 | ❔ unverified |
-| [EncounterTimeline](systems/EncounterTimeline.md) | `C_EncounterTimeline` | 34 | 11 | ❔ unverified |
-| [EncounterWarnings](systems/EncounterWarnings.md) | `C_EncounterWarnings` | 10 | 1 | ❔ unverified |
-| [EndOfMatchUI](systems/EndOfMatchUI.md) | `C_EndOfMatchUI` | 1 | 1 | ❔ unverified |
-| [EquipmentSet](systems/EquipmentSet.md) | `C_EquipmentSet` | 23 | 4 | ❔ unverified |
-| [EventSchedulerUI](systems/EventSchedulerUI.md) | `C_EventScheduler` | 11 | 1 | ❔ unverified |
-| [EventUtils](systems/EventUtils.md) | `C_EventUtils` | 2 | 0 | ❔ unverified |
-| [Expansion](systems/Expansion.md) | _global_ | 24 | 3 | ❔ unverified |
-| [ExpansionInfo](systems/ExpansionInfo.md) | _global_ | 3 | 0 | ❔ unverified |
-| [ExpansionTrial](systems/ExpansionTrial.md) | `C_ExpansionTrial` | 2 | 0 | ❔ unverified |
-| [ExternalEventURL](systems/ExternalEventURL.md) | `C_ExternalEventURL` | 4 | 2 | ❔ unverified |
-| [Flyout](systems/Flyout.md) | `C_Flyout` | 6 | 0 | ❔ unverified |
-| [FogOfWar](systems/FogOfWar.md) | `C_FogOfWar` | 2 | 1 | ❔ unverified |
-| [Font](systems/Font.md) | _global_ | 3 | 0 | ❔ unverified |
-| [FrameScript](systems/FrameScript.md) | _global_ | 38 | 0 | ❔ unverified |
-| [FriendList](systems/FriendList.md) | `C_FriendList` | 32 | 27 | ❔ unverified |
-| [GameCursor](systems/GameCursor.md) | _global_ | 19 | 0 | ❔ unverified |
-| [GameError](systems/GameError.md) | _global_ | 2 | 0 | ❔ unverified |
-| [GameModeExpBarUI](systems/GameModeExpBarUI.md) | `C_GameModeExpBar` | 3 | 1 | ❔ unverified |
-| [GamePad](systems/GamePad.md) | `C_GamePad` | 25 | 6 | ❔ unverified |
-| [GamepadTargetingManager](systems/GamepadTargetingManager.md) | `C_GamepadTargeting` | 3 | 0 | ❔ unverified |
-| [GamepadUI](systems/GamepadUI.md) | `C_GamepadUI` | 5 | 2 | ❔ unverified |
-| [GameRules](systems/GameRules.md) | `C_GameRules` | 37 | 7 | ❔ unverified |
-| [GameUI](systems/GameUI.md) | _global_ | 2 | 0 | ❔ unverified |
-| [GarrisonInfo](systems/GarrisonInfo.md) | `C_Garrison` | 40 | 65 | ❔ unverified |
-| [GenericWidgetDisplay](systems/GenericWidgetDisplay.md) | `C_GenericWidgetDisplay` | 2 | 1 | ❔ unverified |
-| [Glue](systems/Glue.md) | `C_Glue` | 2 | 1 | ❔ unverified |
-| [GlyphInfo](systems/GlyphInfo.md) | `C_GlyphInfo` | 0 | 3 | ❔ unverified |
-| [GMTicketInfo](systems/GMTicketInfo.md) | `C_GMTicketInfo` | 0 | 8 | ❔ unverified |
-| [GossipInfo](systems/GossipInfo.md) | `C_GossipInfo` | 20 | 7 | ❔ unverified |
-| [GuildBank](systems/GuildBank.md) | `C_GuildBank` | 1 | 10 | ❔ unverified |
-| [GuildInfo](systems/GuildInfo.md) | `C_GuildInfo` | 39 | 33 | ❔ unverified |
-| [HeirloomInfo](systems/HeirloomInfo.md) | `C_HeirloomInfo` | 8 | 2 | ❔ unverified |
-| [HouseEditorUI](systems/HouseEditorUI.md) | `C_HouseEditor` | 10 | 3 | ❔ unverified |
-| [HouseExteriorUI](systems/HouseExteriorUI.md) | `C_HouseExterior` | 20 | 12 | ❔ unverified |
-| [HousingBasicModeUI](systems/HousingBasicModeUI.md) | `C_HousingBasicMode` | 22 | 6 | ❔ unverified |
-| [HousingBlueprintUI](systems/HousingBlueprintUI.md) | `C_HousingBlueprint` | 19 | 14 | ❔ unverified |
-| [HousingCatalogUI](systems/HousingCatalogUI.md) | `C_HousingCatalog` | 34 | 8 | ❔ unverified |
-| [HousingCleanupModeUI](systems/HousingCleanupModeUI.md) | `C_HousingCleanupMode` | 3 | 2 | ❔ unverified |
-| [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | `C_HousingCustomizeMode` | 32 | 6 | ❔ unverified |
-| [HousingDecorUI](systems/HousingDecorUI.md) | `C_HousingDecor` | 35 | 11 | ❔ unverified |
-| [HousingExpertModeUI](systems/HousingExpertModeUI.md) | `C_HousingExpertMode` | 18 | 6 | ❔ unverified |
-| [HousingInspectModeUI](systems/HousingInspectModeUI.md) | `C_HousingInspectMode` | 5 | 2 | ❔ unverified |
-| [HousingLayoutUI](systems/HousingLayoutUI.md) | `C_HousingLayout` | 41 | 18 | ❔ unverified |
-| [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | `C_HousingNeighborhood` | 30 | 13 | ❔ unverified |
-| [HousingUI](systems/HousingUI.md) | `C_Housing` | 62 | 39 | ❔ unverified |
-| [ImmersiveInteraction](systems/ImmersiveInteraction.md) | `C_ImmersiveInteraction` | 1 | 2 | ❔ unverified |
-| [IncomingSummon](systems/IncomingSummon.md) | `C_IncomingSummon` | 2 | 0 | ❔ unverified |
-| [InGameNavigation](systems/InGameNavigation.md) | `C_Navigation` | 7 | 3 | ❔ unverified |
-| [Input](systems/Input.md) | _global_ | 31 | 1 | ❔ unverified |
-| [InputInterfaceStyle](systems/InputInterfaceStyle.md) | `C_InputInterfaceStyle` | 1 | 0 | ❔ unverified |
-| [Instance](systems/Instance.md) | _global_ | 18 | 0 | ❔ unverified |
-| [InstanceEncounter](systems/InstanceEncounter.md) | `C_InstanceEncounter` | 4 | 6 | ❔ unverified |
-| [InstanceLeaverInfo](systems/InstanceLeaverInfo.md) | `C_InstanceLeaver` | 1 | 1 | ❔ unverified |
-| [InterfaceFileManifest](systems/InterfaceFileManifest.md) | `C_InterfaceFileManifest` | 1 | 0 | ❔ unverified |
-| [Intl](systems/Intl.md) | `C_Intl` | 27 | 0 | ❔ unverified |
-| [InvasionInfo](systems/InvasionInfo.md) | `C_InvasionInfo` | 4 | 0 | ❔ unverified |
-| [IslandsInfo](systems/IslandsInfo.md) | `C_IslandsInfo` | 0 | 1 | ❔ unverified |
-| [IslandsQueue](systems/IslandsQueue.md) | `C_IslandsQueue` | 6 | 2 | ❔ unverified |
-| [Item](systems/Item.md) | `C_Item` | 121 | 19 | ❔ unverified |
-| [ItemInteractionUI](systems/ItemInteractionUI.md) | `C_ItemInteraction` | 10 | 2 | ❔ unverified |
-| [ItemSocketInfo](systems/ItemSocketInfo.md) | `C_ItemSocketInfo` | 16 | 8 | ❔ unverified |
-| [ItemText](systems/ItemText.md) | `C_ItemText` | 0 | 4 | ❔ unverified |
-| [ItemUpgrade](systems/ItemUpgrade.md) | `C_ItemUpgrade` | 16 | 3 | ❔ unverified |
-| [KeyBindings](systems/KeyBindings.md) | `C_KeyBindings` | 11 | 4 | ❔ unverified |
-| [LegacySystemUI](systems/LegacySystemUI.md) | `C_LegacySystem` | 4 | 0 | ❔ unverified |
-| [LegendaryCrafting](systems/LegendaryCrafting.md) | `C_LegendaryCrafting` | 20 | 4 | ❔ unverified |
-| [LevelLink](systems/LevelLink.md) | `C_LevelLink` | 2 | 0 | ❔ unverified |
-| [LevelSquish](systems/LevelSquish.md) | `C_LevelSquish` | 2 | 0 | ❔ unverified |
-| [LFGInfo](systems/LFGInfo.md) | `C_LFGInfo` | 24 | 31 | ❔ unverified |
-| [LFGList](systems/LFGList.md) | `C_LFGList` | 52 | 17 | ❔ unverified |
-| [LFGListRoles](systems/LFGListRoles.md) | `C_LFGListRoles` | 3 | 1 | ❔ unverified |
-| [LimitedInput](systems/LimitedInput.md) | `C_LimitedInput` | 1 | 0 | ❔ unverified |
-| [LiveEvent](systems/LiveEvent.md) | `C_LiveEvent` | 2 | 0 | ❔ unverified |
-| [LoadingScreen](systems/LoadingScreen.md) | `C_LoadingScreen` | 0 | 2 | ❔ unverified |
-| [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | `C_LobbyMatchmakerInfo` | 8 | 5 | ❔ unverified |
-| [Locale](systems/Locale.md) | _global_ | 5 | 0 | ❔ unverified |
-| [Localization](systems/Localization.md) | _global_ | 11 | 0 | ❔ unverified |
-| [Log](systems/Log.md) | `C_Log` | 4 | 0 | ❔ unverified |
-| [Loot](systems/Loot.md) | `C_Loot` | 2 | 37 | ✅ yes (full list checked) |
-| [LootFrame](systems/LootFrame.md) | `C_LootFrame` | 1 | 0 | ✅ yes (full list checked) |
-| [LootHistory](systems/LootHistory.md) | `C_LootHistory` | 5 | 5 | ✅ yes (full list checked) |
-| [LootJournal](systems/LootJournal.md) | `C_LootJournal` | 2 | 1 | ✅ yes (full list checked) |
-| [LoreText](systems/LoreText.md) | `C_LoreText` | 1 | 1 | ❔ unverified |
-| [LossOfControl](systems/LossOfControl.md) | `C_LossOfControl` | 5 | 6 | ❔ unverified |
-| [LuaMathExtensions](systems/LuaMathExtensions.md) | `math` | 11 | 0 | ❔ unverified |
-| [LuaStringExtensions](systems/LuaStringExtensions.md) | `string` | 6 | 0 | ❔ unverified |
-| [LuaTableExtensions](systems/LuaTableExtensions.md) | `table` | 12 | 0 | ❔ unverified |
-| [MacOptions](systems/MacOptions.md) | `C_MacOptions` | 10 | 0 | ❔ unverified |
-| [MailInfo](systems/MailInfo.md) | `C_Mail` | 6 | 14 | ✅ yes (full list checked) |
-| [MajorFactionsUI](systems/MajorFactionsUI.md) | `C_MajorFactions` | 14 | 4 | ❔ unverified |
-| [MapExplorationInfo](systems/MapExplorationInfo.md) | `C_MapExplorationInfo` | 2 | 1 | ✅ yes (full list checked) |
-| [MapUI](systems/MapUI.md) | `C_Map` | 40 | 7 | ✅ yes (full list checked) |
-| [MawBuffs](systems/MawBuffs.md) | `C_MawBuffs` | 2 | 0 | ❔ unverified |
-| [MerchantFrame](systems/MerchantFrame.md) | `C_MerchantFrame` | 7 | 4 | ❔ unverified |
-| [Minimap](systems/Minimap.md) | `C_Minimap` | 23 | 4 | ✅ yes (full list checked) |
-| [MirrorTimer](systems/MirrorTimer.md) | _global_ | 2 | 0 | ❔ unverified |
-| [ModelInfo](systems/ModelInfo.md) | `C_ModelInfo` | 8 | 1 | ❔ unverified |
-| [MountJournal](systems/MountJournal.md) | `C_MountJournal` | 50 | 4 | ❔ unverified |
-| [Movie](systems/Movie.md) | _global_ | 6 | 0 | ❔ unverified |
-| [MythicPlusInfo](systems/MythicPlusInfo.md) | `C_MythicPlus` | 21 | 2 | ❔ unverified |
-| [NamePlate](systems/NamePlate.md) | `C_NamePlate` | 4 | 0 | ❔ unverified |
-| [NamePlateManager](systems/NamePlateManager.md) | `C_NamePlateManager` | 4 | 7 | ❔ unverified |
-| [NameUtil](systems/NameUtil.md) | `C_NameUtil` | 1 | 0 | ❔ unverified |
-| [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | `C_NeighborhoodInitiative` | 20 | 6 | ❔ unverified |
-| [NewItems](systems/NewItems.md) | `C_NewItems` | 3 | 0 | ❔ unverified |
-| [Os](systems/Os.md) | _global_ | 2 | 0 | ❔ unverified |
-| [PaperDollInfo](systems/PaperDollInfo.md) | `C_PaperDollInfo` | 21 | 23 | ❔ unverified |
-| [ParentalControls](systems/ParentalControls.md) | _global_ | 1 | 0 | ❔ unverified |
-| [PartyInfo](systems/PartyInfo.md) | `C_PartyInfo` | 54 | 32 | ❔ unverified |
-| [PartyInfoSystemStatus](systems/PartyInfoSystemStatus.md) | `C_PartyInfo` | 2 | 1 | ❔ unverified |
-| [PartyPose](systems/PartyPose.md) | `C_PartyPose` | 4 | 1 | ❔ unverified |
-| [PerformanceScript](systems/PerformanceScript.md) | _global_ | 9 | 0 | ❔ unverified |
-| [PerksActivities](systems/PerksActivities.md) | `C_PerksActivities` | 10 | 4 | ❔ unverified |
-| [PerksProgram](systems/PerksProgram.md) | `C_PerksProgram` | 24 | 15 | ❔ unverified |
-| [PetBattles](systems/PetBattles.md) | `C_PetBattles` | 5 | 0 | ❔ unverified |
-| [PetInfo](systems/PetInfo.md) | `C_PetInfo` | 14 | 12 | ❔ unverified |
-| [PetJournalInfo](systems/PetJournalInfo.md) | `C_PetJournal` | 25 | 15 | ❔ unverified |
-| [PhotoSharingUI](systems/PhotoSharingUI.md) | `C_PhotoSharing` | 11 | 5 | ❔ unverified |
-| [PingManager](systems/PingManager.md) | `C_Ping` | 6 | 1 | ❔ unverified |
-| [PingManagerSecure](systems/PingManagerSecure.md) | `C_PingSecure` | 19 | 2 | ❔ unverified |
-| [Platform](systems/Platform.md) | `C_Platform` | 0 | 0 | ❔ unverified |
-| [PlayerChoice](systems/PlayerChoice.md) | `C_PlayerChoice` | 7 | 2 | ❔ unverified |
-| [PlayerInfo](systems/PlayerInfo.md) | `C_PlayerInfo` | 33 | 0 | ❔ unverified |
-| [PlayerInteractionManager](systems/PlayerInteractionManager.md) | `C_PlayerInteractionManager` | 8 | 2 | ❔ unverified |
-| [PlayerLocationInfo](systems/PlayerLocationInfo.md) | `C_PlayerInfo` | 7 | 0 | ❔ unverified |
-| [PlayerMentorship](systems/PlayerMentorship.md) | `C_PlayerMentorship` | 5 | 2 | ❔ unverified |
-| [PlayerScript](systems/PlayerScript.md) | _global_ | 191 | 2 | ❔ unverified |
-| [Pony](systems/Pony.md) | `C_Pony` | 0 | 0 | ❔ unverified |
-| [ProfessionSpecUI](systems/ProfessionSpecUI.md) | `C_ProfSpecs` | 27 | 2 | ❔ unverified |
-| [PvpInfo](systems/PvpInfo.md) | `C_PvP` | 114 | 43 | ❔ unverified |
-| [QuestHubUI](systems/QuestHubUI.md) | `C_QuestHub` | 2 | 0 | ❔ unverified |
-| [QuestInfoSystem](systems/QuestInfoSystem.md) | `C_QuestInfoSystem` | 9 | 0 | ❔ unverified |
-| [QuestItemUse](systems/QuestItemUse.md) | `C_QuestItemUse` | 1 | 0 | ❔ unverified |
-| [QuestLineUI](systems/QuestLineUI.md) | `C_QuestLine` | 7 | 0 | ❔ unverified |
-| [QuestLog](systems/QuestLog.md) | `C_QuestLog` | 93 | 17 | ❔ unverified |
-| [QuestOffer](systems/QuestOffer.md) | `C_QuestOffer` | 4 | 5 | ❔ unverified |
-| [QuestSession](systems/QuestSession.md) | `C_QuestSession` | 14 | 8 | ❔ unverified |
-| [QuestTaskInfo](systems/QuestTaskInfo.md) | `C_TaskQuest` | 12 | 0 | ❔ unverified |
-| [RaidLocks](systems/RaidLocks.md) | `C_RaidLocks` | 4 | 0 | ❔ unverified |
-| [RaidMarkers](systems/RaidMarkers.md) | _global_ | 9 | 0 | ❔ unverified |
-| [RecentAllies](systems/RecentAllies.md) | `C_RecentAllies` | 15 | 5 | ❔ unverified |
-| [RecruitAFriend](systems/RecruitAFriend.md) | `C_RecruitAFriend` | 16 | 5 | ❔ unverified |
-| [RemixArtifactUI](systems/RemixArtifactUI.md) | `C_RemixArtifactUI` | 8 | 2 | ❔ unverified |
-| [ReportSystem](systems/ReportSystem.md) | `C_ReportSystem` | 12 | 2 | ❔ unverified |
-| [ReputationInfo](systems/ReputationInfo.md) | `C_Reputation` | 27 | 1 | ❔ unverified |
-| [ResearchInfo](systems/ResearchInfo.md) | `C_ResearchInfo` | 1 | 8 | ❔ unverified |
-| [RestrictedActions](systems/RestrictedActions.md) | `C_RestrictedActions` | 4 | 5 | ❔ unverified |
-| [RolesetSystem](systems/RolesetSystem.md) | `C_Roleset` | 3 | 0 | ❔ unverified |
-| [ScenarioInfo](systems/ScenarioInfo.md) | `C_ScenarioInfo` | 10 | 9 | ❔ unverified |
-| [ScrappingMachineUI](systems/ScrappingMachineUI.md) | `C_ScrappingMachineUI` | 11 | 4 | ❔ unverified |
-| [Screen](systems/Screen.md) | _global_ | 5 | 0 | ❔ unverified |
-| [ScribeUI](systems/ScribeUI.md) | `C_ScribeUI` | 3 | 1 | ❔ unverified |
-| [ScriptedAnimations](systems/ScriptedAnimations.md) | `C_ScriptedAnimations` | 1 | 1 | ❔ unverified |
-| [ScriptWarnings](systems/ScriptWarnings.md) | `C_ScriptWarnings` | 0 | 1 | ❔ unverified |
-| [SeasonInfo](systems/SeasonInfo.md) | `C_SeasonInfo` | 3 | 0 | ❔ unverified |
-| [SecretUtil](systems/SecretUtil.md) | `C_Secrets` | 27 | 0 | ✅ yes |
-| [SecureTransfer](systems/SecureTransfer.md) | `C_SecureTransfer` | 15 | 6 | ✅ yes |
-| [SettingsUtil](systems/SettingsUtil.md) | `C_SettingsUtil` | 2 | 2 | ✅ yes |
-| [SharedTraits](systems/SharedTraits.md) | `C_Traits` | 53 | 15 | ✅ yes |
-| [SkillInfo](systems/SkillInfo.md) | `C_SkillInfo` | 8 | 1 | ✅ yes |
-| [SlashCommand](systems/SlashCommand.md) | _global_ | 2 | 0 | ✅ yes |
-| [SocialQueue](systems/SocialQueue.md) | `C_SocialQueue` | 8 | 2 | ✅ yes |
-| [SocialQueueSystemStatus](systems/SocialQueueSystemStatus.md) | `C_SocialQueue` | 2 | 1 | ✅ yes |
-| [SocialRestrictions](systems/SocialRestrictions.md) | `C_SocialRestrictions` | 12 | 4 | ✅ yes |
-| [SocialUI](systems/SocialUI.md) | `C_SocialUI` | 1 | 1 | ✅ yes |
-| [Soulbinds](systems/Soulbinds.md) | `C_Soulbinds` | 39 | 13 | ✅ yes |
-| [Sound](systems/Sound.md) | `C_Sound` | 6 | 2 | ✅ yes |
-| [SpecializationInfo](systems/SpecializationInfo.md) | `C_SpecializationInfo` | 31 | 10 | ✅ yes |
-| [SpecializationShared](systems/SpecializationShared.md) | _global_ | 5 | 0 | ✅ yes |
-| [Spell](systems/Spell.md) | `C_Spell` | 72 | 6 | ✅ yes |
-| [SpellActivationOverlay](systems/SpellActivationOverlay.md) | `C_SpellActivationOverlay` | 1 | 4 | ✅ yes |
-| [SpellBook](systems/SpellBook.md) | `C_SpellBook` | 51 | 19 | ✅ yes |
-| [SpellDiminishUI](systems/SpellDiminishUI.md) | `C_SpellDiminish` | 4 | 1 | ✅ yes |
-| [SplashScreen](systems/SplashScreen.md) | `C_SplashScreen` | 5 | 1 | ✅ yes |
-| [StableInfo](systems/StableInfo.md) | `C_StableInfo` | 17 | 5 | ✅ yes |
-| [StorePublic](systems/StorePublic.md) | `C_StorePublic` | 5 | 0 | ✅ yes |
-| [Streaming](systems/Streaming.md) | _global_ | 4 | 0 | ✅ yes |
-| [StringUtil](systems/StringUtil.md) | `C_StringUtil` | 14 | 0 | ✅ yes |
-| [SummonInfo](systems/SummonInfo.md) | `C_SummonInfo` | 7 | 0 | ✅ yes |
-| [SuperTrackManager](systems/SuperTrackManager.md) | `C_SuperTrack` | 20 | 2 | ✅ yes |
-| [SystemInfo](systems/SystemInfo.md) | `C_System` | 1 | 31 | ✅ yes |
-| [SystemTime](systems/SystemTime.md) | _global_ | 7 | 0 | ✅ yes |
-| [TalkingHead](systems/TalkingHead.md) | `C_TalkingHead` | 0 | 2 | ✅ yes |
-| [TargetScript](systems/TargetScript.md) | _global_ | 24 | 0 | ✅ yes |
-| [TaxiMap](systems/TaxiMap.md) | `C_TaxiMap` | 3 | 3 | ✅ yes |
-| [TextureUtils](systems/TextureUtils.md) | `C_Texture` | 12 | 1 | ✅ yes |
-| [Threat](systems/Threat.md) | _global_ | 2 | 0 | ✅ yes |
-| [TimerunningUI](systems/TimerunningUI.md) | `C_TimerunningUI` | 1 | 1 | ✅ yes |
-| [Title](systems/Title.md) | _global_ | 5 | 0 | ✅ yes |
-| [TooltipComparison](systems/TooltipComparison.md) | `C_TooltipComparison` | 3 | 1 | ✅ yes |
-| [TooltipInfo](systems/TooltipInfo.md) | `C_TooltipInfo` | 83 | 3 | ✅ yes |
-| [Totem](systems/Totem.md) | _global_ | 7 | 0 | ✅ yes |
-| [ToyBoxInfo](systems/ToyBoxInfo.md) | `C_ToyBoxInfo` | 6 | 2 | ✅ yes |
-| [TradeInfo](systems/TradeInfo.md) | `C_TradeInfo` | 4 | 15 | ✅ yes |
-| [TradeSkillUI](systems/TradeSkillUI.md) | `C_TradeSkillUI` | 90 | 20 | ✅ yes |
-| [Trainer](systems/Trainer.md) | `C_Trainer` | 3 | 5 | ✅ yes |
-| [TraitConfig](systems/TraitConfig.md) | `C_TraitConfig` | 0 | 0 | ✅ yes |
-| [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | `C_TransmogOutfitInfo` | 67 | 8 | ✅ yes |
-| [Transmogrify](systems/Transmogrify.md) | `C_Transmog` | 7 | 15 | ✅ yes |
-| [TransmogrifyCollection](systems/TransmogrifyCollection.md) | `C_TransmogCollection` | 84 | 0 | ✅ yes |
-| [TransmogrifySets](systems/TransmogrifySets.md) | `C_TransmogSets` | 42 | 0 | ✅ yes |
-| [TTSSettings](systems/TTSSettings.md) | `C_TTSSettings` | 19 | 0 | ✅ yes |
-| [Tutorial](systems/Tutorial.md) | `C_Tutorial` | 4 | 6 | ✅ yes |
-| [UI](systems/UI.md) | `C_UI` | 7 | 2 | ✅ yes |
-| [UIActionHandlerSystem](systems/UIActionHandlerSystem.md) | `C_UIActionHandler` | 0 | 1 | ✅ yes |
-| [UIColor](systems/UIColor.md) | `C_UIColor` | 1 | 0 | ✅ yes |
-| [UIEventToastManagerInfo](systems/UIEventToastManagerInfo.md) | `C_EventToastManager` | 3 | 2 | ✅ yes |
-| [UIFileAssetAPI](systems/UIFileAssetAPI.md) | `C_UIFileAsset` | 3 | 0 | ✅ yes |
-| [UIFrameManager](systems/UIFrameManager.md) | `C_FrameManager` | 1 | 2 | ✅ yes |
-| [UIMacros](systems/UIMacros.md) | `C_Macro` | 4 | 1 | ✅ yes |
-| [UIModifiedInstance](systems/UIModifiedInstance.md) | `C_ModifiedInstance` | 1 | 0 | ✅ yes |
-| [UISystemVisibilityManager](systems/UISystemVisibilityManager.md) | `C_SystemVisibilityManager` | 1 | 1 | ✅ yes |
-| [UITimer](systems/UITimer.md) | `C_Timer` | 4 | 0 | ✅ yes |
-| [UIWidgetManager](systems/UIWidgetManager.md) | `C_UIWidgetManager` | 42 | 2 | ✅ yes |
-| [Unit](systems/Unit.md) | _global_ | 218 | 142 | ✅ yes |
-| [UnitAuras](systems/UnitAuras.md) | `C_UnitAuras` | 38 | 6 | ✅ yes |
-| [UnitRole](systems/UnitRole.md) | _global_ | 6 | 2 | ✅ yes |
-| [URL](systems/URL.md) | _global_ | 2 | 0 | ✅ yes |
-| [UserFeedback](systems/UserFeedback.md) | `C_UserFeedback` | 2 | 0 | ✅ yes |
-| [Vehicle](systems/Vehicle.md) | `C_Vehicle` | 0 | 10 | ✅ yes |
-| [Video](systems/Video.md) | `C_VideoOptions` | 11 | 9 | ✅ yes |
-| [Vignette](systems/Vignette.md) | `C_VignetteInfo` | 6 | 2 | ✅ yes |
-| [VoiceChat](systems/VoiceChat.md) | `C_VoiceChat` | 83 | 51 | ✅ yes |
-| [WarbandSceneInfo](systems/WarbandSceneInfo.md) | `C_WarbandScene` | 7 | 2 | ✅ yes |
-| [WarCampaign](systems/WarCampaign.md) | `C_CampaignInfo` | 10 | 0 | ✅ yes |
-| [WeatherScript](systems/WeatherScript.md) | `C_Weather` | 1 | 1 | ✅ yes |
-| [WeeklyRewards](systems/WeeklyRewards.md) | `C_WeeklyRewards` | 21 | 2 | ✅ yes |
-| [WorldLootObject](systems/WorldLootObject.md) | `C_WorldLootObject` | 8 | 1 | ✅ yes |
-| [WorldSafeLocsUIInternal](systems/WorldSafeLocsUIInternal.md) | `C_WorldSafeLocsUIInternal` | 1 | 0 | ✅ yes |
-| [WorldStateInfo](systems/WorldStateInfo.md) | `C_WorldStateInfo` | 0 | 6 | ✅ yes |
-| [WowEntitlementInfo](systems/WowEntitlementInfo.md) | `C_WowEntitlementInfo` | 0 | 2 | ✅ yes |
-| [WoWHackAppearance](systems/WoWHackAppearance.md) | `C_WoWHackAppearance` | 1 | 0 | ❌ no |
-| [WoWHackCharacterStats](systems/WoWHackCharacterStats.md) | `C_WoWHackCharacterStats` | 4 | 1 | ❌ no |
-| [WowSurvey](systems/WowSurvey.md) | `C_WowSurvey` | 2 | 1 | ✅ yes |
-| [WowTokenUI](systems/WowTokenUI.md) | `C_WowTokenUI` | 2 | 15 | ✅ yes |
-| [XMLUtil](systems/XMLUtil.md) | `C_XMLUtil` | 2 | 0 | ✅ yes |
-| [ZoneAbility](systems/ZoneAbility.md) | `C_ZoneAbility` | 2 | 0 | ✅ yes |
-| [ZoneScript](systems/ZoneScript.md) | _global_ | 5 | 0 | ✅ yes |
+| System | Namespace | Functions | Events | Retail | Forever |
+|---|---|---|---|---|---|
+| [AccessibilityOptions](systems/AccessibilityOptions.md) | `C_AccessibilityOptions` | 0 | 0 | ✅ | ✅ same |
+| [AccountInfo](systems/AccountInfo.md) | `C_AccountInfo` | 3 | 0 | ✅ | ✅ same |
+| [AccountStore](systems/AccountStore.md) | `C_AccountStore` | 11 | 5 | ✅ | ✅ same |
+| [AchievementInfo](systems/AchievementInfo.md) | `C_AchievementInfo` | 6 | 11 | ✅ | ✅ same |
+| [AchievementTelemetry](systems/AchievementTelemetry.md) | `C_AchievementTelemetry` | 3 | 0 | ✅ | ✅ same |
+| [ActionBar](systems/ActionBar.md) | `C_ActionBar` | 79 | 17 | ✅ | ⚠️ differs |
+| [AddOnProfiler](systems/AddOnProfiler.md) | `C_AddOnProfiler` | 10 | 0 | ✅ | ✅ same |
+| [AddOns](systems/AddOns.md) | `C_AddOns` | 29 | 3 | ✅ | ✅ same |
+| [AdventureJournal](systems/AdventureJournal.md) | `C_AdventureJournal` | 0 | 14 | ✅ | ✅ same |
+| [AdventureMap](systems/AdventureMap.md) | `C_AdventureMap` | 5 | 5 | ✅ | ✅ same |
+| [AlliedRaces](systems/AlliedRaces.md) | `C_AlliedRaces` | 2 | 2 | ✅ | ✅ same |
+| [AnimaDiversionInfo](systems/AnimaDiversionInfo.md) | `C_AnimaDiversion` | 7 | 3 | ✅ | ✅ same |
+| [ArdenwealdGardening](systems/ArdenwealdGardening.md) | `C_ArdenwealdGardening` | 2 | 0 | ✅ | ✅ same |
+| [AreaPoiInfo](systems/AreaPoiInfo.md) | `C_AreaPoiInfo` | 9 | 1 | ✅ | ⚠️ differs |
+| [ArtifactUI](systems/ArtifactUI.md) | `C_ArtifactUI` | 62 | 10 | ✅ | ✅ same |
+| [AssistedCombat](systems/AssistedCombat.md) | `C_AssistedCombat` | 4 | 1 | ✅ | ✅ same |
+| [AuctionHouse](systems/AuctionHouse.md) | `C_AuctionHouse` | 86 | 48 | ✅ | ⚠️ differs |
+| [AuraContainerUtil](systems/AuraContainerUtil.md) | `C_AuraContainerUtil` | 10 | 0 | ✅ | ✅ same |
+| [AutoComplete](systems/AutoComplete.md) | `C_AutoComplete` | 4 | 0 | ✅ | ✅ same |
+| [AutoLoot](systems/AutoLoot.md) | `C_AutoLoot` | 1 | 0 | ✅ | ✅ same |
+| [AzeriteEmpoweredItem](systems/AzeriteEmpoweredItem.md) | `C_AzeriteEmpoweredItem` | 18 | 2 | ✅ | ✅ same |
+| [AzeriteEssence](systems/AzeriteEssence.md) | `C_AzeriteEssence` | 21 | 8 | ✅ | ✅ same |
+| [AzeriteItem](systems/AzeriteItem.md) | `C_AzeriteItem` | 10 | 3 | ✅ | ✅ same |
+| [BagIndexConstants](systems/BagIndexConstants.md) | _global_ | 0 | 0 | ✅ | ✅ same |
+| [Bank](systems/Bank.md) | `C_Bank` | 26 | 7 | ✅ | ✅ same |
+| [BarberShop](systems/BarberShop-C_BarberShop.md) | `C_BarberShop` | 29 | 7 | ✅ | ✅ same |
+| [BarberShop](systems/BarberShop-C_BarberShopInternal.md) | `C_BarberShopInternal` | 1 | 0 | ✅ | ✅ same |
+| [BattleNet](systems/BattleNet.md) | `C_BattleNet` | 37 | 0 | ✅ | ✅ same |
+| [BattlePet](systems/BattlePet.md) | `C_BattlePet` | 0 | 26 | ✅ | ✅ same |
+| [BehavioralMessaging](systems/BehavioralMessaging.md) | `C_BehavioralMessaging` | 1 | 1 | ✅ | ✅ same |
+| [BlackMarketInfo](systems/BlackMarketInfo.md) | `C_BlackMarketInfo` | 0 | 7 | ✅ | ✅ same |
+| [BlizzCon2026Scripts](systems/BlizzCon2026Scripts.md) | `C_BlizzCon2026` | 4 | 2 | ✅ | ✅ same |
+| [BNetOutage](systems/BNetOutage.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [Browser](systems/Browser.md) | `C_Browser` | 1 | 7 | ✅ | ✅ same |
+| [Build](systems/Build.md) | _global_ | 14 | 0 | ✅ | ⚠️ differs |
+| [Calendar](systems/Calendar.md) | `C_Calendar` | 90 | 13 | ✅ | ✅ same |
+| [Camera](systems/Camera.md) | _global_ | 3 | 0 | ✅ | ⚠️ differs |
+| [CatalogShop](systems/CatalogShop.md) | `C_CatalogShop` | 46 | 18 | ✅ | ⚠️ differs |
+| [ChallengeModeInfo](systems/ChallengeModeInfo.md) | `C_ChallengeMode` | 29 | 14 | ✅ | ✅ same |
+| [ChatBubbles](systems/ChatBubbles.md) | `C_ChatBubbles` | 1 | 0 | ✅ | ✅ same |
+| [ChatInfo](systems/ChatInfo.md) | `C_ChatInfo` | 45 | 102 | ✅ | ✅ same |
+| [ChromieTimeInfo](systems/ChromieTimeInfo.md) | `C_ChromieTime` | 4 | 0 | ✅ | ✅ same |
+| [Cinematic](systems/Cinematic.md) | _global_ | 7 | 6 | ✅ | ✅ same |
+| [CinematicList](systems/CinematicList.md) | `C_CinematicList` | 1 | 0 | ✅ | ✅ same |
+| [ClassColor](systems/ClassColor.md) | `C_ClassColor` | 1 | 0 | ✅ | ✅ same |
+| [ClassTalents](systems/ClassTalents.md) | `C_ClassTalents` | 31 | 8 | ✅ | ✅ same |
+| [ClassTrial](systems/ClassTrial.md) | `C_ClassTrial` | 0 | 2 | ✅ | ✅ same |
+| [ClickBindings](systems/ClickBindings.md) | `C_ClickBindings` | 9 | 1 | ✅ | ✅ same |
+| [Client](systems/Client.md) | _global_ | 12 | 0 | ✅ | ✅ same |
+| [ClientScene](systems/ClientScene.md) | `C_ClientScene` | 1 | 2 | ✅ | ✅ same |
+| [Club](systems/Club.md) | `C_Club` | 84 | 30 | ✅ | ✅ same |
+| [ClubFinderInfo](systems/ClubFinderInfo.md) | `C_ClubFinder` | 55 | 15 | ✅ | ✅ same |
+| [ColorOverrides](systems/ColorOverrides.md) | `C_ColorOverrides` | 6 | 2 | ✅ | ✅ same |
+| [ColorUtil](systems/ColorUtil.md) | `C_ColorUtil` | 7 | 0 | ✅ | ✅ same |
+| [CombatAudioAlert](systems/CombatAudioAlert.md) | `C_CombatAudioAlert` | 16 | 0 | ✅ | ✅ same |
+| [CombatLog](systems/CombatLog.md) | `C_CombatLog` | 11 | 4 | ✅ | ✅ same |
+| [CombatLogInternal](systems/CombatLogInternal.md) | `C_CombatLogInternal` | 1 | 1 | ✅ | ✅ same |
+| [CombatLogSecure](systems/CombatLogSecure.md) | `C_CombatLogSecure` | 9 | 3 | ✅ | ✅ same |
+| [CombatText](systems/CombatText.md) | `C_CombatText` | 3 | 1 | ✅ | ✅ same |
+| [CommentatorFrame](systems/CommentatorFrame.md) | `C_Commentator` | 144 | 10 | ✅ | ✅ same |
+| [CompactUnitFrames](systems/CompactUnitFrames.md) | `C_CompactUnitFrames` | 0 | 1 | ✅ | ✅ same |
+| [ConfigurationWarnings](systems/ConfigurationWarnings.md) | `C_ConfigurationWarnings` | 4 | 0 | ✅ | ✅ same |
+| [ConnectionScript](systems/ConnectionScript.md) | _global_ | 13 | 0 | ✅ | ✅ same |
+| [Console](systems/Console.md) | _global_ | 10 | 7 | ✅ | ✅ same |
+| [ConsoleScriptCollection](systems/ConsoleScriptCollection.md) | `C_ConsoleScriptCollection` | 4 | 0 | ✅ | ✅ same |
+| [Container](systems/Container.md) | `C_Container` | 47 | 17 | ✅ | ✅ same |
+| [ContentTracking](systems/ContentTracking.md) | `C_ContentTracking` | 18 | 5 | ✅ | ✅ same |
+| [ContributionCollector](systems/ContributionCollector.md) | `C_ContributionCollector` | 18 | 4 | ✅ | ✅ same |
+| [CooldownViewer](systems/CooldownViewer.md) | `C_CooldownViewer` | 7 | 3 | ✅ | ✅ same |
+| [Covenant](systems/Covenant.md) | `C_Covenants` | 3 | 1 | ✅ | ✅ same |
+| [CovenantCallings](systems/CovenantCallings.md) | `C_CovenantCallings` | 2 | 1 | ✅ | ✅ same |
+| [CovenantPreview](systems/CovenantPreview.md) | `C_CovenantPreview` | 2 | 2 | ✅ | ✅ same |
+| [CovenantSanctumUI](systems/CovenantSanctumUI.md) | `C_CovenantSanctumUI` | 16 | 2 | ✅ | ✅ same |
+| [CraftingOrderUI](systems/CraftingOrderUI.md) | `C_CraftingOrders` | 36 | 24 | ✅ | ✅ same |
+| [CreatureInfo](systems/CreatureInfo.md) | `C_CreatureInfo` | 8 | 0 | ✅ | ✅ same |
+| [CurrencySystem](systems/CurrencySystem.md) | `C_CurrencyInfo` | 44 | 8 | ✅ | ⚠️ differs |
+| [Cursor](systems/Cursor.md) | `C_Cursor` | 1 | 4 | ✅ | ✅ same |
+| [CursorUtil](systems/CursorUtil.md) | `C_CursorUtil` | 0 | 0 | ✅ | ✅ same |
+| [CurveUtil](systems/CurveUtil.md) | `C_CurveUtil` | 5 | 0 | ✅ | ✅ same |
+| [CVarScripts](systems/CVarScripts.md) | `C_CVar` | 12 | 0 | ✅ | ✅ same |
+| [DamageMeter](systems/DamageMeter.md) | `C_DamageMeter` | 8 | 3 | ✅ | ✅ same |
+| [DateAndTime](systems/DateAndTime.md) | `C_DateAndTime` | 11 | 1 | ✅ | ✅ same |
+| [DeathAlert](systems/DeathAlert.md) | `C_DeathAlert` | 0 | 1 | ✅ | ✅ same |
+| [DeathInfo](systems/DeathInfo.md) | `C_DeathInfo` | 5 | 14 | ✅ | ✅ same |
+| [DeathRecap](systems/DeathRecap.md) | `C_DeathRecap` | 4 | 0 | ✅ | ✅ same |
+| [DebugToggle](systems/DebugToggle.md) | _global_ | 9 | 0 | ✅ | ✅ same |
+| [DelvesUI](systems/DelvesUI.md) | `C_DelvesUI` | 44 | 7 | ✅ | ⚠️ differs |
+| [Discord](systems/Discord.md) | `C_Discord` | 21 | 6 | ✅ | ✅ same |
+| [DuelInfo](systems/DuelInfo.md) | `C_DuelInfo` | 1 | 5 | ✅ | ⚠️ differs |
+| [DurationUtil](systems/DurationUtil.md) | `C_DurationUtil` | 3 | 0 | ✅ | ✅ same |
+| [DyeColorInfo](systems/DyeColorInfo.md) | `C_DyeColor` | 8 | 2 | ✅ | ✅ same |
+| [EditModeManager](systems/EditModeManager.md) | `C_EditMode` | 12 | 1 | ✅ | ✅ same |
+| [EncodingUtil](systems/EncodingUtil.md) | `C_EncodingUtil` | 10 | 0 | ✅ | ✅ same |
+| [EncounterEvents](systems/EncounterEvents.md) | `C_EncounterEvents` | 8 | 0 | ✅ | ✅ same |
+| [EncounterInfo](systems/EncounterInfo.md) | `C_EncounterInfo` | 0 | 10 | ✅ | ✅ same |
+| [EncounterJournal](systems/EncounterJournal.md) | `C_EncounterJournal` | 22 | 3 | ✅ | ✅ same |
+| [EncounterTimeline](systems/EncounterTimeline.md) | `C_EncounterTimeline` | 34 | 11 | ✅ | ✅ same |
+| [EncounterWarnings](systems/EncounterWarnings.md) | `C_EncounterWarnings` | 10 | 1 | ✅ | ✅ same |
+| [EndOfMatchUI](systems/EndOfMatchUI.md) | `C_EndOfMatchUI` | 1 | 1 | ✅ | ✅ same |
+| [EquipmentSet](systems/EquipmentSet.md) | `C_EquipmentSet` | 23 | 4 | ✅ | ✅ same |
+| [EventSchedulerUI](systems/EventSchedulerUI.md) | `C_EventScheduler` | 11 | 1 | ✅ | ✅ same |
+| [EventUtils](systems/EventUtils.md) | `C_EventUtils` | 2 | 0 | ✅ | ✅ same |
+| [Expansion](systems/Expansion.md) | _global_ | 24 | 3 | ✅ | ✅ same |
+| [ExpansionInfo](systems/ExpansionInfo.md) | _global_ | 3 | 0 | ✅ | ✅ same |
+| [ExpansionTrial](systems/ExpansionTrial.md) | `C_ExpansionTrial` | 2 | 0 | ✅ | ✅ same |
+| [ExternalEventURL](systems/ExternalEventURL.md) | `C_ExternalEventURL` | 4 | 2 | ✅ | ✅ same |
+| [Flyout](systems/Flyout.md) | `C_Flyout` | 6 | 0 | ✅ | ✅ same |
+| [FogOfWar](systems/FogOfWar.md) | `C_FogOfWar` | 2 | 1 | ✅ | ✅ same |
+| [Font](systems/Font.md) | _global_ | 3 | 0 | ✅ | ✅ same |
+| [FrameScript](systems/FrameScript.md) | _global_ | 38 | 0 | ✅ | ✅ same |
+| [FriendList](systems/FriendList.md) | `C_FriendList` | 32 | 27 | ✅ | ✅ same |
+| [GameCursor](systems/GameCursor.md) | _global_ | 19 | 0 | ✅ | ✅ same |
+| [GameError](systems/GameError.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [GameModeExpBarUI](systems/GameModeExpBarUI.md) | `C_GameModeExpBar` | 3 | 1 | ✅ | ❌ missing |
+| [GamePad](systems/GamePad.md) | `C_GamePad` | 25 | 6 | ✅ | ✅ same |
+| [GamepadTargetingManager](systems/GamepadTargetingManager.md) | `C_GamepadTargeting` | 3 | 0 | ✅ | ✅ same |
+| [GamepadUI](systems/GamepadUI.md) | `C_GamepadUI` | 5 | 2 | ✅ | ✅ same |
+| [GameRules](systems/GameRules.md) | `C_GameRules` | 37 | 7 | ✅ | ⚠️ differs |
+| [GameUI](systems/GameUI.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [GarrisonInfo](systems/GarrisonInfo.md) | `C_Garrison` | 40 | 65 | ✅ | ✅ same |
+| [GenericWidgetDisplay](systems/GenericWidgetDisplay.md) | `C_GenericWidgetDisplay` | 2 | 1 | ✅ | ✅ same |
+| [Glue](systems/Glue.md) | `C_Glue` | 2 | 1 | ✅ | ✅ same |
+| [GlyphInfo](systems/GlyphInfo.md) | `C_GlyphInfo` | 0 | 3 | ✅ | ✅ same |
+| [GMTicketInfo](systems/GMTicketInfo.md) | `C_GMTicketInfo` | 0 | 8 | ✅ | ✅ same |
+| [GossipInfo](systems/GossipInfo.md) | `C_GossipInfo` | 20 | 7 | ✅ | ✅ same |
+| [GuildBank](systems/GuildBank.md) | `C_GuildBank` | 1 | 10 | ✅ | ✅ same |
+| [GuildInfo](systems/GuildInfo.md) | `C_GuildInfo` | 39 | 33 | ✅ | ✅ same |
+| [HeirloomInfo](systems/HeirloomInfo.md) | `C_HeirloomInfo` | 8 | 2 | ✅ | ✅ same |
+| [HouseEditorUI](systems/HouseEditorUI.md) | `C_HouseEditor` | 10 | 3 | ✅ | ✅ same |
+| [HouseExteriorUI](systems/HouseExteriorUI.md) | `C_HouseExterior` | 20 | 12 | ✅ | ✅ same |
+| [HousingBasicModeUI](systems/HousingBasicModeUI.md) | `C_HousingBasicMode` | 22 | 6 | ✅ | ✅ same |
+| [HousingBlueprintUI](systems/HousingBlueprintUI.md) | `C_HousingBlueprint` | 19 | 14 | ✅ | ✅ same |
+| [HousingCatalogUI](systems/HousingCatalogUI.md) | `C_HousingCatalog` | 34 | 8 | ✅ | ✅ same |
+| [HousingCleanupModeUI](systems/HousingCleanupModeUI.md) | `C_HousingCleanupMode` | 3 | 2 | ✅ | ✅ same |
+| [HousingCustomizeModeUI](systems/HousingCustomizeModeUI.md) | `C_HousingCustomizeMode` | 32 | 6 | ✅ | ✅ same |
+| [HousingDecorUI](systems/HousingDecorUI.md) | `C_HousingDecor` | 35 | 11 | ✅ | ✅ same |
+| [HousingExpertModeUI](systems/HousingExpertModeUI.md) | `C_HousingExpertMode` | 18 | 6 | ✅ | ✅ same |
+| [HousingInspectModeUI](systems/HousingInspectModeUI.md) | `C_HousingInspectMode` | 5 | 2 | ✅ | ✅ same |
+| [HousingLayoutUI](systems/HousingLayoutUI.md) | `C_HousingLayout` | 41 | 18 | ✅ | ✅ same |
+| [HousingNeighborhoodUI](systems/HousingNeighborhoodUI.md) | `C_HousingNeighborhood` | 30 | 13 | ✅ | ✅ same |
+| [HousingUI](systems/HousingUI.md) | `C_Housing` | 62 | 39 | ✅ | ✅ same |
+| [ImmersiveInteraction](systems/ImmersiveInteraction.md) | `C_ImmersiveInteraction` | 1 | 2 | ✅ | ✅ same |
+| [IncomingSummon](systems/IncomingSummon.md) | `C_IncomingSummon` | 2 | 0 | ✅ | ✅ same |
+| [InGameNavigation](systems/InGameNavigation.md) | `C_Navigation` | 7 | 3 | ✅ | ✅ same |
+| [Input](systems/Input.md) | _global_ | 31 | 1 | ✅ | ✅ same |
+| [InputInterfaceStyle](systems/InputInterfaceStyle.md) | `C_InputInterfaceStyle` | 1 | 0 | ✅ | ✅ same |
+| [Instance](systems/Instance.md) | _global_ | 18 | 0 | ✅ | ⚠️ differs |
+| [InstanceEncounter](systems/InstanceEncounter.md) | `C_InstanceEncounter` | 4 | 6 | ✅ | ✅ same |
+| [InstanceLeaverInfo](systems/InstanceLeaverInfo.md) | `C_InstanceLeaver` | 1 | 1 | ✅ | ✅ same |
+| [InterfaceFileManifest](systems/InterfaceFileManifest.md) | `C_InterfaceFileManifest` | 1 | 0 | ✅ | ✅ same |
+| [Intl](systems/Intl.md) | `C_Intl` | 27 | 0 | ✅ | ✅ same |
+| [InvasionInfo](systems/InvasionInfo.md) | `C_InvasionInfo` | 4 | 0 | ✅ | ✅ same |
+| [IslandsInfo](systems/IslandsInfo.md) | `C_IslandsInfo` | 0 | 1 | ✅ | ✅ same |
+| [IslandsQueue](systems/IslandsQueue.md) | `C_IslandsQueue` | 6 | 2 | ✅ | ✅ same |
+| [Item](systems/Item.md) | `C_Item` | 121 | 19 | ✅ | ✅ same |
+| [ItemInteractionUI](systems/ItemInteractionUI.md) | `C_ItemInteraction` | 10 | 2 | ✅ | ✅ same |
+| [ItemSocketInfo](systems/ItemSocketInfo.md) | `C_ItemSocketInfo` | 16 | 8 | ✅ | ✅ same |
+| [ItemText](systems/ItemText.md) | `C_ItemText` | 0 | 4 | ✅ | ✅ same |
+| [ItemUpgrade](systems/ItemUpgrade.md) | `C_ItemUpgrade` | 16 | 3 | ✅ | ✅ same |
+| [KeyBindings](systems/KeyBindings.md) | `C_KeyBindings` | 11 | 4 | ✅ | ✅ same |
+| [LegacySystemUI](systems/LegacySystemUI.md) | `C_LegacySystem` | 4 | 0 | ✅ | ❌ missing |
+| [LegendaryCrafting](systems/LegendaryCrafting.md) | `C_LegendaryCrafting` | 20 | 4 | ✅ | ✅ same |
+| [LevelLink](systems/LevelLink.md) | `C_LevelLink` | 2 | 0 | ✅ | ✅ same |
+| [LevelSquish](systems/LevelSquish.md) | `C_LevelSquish` | 2 | 0 | ✅ | ✅ same |
+| [LFGInfo](systems/LFGInfo.md) | `C_LFGInfo` | 24 | 31 | ✅ | ⚠️ differs |
+| [LFGList](systems/LFGList.md) | `C_LFGList` | 52 | 17 | ✅ | ✅ same |
+| [LFGListRoles](systems/LFGListRoles.md) | `C_LFGListRoles` | 3 | 1 | ✅ | ✅ same |
+| [LimitedInput](systems/LimitedInput.md) | `C_LimitedInput` | 1 | 0 | ✅ | ✅ same |
+| [LiveEvent](systems/LiveEvent.md) | `C_LiveEvent` | 2 | 0 | ✅ | ✅ same |
+| [LoadingScreen](systems/LoadingScreen.md) | `C_LoadingScreen` | 0 | 2 | ✅ | ✅ same |
+| [LobbyMatchmakerInfo](systems/LobbyMatchmakerInfo.md) | `C_LobbyMatchmakerInfo` | 8 | 5 | ✅ | ✅ same |
+| [Locale](systems/Locale.md) | _global_ | 5 | 0 | ✅ | ✅ same |
+| [Localization](systems/Localization.md) | _global_ | 11 | 0 | ✅ | ✅ same |
+| [Log](systems/Log.md) | `C_Log` | 4 | 0 | ✅ | ✅ same |
+| [Loot](systems/Loot.md) | `C_Loot` | 2 | 37 | ✅ | ✅ same |
+| [LootFrame](systems/LootFrame.md) | `C_LootFrame` | 1 | 0 | ✅ | ✅ same |
+| [LootHistory](systems/LootHistory.md) | `C_LootHistory` | 5 | 5 | ✅ | ✅ same |
+| [LootJournal](systems/LootJournal.md) | `C_LootJournal` | 2 | 1 | ✅ | ✅ same |
+| [LoreText](systems/LoreText.md) | `C_LoreText` | 1 | 1 | ✅ | ✅ same |
+| [LossOfControl](systems/LossOfControl.md) | `C_LossOfControl` | 5 | 6 | ✅ | ✅ same |
+| [LuaMathExtensions](systems/LuaMathExtensions.md) | `math` | 11 | 0 | ✅ | ✅ same |
+| [LuaStringExtensions](systems/LuaStringExtensions.md) | `string` | 6 | 0 | ✅ | ✅ same |
+| [LuaTableExtensions](systems/LuaTableExtensions.md) | `table` | 12 | 0 | ✅ | ✅ same |
+| [MacOptions](systems/MacOptions.md) | `C_MacOptions` | 10 | 0 | ✅ | ✅ same |
+| [MailInfo](systems/MailInfo.md) | `C_Mail` | 6 | 14 | ✅ | ✅ same |
+| [MajorFactionsUI](systems/MajorFactionsUI.md) | `C_MajorFactions` | 14 | 4 | ✅ | ✅ same |
+| [MapExplorationInfo](systems/MapExplorationInfo.md) | `C_MapExplorationInfo` | 2 | 1 | ✅ | ✅ same |
+| [MapUI](systems/MapUI.md) | `C_Map` | 40 | 7 | ✅ | ✅ same |
+| [MawBuffs](systems/MawBuffs.md) | `C_MawBuffs` | 2 | 0 | ✅ | ❌ missing |
+| [MerchantFrame](systems/MerchantFrame.md) | `C_MerchantFrame` | 7 | 4 | ✅ | ✅ same |
+| [Minimap](systems/Minimap.md) | `C_Minimap` | 23 | 4 | ✅ | ⚠️ differs |
+| [MirrorTimer](systems/MirrorTimer.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [ModelInfo](systems/ModelInfo.md) | `C_ModelInfo` | 8 | 1 | ✅ | ✅ same |
+| [MountJournal](systems/MountJournal.md) | `C_MountJournal` | 50 | 4 | ✅ | ✅ same |
+| [Movie](systems/Movie.md) | _global_ | 6 | 0 | ✅ | ✅ same |
+| [MythicPlusInfo](systems/MythicPlusInfo.md) | `C_MythicPlus` | 21 | 2 | ✅ | ✅ same |
+| [NamePlate](systems/NamePlate.md) | `C_NamePlate` | 4 | 0 | ✅ | ✅ same |
+| [NamePlateManager](systems/NamePlateManager.md) | `C_NamePlateManager` | 4 | 7 | ✅ | ✅ same |
+| [NameUtil](systems/NameUtil.md) | `C_NameUtil` | 1 | 0 | ✅ | ✅ same |
+| [NeighborhoodInitiative](systems/NeighborhoodInitiative.md) | `C_NeighborhoodInitiative` | 20 | 6 | ✅ | ✅ same |
+| [NewItems](systems/NewItems.md) | `C_NewItems` | 3 | 0 | ✅ | ✅ same |
+| [Os](systems/Os.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [PaperDollInfo](systems/PaperDollInfo.md) | `C_PaperDollInfo` | 21 | 23 | ✅ | ✅ same |
+| [ParentalControls](systems/ParentalControls.md) | _global_ | 1 | 0 | ✅ | ✅ same |
+| [PartyInfo](systems/PartyInfo.md) | `C_PartyInfo` | 54 | 32 | ✅ | ⚠️ differs |
+| [PartyInfoSystemStatus](systems/PartyInfoSystemStatus.md) | `C_PartyInfo` | 2 | 1 | ✅ | ✅ same |
+| [PartyPose](systems/PartyPose.md) | `C_PartyPose` | 4 | 1 | ✅ | ✅ same |
+| [PerformanceScript](systems/PerformanceScript.md) | _global_ | 9 | 0 | ✅ | ✅ same |
+| [PerksActivities](systems/PerksActivities.md) | `C_PerksActivities` | 10 | 4 | ✅ | ✅ same |
+| [PerksProgram](systems/PerksProgram.md) | `C_PerksProgram` | 24 | 15 | ✅ | ✅ same |
+| [PetBattles](systems/PetBattles.md) | `C_PetBattles` | 5 | 0 | ✅ | ✅ same |
+| [PetInfo](systems/PetInfo.md) | `C_PetInfo` | 14 | 12 | ✅ | ✅ same |
+| [PetJournalInfo](systems/PetJournalInfo.md) | `C_PetJournal` | 25 | 15 | ✅ | ✅ same |
+| [PhotoSharingUI](systems/PhotoSharingUI.md) | `C_PhotoSharing` | 11 | 5 | ✅ | ✅ same |
+| [PingManager](systems/PingManager.md) | `C_Ping` | 6 | 1 | ✅ | ✅ same |
+| [PingManagerSecure](systems/PingManagerSecure.md) | `C_PingSecure` | 19 | 2 | ✅ | ✅ same |
+| [Platform](systems/Platform.md) | `C_Platform` | 0 | 0 | ✅ | ✅ same |
+| [PlayerChoice](systems/PlayerChoice.md) | `C_PlayerChoice` | 7 | 2 | ✅ | ✅ same |
+| [PlayerInfo](systems/PlayerInfo.md) | `C_PlayerInfo` | 33 | 0 | ✅ | ✅ same |
+| [PlayerInteractionManager](systems/PlayerInteractionManager.md) | `C_PlayerInteractionManager` | 8 | 2 | ✅ | ✅ same |
+| [PlayerLocationInfo](systems/PlayerLocationInfo.md) | `C_PlayerInfo` | 7 | 0 | ✅ | ✅ same |
+| [PlayerMentorship](systems/PlayerMentorship.md) | `C_PlayerMentorship` | 5 | 2 | ✅ | ✅ same |
+| [PlayerScript](systems/PlayerScript.md) | _global_ | 191 | 2 | ✅ | ⚠️ differs |
+| [Pony](systems/Pony.md) | `C_Pony` | 0 | 0 | ✅ | ✅ same |
+| [ProfessionSpecUI](systems/ProfessionSpecUI.md) | `C_ProfSpecs` | 27 | 2 | ✅ | ✅ same |
+| [PvpInfo](systems/PvpInfo.md) | `C_PvP` | 114 | 43 | ✅ | ✅ same |
+| [QuestHubUI](systems/QuestHubUI.md) | `C_QuestHub` | 2 | 0 | ✅ | ✅ same |
+| [QuestInfoSystem](systems/QuestInfoSystem.md) | `C_QuestInfoSystem` | 9 | 0 | ✅ | ✅ same |
+| [QuestItemUse](systems/QuestItemUse.md) | `C_QuestItemUse` | 1 | 0 | ✅ | ✅ same |
+| [QuestLineUI](systems/QuestLineUI.md) | `C_QuestLine` | 7 | 0 | ✅ | ✅ same |
+| [QuestLog](systems/QuestLog.md) | `C_QuestLog` | 93 | 17 | ✅ | ✅ same |
+| [QuestOffer](systems/QuestOffer.md) | `C_QuestOffer` | 4 | 5 | ✅ | ✅ same |
+| [QuestSession](systems/QuestSession.md) | `C_QuestSession` | 14 | 8 | ✅ | ✅ same |
+| [QuestTaskInfo](systems/QuestTaskInfo.md) | `C_TaskQuest` | 12 | 0 | ✅ | ✅ same |
+| [RaidLocks](systems/RaidLocks.md) | `C_RaidLocks` | 4 | 0 | ✅ | ✅ same |
+| [RaidMarkers](systems/RaidMarkers.md) | _global_ | 9 | 0 | ✅ | ✅ same |
+| [RecentAllies](systems/RecentAllies.md) | `C_RecentAllies` | 15 | 5 | ✅ | ✅ same |
+| [RecruitAFriend](systems/RecruitAFriend.md) | `C_RecruitAFriend` | 16 | 5 | ✅ | ✅ same |
+| [RemixArtifactUI](systems/RemixArtifactUI.md) | `C_RemixArtifactUI` | 8 | 2 | ✅ | ✅ same |
+| [ReportSystem](systems/ReportSystem.md) | `C_ReportSystem` | 12 | 2 | ✅ | ✅ same |
+| [ReputationInfo](systems/ReputationInfo.md) | `C_Reputation` | 27 | 1 | ✅ | ✅ same |
+| [ResearchInfo](systems/ResearchInfo.md) | `C_ResearchInfo` | 1 | 8 | ✅ | ✅ same |
+| [RestrictedActions](systems/RestrictedActions.md) | `C_RestrictedActions` | 4 | 5 | ✅ | ✅ same |
+| [RolesetSystem](systems/RolesetSystem.md) | `C_Roleset` | 3 | 0 | ✅ | ✅ same |
+| [ScenarioInfo](systems/ScenarioInfo.md) | `C_ScenarioInfo` | 10 | 9 | ✅ | ✅ same |
+| [ScrappingMachineUI](systems/ScrappingMachineUI.md) | `C_ScrappingMachineUI` | 11 | 4 | ✅ | ✅ same |
+| [Screen](systems/Screen.md) | _global_ | 5 | 0 | ✅ | ✅ same |
+| [ScribeUI](systems/ScribeUI.md) | `C_ScribeUI` | 3 | 1 | ✅ | ❌ missing |
+| [ScriptedAnimations](systems/ScriptedAnimations.md) | `C_ScriptedAnimations` | 1 | 1 | ✅ | ✅ same |
+| [ScriptWarnings](systems/ScriptWarnings.md) | `C_ScriptWarnings` | 0 | 1 | ✅ | ✅ same |
+| [SeasonInfo](systems/SeasonInfo.md) | `C_SeasonInfo` | 3 | 0 | ✅ | ✅ same |
+| [SecretUtil](systems/SecretUtil.md) | `C_Secrets` | 27 | 0 | ✅ | ✅ same |
+| [SecureTransfer](systems/SecureTransfer.md) | `C_SecureTransfer` | 15 | 7 | ✅ | ⚠️ differs |
+| [SettingsUtil](systems/SettingsUtil.md) | `C_SettingsUtil` | 2 | 2 | ✅ | ✅ same |
+| [SharedTraits](systems/SharedTraits.md) | `C_Traits` | 53 | 15 | ✅ | ✅ same |
+| [SkillInfo](systems/SkillInfo.md) | `C_SkillInfo` | 8 | 1 | ✅ | ✅ same |
+| [SlashCommand](systems/SlashCommand.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [SocialQueue](systems/SocialQueue.md) | `C_SocialQueue` | 8 | 2 | ✅ | ✅ same |
+| [SocialQueueSystemStatus](systems/SocialQueueSystemStatus.md) | `C_SocialQueue` | 2 | 1 | ✅ | ✅ same |
+| [SocialRestrictions](systems/SocialRestrictions.md) | `C_SocialRestrictions` | 12 | 4 | ✅ | ✅ same |
+| [SocialUI](systems/SocialUI.md) | `C_SocialUI` | 1 | 1 | ✅ | ✅ same |
+| [Soulbinds](systems/Soulbinds.md) | `C_Soulbinds` | 39 | 13 | ✅ | ✅ same |
+| [Sound](systems/Sound.md) | `C_Sound` | 6 | 2 | ✅ | ✅ same |
+| [SpecializationInfo](systems/SpecializationInfo.md) | `C_SpecializationInfo` | 31 | 10 | ✅ | ✅ same |
+| [SpecializationShared](systems/SpecializationShared.md) | _global_ | 5 | 0 | ✅ | ✅ same |
+| [Spell](systems/Spell.md) | `C_Spell` | 72 | 6 | ✅ | ⚠️ differs |
+| [SpellActivationOverlay](systems/SpellActivationOverlay.md) | `C_SpellActivationOverlay` | 1 | 4 | ✅ | ✅ same |
+| [SpellBook](systems/SpellBook.md) | `C_SpellBook` | 51 | 19 | ✅ | ✅ same |
+| [SpellDiminishUI](systems/SpellDiminishUI.md) | `C_SpellDiminish` | 4 | 1 | ✅ | ✅ same |
+| [SplashScreen](systems/SplashScreen.md) | `C_SplashScreen` | 5 | 1 | ✅ | ✅ same |
+| [StableInfo](systems/StableInfo.md) | `C_StableInfo` | 17 | 5 | ✅ | ✅ same |
+| [StorePublic](systems/StorePublic.md) | `C_StorePublic` | 5 | 0 | ✅ | ⚠️ differs |
+| [Streaming](systems/Streaming.md) | _global_ | 4 | 0 | ✅ | ✅ same |
+| [StringUtil](systems/StringUtil.md) | `C_StringUtil` | 14 | 0 | ✅ | ✅ same |
+| [SummonInfo](systems/SummonInfo.md) | `C_SummonInfo` | 7 | 0 | ✅ | ✅ same |
+| [SuperTrackManager](systems/SuperTrackManager.md) | `C_SuperTrack` | 20 | 2 | ✅ | ✅ same |
+| [SwingTimer](systems/SwingTimer.md) | `C_SwingTimer` | 2 | 2 | ❌ | ✅ Forever only |
+| [SystemInfo](systems/SystemInfo.md) | `C_System` | 1 | 31 | ✅ | ✅ same |
+| [SystemTime](systems/SystemTime.md) | _global_ | 7 | 0 | ✅ | ✅ same |
+| [TalkingHead](systems/TalkingHead.md) | `C_TalkingHead` | 0 | 2 | ✅ | ✅ same |
+| [TargetScript](systems/TargetScript.md) | _global_ | 24 | 0 | ✅ | ✅ same |
+| [TaxiMap](systems/TaxiMap.md) | `C_TaxiMap` | 3 | 3 | ✅ | ✅ same |
+| [TextureUtils](systems/TextureUtils.md) | `C_Texture` | 12 | 1 | ✅ | ⚠️ differs |
+| [Threat](systems/Threat.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [TimerunningUI](systems/TimerunningUI.md) | `C_TimerunningUI` | 1 | 1 | ✅ | ✅ same |
+| [Title](systems/Title.md) | _global_ | 5 | 0 | ✅ | ✅ same |
+| [TooltipComparison](systems/TooltipComparison.md) | `C_TooltipComparison` | 3 | 1 | ✅ | ✅ same |
+| [TooltipInfo](systems/TooltipInfo.md) | `C_TooltipInfo` | 83 | 3 | ✅ | ⚠️ differs |
+| [Totem](systems/Totem.md) | _global_ | 7 | 0 | ✅ | ✅ same |
+| [ToyBoxInfo](systems/ToyBoxInfo.md) | `C_ToyBoxInfo` | 6 | 2 | ✅ | ✅ same |
+| [TradeInfo](systems/TradeInfo.md) | `C_TradeInfo` | 4 | 15 | ✅ | ✅ same |
+| [TradeSkillUI](systems/TradeSkillUI.md) | `C_TradeSkillUI` | 90 | 20 | ✅ | ✅ same |
+| [Trainer](systems/Trainer.md) | `C_Trainer` | 3 | 5 | ✅ | ✅ same |
+| [TraitConfig](systems/TraitConfig.md) | `C_TraitConfig` | 0 | 0 | ✅ | ✅ same |
+| [TransmogOutfitInfo](systems/TransmogOutfitInfo.md) | `C_TransmogOutfitInfo` | 67 | 8 | ✅ | ✅ same |
+| [Transmogrify](systems/Transmogrify.md) | `C_Transmog` | 7 | 15 | ✅ | ✅ same |
+| [TransmogrifyCollection](systems/TransmogrifyCollection.md) | `C_TransmogCollection` | 84 | 0 | ✅ | ✅ same |
+| [TransmogrifySets](systems/TransmogrifySets.md) | `C_TransmogSets` | 42 | 0 | ✅ | ✅ same |
+| [TTSSettings](systems/TTSSettings.md) | `C_TTSSettings` | 19 | 0 | ✅ | ✅ same |
+| [Tutorial](systems/Tutorial.md) | `C_Tutorial` | 4 | 6 | ✅ | ✅ same |
+| [UI](systems/UI.md) | `C_UI` | 7 | 2 | ✅ | ✅ same |
+| [UIActionHandlerSystem](systems/UIActionHandlerSystem.md) | `C_UIActionHandler` | 0 | 1 | ✅ | ✅ same |
+| [UIColor](systems/UIColor.md) | `C_UIColor` | 1 | 0 | ✅ | ✅ same |
+| [UIEventToastManagerInfo](systems/UIEventToastManagerInfo.md) | `C_EventToastManager` | 3 | 2 | ✅ | ✅ same |
+| [UIFileAssetAPI](systems/UIFileAssetAPI.md) | `C_UIFileAsset` | 3 | 0 | ✅ | ✅ same |
+| [UIFrameManager](systems/UIFrameManager.md) | `C_FrameManager` | 1 | 2 | ✅ | ✅ same |
+| [UIMacros](systems/UIMacros.md) | `C_Macro` | 4 | 1 | ✅ | ✅ same |
+| [UIModifiedInstance](systems/UIModifiedInstance.md) | `C_ModifiedInstance` | 1 | 0 | ✅ | ✅ same |
+| [UISystemVisibilityManager](systems/UISystemVisibilityManager.md) | `C_SystemVisibilityManager` | 1 | 1 | ✅ | ✅ same |
+| [UITimer](systems/UITimer.md) | `C_Timer` | 4 | 0 | ✅ | ✅ same |
+| [UIWidgetManager](systems/UIWidgetManager.md) | `C_UIWidgetManager` | 42 | 2 | ✅ | ✅ same |
+| [Unit](systems/Unit.md) | _global_ | 218 | 142 | ✅ | ✅ same |
+| [UnitAuras](systems/UnitAuras.md) | `C_UnitAuras` | 38 | 6 | ✅ | ✅ same |
+| [UnitRole](systems/UnitRole.md) | _global_ | 6 | 2 | ✅ | ✅ same |
+| [URL](systems/URL.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [UserFeedback](systems/UserFeedback.md) | `C_UserFeedback` | 2 | 0 | ✅ | ✅ same |
+| [Vehicle](systems/Vehicle.md) | `C_Vehicle` | 0 | 10 | ✅ | ✅ same |
+| [Video](systems/Video.md) | `C_VideoOptions` | 11 | 9 | ✅ | ✅ same |
+| [Vignette](systems/Vignette.md) | `C_VignetteInfo` | 6 | 2 | ✅ | ✅ same |
+| [VoiceChat](systems/VoiceChat.md) | `C_VoiceChat` | 83 | 51 | ✅ | ⚠️ differs |
+| [WarbandSceneInfo](systems/WarbandSceneInfo.md) | `C_WarbandScene` | 7 | 2 | ✅ | ✅ same |
+| [WarCampaign](systems/WarCampaign.md) | `C_CampaignInfo` | 10 | 0 | ✅ | ✅ same |
+| [WeatherScript](systems/WeatherScript.md) | `C_Weather` | 1 | 1 | ✅ | ✅ same |
+| [WeeklyRewards](systems/WeeklyRewards.md) | `C_WeeklyRewards` | 21 | 2 | ✅ | ✅ same |
+| [WorldLootObject](systems/WorldLootObject.md) | `C_WorldLootObject` | 8 | 1 | ✅ | ✅ same |
+| [WorldSafeLocsUIInternal](systems/WorldSafeLocsUIInternal.md) | `C_WorldSafeLocsUIInternal` | 1 | 0 | ✅ | ✅ same |
+| [WorldStateInfo](systems/WorldStateInfo.md) | `C_WorldStateInfo` | 0 | 6 | ✅ | ✅ same |
+| [WowEntitlementInfo](systems/WowEntitlementInfo.md) | `C_WowEntitlementInfo` | 0 | 2 | ✅ | ✅ same |
+| [WoWHackAppearance](systems/WoWHackAppearance.md) | `C_WoWHackAppearance` | 1 | 0 | ✅ | ❌ missing |
+| [WoWHackCharacterStats](systems/WoWHackCharacterStats.md) | `C_WoWHackCharacterStats` | 4 | 1 | ✅ | ❌ missing |
+| [WowSurvey](systems/WowSurvey.md) | `C_WowSurvey` | 2 | 1 | ✅ | ✅ same |
+| [WowTokenUI](systems/WowTokenUI.md) | `C_WowTokenUI` | 2 | 15 | ✅ | ✅ same |
+| [XMLUtil](systems/XMLUtil.md) | `C_XMLUtil` | 2 | 0 | ✅ | ✅ same |
+| [ZoneAbility](systems/ZoneAbility.md) | `C_ZoneAbility` | 2 | 0 | ✅ | ✅ same |
+| [ZoneScript](systems/ZoneScript.md) | _global_ | 5 | 0 | ✅ | ✅ same |
 
-## Listed in Forever but not in the Retail docs
+## Widget APIs
 
-- SwingTimer
+| Widget API | Namespace | Functions | Events | Retail | Forever |
+|---|---|---|---|---|---|
+| [AbbreviateConfigAPI](widgets/AbbreviateConfigAPI.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [AbbreviatedNumberFormatterAPI](widgets/AbbreviatedNumberFormatterAPI.md) | _global_ | 6 | 0 | ✅ | ✅ same |
+| [DurationTextBindingObjectAPI](widgets/DurationTextBindingObjectAPI.md) | _global_ | 30 | 0 | ✅ | ✅ same |
+| [FrameAPIArchaeologyDigSiteFrame](widgets/FrameAPIArchaeologyDigSiteFrame.md) | _global_ | 0 | 0 | ✅ | ✅ same |
+| [FrameAPIBlob](widgets/FrameAPIBlob.md) | _global_ | 14 | 0 | ✅ | ✅ same |
+| [FrameAPICharacterModelBase](widgets/FrameAPICharacterModelBase.md) | _global_ | 24 | 0 | ✅ | ✅ same |
+| [FrameAPICinematicModel](widgets/FrameAPICinematicModel.md) | _global_ | 18 | 0 | ✅ | ✅ same |
+| [FrameAPICooldown](widgets/FrameAPICooldown.md) | _global_ | 46 | 0 | ✅ | ✅ same |
+| [FrameAPIDressUpModel](widgets/FrameAPIDressUpModel.md) | _global_ | 20 | 0 | ✅ | ✅ same |
+| [FrameAPIFogOfWarFrame](widgets/FrameAPIFogOfWarFrame.md) | _global_ | 12 | 0 | ✅ | ✅ same |
+| [FrameAPIModelSceneFrame](widgets/FrameAPIModelSceneFrame.md) | _global_ | 47 | 0 | ✅ | ✅ same |
+| [FrameAPIModelSceneFrameActor](widgets/FrameAPIModelSceneFrameActor.md) | _global_ | 31 | 0 | ✅ | ✅ same |
+| [FrameAPIModelSceneFrameActorBase](widgets/FrameAPIModelSceneFrameActorBase.md) | _global_ | 52 | 0 | ✅ | ⚠️ differs |
+| [FrameAPINamePlate](widgets/FrameAPINamePlate.md) | _global_ | 6 | 0 | ✅ | ✅ same |
+| [FrameAPIQuestPOI](widgets/FrameAPIQuestPOI.md) | _global_ | 3 | 0 | ✅ | ✅ same |
+| [FrameAPIScenarioPOI](widgets/FrameAPIScenarioPOI.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [FrameAPISimpleCheckout](widgets/FrameAPISimpleCheckout.md) | _global_ | 8 | 0 | ✅ | ✅ same |
+| [FrameAPITabardModel](widgets/FrameAPITabardModel.md) | _global_ | 6 | 0 | ✅ | ✅ same |
+| [FrameAPITabardModelBase](widgets/FrameAPITabardModelBase.md) | _global_ | 7 | 0 | ✅ | ✅ same |
+| [FrameAPITooltip](widgets/FrameAPITooltip.md) | _global_ | 9 | 0 | ✅ | ✅ same |
+| [FrameAPIUnitPositionFrame](widgets/FrameAPIUnitPositionFrame.md) | _global_ | 12 | 0 | ✅ | ✅ same |
+| [HousingCatalogSearcherAPI](widgets/HousingCatalogSearcherAPI.md) | _global_ | 46 | 0 | ✅ | ✅ same |
+| [HousingFixturePointFrameAPI](widgets/HousingFixturePointFrameAPI.md) | _global_ | 5 | 0 | ✅ | ✅ same |
+| [HousingLayoutPinFrameAPI](widgets/HousingLayoutPinFrameAPI.md) | _global_ | 17 | 0 | ✅ | ✅ same |
+| [LuaColorCurveObjectAPI](widgets/LuaColorCurveObjectAPI.md) | _global_ | 11 | 0 | ✅ | ✅ same |
+| [LuaCurveObjectAPI](widgets/LuaCurveObjectAPI.md) | _global_ | 10 | 0 | ✅ | ✅ same |
+| [LuaCurveObjectBaseAPI](widgets/LuaCurveObjectBaseAPI.md) | _global_ | 3 | 0 | ✅ | ✅ same |
+| [LuaDurationClockObjectAPI](widgets/LuaDurationClockObjectAPI.md) | _global_ | 1 | 0 | ✅ | ✅ same |
+| [LuaDurationManualClockAPI](widgets/LuaDurationManualClockAPI.md) | _global_ | 4 | 0 | ✅ | ✅ same |
+| [LuaDurationObjectAPI](widgets/LuaDurationObjectAPI.md) | _global_ | 31 | 0 | ✅ | ✅ same |
+| [LuaLocaleContextAPI](widgets/LuaLocaleContextAPI.md) | _global_ | 22 | 0 | ✅ | ✅ same |
+| [MinimapFrameAPI](widgets/MinimapFrameAPI.md) | _global_ | 31 | 0 | ✅ | ⚠️ differs |
+| [NumericFormatterAPI](widgets/NumericFormatterAPI.md) | _global_ | 1 | 0 | ✅ | ✅ same |
+| [NumericRuleFormatterAPI](widgets/NumericRuleFormatterAPI.md) | _global_ | 5 | 0 | ✅ | ✅ same |
+| [PingPinFrameAPI](widgets/PingPinFrameAPI.md) | _global_ | 0 | 0 | ✅ | ✅ same |
+| [SecondsFormatterAPI](widgets/SecondsFormatterAPI.md) | _global_ | 35 | 0 | ✅ | ✅ same |
+| [SimpleAnimAlphaAPI](widgets/SimpleAnimAlphaAPI.md) | _global_ | 4 | 0 | ✅ | ✅ same |
+| [SimpleAnimAPI](widgets/SimpleAnimAPI.md) | _global_ | 36 | 0 | ✅ | ✅ same |
+| [SimpleAnimatableObjectAPI](widgets/SimpleAnimatableObjectAPI.md) | _global_ | 3 | 0 | ✅ | ✅ same |
+| [SimpleAnimFlipBookAPI](widgets/SimpleAnimFlipBookAPI.md) | _global_ | 10 | 0 | ✅ | ✅ same |
+| [SimpleAnimGroupAPI](widgets/SimpleAnimGroupAPI.md) | _global_ | 28 | 0 | ✅ | ✅ same |
+| [SimpleAnimPathAPI](widgets/SimpleAnimPathAPI.md) | _global_ | 5 | 0 | ✅ | ✅ same |
+| [SimpleAnimRadialProgressAPI](widgets/SimpleAnimRadialProgressAPI.md) | _global_ | 4 | 0 | ✅ | ✅ same |
+| [SimpleAnimRotationAPI](widgets/SimpleAnimRotationAPI.md) | _global_ | 6 | 0 | ✅ | ✅ same |
+| [SimpleAnimScaleAPI](widgets/SimpleAnimScaleAPI.md) | _global_ | 8 | 0 | ✅ | ✅ same |
+| [SimpleAnimScaleLineAPI](widgets/SimpleAnimScaleLineAPI.md) | _global_ | 0 | 0 | ✅ | ✅ same |
+| [SimpleAnimTextureCoordTranslationAPI](widgets/SimpleAnimTextureCoordTranslationAPI.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [SimpleAnimTranslationAPI](widgets/SimpleAnimTranslationAPI.md) | _global_ | 2 | 0 | ✅ | ✅ same |
+| [SimpleAnimTranslationLineAPI](widgets/SimpleAnimTranslationLineAPI.md) | _global_ | 0 | 0 | ✅ | ✅ same |
+| [SimpleAnimVertexColorAPI](widgets/SimpleAnimVertexColorAPI.md) | _global_ | 4 | 0 | ✅ | ✅ same |
+| [SimpleBrowserAPI](widgets/SimpleBrowserAPI.md) | _global_ | 12 | 0 | ✅ | ✅ same |
+| [SimpleButtonAPI](widgets/SimpleButtonAPI.md) | _global_ | 42 | 0 | ✅ | ✅ same |
+| [SimpleCheckboxAPI](widgets/SimpleCheckboxAPI.md) | _global_ | 6 | 0 | ✅ | ✅ same |
+| [SimpleColorSelectAPI](widgets/SimpleColorSelectAPI.md) | _global_ | 19 | 0 | ✅ | ✅ same |
+| [SimpleControlPointAPI](widgets/SimpleControlPointAPI.md) | _global_ | 5 | 0 | ✅ | ✅ same |
+| [SimpleEditBoxAPI](widgets/SimpleEditBoxAPI.md) | _global_ | 79 | 0 | ✅ | ✅ same |
+| [SimpleFontAPI](widgets/SimpleFontAPI.md) | _global_ | 24 | 0 | ✅ | ✅ same |
+| [SimpleFontStringAPI](widgets/SimpleFontStringAPI.md) | _global_ | 57 | 0 | ✅ | ✅ same |
+| [SimpleFrameAPI](widgets/SimpleFrameAPI.md) | _global_ | 126 | 0 | ✅ | ✅ same |
+| [SimpleFrameScriptObjectAPI](widgets/SimpleFrameScriptObjectAPI.md) | _global_ | 21 | 0 | ✅ | ✅ same |
+| [SimpleHTMLAPI](widgets/SimpleHTMLAPI.md) | _global_ | 23 | 0 | ✅ | ✅ same |
+| [SimpleLineAPI](widgets/SimpleLineAPI.md) | _global_ | 9 | 0 | ✅ | ✅ same |
+| [SimpleMapSceneAPI](widgets/SimpleMapSceneAPI.md) | _global_ | 5 | 0 | ✅ | ✅ same |
+| [SimpleMaskTextureAPI](widgets/SimpleMaskTextureAPI.md) | _global_ | 0 | 0 | ✅ | ✅ same |
+| [SimpleMessageFrameAPI](widgets/SimpleMessageFrameAPI.md) | _global_ | 33 | 0 | ✅ | ✅ same |
+| [SimpleModelAPI](widgets/SimpleModelAPI.md) | _global_ | 65 | 0 | ✅ | ✅ same |
+| [SimpleModelFFXAPI](widgets/SimpleModelFFXAPI.md) | _global_ | 4 | 0 | ✅ | ✅ same |
+| [SimpleMovieAPI](widgets/SimpleMovieAPI.md) | _global_ | 4 | 0 | ✅ | ✅ same |
+| [SimpleObjectAPI](widgets/SimpleObjectAPI.md) | _global_ | 5 | 0 | ✅ | ✅ same |
+| [SimpleOffScreenFrameAPI](widgets/SimpleOffScreenFrameAPI.md) | _global_ | 8 | 0 | ✅ | ✅ same |
+| [SimpleRegionAPI](widgets/SimpleRegionAPI.md) | _global_ | 16 | 0 | ✅ | ✅ same |
+| [SimpleScriptRegionAPI](widgets/SimpleScriptRegionAPI.md) | _global_ | 55 | 0 | ✅ | ✅ same |
+| [SimpleScriptRegionResizingAPI](widgets/SimpleScriptRegionResizingAPI.md) | _global_ | 13 | 0 | ✅ | ✅ same |
+| [SimpleScrollFrameAPI](widgets/SimpleScrollFrameAPI.md) | _global_ | 9 | 0 | ✅ | ✅ same |
+| [SimpleSliderAPI](widgets/SimpleSliderAPI.md) | _global_ | 19 | 0 | ✅ | ✅ same |
+| [SimpleStatusBarAPI](widgets/SimpleStatusBarAPI.md) | _global_ | 28 | 0 | ✅ | ✅ same |
+| [SimpleTextureAPI](widgets/SimpleTextureAPI.md) | _global_ | 4 | 0 | ✅ | ✅ same |
+| [SimpleTextureBaseAPI](widgets/SimpleTextureBaseAPI.md) | _global_ | 52 | 0 | ✅ | ✅ same |
+| [SimpleVectorGraphicsAPI](widgets/SimpleVectorGraphicsAPI.md) | _global_ | 4 | 0 | ✅ | ✅ same |
+| [TimedSignalMapAPI](widgets/TimedSignalMapAPI.md) | _global_ | 8 | 0 | ✅ | ✅ same |
+| [UnitHealPredictionCalculatorAPI](widgets/UnitHealPredictionCalculatorAPI.md) | _global_ | 35 | 0 | ✅ | ✅ same |

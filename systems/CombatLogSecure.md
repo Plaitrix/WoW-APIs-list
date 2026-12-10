@@ -1,22 +1,24 @@
 # CombatLogSecure (`C_CombatLogSecure`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
 - **Environment:** SecureOnly
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_CombatLogSecure.AddEventFilter()` |  | restricted |
-| `C_CombatLogSecure.ClearEventFilters()` |  | restricted |
-| `C_CombatLogSecure.CreateCombatLogMessage(message, colorR, colorG, colorB, order)` |  | restricted |
-| `C_CombatLogSecure.GetCurrentEntryInfo()` |  | restricted |
-| `C_CombatLogSecure.GetCurrentEventInfo()` |  | restricted |
-| `C_CombatLogSecure.GetEntryCount(ignoreFilter)` | count | restricted |
-| `C_CombatLogSecure.SeekToNewestEntry(ignoreFilter)` | isValidEntry | restricted |
-| `C_CombatLogSecure.SeekToPreviousEntry(ignoreFilter)` | isValidEntry | restricted |
-| `C_CombatLogSecure.ShouldShowCurrentEntry()` | shouldShow | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_CombatLogSecure.AddEventFilter()` |  | ✅ | ✅ | restricted |
+| `C_CombatLogSecure.ClearEventFilters()` |  | ✅ | ✅ | restricted |
+| `C_CombatLogSecure.CreateCombatLogMessage(message, colorR, colorG, colorB, order)` |  | ✅ | ✅ | restricted |
+| `C_CombatLogSecure.GetCurrentEntryInfo()` |  | ✅ | ✅ | restricted |
+| `C_CombatLogSecure.GetCurrentEventInfo()` |  | ✅ | ✅ | restricted |
+| `C_CombatLogSecure.GetEntryCount(ignoreFilter)` | count | ✅ | ✅ | restricted |
+| `C_CombatLogSecure.SeekToNewestEntry(ignoreFilter)` | isValidEntry | ✅ | ✅ | restricted |
+| `C_CombatLogSecure.SeekToPreviousEntry(ignoreFilter)` | isValidEntry | ✅ | ✅ | restricted |
+| `C_CombatLogSecure.ShouldShowCurrentEntry()` | shouldShow | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -76,9 +78,9 @@ Flags: restricted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `COMBAT_LOG_APPLY_FILTER_SETTINGS` | filterSettings | restricted, callback |
-| `COMBAT_LOG_MESSAGE` | message, colorR, colorG, colorB, order |  |
-| `COMBAT_LOG_REFILTER_ENTRIES` |  | restricted, callback |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `COMBAT_LOG_APPLY_FILTER_SETTINGS` | filterSettings | ✅ | ✅ | restricted, callback |
+| `COMBAT_LOG_MESSAGE` | message, colorR, colorG, colorB, order | ✅ | ✅ |  |
+| `COMBAT_LOG_REFILTER_ENTRIES` |  | ✅ | ✅ | restricted, callback |
 

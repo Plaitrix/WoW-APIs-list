@@ -1,22 +1,24 @@
 # EncounterWarnings (`C_EncounterWarnings`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_EncounterWarnings.GetColorForSeverity(severity)` | color |  |
-| `C_EncounterWarnings.GetEditModeWarningInfo(severity)` | warningInfo |  |
-| `C_EncounterWarnings.GetPlayCustomSoundsWhenHidden()` | play |  |
-| `C_EncounterWarnings.GetSoundKitForSeverity(severity)` | soundKitID |  |
-| `C_EncounterWarnings.GetWarningsShown()` | shown |  |
-| `C_EncounterWarnings.IsFeatureAvailable()` | isAvailable |  |
-| `C_EncounterWarnings.IsFeatureEnabled()` | isAvailableAndEnabled |  |
-| `C_EncounterWarnings.PlaySound(severity)` | soundHandle |  |
-| `C_EncounterWarnings.SetPlayCustomSoundsWhenHidden(play)` |  | no secret args |
-| `C_EncounterWarnings.SetWarningsShown(shown)` |  | no secret args |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_EncounterWarnings.GetColorForSeverity(severity)` | color | ✅ | ✅ |  |
+| `C_EncounterWarnings.GetEditModeWarningInfo(severity)` | warningInfo | ✅ | ✅ |  |
+| `C_EncounterWarnings.GetPlayCustomSoundsWhenHidden()` | play | ✅ | ✅ |  |
+| `C_EncounterWarnings.GetSoundKitForSeverity(severity)` | soundKitID | ✅ | ✅ |  |
+| `C_EncounterWarnings.GetWarningsShown()` | shown | ✅ | ✅ |  |
+| `C_EncounterWarnings.IsFeatureAvailable()` | isAvailable | ✅ | ✅ |  |
+| `C_EncounterWarnings.IsFeatureEnabled()` | isAvailableAndEnabled | ✅ | ✅ |  |
+| `C_EncounterWarnings.PlaySound(severity)` | soundHandle | ✅ | ✅ |  |
+| `C_EncounterWarnings.SetPlayCustomSoundsWhenHidden(play)` |  | ✅ | ✅ | no secret args |
+| `C_EncounterWarnings.SetWarningsShown(shown)` |  | ✅ | ✅ | no secret args |
 
 ### Signatures
 
@@ -82,9 +84,9 @@ Flags: no secret args
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ENCOUNTER_WARNING` | encounterWarningInfo |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ENCOUNTER_WARNING` | encounterWarningInfo | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

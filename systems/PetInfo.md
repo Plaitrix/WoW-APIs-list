@@ -1,26 +1,28 @@
 # PetInfo (`C_PetInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PetInfo.CanPetEatItem(itemID)` | canEat |  |
-| `C_PetInfo.GetPetFoodTypes()` | foodTypes |  |
-| `C_PetInfo.GetPetHappiness()` | happiness, damagePercentage, loyaltyRate |  |
-| `C_PetInfo.GetPetLoyalty()` | loyaltyName |  |
-| `C_PetInfo.GetPetTalentTree()` | talentTreeName |  |
-| `C_PetInfo.GetPetTamersForMap(uiMapID)` | petTamers |  |
-| `C_PetInfo.GetPetTrainingPoints()` | totalPoints, usedPoints |  |
-| `C_PetInfo.GetPetUIModelSceneID()` | modelSceneID |  |
-| `C_PetInfo.GetSpellForPetAction(actionID)` | spellID |  |
-| `C_PetInfo.IsPetActionPassive(actionID)` | isPassive |  |
-| `C_PetInfo.IsPetOrderMoveToPending()` | isPetOrderMoveToPending |  |
-| `C_PetInfo.PetAbandon([petNumber])` |  |  |
-| `C_PetInfo.PetAssistMode()` |  |  |
-| `C_PetInfo.PetRename(name, [petNumber], [declensions])` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PetInfo.CanPetEatItem(itemID)` | canEat | ✅ | ✅ |  |
+| `C_PetInfo.GetPetFoodTypes()` | foodTypes | ✅ | ✅ |  |
+| `C_PetInfo.GetPetHappiness()` | happiness, damagePercentage, loyaltyRate | ✅ | ✅ |  |
+| `C_PetInfo.GetPetLoyalty()` | loyaltyName | ✅ | ✅ |  |
+| `C_PetInfo.GetPetTalentTree()` | talentTreeName | ✅ | ✅ |  |
+| `C_PetInfo.GetPetTamersForMap(uiMapID)` | petTamers | ✅ | ✅ |  |
+| `C_PetInfo.GetPetTrainingPoints()` | totalPoints, usedPoints | ✅ | ✅ |  |
+| `C_PetInfo.GetPetUIModelSceneID()` | modelSceneID | ✅ | ✅ |  |
+| `C_PetInfo.GetSpellForPetAction(actionID)` | spellID | ✅ | ✅ |  |
+| `C_PetInfo.IsPetActionPassive(actionID)` | isPassive | ✅ | ✅ |  |
+| `C_PetInfo.IsPetOrderMoveToPending()` | isPetOrderMoveToPending | ✅ | ✅ |  |
+| `C_PetInfo.PetAbandon([petNumber])` |  | ✅ | ✅ |  |
+| `C_PetInfo.PetAssistMode()` |  | ✅ | ✅ |  |
+| `C_PetInfo.PetRename(name, [petNumber], [declensions])` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -102,20 +104,20 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `PET_ATTACK_START` |  |  |
-| `PET_ATTACK_STOP` |  |  |
-| `PET_BAR_HIDEGRID` |  |  |
-| `PET_BAR_SHOWGRID` |  |  |
-| `PET_BAR_UPDATE_COOLDOWN` |  |  |
-| `PET_DISMISS_START` | delay |  |
-| `PET_FORCE_NAME_DECLENSION` | name, petNumber, declinedName1, declinedName2, declinedName3, declinedName4, declinedName5 |  |
-| `PET_ORDER_MOVE_TO_PENDING_CHANGED` | isPetOrderMoveToPending |  |
-| `PET_UI_CLOSE` |  |  |
-| `RAISED_AS_GHOUL` |  |  |
-| `UPDATE_POSSESS_BAR` |  |  |
-| `UPDATE_VEHICLE_ACTIONBAR` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `PET_ATTACK_START` |  | ✅ | ✅ |  |
+| `PET_ATTACK_STOP` |  | ✅ | ✅ |  |
+| `PET_BAR_HIDEGRID` |  | ✅ | ✅ |  |
+| `PET_BAR_SHOWGRID` |  | ✅ | ✅ |  |
+| `PET_BAR_UPDATE_COOLDOWN` |  | ✅ | ✅ |  |
+| `PET_DISMISS_START` | delay | ✅ | ✅ |  |
+| `PET_FORCE_NAME_DECLENSION` | name, petNumber, declinedName1, declinedName2, declinedName3, declinedName4, declinedName5 | ✅ | ✅ |  |
+| `PET_ORDER_MOVE_TO_PENDING_CHANGED` | isPetOrderMoveToPending | ✅ | ✅ |  |
+| `PET_UI_CLOSE` |  | ✅ | ✅ |  |
+| `RAISED_AS_GHOUL` |  | ✅ | ✅ |  |
+| `UPDATE_POSSESS_BAR` |  | ✅ | ✅ |  |
+| `UPDATE_VEHICLE_ACTIONBAR` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

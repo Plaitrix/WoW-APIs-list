@@ -1,56 +1,58 @@
 # CurrencySystem (`C_CurrencyInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_CurrencyInfo.CanTransferCurrency(currencyID)` | canTransferCurrency, failureReason |  |
-| `C_CurrencyInfo.DoesCurrentFilterRequireAccountCurrencyData()` | doesCurrentFilterRequireAccountCurrencyData |  |
-| `C_CurrencyInfo.DoesWarModeBonusApply(currencyID)` | warModeApplies, limitOncePerTooltip |  |
-| `C_CurrencyInfo.ExpandCurrencyList(index, expand)` |  |  |
-| `C_CurrencyInfo.FetchCurrencyDataFromAccountCharacters(currencyID)` | accountCurrencyData |  |
-| `C_CurrencyInfo.FetchCurrencyTransferTransactions()` | currencyTransferTransactions |  |
-| `C_CurrencyInfo.GetAzeriteCurrencyID()` | azeriteCurrencyID |  |
-| `C_CurrencyInfo.GetBackpackCurrencyInfo(index)` | info |  |
-| `C_CurrencyInfo.GetBasicCurrencyInfo(currencyType, [quantity])` | info |  |
-| `C_CurrencyInfo.GetCoinIcon(amount)` | result |  |
-| `C_CurrencyInfo.GetCoinText(amount, separator)` | result |  |
-| `C_CurrencyInfo.GetCoinTextureString(amount, fontHeight)` | result |  |
-| `C_CurrencyInfo.GetCostToTransferCurrency(currencyID, quantity)` | totalQuantityConsumed |  |
-| `C_CurrencyInfo.GetCurrencyContainerInfo(currencyType, quantity)` | info |  |
-| `C_CurrencyInfo.GetCurrencyDescription(type)` | description |  |
-| `C_CurrencyInfo.GetCurrencyFilter()` | filterType |  |
-| `C_CurrencyInfo.GetCurrencyIDFromLink(currencyLink)` | currencyID |  |
-| `C_CurrencyInfo.GetCurrencyInfo(type)` | info |  |
-| `C_CurrencyInfo.GetCurrencyInfoFromLink(link)` | info |  |
-| `C_CurrencyInfo.GetCurrencyLink(type, [amount])` | link |  |
-| `C_CurrencyInfo.GetCurrencyListInfo(index)` | info |  |
-| `C_CurrencyInfo.GetCurrencyListLink(index)` | link |  |
-| `C_CurrencyInfo.GetCurrencyListSize()` | currencyListSize |  |
-| `C_CurrencyInfo.GetDragonIslesSuppliesCurrencyID()` | dragonIslesSuppliesCurrencyID |  |
-| `C_CurrencyInfo.GetFactionGrantedByCurrency(currencyID)` | factionID |  |
-| `C_CurrencyInfo.GetMaxTransferableAmountFromQuantity(currencyID, requestedQuantity)` | maxTransferableAmount |  |
-| `C_CurrencyInfo.GetPlayerCurrencyCategoryInfo(categoryID, includeAccountWide)` | info |  |
-| `C_CurrencyInfo.GetVcBalanceForTalebound()` | balance | restricted |
-| `C_CurrencyInfo.GetWarResourcesCurrencyID()` | warResourceCurrencyID |  |
-| `C_CurrencyInfo.IsAccountCharacterCurrencyDataReady()` | isReady |  |
-| `C_CurrencyInfo.IsAccountTransferableCurrency(currencyID)` | isAccountTransferableCurrency |  |
-| `C_CurrencyInfo.IsAccountWideCurrency(currencyID)` | isAccountWideCurrency |  |
-| `C_CurrencyInfo.IsCurrencyContainer(currencyID, quantity)` | isCurrencyContainer |  |
-| `C_CurrencyInfo.IsCurrencyTransferInProgress()` | currencyTransferInProgress |  |
-| `C_CurrencyInfo.IsCurrencyTransferTransactionDataReady()` | isReady |  |
-| `C_CurrencyInfo.PickupCurrency(type)` |  |  |
-| `C_CurrencyInfo.PlayerHasMaxQuantity(currencyID)` | hasMaxQuantity |  |
-| `C_CurrencyInfo.PlayerHasMaxWeeklyQuantity(currencyID)` | hasMaxWeeklyQuantity |  |
-| `C_CurrencyInfo.RequestCurrencyDataForAccountCharacters()` |  |  |
-| `C_CurrencyInfo.RequestCurrencyFromAccountCharacter(sourceCharacterGUID, currencyID, quantity)` |  | restricted |
-| `C_CurrencyInfo.SetCurrencyBackpack(index, backpack)` |  |  |
-| `C_CurrencyInfo.SetCurrencyBackpackByID(currencyType, backpack)` |  |  |
-| `C_CurrencyInfo.SetCurrencyFilter(filterType)` |  | restricted |
-| `C_CurrencyInfo.SetCurrencyUnused(index, unused)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_CurrencyInfo.CanTransferCurrency(currencyID)` | canTransferCurrency, failureReason | ✅ | ✅ |  |
+| `C_CurrencyInfo.DoesCurrentFilterRequireAccountCurrencyData()` | doesCurrentFilterRequireAccountCurrencyData | ✅ | ✅ |  |
+| `C_CurrencyInfo.DoesWarModeBonusApply(currencyID)` | warModeApplies, limitOncePerTooltip | ✅ | ✅ |  |
+| `C_CurrencyInfo.ExpandCurrencyList(index, expand)` |  | ✅ | ✅ |  |
+| `C_CurrencyInfo.FetchCurrencyDataFromAccountCharacters(currencyID)` | accountCurrencyData | ✅ | ✅ |  |
+| `C_CurrencyInfo.FetchCurrencyTransferTransactions()` | currencyTransferTransactions | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetAzeriteCurrencyID()` | azeriteCurrencyID | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetBackpackCurrencyInfo(index)` | info | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetBasicCurrencyInfo(currencyType, [quantity])` | info | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCoinIcon(amount)` | result | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCoinText(amount, separator)` | result | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCoinTextureString(amount, fontHeight)` | result | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCostToTransferCurrency(currencyID, quantity)` | totalQuantityConsumed | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCurrencyContainerInfo(currencyType, quantity)` | info | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCurrencyDescription(type)` | description | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCurrencyFilter()` | filterType | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCurrencyIDFromLink(currencyLink)` | currencyID | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCurrencyInfo(type)` | info | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCurrencyInfoFromLink(link)` | info | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCurrencyLink(type, [amount])` | link | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCurrencyListInfo(index)` | info | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCurrencyListLink(index)` | link | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetCurrencyListSize()` | currencyListSize | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetDragonIslesSuppliesCurrencyID()` | dragonIslesSuppliesCurrencyID | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetFactionGrantedByCurrency(currencyID)` | factionID | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetMaxTransferableAmountFromQuantity(currencyID, requestedQuantity)` | maxTransferableAmount | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetPlayerCurrencyCategoryInfo(categoryID, includeAccountWide)` | info | ✅ | ✅ |  |
+| `C_CurrencyInfo.GetVcBalanceForTalebound()` | balance | ✅ | ❌ | restricted |
+| `C_CurrencyInfo.GetWarResourcesCurrencyID()` | warResourceCurrencyID | ✅ | ✅ |  |
+| `C_CurrencyInfo.IsAccountCharacterCurrencyDataReady()` | isReady | ✅ | ✅ |  |
+| `C_CurrencyInfo.IsAccountTransferableCurrency(currencyID)` | isAccountTransferableCurrency | ✅ | ✅ |  |
+| `C_CurrencyInfo.IsAccountWideCurrency(currencyID)` | isAccountWideCurrency | ✅ | ✅ |  |
+| `C_CurrencyInfo.IsCurrencyContainer(currencyID, quantity)` | isCurrencyContainer | ✅ | ✅ |  |
+| `C_CurrencyInfo.IsCurrencyTransferInProgress()` | currencyTransferInProgress | ✅ | ✅ |  |
+| `C_CurrencyInfo.IsCurrencyTransferTransactionDataReady()` | isReady | ✅ | ✅ |  |
+| `C_CurrencyInfo.PickupCurrency(type)` |  | ✅ | ✅ |  |
+| `C_CurrencyInfo.PlayerHasMaxQuantity(currencyID)` | hasMaxQuantity | ✅ | ✅ |  |
+| `C_CurrencyInfo.PlayerHasMaxWeeklyQuantity(currencyID)` | hasMaxWeeklyQuantity | ✅ | ✅ |  |
+| `C_CurrencyInfo.RequestCurrencyDataForAccountCharacters()` |  | ✅ | ✅ |  |
+| `C_CurrencyInfo.RequestCurrencyFromAccountCharacter(sourceCharacterGUID, currencyID, quantity)` |  | ✅ | ✅ | restricted |
+| `C_CurrencyInfo.SetCurrencyBackpack(index, backpack)` |  | ✅ | ✅ |  |
+| `C_CurrencyInfo.SetCurrencyBackpackByID(currencyType, backpack)` |  | ✅ | ✅ |  |
+| `C_CurrencyInfo.SetCurrencyFilter(filterType)` |  | ✅ | ✅ | restricted |
+| `C_CurrencyInfo.SetCurrencyUnused(index, unused)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -215,6 +217,7 @@ Flags: secret args only when untainted
 ```lua
 C_CurrencyInfo.GetVcBalanceForTalebound() -> balance: number
 ```
+Not in Forever.
 Flags: restricted
 
 #### C_CurrencyInfo.GetWarResourcesCurrencyID
@@ -310,16 +313,16 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ACCOUNT_CHARACTER_CURRENCY_DATA_RECEIVED` |  |  |
-| `ACCOUNT_MONEY` |  |  |
-| `CURRENCY_DISPLAY_UPDATE` | currencyType, quantity, quantityChange, quantityGainSource, destroyReason |  |
-| `CURRENCY_TRANSFER_FAILED` | failureReason |  |
-| `CURRENCY_TRANSFER_INITIATED` |  |  |
-| `CURRENCY_TRANSFER_LOG_UPDATE` |  |  |
-| `CURRENCY_TRANSFER_SUCCESS` |  |  |
-| `PLAYER_MONEY` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ACCOUNT_CHARACTER_CURRENCY_DATA_RECEIVED` |  | ✅ | ✅ |  |
+| `ACCOUNT_MONEY` |  | ✅ | ✅ |  |
+| `CURRENCY_DISPLAY_UPDATE` | currencyType, quantity, quantityChange, quantityGainSource, destroyReason | ✅ | ✅ |  |
+| `CURRENCY_TRANSFER_FAILED` | failureReason | ✅ | ✅ |  |
+| `CURRENCY_TRANSFER_INITIATED` |  | ✅ | ✅ |  |
+| `CURRENCY_TRANSFER_LOG_UPDATE` |  | ✅ | ✅ |  |
+| `CURRENCY_TRANSFER_SUCCESS` |  | ✅ | ✅ |  |
+| `PLAYER_MONEY` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

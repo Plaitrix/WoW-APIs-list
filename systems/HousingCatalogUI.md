@@ -1,46 +1,48 @@
 # HousingCatalogUI (`C_HousingCatalog`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HousingCatalog.CreateCatalogSearcher()` | searcher |  |
-| `C_HousingCatalog.DeletePreviewCartDecor(decorGUID)` |  |  |
-| `C_HousingCatalog.DestroyEntry(entryVariantID, destroyAll)` |  |  |
-| `C_HousingCatalog.GetAllFilterTagGroups()` | filterTagGroups |  |
-| `C_HousingCatalog.GetAllVariantInfosForEntry(entryID)` | variantInfos |  |
-| `C_HousingCatalog.GetBundleInfo(bundleCatalogShopProductID)` | bundleInfo |  |
-| `C_HousingCatalog.GetCartSizeLimit()` | cartSizeLimit |  |
-| `C_HousingCatalog.GetCatalogCategoryAndSubcategoryNames(subcategoryID)` | categoryName, subcategoryName |  |
-| `C_HousingCatalog.GetCatalogCategoryInfo(categoryID)` | info |  |
-| `C_HousingCatalog.GetCatalogEntryInfo(entryID)` | info |  |
-| `C_HousingCatalog.GetCatalogEntryInfoByItem(itemInfo)` | info |  |
-| `C_HousingCatalog.GetCatalogEntryInfoByRecordID(entryType, recordID)` | info |  |
-| `C_HousingCatalog.GetCatalogEntryRefundTimeStampByRecordID(entryType, recordID)` | refundTimeStamp |  |
-| `C_HousingCatalog.GetCatalogEntryVariantInfo(entryVariantID)` | info |  |
-| `C_HousingCatalog.GetCatalogSubcategoryInfo(subcategoryID)` | info |  |
-| `C_HousingCatalog.GetDecorMaxOwnedCount()` | maxOwnedCount |  |
-| `C_HousingCatalog.GetDecorTotalOwnedCount()` | totalOwnedCount, exemptDecorCount |  |
-| `C_HousingCatalog.GetDestroyableInstanceCount(entryVariantID)` | destroyableInstanceCount |  |
-| `C_HousingCatalog.GetFeaturedBundles()` | bundleInfos |  |
-| `C_HousingCatalog.GetFeaturedSmallProducts()` | infos |  |
-| `C_HousingCatalog.GetMarketInfoForDecor(decorID)` | marketInfo |  |
-| `C_HousingCatalog.HasFeaturedEntries()` | hasEntries |  |
-| `C_HousingCatalog.HousingMarketActionAddToCart(productID, withPreview)` |  | restricted |
-| `C_HousingCatalog.HousingMarketActionClearCart()` |  | restricted |
-| `C_HousingCatalog.HousingMarketActionRemoveFromCart(productID)` |  | restricted |
-| `C_HousingCatalog.HousingMarketActionViewBundle(productID)` |  | restricted |
-| `C_HousingCatalog.HousingMarketActionViewInStore(productID)` |  | restricted |
-| `C_HousingCatalog.IsPreviewCartItemShown(decorGUID)` | isShown |  |
-| `C_HousingCatalog.PromotePreviewDecor(decorID, previewDecorGUID)` | success |  |
-| `C_HousingCatalog.RequestHousingMarketInfoRefresh()` |  |  |
-| `C_HousingCatalog.RequestHousingMarketRefundInfo()` |  |  |
-| `C_HousingCatalog.SearchCatalogCategories(searchParams)` | categoryIDs |  |
-| `C_HousingCatalog.SearchCatalogSubcategories(searchParams)` | subcategoryIDs |  |
-| `C_HousingCatalog.SetPreviewCartItemShown(decorGUID, shown)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HousingCatalog.CreateCatalogSearcher()` | searcher | ✅ | ✅ |  |
+| `C_HousingCatalog.DeletePreviewCartDecor(decorGUID)` |  | ✅ | ✅ |  |
+| `C_HousingCatalog.DestroyEntry(entryVariantID, destroyAll)` |  | ✅ | ✅ |  |
+| `C_HousingCatalog.GetAllFilterTagGroups()` | filterTagGroups | ✅ | ✅ |  |
+| `C_HousingCatalog.GetAllVariantInfosForEntry(entryID)` | variantInfos | ✅ | ✅ |  |
+| `C_HousingCatalog.GetBundleInfo(bundleCatalogShopProductID)` | bundleInfo | ✅ | ✅ |  |
+| `C_HousingCatalog.GetCartSizeLimit()` | cartSizeLimit | ✅ | ✅ |  |
+| `C_HousingCatalog.GetCatalogCategoryAndSubcategoryNames(subcategoryID)` | categoryName, subcategoryName | ✅ | ✅ |  |
+| `C_HousingCatalog.GetCatalogCategoryInfo(categoryID)` | info | ✅ | ✅ |  |
+| `C_HousingCatalog.GetCatalogEntryInfo(entryID)` | info | ✅ | ✅ |  |
+| `C_HousingCatalog.GetCatalogEntryInfoByItem(itemInfo)` | info | ✅ | ✅ |  |
+| `C_HousingCatalog.GetCatalogEntryInfoByRecordID(entryType, recordID)` | info | ✅ | ✅ |  |
+| `C_HousingCatalog.GetCatalogEntryRefundTimeStampByRecordID(entryType, recordID)` | refundTimeStamp | ✅ | ✅ |  |
+| `C_HousingCatalog.GetCatalogEntryVariantInfo(entryVariantID)` | info | ✅ | ✅ |  |
+| `C_HousingCatalog.GetCatalogSubcategoryInfo(subcategoryID)` | info | ✅ | ✅ |  |
+| `C_HousingCatalog.GetDecorMaxOwnedCount()` | maxOwnedCount | ✅ | ✅ |  |
+| `C_HousingCatalog.GetDecorTotalOwnedCount()` | totalOwnedCount, exemptDecorCount | ✅ | ✅ |  |
+| `C_HousingCatalog.GetDestroyableInstanceCount(entryVariantID)` | destroyableInstanceCount | ✅ | ✅ |  |
+| `C_HousingCatalog.GetFeaturedBundles()` | bundleInfos | ✅ | ✅ |  |
+| `C_HousingCatalog.GetFeaturedSmallProducts()` | infos | ✅ | ✅ |  |
+| `C_HousingCatalog.GetMarketInfoForDecor(decorID)` | marketInfo | ✅ | ✅ |  |
+| `C_HousingCatalog.HasFeaturedEntries()` | hasEntries | ✅ | ✅ |  |
+| `C_HousingCatalog.HousingMarketActionAddToCart(productID, withPreview)` |  | ✅ | ✅ | restricted |
+| `C_HousingCatalog.HousingMarketActionClearCart()` |  | ✅ | ✅ | restricted |
+| `C_HousingCatalog.HousingMarketActionRemoveFromCart(productID)` |  | ✅ | ✅ | restricted |
+| `C_HousingCatalog.HousingMarketActionViewBundle(productID)` |  | ✅ | ✅ | restricted |
+| `C_HousingCatalog.HousingMarketActionViewInStore(productID)` |  | ✅ | ✅ | restricted |
+| `C_HousingCatalog.IsPreviewCartItemShown(decorGUID)` | isShown | ✅ | ✅ |  |
+| `C_HousingCatalog.PromotePreviewDecor(decorID, previewDecorGUID)` | success | ✅ | ✅ |  |
+| `C_HousingCatalog.RequestHousingMarketInfoRefresh()` |  | ✅ | ✅ |  |
+| `C_HousingCatalog.RequestHousingMarketRefundInfo()` |  | ✅ | ✅ |  |
+| `C_HousingCatalog.SearchCatalogCategories(searchParams)` | categoryIDs | ✅ | ✅ |  |
+| `C_HousingCatalog.SearchCatalogSubcategories(searchParams)` | subcategoryIDs | ✅ | ✅ |  |
+| `C_HousingCatalog.SetPreviewCartItemShown(decorGUID, shown)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -247,16 +249,16 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `HOUSING_CATALOG_CATEGORY_UPDATED` | categoryID | unique |
-| `HOUSING_CATALOG_SUBCATEGORY_UPDATED` | subcategoryID | unique |
-| `HOUSING_DECOR_ADD_TO_PREVIEW_LIST` | previewItemData |  |
-| `HOUSING_DECOR_PREVIEW_LIST_REMOVE_FROM_WORLD` | decorGUID |  |
-| `HOUSING_DECOR_PREVIEW_LIST_UPDATED` |  |  |
-| `HOUSING_REFUND_LIST_UPDATED` |  |  |
-| `HOUSING_STORAGE_ENTRY_UPDATED` | entryVariantID | unique |
-| `HOUSING_STORAGE_UPDATED` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `HOUSING_CATALOG_CATEGORY_UPDATED` | categoryID | ✅ | ✅ | unique |
+| `HOUSING_CATALOG_SUBCATEGORY_UPDATED` | subcategoryID | ✅ | ✅ | unique |
+| `HOUSING_DECOR_ADD_TO_PREVIEW_LIST` | previewItemData | ✅ | ✅ |  |
+| `HOUSING_DECOR_PREVIEW_LIST_REMOVE_FROM_WORLD` | decorGUID | ✅ | ✅ |  |
+| `HOUSING_DECOR_PREVIEW_LIST_UPDATED` |  | ✅ | ✅ |  |
+| `HOUSING_REFUND_LIST_UPDATED` |  | ✅ | ✅ |  |
+| `HOUSING_STORAGE_ENTRY_UPDATED` | entryVariantID | ✅ | ✅ | unique |
+| `HOUSING_STORAGE_UPDATED` |  | ✅ | ✅ | unique |
 
 ## Tables (enums and structures)
 

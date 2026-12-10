@@ -1,15 +1,17 @@
 # AccountInfo (`C_AccountInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AccountInfo.GetIDFromBattleNetAccountGUID(battleNetAccountGUID)` | battleNetAccountID |  |
-| `C_AccountInfo.IsGUIDBattleNetAccountType(guid)` | isBNet |  |
-| `C_AccountInfo.IsGUIDRelatedToLocalAccount(guid)` | isLocalUser |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AccountInfo.GetIDFromBattleNetAccountGUID(battleNetAccountGUID)` | battleNetAccountID | ✅ | ✅ |  |
+| `C_AccountInfo.IsGUIDBattleNetAccountType(guid)` | isBNet | ✅ | ✅ |  |
+| `C_AccountInfo.IsGUIDRelatedToLocalAccount(guid)` | isLocalUser | ✅ | ✅ |  |
 
 ### Signatures
 

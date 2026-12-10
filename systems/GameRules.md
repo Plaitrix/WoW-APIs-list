@@ -1,49 +1,51 @@
 # GameRules (`C_GameRules`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_GameRules.AccountHasSDEnabled()` | isSDEnabled |  |
-| `C_GameRules.AlreadyShownOnce()` | alreadyShownOnce |  |
-| `C_GameRules.AutoConnectToGameModeRealm(gameModeRecordID)` |  |  |
-| `C_GameRules.DoesGameModeHavePromo(gameModeRecordID)` | hasPromo |  |
-| `C_GameRules.GetActiveGameMode()` | gameMode |  |
-| `C_GameRules.GetActiveGameModeForSplashScreen()` | activeGameModeForSplashScreen |  |
-| `C_GameRules.GetActiveGameModeRecIdForSplashScreen()` | activeGameModeRecIdForSplashScreen |  |
-| `C_GameRules.GetCurrentEventRealmQueues()` | eventRealmQueues |  |
-| `C_GameRules.GetCurrentGameModeDisplayInfo()` | info |  |
-| `C_GameRules.GetCurrentGameModeRecordID()` | gameModeRecordID |  |
-| `C_GameRules.GetDisplayedGameModeRecordIDAtIndex(displayIndex)` | gameModeRecordID |  |
-| `C_GameRules.GetForeverExperiencePreset()` | preset |  |
-| `C_GameRules.GetGameModeDisplayInfoByRecordID(gameModeRecordID)` | info |  |
-| `C_GameRules.GetGameModeGlueScreenName()` | screenName |  |
-| `C_GameRules.GetGameModePromoGlobalString(gameModeRecordID)` | promoGlobalString |  |
-| `C_GameRules.GetGameRuleAsFloat(gameRule, decimalPlaces)` | value |  |
-| `C_GameRules.GetGameRuleAsFrameStrata(gameRule)` | frameStrata |  |
-| `C_GameRules.GetNumDisplayedGameModes()` | numDisplayedGameModes |  |
-| `C_GameRules.IsAccountKeyBindingsEnabled()` | active |  |
-| `C_GameRules.IsCharacterlessLoginActive()` | active |  |
-| `C_GameRules.IsClassAllowedForGameMode(classID)` | valid |  |
-| `C_GameRules.IsGameModeEnabled(gameModeRecordID)` | enabled |  |
-| `C_GameRules.IsGameRuleActive(gameRule)` | isActive |  |
-| `C_GameRules.IsHardcoreActive()` | active |  |
-| `C_GameRules.IsMultiActionBarVisibilityForced()` | valid |  |
-| `C_GameRules.IsPersonalResourceDisplayEnabled()` | isPersonalResourceDisplayEnabled |  |
-| `C_GameRules.IsPlunderstorm()` | active |  |
-| `C_GameRules.IsRewardsShopEnabled()` | enabled |  |
-| `C_GameRules.IsSDHDToggleEnabled()` | isEnabled |  |
-| `C_GameRules.IsSelfFoundAllowed()` | active |  |
-| `C_GameRules.IsStandard()` | active |  |
-| `C_GameRules.IsWoWHack()` | active |  |
-| `C_GameRules.SetAlreadyShownOnce(alreadyShownOnce)` |  |  |
-| `C_GameRules.SetForeverExperiencePresetPostLogin(preset)` |  |  |
-| `C_GameRules.SetForeverExperiencePresetPreLogin(preset)` |  |  |
-| `C_GameRules.SetSDHDToggleValue(setToSD, usageLocation)` |  |  |
-| `C_GameRules.ShouldShowGameModeSplashScreen()` | shouldShowGameModeSplashScreen |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_GameRules.AccountHasSDEnabled()` | isSDEnabled | ✅ | ✅ |  |
+| `C_GameRules.AlreadyShownOnce()` | alreadyShownOnce | ✅ | ❌ |  |
+| `C_GameRules.AutoConnectToGameModeRealm(gameModeRecordID)` |  | ✅ | ✅ |  |
+| `C_GameRules.DoesGameModeHavePromo(gameModeRecordID)` | hasPromo | ✅ | ✅ |  |
+| `C_GameRules.GetActiveGameMode()` | gameMode | ✅ | ✅ |  |
+| `C_GameRules.GetActiveGameModeForSplashScreen()` | activeGameModeForSplashScreen | ✅ | ❌ |  |
+| `C_GameRules.GetActiveGameModeRecIdForSplashScreen()` | activeGameModeRecIdForSplashScreen | ✅ | ❌ |  |
+| `C_GameRules.GetCurrentEventRealmQueues()` | eventRealmQueues | ✅ | ✅ |  |
+| `C_GameRules.GetCurrentGameModeDisplayInfo()` | info | ✅ | ✅ |  |
+| `C_GameRules.GetCurrentGameModeRecordID()` | gameModeRecordID | ✅ | ✅ |  |
+| `C_GameRules.GetDisplayedGameModeRecordIDAtIndex(displayIndex)` | gameModeRecordID | ✅ | ✅ |  |
+| `C_GameRules.GetForeverExperiencePreset()` | preset | ✅ | ✅ |  |
+| `C_GameRules.GetGameModeDisplayInfoByRecordID(gameModeRecordID)` | info | ✅ | ✅ |  |
+| `C_GameRules.GetGameModeGlueScreenName()` | screenName | ✅ | ✅ |  |
+| `C_GameRules.GetGameModePromoGlobalString(gameModeRecordID)` | promoGlobalString | ✅ | ✅ |  |
+| `C_GameRules.GetGameRuleAsFloat(gameRule, decimalPlaces)` | value | ✅ | ✅ |  |
+| `C_GameRules.GetGameRuleAsFrameStrata(gameRule)` | frameStrata | ✅ | ✅ |  |
+| `C_GameRules.GetNumDisplayedGameModes()` | numDisplayedGameModes | ✅ | ✅ |  |
+| `C_GameRules.IsAccountKeyBindingsEnabled()` | active | ✅ | ❌ |  |
+| `C_GameRules.IsCharacterlessLoginActive()` | active | ✅ | ✅ |  |
+| `C_GameRules.IsClassAllowedForGameMode(classID)` | valid | ✅ | ✅ |  |
+| `C_GameRules.IsGameModeEnabled(gameModeRecordID)` | enabled | ✅ | ✅ |  |
+| `C_GameRules.IsGameRuleActive(gameRule)` | isActive | ✅ | ✅ |  |
+| `C_GameRules.IsHardcoreActive()` | active | ✅ | ✅ |  |
+| `C_GameRules.IsMultiActionBarVisibilityForced()` | valid | ✅ | ✅ |  |
+| `C_GameRules.IsPersonalResourceDisplayEnabled()` | isPersonalResourceDisplayEnabled | ✅ | ✅ |  |
+| `C_GameRules.IsPlunderstorm()` | active | ✅ | ✅ |  |
+| `C_GameRules.IsRewardsShopEnabled()` | enabled | ✅ | ❌ |  |
+| `C_GameRules.IsSDHDToggleEnabled()` | isEnabled | ✅ | ✅ |  |
+| `C_GameRules.IsSelfFoundAllowed()` | active | ✅ | ✅ |  |
+| `C_GameRules.IsStandard()` | active | ✅ | ✅ |  |
+| `C_GameRules.IsWoWHack()` | active | ✅ | ✅ |  |
+| `C_GameRules.SetAlreadyShownOnce(alreadyShownOnce)` |  | ✅ | ❌ |  |
+| `C_GameRules.SetForeverExperiencePresetPostLogin(preset)` |  | ✅ | ✅ |  |
+| `C_GameRules.SetForeverExperiencePresetPreLogin(preset)` |  | ✅ | ✅ |  |
+| `C_GameRules.SetSDHDToggleValue(setToSD, usageLocation)` |  | ✅ | ✅ |  |
+| `C_GameRules.ShouldShowGameModeSplashScreen()` | shouldShowGameModeSplashScreen | ✅ | ❌ |  |
 
 ### Signatures
 
@@ -56,6 +58,7 @@ C_GameRules.AccountHasSDEnabled() -> isSDEnabled: bool
 ```lua
 C_GameRules.AlreadyShownOnce() -> alreadyShownOnce: bool
 ```
+Not in Forever.
 
 #### C_GameRules.AutoConnectToGameModeRealm
 ```lua
@@ -78,11 +81,13 @@ C_GameRules.GetActiveGameMode() -> gameMode: GameMode
 ```lua
 C_GameRules.GetActiveGameModeForSplashScreen() -> activeGameModeForSplashScreen: GameMode?
 ```
+Not in Forever.
 
 #### C_GameRules.GetActiveGameModeRecIdForSplashScreen
 ```lua
 C_GameRules.GetActiveGameModeRecIdForSplashScreen() -> activeGameModeRecIdForSplashScreen: number?
 ```
+Not in Forever.
 
 #### C_GameRules.GetCurrentEventRealmQueues
 ```lua
@@ -150,6 +155,7 @@ C_GameRules.GetNumDisplayedGameModes() -> numDisplayedGameModes: number
 ```lua
 C_GameRules.IsAccountKeyBindingsEnabled() -> active: bool
 ```
+Not in Forever.
 
 #### C_GameRules.IsCharacterlessLoginActive
 ```lua
@@ -199,6 +205,7 @@ C_GameRules.IsPlunderstorm() -> active: bool
 ```lua
 C_GameRules.IsRewardsShopEnabled() -> enabled: bool
 ```
+Not in Forever.
 
 #### C_GameRules.IsSDHDToggleEnabled
 ```lua
@@ -224,6 +231,7 @@ C_GameRules.IsWoWHack() -> active: bool
 ```lua
 C_GameRules.SetAlreadyShownOnce(alreadyShownOnce: bool)
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### C_GameRules.SetForeverExperiencePresetPostLogin
@@ -248,18 +256,19 @@ Flags: secret args only when untainted
 ```lua
 C_GameRules.ShouldShowGameModeSplashScreen() -> shouldShowGameModeSplashScreen: bool
 ```
+Not in Forever.
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ACTIVE_GAME_MODE_UPDATED` | gameMode |  |
-| `AVAILABLE_GAME_MODES_UPDATED` |  |  |
-| `EVENT_REALM_QUEUES_UPDATED` | eventRealmQueues |  |
-| `GAME_MODE_DISPLAY_INFO_UPDATED` |  |  |
-| `GAME_MODE_DISPLAY_MODE_TOGGLE_DISABLED` | gameModeRecordID, disabled |  |
-| `GAME_RULES_CHANGED` |  |  |
-| `SETTINGS_HEADER_TEXT_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ACTIVE_GAME_MODE_UPDATED` | gameMode | ✅ | ✅ |  |
+| `AVAILABLE_GAME_MODES_UPDATED` |  | ✅ | ✅ |  |
+| `EVENT_REALM_QUEUES_UPDATED` | eventRealmQueues | ✅ | ✅ |  |
+| `GAME_MODE_DISPLAY_INFO_UPDATED` |  | ✅ | ✅ |  |
+| `GAME_MODE_DISPLAY_MODE_TOGGLE_DISABLED` | gameModeRecordID, disabled | ✅ | ✅ |  |
+| `GAME_RULES_CHANGED` |  | ✅ | ✅ |  |
+| `SETTINGS_HEADER_TEXT_UPDATE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

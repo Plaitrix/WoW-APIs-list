@@ -1,26 +1,28 @@
 # Build (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `GetBuildInfo()` | buildVersion, buildNumber, buildDate, interfaceVersion, localizedVersion, buildInfo |  |
-| `GetBuildOption(name)` | isSet |  |
-| `GetGameFamily()` | gameFamily |  |
-| `GetGameType()` | gameType |  |
-| `Is64BitClient()` | is64Bit |  |
-| `IsBetaBuild()` | isBetaBuild |  |
-| `IsDebugBuild()` | isDebugBuild |  |
-| `IsLinuxClient()` | isLinux |  |
-| `IsMacClient()` | isMac |  |
-| `IsPublicBuild()` | isPublicBuild |  |
-| `IsPublicTestClient()` | isPublicTestClient |  |
-| `IsTestBuild()` | isTestBuild |  |
-| `IsWindowsClient()` | isWindows |  |
-| `SupportsClipCursor()` | supportsClipCursor |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `GetBuildInfo()` | buildVersion, buildNumber, buildDate, interfaceVersion, localizedVersion, buildInfo | ✅ | ✅ |  |
+| `GetBuildOption(name)` | isSet | ✅ | ✅ |  |
+| `GetGameFamily()` | gameFamily | ✅ | ❌ |  |
+| `GetGameType()` | gameType | ✅ | ❌ |  |
+| `Is64BitClient()` | is64Bit | ✅ | ✅ |  |
+| `IsBetaBuild()` | isBetaBuild | ✅ | ✅ |  |
+| `IsDebugBuild()` | isDebugBuild | ✅ | ✅ |  |
+| `IsLinuxClient()` | isLinux | ✅ | ✅ |  |
+| `IsMacClient()` | isMac | ✅ | ✅ |  |
+| `IsPublicBuild()` | isPublicBuild | ✅ | ✅ |  |
+| `IsPublicTestClient()` | isPublicTestClient | ✅ | ✅ |  |
+| `IsTestBuild()` | isTestBuild | ✅ | ✅ |  |
+| `IsWindowsClient()` | isWindows | ✅ | ✅ |  |
+| `SupportsClipCursor()` | supportsClipCursor | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -40,12 +42,14 @@ Flags: secret args only when untainted
 ```lua
 GetGameFamily() -> gameFamily: cstring
 ```
+Not in Forever.
 
 #### GetGameType
 > Returns the game type as used by the AllowLoadGameType/ExcludeLoadGameType TOC directives
 ```lua
 GetGameType() -> gameType: cstring
 ```
+Not in Forever.
 
 #### Is64BitClient
 ```lua

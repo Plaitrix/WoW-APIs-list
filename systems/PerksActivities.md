@@ -1,22 +1,24 @@
 # PerksActivities (`C_PerksActivities`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PerksActivities.AddTrackedPerksActivity(perksActivityID)` |  |  |
-| `C_PerksActivities.ClearPerksActivitiesPendingCompletion()` |  |  |
-| `C_PerksActivities.GetAllPerksActivityTags()` | tags |  |
-| `C_PerksActivities.GetPerksActivitiesInfo()` | info |  |
-| `C_PerksActivities.GetPerksActivitiesPendingCompletion()` | pending |  |
-| `C_PerksActivities.GetPerksActivityChatLink(perksActivityID)` | link |  |
-| `C_PerksActivities.GetPerksActivityInfo(perksActivityID)` | info |  |
-| `C_PerksActivities.GetPerksUIThemePrefix()` | kitPrefix |  |
-| `C_PerksActivities.GetTrackedPerksActivities()` | trackedPerksActivities |  |
-| `C_PerksActivities.RemoveTrackedPerksActivity(perksActivityID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PerksActivities.AddTrackedPerksActivity(perksActivityID)` |  | ✅ | ✅ |  |
+| `C_PerksActivities.ClearPerksActivitiesPendingCompletion()` |  | ✅ | ✅ |  |
+| `C_PerksActivities.GetAllPerksActivityTags()` | tags | ✅ | ✅ |  |
+| `C_PerksActivities.GetPerksActivitiesInfo()` | info | ✅ | ✅ |  |
+| `C_PerksActivities.GetPerksActivitiesPendingCompletion()` | pending | ✅ | ✅ |  |
+| `C_PerksActivities.GetPerksActivityChatLink(perksActivityID)` | link | ✅ | ✅ |  |
+| `C_PerksActivities.GetPerksActivityInfo(perksActivityID)` | info | ✅ | ✅ |  |
+| `C_PerksActivities.GetPerksUIThemePrefix()` | kitPrefix | ✅ | ✅ |  |
+| `C_PerksActivities.GetTrackedPerksActivities()` | trackedPerksActivities | ✅ | ✅ |  |
+| `C_PerksActivities.RemoveTrackedPerksActivity(perksActivityID)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -76,12 +78,12 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `PERKS_ACTIVITIES_TRACKED_LIST_CHANGED` | perksActivityID, added |  |
-| `PERKS_ACTIVITIES_TRACKED_UPDATED` |  | unique |
-| `PERKS_ACTIVITIES_UPDATED` |  | unique |
-| `PERKS_ACTIVITY_COMPLETED` | perksActivityID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `PERKS_ACTIVITIES_TRACKED_LIST_CHANGED` | perksActivityID, added | ✅ | ✅ |  |
+| `PERKS_ACTIVITIES_TRACKED_UPDATED` |  | ✅ | ✅ | unique |
+| `PERKS_ACTIVITIES_UPDATED` |  | ✅ | ✅ | unique |
+| `PERKS_ACTIVITY_COMPLETED` | perksActivityID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

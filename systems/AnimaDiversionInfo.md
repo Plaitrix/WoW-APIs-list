@@ -1,19 +1,21 @@
 # AnimaDiversionInfo (`C_AnimaDiversion`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AnimaDiversion.CloseUI()` |  |  |
-| `C_AnimaDiversion.GetAnimaDiversionNodes()` | animaNodes |  |
-| `C_AnimaDiversion.GetOriginPosition()` | normalizedPosition |  |
-| `C_AnimaDiversion.GetReinforceProgress()` | progress |  |
-| `C_AnimaDiversion.GetTextureKit()` | textureKit |  |
-| `C_AnimaDiversion.OpenAnimaDiversionUI()` |  |  |
-| `C_AnimaDiversion.SelectAnimaNode(talentID, temporary)` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AnimaDiversion.CloseUI()` |  | ✅ | ✅ |  |
+| `C_AnimaDiversion.GetAnimaDiversionNodes()` | animaNodes | ✅ | ✅ |  |
+| `C_AnimaDiversion.GetOriginPosition()` | normalizedPosition | ✅ | ✅ |  |
+| `C_AnimaDiversion.GetReinforceProgress()` | progress | ✅ | ✅ |  |
+| `C_AnimaDiversion.GetTextureKit()` | textureKit | ✅ | ✅ |  |
+| `C_AnimaDiversion.OpenAnimaDiversionUI()` |  | ✅ | ✅ |  |
+| `C_AnimaDiversion.SelectAnimaNode(talentID, temporary)` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -55,11 +57,11 @@ Flags: restricted, secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ANIMA_DIVERSION_CLOSE` |  |  |
-| `ANIMA_DIVERSION_OPEN` | info |  |
-| `ANIMA_DIVERSION_TALENT_UPDATED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ANIMA_DIVERSION_CLOSE` |  | ✅ | ✅ |  |
+| `ANIMA_DIVERSION_OPEN` | info | ✅ | ✅ |  |
+| `ANIMA_DIVERSION_TALENT_UPDATED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

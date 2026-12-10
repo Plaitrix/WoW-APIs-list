@@ -1,138 +1,140 @@
 # SimpleFrameAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AbortDrag()` |  |  |
-| `AddRoleset(roleset)` |  | protected |
-| `CanChangeAttribute()` | canChangeAttributes | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `ClearAlphaGradient()` |  |  |
-| `ClearAttribute(attributeName)` | cleared | no secret args, secret for aspect: Enum.SecretAspect.Attributes, protected |
-| `ClearAttributes()` |  | protected |
-| `CreateFontString([name], [drawLayer], [templateName])` | line | no secret args |
-| `CreateLine([name], [drawLayer], [templateName], [subLevel])` | line | no secret args |
-| `CreateMaskTexture([name], [drawLayer], [templateName], [subLevel])` | maskTexture | no secret args |
-| `CreateTexture([name], [drawLayer], [templateName], [subLevel])` | texture | no secret args |
-| `CreateVectorGraphics([name], [drawLayer], [templateName], [subLevel])` | vectorGraphics | no secret args |
-| `DesaturateHierarchy(desaturation, excludeRoot)` |  | no secret args |
-| `DisableDrawLayer(layer)` |  |  |
-| `DoesClipChildren()` | clipsChildren |  |
-| `DoesHyperlinkPropagateToParent()` | canPropagate |  |
-| `EnableDrawLayer(layer)` |  |  |
-| `EnableGamePadButton(enable)` |  | no secret args, protected |
-| `EnableGamePadStick(enable)` |  | no secret args, protected |
-| `EnableKeyboard(enable)` |  | no secret args, protected |
-| `ExecuteAttribute(attributeName, [arguments])` | success, returns | secret for aspect: Enum.SecretAspect.Attributes |
-| `GetAlpha()` | alpha | secret for aspect: Enum.SecretAspect.Alpha |
-| `GetAttribute(attributeName)` | value | secret for aspect: Enum.SecretAspect.Attributes |
-| `GetBoundsRect()` | left, bottom, width, height |  |
-| `GetChildren()` | children | secret for aspect: Enum.SecretAspect.Hierarchy |
-| `GetClampRectInsets()` | left, right, top, bottom |  |
-| `GetDontSavePosition()` | dontSave |  |
-| `GetEffectiveAlpha()` | effectiveAlpha | secret for aspect: Enum.SecretAspect.Alpha |
-| `GetEffectiveScale()` | effectiveScale | secret for aspect: Enum.SecretAspect.Scale |
-| `GetEffectivelyFlattensRenderLayers()` | flatten |  |
-| `GetFlattensRenderLayers()` | flatten |  |
-| `GetFrameLevel()` | frameLevel | secret for aspect: Enum.SecretAspect.FrameLevel |
-| `GetFrameStrata()` | strata | secret for aspect: Enum.SecretAspect.FrameStrata |
-| `GetHighestFrameLevel(iterateAllChildren)` | frameLevel |  |
-| `GetHitRectInsets()` | left, right, top, bottom |  |
-| `GetHyperlinksEnabled()` | enabled |  |
-| `GetID()` | id | secret for aspect: Enum.SecretAspect.ID |
-| `GetNumChildren()` | numChildren | secret for aspect: Enum.SecretAspect.Hierarchy |
-| `GetNumRegions()` | numRegions | secret for aspect: Enum.SecretAspect.Hierarchy |
-| `GetOnUpdateMode()` | onUpdateMode |  |
-| `GetPropagateKeyboardInput()` | propagate |  |
-| `GetRaisedFrameLevel()` | frameLevel |  |
-| `GetRegions()` | regions | secret for aspect: Enum.SecretAspect.Hierarchy |
-| `GetResizeBounds()` | minWidth, minHeight, maxWidth, maxHeight |  |
-| `GetRolesetNames()` | rolesets |  |
-| `GetScale()` | frameScale | secret for aspect: Enum.SecretAspect.Scale |
-| `GetWindow()` | window |  |
-| `HasAlphaGradient()` | hasAlphaGradient |  |
-| `HasFixedFrameLevel()` | isFixed |  |
-| `HasFixedFrameStrata()` | isFixed |  |
-| `Hide()` |  | protected |
-| `InterceptStartDrag(delegate)` | success |  |
-| `IsClampedToScreen()` | clampedToScreen |  |
-| `IsDrawLayerEnabled(layer)` | isEnabled |  |
-| `IsEventRegistered(eventName)` | isRegistered, units |  |
-| `IsFrameBuffer()` | isFrameBuffer |  |
-| `IsGamePadButtonEnabled()` | enabled |  |
-| `IsGamePadStickEnabled()` | enabled |  |
-| `IsHighlightLocked()` | locked |  |
-| `IsIgnoringChildrenForBounds()` | ignore |  |
-| `IsIgnoringParentAlpha()` | ignore |  |
-| `IsIgnoringParentScale()` | ignore |  |
-| `IsKeyboardEnabled()` | enabled |  |
-| `IsMovable()` | isMovable |  |
-| `IsObjectLoaded()` | isLoaded |  |
-| `IsResizable()` | resizable |  |
-| `IsRolesetFiltered()` | isRolesetFiltered |  |
-| `IsShown()` | isShown | secret for aspect: Enum.SecretAspect.Shown |
-| `IsToplevel()` | isTopLevel | secret for aspect: Enum.SecretAspect.Toplevel |
-| `IsUserPlaced()` | isUserPlaced |  |
-| `IsUsingParentLevel()` | usingParentLevel |  |
-| `IsVisible()` | isVisible | secret for aspect: Enum.SecretAspect.Shown |
-| `LockHighlight()` |  |  |
-| `Lower()` |  | protected |
-| `Raise()` |  | protected |
-| `RegisterAllEvents()` |  |  |
-| `RegisterEvent(eventName)` | registered |  |
-| `RegisterEventCallback(eventName, cb)` | registered |  |
-| `RegisterForDrag(buttons)` |  |  |
-| `RegisterUnitEvent(eventName, units)` | registered |  |
-| `RegisterUnitEventCallback(eventName, cb, units)` | registered |  |
-| `RemoveRoleset(roleset)` |  | protected |
-| `ResizeToBoundsRect()` |  | protected |
-| `RotateTextures(radians, x, y)` |  |  |
-| `SetAlpha(alpha)` |  | secret args ok |
-| `SetAlphaFromBoolean(value, alphaIfTrue, alphaIfFalse)` |  | secret args ok |
-| `SetAlphaGradient(index, gradient)` |  |  |
-| `SetAttribute(attributeName, value)` |  | secret for aspect: Enum.SecretAspect.Attributes |
-| `SetAttributeNoHandler(attributeName, value)` |  | secret for aspect: Enum.SecretAspect.Attributes |
-| `SetClampRectInsets(left, right, top, bottom)` |  | protected |
-| `SetClampedToScreen(clampedToScreen)` |  | no secret args, protected |
-| `SetClipsChildren(clipsChildren)` |  |  |
-| `SetDontSavePosition(dontSave)` |  |  |
-| `SetDrawLayerEnabled(layer, isEnabled)` |  |  |
-| `SetFixedFrameLevel(isFixed)` |  | protected |
-| `SetFixedFrameStrata(isFixed)` |  | protected |
-| `SetFlattensRenderLayers(flatten)` |  |  |
-| `SetFrameLevel(frameLevel)` |  | protected |
-| `SetFrameStrata(strata)` |  | protected |
-| `SetHighlightLocked(locked)` |  |  |
-| `SetHitRectInsets(left, right, top, bottom)` |  | no secret args, protected |
-| `SetHyperlinkPropagateToParent(canPropagate)` |  |  |
-| `SetHyperlinksEnabled(enabled)` |  | no secret args, protected |
-| `SetID(id)` |  | secret args ok, protected |
-| `SetIgnoreParentAlpha(ignore)` |  |  |
-| `SetIgnoreParentScale(ignore)` |  | no secret args, protected |
-| `SetIgnoringChildrenForBounds(ignore)` |  |  |
-| `SetIsFrameBuffer(isFrameBuffer)` |  | no secret args |
-| `SetMovable(movable)` |  |  |
-| `SetOnUpdateMode(onUpdateMode)` |  |  |
-| `SetPropagateKeyboardInput(propagate)` |  | restricted |
-| `SetResizable(resizable)` |  |  |
-| `SetResizeBounds(minWidth, minHeight, [maxWidth], [maxHeight])` |  |  |
-| `SetRolesets([rolesetsString])` |  | protected |
-| `SetScale(scale)` |  | protected |
-| `SetShown(shown)` |  | protected |
-| `SetToplevel(topLevel)` |  | protected |
-| `SetUserPlaced(userPlaced)` |  |  |
-| `SetUsingParentLevel(usingParentLevel)` |  | protected |
-| `SetWindow([window])` |  |  |
-| `Show()` |  | protected |
-| `StartMoving(alwaysStartFromMouse)` |  | protected |
-| `StartSizing([resizePoint], alwaysStartFromMouse)` |  | protected |
-| `StopMovingOrSizing()` |  | protected |
-| `UnlockHighlight()` |  |  |
-| `UnregisterAllEvents()` |  |  |
-| `UnregisterEvent(eventName)` | registered |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AbortDrag()` |  | ✅ | ✅ |  |
+| `AddRoleset(roleset)` |  | ✅ | ✅ | protected |
+| `CanChangeAttribute()` | canChangeAttributes | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `ClearAlphaGradient()` |  | ✅ | ✅ |  |
+| `ClearAttribute(attributeName)` | cleared | ✅ | ✅ | no secret args, secret for aspect: Enum.SecretAspect.Attributes, protected |
+| `ClearAttributes()` |  | ✅ | ✅ | protected |
+| `CreateFontString([name], [drawLayer], [templateName])` | line | ✅ | ✅ | no secret args |
+| `CreateLine([name], [drawLayer], [templateName], [subLevel])` | line | ✅ | ✅ | no secret args |
+| `CreateMaskTexture([name], [drawLayer], [templateName], [subLevel])` | maskTexture | ✅ | ✅ | no secret args |
+| `CreateTexture([name], [drawLayer], [templateName], [subLevel])` | texture | ✅ | ✅ | no secret args |
+| `CreateVectorGraphics([name], [drawLayer], [templateName], [subLevel])` | vectorGraphics | ✅ | ✅ | no secret args |
+| `DesaturateHierarchy(desaturation, excludeRoot)` |  | ✅ | ✅ | no secret args |
+| `DisableDrawLayer(layer)` |  | ✅ | ✅ |  |
+| `DoesClipChildren()` | clipsChildren | ✅ | ✅ |  |
+| `DoesHyperlinkPropagateToParent()` | canPropagate | ✅ | ✅ |  |
+| `EnableDrawLayer(layer)` |  | ✅ | ✅ |  |
+| `EnableGamePadButton(enable)` |  | ✅ | ✅ | no secret args, protected |
+| `EnableGamePadStick(enable)` |  | ✅ | ✅ | no secret args, protected |
+| `EnableKeyboard(enable)` |  | ✅ | ✅ | no secret args, protected |
+| `ExecuteAttribute(attributeName, [arguments])` | success, returns | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Attributes |
+| `GetAlpha()` | alpha | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Alpha |
+| `GetAttribute(attributeName)` | value | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Attributes |
+| `GetBoundsRect()` | left, bottom, width, height | ✅ | ✅ |  |
+| `GetChildren()` | children | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
+| `GetClampRectInsets()` | left, right, top, bottom | ✅ | ✅ |  |
+| `GetDontSavePosition()` | dontSave | ✅ | ✅ |  |
+| `GetEffectiveAlpha()` | effectiveAlpha | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Alpha |
+| `GetEffectiveScale()` | effectiveScale | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Scale |
+| `GetEffectivelyFlattensRenderLayers()` | flatten | ✅ | ✅ |  |
+| `GetFlattensRenderLayers()` | flatten | ✅ | ✅ |  |
+| `GetFrameLevel()` | frameLevel | ✅ | ✅ | secret for aspect: Enum.SecretAspect.FrameLevel |
+| `GetFrameStrata()` | strata | ✅ | ✅ | secret for aspect: Enum.SecretAspect.FrameStrata |
+| `GetHighestFrameLevel(iterateAllChildren)` | frameLevel | ✅ | ✅ |  |
+| `GetHitRectInsets()` | left, right, top, bottom | ✅ | ✅ |  |
+| `GetHyperlinksEnabled()` | enabled | ✅ | ✅ |  |
+| `GetID()` | id | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ID |
+| `GetNumChildren()` | numChildren | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
+| `GetNumRegions()` | numRegions | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
+| `GetOnUpdateMode()` | onUpdateMode | ✅ | ✅ |  |
+| `GetPropagateKeyboardInput()` | propagate | ✅ | ✅ |  |
+| `GetRaisedFrameLevel()` | frameLevel | ✅ | ✅ |  |
+| `GetRegions()` | regions | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Hierarchy |
+| `GetResizeBounds()` | minWidth, minHeight, maxWidth, maxHeight | ✅ | ✅ |  |
+| `GetRolesetNames()` | rolesets | ✅ | ✅ |  |
+| `GetScale()` | frameScale | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Scale |
+| `GetWindow()` | window | ✅ | ✅ |  |
+| `HasAlphaGradient()` | hasAlphaGradient | ✅ | ✅ |  |
+| `HasFixedFrameLevel()` | isFixed | ✅ | ✅ |  |
+| `HasFixedFrameStrata()` | isFixed | ✅ | ✅ |  |
+| `Hide()` |  | ✅ | ✅ | protected |
+| `InterceptStartDrag(delegate)` | success | ✅ | ✅ |  |
+| `IsClampedToScreen()` | clampedToScreen | ✅ | ✅ |  |
+| `IsDrawLayerEnabled(layer)` | isEnabled | ✅ | ✅ |  |
+| `IsEventRegistered(eventName)` | isRegistered, units | ✅ | ✅ |  |
+| `IsFrameBuffer()` | isFrameBuffer | ✅ | ✅ |  |
+| `IsGamePadButtonEnabled()` | enabled | ✅ | ✅ |  |
+| `IsGamePadStickEnabled()` | enabled | ✅ | ✅ |  |
+| `IsHighlightLocked()` | locked | ✅ | ✅ |  |
+| `IsIgnoringChildrenForBounds()` | ignore | ✅ | ✅ |  |
+| `IsIgnoringParentAlpha()` | ignore | ✅ | ✅ |  |
+| `IsIgnoringParentScale()` | ignore | ✅ | ✅ |  |
+| `IsKeyboardEnabled()` | enabled | ✅ | ✅ |  |
+| `IsMovable()` | isMovable | ✅ | ✅ |  |
+| `IsObjectLoaded()` | isLoaded | ✅ | ✅ |  |
+| `IsResizable()` | resizable | ✅ | ✅ |  |
+| `IsRolesetFiltered()` | isRolesetFiltered | ✅ | ✅ |  |
+| `IsShown()` | isShown | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Shown |
+| `IsToplevel()` | isTopLevel | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Toplevel |
+| `IsUserPlaced()` | isUserPlaced | ✅ | ✅ |  |
+| `IsUsingParentLevel()` | usingParentLevel | ✅ | ✅ |  |
+| `IsVisible()` | isVisible | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Shown |
+| `LockHighlight()` |  | ✅ | ✅ |  |
+| `Lower()` |  | ✅ | ✅ | protected |
+| `Raise()` |  | ✅ | ✅ | protected |
+| `RegisterAllEvents()` |  | ✅ | ✅ |  |
+| `RegisterEvent(eventName)` | registered | ✅ | ✅ |  |
+| `RegisterEventCallback(eventName, cb)` | registered | ✅ | ✅ |  |
+| `RegisterForDrag(buttons)` |  | ✅ | ✅ |  |
+| `RegisterUnitEvent(eventName, units)` | registered | ✅ | ✅ |  |
+| `RegisterUnitEventCallback(eventName, cb, units)` | registered | ✅ | ✅ |  |
+| `RemoveRoleset(roleset)` |  | ✅ | ✅ | protected |
+| `ResizeToBoundsRect()` |  | ✅ | ✅ | protected |
+| `RotateTextures(radians, x, y)` |  | ✅ | ✅ |  |
+| `SetAlpha(alpha)` |  | ✅ | ✅ | secret args ok |
+| `SetAlphaFromBoolean(value, alphaIfTrue, alphaIfFalse)` |  | ✅ | ✅ | secret args ok |
+| `SetAlphaGradient(index, gradient)` |  | ✅ | ✅ |  |
+| `SetAttribute(attributeName, value)` |  | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Attributes |
+| `SetAttributeNoHandler(attributeName, value)` |  | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Attributes |
+| `SetClampRectInsets(left, right, top, bottom)` |  | ✅ | ✅ | protected |
+| `SetClampedToScreen(clampedToScreen)` |  | ✅ | ✅ | no secret args, protected |
+| `SetClipsChildren(clipsChildren)` |  | ✅ | ✅ |  |
+| `SetDontSavePosition(dontSave)` |  | ✅ | ✅ |  |
+| `SetDrawLayerEnabled(layer, isEnabled)` |  | ✅ | ✅ |  |
+| `SetFixedFrameLevel(isFixed)` |  | ✅ | ✅ | protected |
+| `SetFixedFrameStrata(isFixed)` |  | ✅ | ✅ | protected |
+| `SetFlattensRenderLayers(flatten)` |  | ✅ | ✅ |  |
+| `SetFrameLevel(frameLevel)` |  | ✅ | ✅ | protected |
+| `SetFrameStrata(strata)` |  | ✅ | ✅ | protected |
+| `SetHighlightLocked(locked)` |  | ✅ | ✅ |  |
+| `SetHitRectInsets(left, right, top, bottom)` |  | ✅ | ✅ | no secret args, protected |
+| `SetHyperlinkPropagateToParent(canPropagate)` |  | ✅ | ✅ |  |
+| `SetHyperlinksEnabled(enabled)` |  | ✅ | ✅ | no secret args, protected |
+| `SetID(id)` |  | ✅ | ✅ | secret args ok, protected |
+| `SetIgnoreParentAlpha(ignore)` |  | ✅ | ✅ |  |
+| `SetIgnoreParentScale(ignore)` |  | ✅ | ✅ | no secret args, protected |
+| `SetIgnoringChildrenForBounds(ignore)` |  | ✅ | ✅ |  |
+| `SetIsFrameBuffer(isFrameBuffer)` |  | ✅ | ✅ | no secret args |
+| `SetMovable(movable)` |  | ✅ | ✅ |  |
+| `SetOnUpdateMode(onUpdateMode)` |  | ✅ | ✅ |  |
+| `SetPropagateKeyboardInput(propagate)` |  | ✅ | ✅ | restricted |
+| `SetResizable(resizable)` |  | ✅ | ✅ |  |
+| `SetResizeBounds(minWidth, minHeight, [maxWidth], [maxHeight])` |  | ✅ | ✅ |  |
+| `SetRolesets([rolesetsString])` |  | ✅ | ✅ | protected |
+| `SetScale(scale)` |  | ✅ | ✅ | protected |
+| `SetShown(shown)` |  | ✅ | ✅ | protected |
+| `SetToplevel(topLevel)` |  | ✅ | ✅ | protected |
+| `SetUserPlaced(userPlaced)` |  | ✅ | ✅ |  |
+| `SetUsingParentLevel(usingParentLevel)` |  | ✅ | ✅ | protected |
+| `SetWindow([window])` |  | ✅ | ✅ |  |
+| `Show()` |  | ✅ | ✅ | protected |
+| `StartMoving(alwaysStartFromMouse)` |  | ✅ | ✅ | protected |
+| `StartSizing([resizePoint], alwaysStartFromMouse)` |  | ✅ | ✅ | protected |
+| `StopMovingOrSizing()` |  | ✅ | ✅ | protected |
+| `UnlockHighlight()` |  | ✅ | ✅ |  |
+| `UnregisterAllEvents()` |  | ✅ | ✅ |  |
+| `UnregisterEvent(eventName)` | registered | ✅ | ✅ |  |
 
 ### Signatures
 

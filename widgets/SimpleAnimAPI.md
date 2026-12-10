@@ -1,48 +1,50 @@
 # SimpleAnimAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `GetDuration()` | durationSec |  |
-| `GetElapsed()` | elapsedSec |  |
-| `GetEndDelay()` | delaySec |  |
-| `GetOrder()` | order |  |
-| `GetProgress()` | progress |  |
-| `GetRegionParent()` | region |  |
-| `GetScript(scriptTypeName, bindingType)` | script |  |
-| `GetSmoothProgress()` | progress |  |
-| `GetSmoothing()` | weights |  |
-| `GetStartDelay()` | delaySec |  |
-| `GetTarget()` | target |  |
-| `HasScript(scriptName)` | hasScript | secret for aspect: Enum.SecretAspect.ObjectType |
-| `HookScript(scriptTypeName, script, bindingType)` | success |  |
-| `IsDelaying()` | isDelaying |  |
-| `IsDone()` | isDone |  |
-| `IsPaused()` | isPaused |  |
-| `IsPlaying()` | isPlaying |  |
-| `IsStopped()` | isStopped |  |
-| `Pause()` |  |  |
-| `Play()` |  |  |
-| `Restart()` |  |  |
-| `SetChildKey(childKey)` | success |  |
-| `SetDuration(durationSec, recomputeGroupDuration)` |  |  |
-| `SetEndDelay(delaySec, recomputeGroupDuration)` |  | no secret args |
-| `SetOrder(newOrder)` |  | no secret args |
-| `SetParent(parent, [order])` |  |  |
-| `SetPlaying(play)` |  | no secret args |
-| `SetScript(scriptTypeName, [script])` |  |  |
-| `SetSmoothProgress(durationSec)` |  | no secret args |
-| `SetSmoothing(weights)` |  |  |
-| `SetStartDelay(delaySec, recomputeGroupDuration)` |  |  |
-| `SetTarget(target)` | success |  |
-| `SetTargetKey(key)` | success |  |
-| `SetTargetName(name)` | success |  |
-| `SetTargetParent()` | success |  |
-| `Stop()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `GetDuration()` | durationSec | ✅ | ✅ |  |
+| `GetElapsed()` | elapsedSec | ✅ | ✅ |  |
+| `GetEndDelay()` | delaySec | ✅ | ✅ |  |
+| `GetOrder()` | order | ✅ | ✅ |  |
+| `GetProgress()` | progress | ✅ | ✅ |  |
+| `GetRegionParent()` | region | ✅ | ✅ |  |
+| `GetScript(scriptTypeName, bindingType)` | script | ✅ | ✅ |  |
+| `GetSmoothProgress()` | progress | ✅ | ✅ |  |
+| `GetSmoothing()` | weights | ✅ | ✅ |  |
+| `GetStartDelay()` | delaySec | ✅ | ✅ |  |
+| `GetTarget()` | target | ✅ | ✅ |  |
+| `HasScript(scriptName)` | hasScript | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectType |
+| `HookScript(scriptTypeName, script, bindingType)` | success | ✅ | ✅ |  |
+| `IsDelaying()` | isDelaying | ✅ | ✅ |  |
+| `IsDone()` | isDone | ✅ | ✅ |  |
+| `IsPaused()` | isPaused | ✅ | ✅ |  |
+| `IsPlaying()` | isPlaying | ✅ | ✅ |  |
+| `IsStopped()` | isStopped | ✅ | ✅ |  |
+| `Pause()` |  | ✅ | ✅ |  |
+| `Play()` |  | ✅ | ✅ |  |
+| `Restart()` |  | ✅ | ✅ |  |
+| `SetChildKey(childKey)` | success | ✅ | ✅ |  |
+| `SetDuration(durationSec, recomputeGroupDuration)` |  | ✅ | ✅ |  |
+| `SetEndDelay(delaySec, recomputeGroupDuration)` |  | ✅ | ✅ | no secret args |
+| `SetOrder(newOrder)` |  | ✅ | ✅ | no secret args |
+| `SetParent(parent, [order])` |  | ✅ | ✅ |  |
+| `SetPlaying(play)` |  | ✅ | ✅ | no secret args |
+| `SetScript(scriptTypeName, [script])` |  | ✅ | ✅ |  |
+| `SetSmoothProgress(durationSec)` |  | ✅ | ✅ | no secret args |
+| `SetSmoothing(weights)` |  | ✅ | ✅ |  |
+| `SetStartDelay(delaySec, recomputeGroupDuration)` |  | ✅ | ✅ |  |
+| `SetTarget(target)` | success | ✅ | ✅ |  |
+| `SetTargetKey(key)` | success | ✅ | ✅ |  |
+| `SetTargetName(name)` | success | ✅ | ✅ |  |
+| `SetTargetParent()` | success | ✅ | ✅ |  |
+| `Stop()` |  | ✅ | ✅ |  |
 
 ### Signatures
 

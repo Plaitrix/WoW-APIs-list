@@ -1,31 +1,33 @@
 # TTSSettings (`C_TTSSettings`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_TTSSettings.GetChannelEnabled(channelInfo)` | enabled |  |
-| `C_TTSSettings.GetCharacterSettingsSaved()` | settingsBeenSaved |  |
-| `C_TTSSettings.GetChatTypeEnabled(chatName)` | enabled |  |
-| `C_TTSSettings.GetSetting(setting)` | enabled |  |
-| `C_TTSSettings.GetSpeechRate()` | rate |  |
-| `C_TTSSettings.GetSpeechVolume()` | volume |  |
-| `C_TTSSettings.GetVoiceOptionID(voiceType)` | voiceID |  |
-| `C_TTSSettings.GetVoiceOptionName(voiceType)` | voiceName |  |
-| `C_TTSSettings.MarkCharacterSettingsSaved()` |  |  |
-| `C_TTSSettings.SetChannelEnabled(channelInfo, newVal)` |  |  |
-| `C_TTSSettings.SetChannelKeyEnabled(channelKey, newVal)` |  |  |
-| `C_TTSSettings.SetChatTypeEnabled(chatName, newVal)` |  |  |
-| `C_TTSSettings.SetDefaultSettings()` |  |  |
-| `C_TTSSettings.SetSetting(setting, newVal)` |  |  |
-| `C_TTSSettings.SetSpeechRate(newVal)` |  |  |
-| `C_TTSSettings.SetSpeechVolume(newVal)` |  |  |
-| `C_TTSSettings.SetVoiceOption(voiceType, voiceID)` |  |  |
-| `C_TTSSettings.SetVoiceOptionName(voiceType, voiceName)` |  |  |
-| `C_TTSSettings.ShouldOverrideMessage(language, messageText)` | overrideMessage |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_TTSSettings.GetChannelEnabled(channelInfo)` | enabled | ✅ | ✅ |  |
+| `C_TTSSettings.GetCharacterSettingsSaved()` | settingsBeenSaved | ✅ | ✅ |  |
+| `C_TTSSettings.GetChatTypeEnabled(chatName)` | enabled | ✅ | ✅ |  |
+| `C_TTSSettings.GetSetting(setting)` | enabled | ✅ | ✅ |  |
+| `C_TTSSettings.GetSpeechRate()` | rate | ✅ | ✅ |  |
+| `C_TTSSettings.GetSpeechVolume()` | volume | ✅ | ✅ |  |
+| `C_TTSSettings.GetVoiceOptionID(voiceType)` | voiceID | ✅ | ✅ |  |
+| `C_TTSSettings.GetVoiceOptionName(voiceType)` | voiceName | ✅ | ✅ |  |
+| `C_TTSSettings.MarkCharacterSettingsSaved()` |  | ✅ | ✅ |  |
+| `C_TTSSettings.SetChannelEnabled(channelInfo, newVal)` |  | ✅ | ✅ |  |
+| `C_TTSSettings.SetChannelKeyEnabled(channelKey, newVal)` |  | ✅ | ✅ |  |
+| `C_TTSSettings.SetChatTypeEnabled(chatName, newVal)` |  | ✅ | ✅ |  |
+| `C_TTSSettings.SetDefaultSettings()` |  | ✅ | ✅ |  |
+| `C_TTSSettings.SetSetting(setting, newVal)` |  | ✅ | ✅ |  |
+| `C_TTSSettings.SetSpeechRate(newVal)` |  | ✅ | ✅ |  |
+| `C_TTSSettings.SetSpeechVolume(newVal)` |  | ✅ | ✅ |  |
+| `C_TTSSettings.SetVoiceOption(voiceType, voiceID)` |  | ✅ | ✅ |  |
+| `C_TTSSettings.SetVoiceOptionName(voiceType, voiceName)` |  | ✅ | ✅ |  |
+| `C_TTSSettings.ShouldOverrideMessage(language, messageText)` | overrideMessage | ✅ | ✅ |  |
 
 ### Signatures
 

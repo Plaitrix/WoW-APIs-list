@@ -1,18 +1,20 @@
 # PingManager (`C_Ping`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Ping.GetCooldownInfo()` | cooldownInfo |  |
-| `C_Ping.GetDefaultPingOptions()` | pingTypes |  |
-| `C_Ping.GetTextureKitForType(type)` | uiTextureKitID |  |
-| `C_Ping.IsPingSystemEnabled()` | isEnabled |  |
-| `C_Ping.SendMacroPing(macroInfo)` |  | restricted |
-| `C_Ping.TogglePingListener(down)` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Ping.GetCooldownInfo()` | cooldownInfo | ✅ | ✅ |  |
+| `C_Ping.GetDefaultPingOptions()` | pingTypes | ✅ | ✅ |  |
+| `C_Ping.GetTextureKitForType(type)` | uiTextureKitID | ✅ | ✅ |  |
+| `C_Ping.IsPingSystemEnabled()` | isEnabled | ✅ | ✅ |  |
+| `C_Ping.SendMacroPing(macroInfo)` |  | ✅ | ✅ | restricted |
+| `C_Ping.TogglePingListener(down)` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -51,9 +53,9 @@ Flags: restricted, secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `PING_SYSTEM_ERROR` | error |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `PING_SYSTEM_ERROR` | error | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

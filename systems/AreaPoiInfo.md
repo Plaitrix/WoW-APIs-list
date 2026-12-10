@@ -1,21 +1,23 @@
 # AreaPoiInfo (`C_AreaPoiInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AreaPoiInfo.GetAreaPOIForMap(uiMapID)` | areaPoiIDs |  |
-| `C_AreaPoiInfo.GetAreaPOIInfo([uiMapID], areaPoiID)` | poiInfo |  |
-| `C_AreaPoiInfo.GetAreaPOISecondsLeft(areaPoiID)` | secondsLeft |  |
-| `C_AreaPoiInfo.GetDelvesForMap(uiMapID)` | areaPoiIDs |  |
-| `C_AreaPoiInfo.GetDragonridingRacesForMap(uiMapID)` | areaPoiIDs |  |
-| `C_AreaPoiInfo.GetEventsForMap(uiMapID)` | areaPoiIDs |  |
-| `C_AreaPoiInfo.GetQuestHubsForMap(uiMapID)` | areaPoiIDs |  |
-| `C_AreaPoiInfo.IsAreaPOITimed(areaPoiID)` | isTimed, hideTimerInTooltip |  |
-| `C_AreaPoiInfo.MarkAreaPOISeen(areaPoiID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AreaPoiInfo.GetAreaPOIForMap(uiMapID)` | areaPoiIDs | ✅ | ✅ |  |
+| `C_AreaPoiInfo.GetAreaPOIInfo([uiMapID], areaPoiID)` | poiInfo | ✅ | ✅ |  |
+| `C_AreaPoiInfo.GetAreaPOISecondsLeft(areaPoiID)` | secondsLeft | ✅ | ✅ |  |
+| `C_AreaPoiInfo.GetDelvesForMap(uiMapID)` | areaPoiIDs | ✅ | ✅ |  |
+| `C_AreaPoiInfo.GetDragonridingRacesForMap(uiMapID)` | areaPoiIDs | ✅ | ✅ |  |
+| `C_AreaPoiInfo.GetEventsForMap(uiMapID)` | areaPoiIDs | ✅ | ✅ |  |
+| `C_AreaPoiInfo.GetQuestHubsForMap(uiMapID)` | areaPoiIDs | ✅ | ✅ |  |
+| `C_AreaPoiInfo.IsAreaPOITimed(areaPoiID)` | isTimed, hideTimerInTooltip | ✅ | ✅ |  |
+| `C_AreaPoiInfo.MarkAreaPOISeen(areaPoiID)` |  | ✅ | ❌ |  |
 
 ### Signatures
 
@@ -78,13 +80,14 @@ Flags: secret args only when untainted
 ```lua
 C_AreaPoiInfo.MarkAreaPOISeen(areaPoiID: number)
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `AREA_POIS_UPDATED` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `AREA_POIS_UPDATED` |  | ✅ | ✅ | unique |
 
 ## Tables (enums and structures)
 

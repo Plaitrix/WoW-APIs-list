@@ -1,31 +1,33 @@
 # SimpleColorSelectAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `ClearColorWheelTexture()` |  |  |
-| `GetColorAlpha()` | alpha |  |
-| `GetColorAlphaTexture()` | texture |  |
-| `GetColorAlphaThumbTexture()` | texture |  |
-| `GetColorHSV()` | hsvX, hsvY, hsvZ |  |
-| `GetColorRGB()` | rgbR, rgbG, rgbB |  |
-| `GetColorValueTexture()` | texture |  |
-| `GetColorValueThumbTexture()` | texture |  |
-| `GetColorWheelTexture()` | texture |  |
-| `GetColorWheelThumbTexture()` | texture |  |
-| `SetColorAlpha(alpha)` |  | no secret args |
-| `SetColorAlphaTexture(texture)` |  |  |
-| `SetColorAlphaThumbTexture(texture)` |  |  |
-| `SetColorHSV(hsvX, hsvY, hsvZ)` |  | no secret args |
-| `SetColorRGB(rgbR, rgbG, rgbB)` |  | no secret args |
-| `SetColorValueTexture(texture)` |  |  |
-| `SetColorValueThumbTexture(texture)` |  |  |
-| `SetColorWheelTexture(texture)` |  |  |
-| `SetColorWheelThumbTexture(texture)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `ClearColorWheelTexture()` |  | ✅ | ✅ |  |
+| `GetColorAlpha()` | alpha | ✅ | ✅ |  |
+| `GetColorAlphaTexture()` | texture | ✅ | ✅ |  |
+| `GetColorAlphaThumbTexture()` | texture | ✅ | ✅ |  |
+| `GetColorHSV()` | hsvX, hsvY, hsvZ | ✅ | ✅ |  |
+| `GetColorRGB()` | rgbR, rgbG, rgbB | ✅ | ✅ |  |
+| `GetColorValueTexture()` | texture | ✅ | ✅ |  |
+| `GetColorValueThumbTexture()` | texture | ✅ | ✅ |  |
+| `GetColorWheelTexture()` | texture | ✅ | ✅ |  |
+| `GetColorWheelThumbTexture()` | texture | ✅ | ✅ |  |
+| `SetColorAlpha(alpha)` |  | ✅ | ✅ | no secret args |
+| `SetColorAlphaTexture(texture)` |  | ✅ | ✅ |  |
+| `SetColorAlphaThumbTexture(texture)` |  | ✅ | ✅ |  |
+| `SetColorHSV(hsvX, hsvY, hsvZ)` |  | ✅ | ✅ | no secret args |
+| `SetColorRGB(rgbR, rgbG, rgbB)` |  | ✅ | ✅ | no secret args |
+| `SetColorValueTexture(texture)` |  | ✅ | ✅ |  |
+| `SetColorValueThumbTexture(texture)` |  | ✅ | ✅ |  |
+| `SetColorWheelTexture(texture)` |  | ✅ | ✅ |  |
+| `SetColorWheelThumbTexture(texture)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

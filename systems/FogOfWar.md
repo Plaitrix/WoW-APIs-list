@@ -1,14 +1,16 @@
 # FogOfWar (`C_FogOfWar`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_FogOfWar.GetFogOfWarForMap(uiMapID)` | fogOfWarID |  |
-| `C_FogOfWar.GetFogOfWarInfo(fogOfWarID)` | fogOfWarInfo |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_FogOfWar.GetFogOfWarForMap(uiMapID)` | fogOfWarID | ✅ | ✅ |  |
+| `C_FogOfWar.GetFogOfWarInfo(fogOfWarID)` | fogOfWarInfo | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -26,9 +28,9 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `FOG_OF_WAR_UPDATED` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `FOG_OF_WAR_UPDATED` |  | ✅ | ✅ | unique |
 
 ## Tables (enums and structures)
 

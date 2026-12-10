@@ -1,17 +1,19 @@
 # DeathInfo (`C_DeathInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_DeathInfo.GetCorpseMapPosition(uiMapID)` | position |  |
-| `C_DeathInfo.GetDeathReleasePosition(uiMapID)` | position |  |
-| `C_DeathInfo.GetGraveyardsForMap(uiMapID)` | graveyards |  |
-| `C_DeathInfo.GetSelfResurrectOptions()` | options |  |
-| `C_DeathInfo.UseSelfResurrectOption(optionType, id)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_DeathInfo.GetCorpseMapPosition(uiMapID)` | position | ✅ | ✅ |  |
+| `C_DeathInfo.GetDeathReleasePosition(uiMapID)` | position | ✅ | ✅ |  |
+| `C_DeathInfo.GetGraveyardsForMap(uiMapID)` | graveyards | ✅ | ✅ |  |
+| `C_DeathInfo.GetSelfResurrectOptions()` | options | ✅ | ✅ |  |
+| `C_DeathInfo.UseSelfResurrectOption(optionType, id)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -46,22 +48,22 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `AREA_SPIRIT_HEALER_IN_RANGE` |  |  |
-| `AREA_SPIRIT_HEALER_OUT_OF_RANGE` |  |  |
-| `CEMETERY_PREFERENCE_UPDATED` |  |  |
-| `CONFIRM_XP_LOSS` |  |  |
-| `CORPSE_IN_INSTANCE` |  |  |
-| `CORPSE_IN_RANGE` |  |  |
-| `CORPSE_OUT_OF_RANGE` |  |  |
-| `PLAYER_ALIVE` |  |  |
-| `PLAYER_DEAD` |  |  |
-| `PLAYER_SKINNED` | hasFreeRepop |  |
-| `PLAYER_UNGHOST` |  |  |
-| `REQUEST_CEMETERY_LIST_RESPONSE` | isGossipTriggered |  |
-| `RESURRECT_REQUEST` | inviter |  |
-| `SELF_RES_SPELL_CHANGED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `AREA_SPIRIT_HEALER_IN_RANGE` |  | ✅ | ✅ |  |
+| `AREA_SPIRIT_HEALER_OUT_OF_RANGE` |  | ✅ | ✅ |  |
+| `CEMETERY_PREFERENCE_UPDATED` |  | ✅ | ✅ |  |
+| `CONFIRM_XP_LOSS` |  | ✅ | ✅ |  |
+| `CORPSE_IN_INSTANCE` |  | ✅ | ✅ |  |
+| `CORPSE_IN_RANGE` |  | ✅ | ✅ |  |
+| `CORPSE_OUT_OF_RANGE` |  | ✅ | ✅ |  |
+| `PLAYER_ALIVE` |  | ✅ | ✅ |  |
+| `PLAYER_DEAD` |  | ✅ | ✅ |  |
+| `PLAYER_SKINNED` | hasFreeRepop | ✅ | ✅ |  |
+| `PLAYER_UNGHOST` |  | ✅ | ✅ |  |
+| `REQUEST_CEMETERY_LIST_RESPONSE` | isGossipTriggered | ✅ | ✅ |  |
+| `RESURRECT_REQUEST` | inviter | ✅ | ✅ |  |
+| `SELF_RES_SPELL_CHANGED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,19 +1,21 @@
 # InGameNavigation (`C_Navigation`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Navigation.GetDistance()` | distance |  |
-| `C_Navigation.GetFrame()` | frame |  |
-| `C_Navigation.GetNearestPartyMemberToken()` | unitToken | restricted |
-| `C_Navigation.GetNextWaypointForMap(uiMapID)` | x, y, waypointDescription |  |
-| `C_Navigation.GetTargetState()` | state |  |
-| `C_Navigation.HasValidScreenPosition()` | hasValidScreenPosition |  |
-| `C_Navigation.WasClampedToScreen()` | wasClamped |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Navigation.GetDistance()` | distance | ✅ | ✅ |  |
+| `C_Navigation.GetFrame()` | frame | ✅ | ✅ |  |
+| `C_Navigation.GetNearestPartyMemberToken()` | unitToken | ✅ | ✅ | restricted |
+| `C_Navigation.GetNextWaypointForMap(uiMapID)` | x, y, waypointDescription | ✅ | ✅ |  |
+| `C_Navigation.GetTargetState()` | state | ✅ | ✅ |  |
+| `C_Navigation.HasValidScreenPosition()` | hasValidScreenPosition | ✅ | ✅ |  |
+| `C_Navigation.WasClampedToScreen()` | wasClamped | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -56,11 +58,11 @@ C_Navigation.WasClampedToScreen() -> wasClamped: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `NAVIGATION_DESTINATION_REACHED` | isWaypoint |  |
-| `NAVIGATION_FRAME_CREATED` | region |  |
-| `NAVIGATION_FRAME_DESTROYED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `NAVIGATION_DESTINATION_REACHED` | isWaypoint | ✅ | ✅ |  |
+| `NAVIGATION_FRAME_CREATED` | region | ✅ | ✅ |  |
+| `NAVIGATION_FRAME_DESTROYED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

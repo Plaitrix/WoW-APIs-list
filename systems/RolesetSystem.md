@@ -1,15 +1,17 @@
 # RolesetSystem (`C_Roleset`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Roleset.ApplyRolesetFilters(blockedRolesets, allowedRolesets)` |  | restricted |
-| `C_Roleset.GetActiveAllowedRolesets()` | allowedRolesets |  |
-| `C_Roleset.GetActiveBlockedRolesets()` | blockedRolesets |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Roleset.ApplyRolesetFilters(blockedRolesets, allowedRolesets)` |  | ✅ | ✅ | restricted |
+| `C_Roleset.GetActiveAllowedRolesets()` | allowedRolesets | ✅ | ✅ |  |
+| `C_Roleset.GetActiveBlockedRolesets()` | blockedRolesets | ✅ | ✅ |  |
 
 ### Signatures
 

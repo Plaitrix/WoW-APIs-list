@@ -1,22 +1,24 @@
 # Console (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CalculateStringEditDistance(firstString, secondString)` | distance |  |
-| `ConsoleEcho(command, addToHistory, [prefix])` | result |  |
-| `ConsoleExec(command, addToHistory)` | result |  |
-| `ConsoleGetAllCommands()` | commands |  |
-| `ConsoleGetColorFromType(colorType)` | color |  |
-| `ConsoleGetFontHeight()` | fontHeightInPixels |  |
-| `ConsoleIsActive()` | consoleIsActive |  |
-| `ConsolePrintAllMatchingCommands(partialCommandText)` |  |  |
-| `ConsoleSetFontHeight(fontHeightInPixels)` |  |  |
-| `SetConsoleKey(keystring)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CalculateStringEditDistance(firstString, secondString)` | distance | ✅ | ✅ |  |
+| `ConsoleEcho(command, addToHistory, [prefix])` | result | ✅ | ✅ |  |
+| `ConsoleExec(command, addToHistory)` | result | ✅ | ✅ |  |
+| `ConsoleGetAllCommands()` | commands | ✅ | ✅ |  |
+| `ConsoleGetColorFromType(colorType)` | color | ✅ | ✅ |  |
+| `ConsoleGetFontHeight()` | fontHeightInPixels | ✅ | ✅ |  |
+| `ConsoleIsActive()` | consoleIsActive | ✅ | ✅ |  |
+| `ConsolePrintAllMatchingCommands(partialCommandText)` |  | ✅ | ✅ |  |
+| `ConsoleSetFontHeight(fontHeightInPixels)` |  | ✅ | ✅ |  |
+| `SetConsoleKey(keystring)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -79,15 +81,15 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CONSOLE_CLEAR` |  | unique |
-| `CONSOLE_COLORS_CHANGED` |  | unique |
-| `CONSOLE_FONT_SIZE_CHANGED` |  | unique |
-| `CONSOLE_LOG` | message |  |
-| `CONSOLE_MESSAGE` | message, colorType |  |
-| `CVAR_UPDATE` | eventName, value |  |
-| `TOGGLE_CONSOLE` | showConsole |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CONSOLE_CLEAR` |  | ✅ | ✅ | unique |
+| `CONSOLE_COLORS_CHANGED` |  | ✅ | ✅ | unique |
+| `CONSOLE_FONT_SIZE_CHANGED` |  | ✅ | ✅ | unique |
+| `CONSOLE_LOG` | message | ✅ | ✅ |  |
+| `CONSOLE_MESSAGE` | message, colorType | ✅ | ✅ |  |
+| `CVAR_UPDATE` | eventName, value | ✅ | ✅ |  |
+| `TOGGLE_CONSOLE` | showConsole | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

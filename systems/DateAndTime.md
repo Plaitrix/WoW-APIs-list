@@ -1,23 +1,25 @@
 # DateAndTime (`C_DateAndTime`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_DateAndTime.AdjustTimeByDays(date, days)` | newDate |  |
-| `C_DateAndTime.AdjustTimeByMinutes(date, minutes)` | newDate |  |
-| `C_DateAndTime.AdjustTimeByMonths(date, months)` | newDate |  |
-| `C_DateAndTime.CompareCalendarTime(lhsCalendarTime, rhsCalendarTime)` | comparison |  |
-| `C_DateAndTime.GetCalendarTimeFromEpoch(epoch)` | date |  |
-| `C_DateAndTime.GetCurrentCalendarTime()` | date |  |
-| `C_DateAndTime.GetSecondsUntilDailyReset()` | seconds |  |
-| `C_DateAndTime.GetSecondsUntilWeeklyReset()` | seconds |  |
-| `C_DateAndTime.GetServerTimeLocal()` | serverTimeLocal |  |
-| `C_DateAndTime.GetWeeklyResetStartTime()` | seconds |  |
-| `C_DateAndTime.IsDayTime()` | isDayTime |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_DateAndTime.AdjustTimeByDays(date, days)` | newDate | ✅ | ✅ |  |
+| `C_DateAndTime.AdjustTimeByMinutes(date, minutes)` | newDate | ✅ | ✅ |  |
+| `C_DateAndTime.AdjustTimeByMonths(date, months)` | newDate | ✅ | ✅ |  |
+| `C_DateAndTime.CompareCalendarTime(lhsCalendarTime, rhsCalendarTime)` | comparison | ✅ | ✅ |  |
+| `C_DateAndTime.GetCalendarTimeFromEpoch(epoch)` | date | ✅ | ✅ |  |
+| `C_DateAndTime.GetCurrentCalendarTime()` | date | ✅ | ✅ |  |
+| `C_DateAndTime.GetSecondsUntilDailyReset()` | seconds | ✅ | ✅ |  |
+| `C_DateAndTime.GetSecondsUntilWeeklyReset()` | seconds | ✅ | ✅ |  |
+| `C_DateAndTime.GetServerTimeLocal()` | serverTimeLocal | ✅ | ✅ |  |
+| `C_DateAndTime.GetWeeklyResetStartTime()` | seconds | ✅ | ✅ |  |
+| `C_DateAndTime.IsDayTime()` | isDayTime | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -83,9 +85,9 @@ C_DateAndTime.IsDayTime() -> isDayTime: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `DIEL_CYCLE_CHANGED` | isDayTime |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `DIEL_CYCLE_CHANGED` | isDayTime | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

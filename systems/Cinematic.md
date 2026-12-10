@@ -1,19 +1,21 @@
 # Cinematic (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CinematicFinished(movieType, userCanceled, didError)` |  |  |
-| `CinematicStarted(movieType, movieID, canCancel)` |  |  |
-| `GetCurrentCinematicSummary()` | summary |  |
-| `InCinematic()` | inCinematic |  |
-| `MouseOverrideCinematicDisable(doOverride)` |  |  |
-| `OpeningCinematic()` |  |  |
-| `StopCinematic()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CinematicFinished(movieType, userCanceled, didError)` |  | ✅ | ✅ |  |
+| `CinematicStarted(movieType, movieID, canCancel)` |  | ✅ | ✅ |  |
+| `GetCurrentCinematicSummary()` | summary | ✅ | ✅ |  |
+| `InCinematic()` | inCinematic | ✅ | ✅ |  |
+| `MouseOverrideCinematicDisable(doOverride)` |  | ✅ | ✅ |  |
+| `OpeningCinematic()` |  | ✅ | ✅ |  |
+| `StopCinematic()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -57,12 +59,12 @@ StopCinematic()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CINEMATIC_START` | canBeCancelled, forcedAspectRatio |  |
-| `CINEMATIC_STOP` |  |  |
-| `HIDE_SUBTITLE` |  |  |
-| `PLAY_MOVIE` | movieID |  |
-| `SHOW_SUBTITLE` | subtitle, sender |  |
-| `STOP_MOVIE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CINEMATIC_START` | canBeCancelled, forcedAspectRatio | ✅ | ✅ |  |
+| `CINEMATIC_STOP` |  | ✅ | ✅ |  |
+| `HIDE_SUBTITLE` |  | ✅ | ✅ |  |
+| `PLAY_MOVIE` | movieID | ✅ | ✅ |  |
+| `SHOW_SUBTITLE` | subtitle, sender | ✅ | ✅ |  |
+| `STOP_MOVIE` |  | ✅ | ✅ |  |
 

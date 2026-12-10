@@ -1,46 +1,48 @@
 # EncounterTimeline (`C_EncounterTimeline`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_EncounterTimeline.AddEditModeEvents()` | loopTimerDuration |  |
-| `C_EncounterTimeline.AddScriptEvent(eventInfo)` | eventID | no secret args |
-| `C_EncounterTimeline.CancelAllScriptEvents()` |  |  |
-| `C_EncounterTimeline.CancelEditModeEvents()` |  |  |
-| `C_EncounterTimeline.CancelScriptEvent(eventID)` |  | no secret args |
-| `C_EncounterTimeline.FinishScriptEvent(eventID)` |  | no secret args |
-| `C_EncounterTimeline.GetCurrentTime()` | currentTime |  |
-| `C_EncounterTimeline.GetEventColor(eventID, [overrideTrigger])` | color | no secret args |
-| `C_EncounterTimeline.GetEventCountBySource(source)` | count |  |
-| `C_EncounterTimeline.GetEventHighlightTime()` | highlightTime |  |
-| `C_EncounterTimeline.GetEventInfo(eventID)` | info | no secret args |
-| `C_EncounterTimeline.GetEventList()` | events |  |
-| `C_EncounterTimeline.GetEventState(eventID)` | state | no secret args |
-| `C_EncounterTimeline.GetEventTimeElapsed(eventID)` | timeElapsed | no secret args |
-| `C_EncounterTimeline.GetEventTimeRemaining(eventID)` | timeRemaining | no secret args |
-| `C_EncounterTimeline.GetEventTimer(eventID)` | duration | no secret args |
-| `C_EncounterTimeline.GetEventTrack(eventID)` | track, trackSortIndex | no secret args |
-| `C_EncounterTimeline.GetSortedEventList([maxEventCount], [maxEventDuration], excludeTerminalStates, excludeHiddenEvents)` | events | no secret args |
-| `C_EncounterTimeline.GetTrackInfo(track)` | trackInfo | no secret args |
-| `C_EncounterTimeline.GetTrackList()` | tracks |  |
-| `C_EncounterTimeline.GetTrackMaxEventDuration(track)` | maxEventDuration | no secret args |
-| `C_EncounterTimeline.GetTrackType(track)` | trackType | no secret args |
-| `C_EncounterTimeline.GetViewType()` | viewType |  |
-| `C_EncounterTimeline.HasActiveEvents()` | hasActiveEvents |  |
-| `C_EncounterTimeline.HasAnyEvents()` | hasAnyEvents |  |
-| `C_EncounterTimeline.HasPausedEvents()` | hasPausedEvents |  |
-| `C_EncounterTimeline.HasVisibleEvents()` | hasVisibleEvents |  |
-| `C_EncounterTimeline.IsEventBlocked(eventID)` | blocked | no secret args |
-| `C_EncounterTimeline.IsFeatureAvailable()` | isAvailable |  |
-| `C_EncounterTimeline.IsFeatureEnabled()` | isAvailableAndEnabled |  |
-| `C_EncounterTimeline.PauseScriptEvent(eventID)` |  | no secret args |
-| `C_EncounterTimeline.ResumeScriptEvent(eventID)` |  | no secret args |
-| `C_EncounterTimeline.SetEventIconTextures(eventID, includeIcons, textures)` |  |  |
-| `C_EncounterTimeline.SetViewType(viewType)` |  | no secret args |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_EncounterTimeline.AddEditModeEvents()` | loopTimerDuration | ✅ | ✅ |  |
+| `C_EncounterTimeline.AddScriptEvent(eventInfo)` | eventID | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.CancelAllScriptEvents()` |  | ✅ | ✅ |  |
+| `C_EncounterTimeline.CancelEditModeEvents()` |  | ✅ | ✅ |  |
+| `C_EncounterTimeline.CancelScriptEvent(eventID)` |  | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.FinishScriptEvent(eventID)` |  | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetCurrentTime()` | currentTime | ✅ | ✅ |  |
+| `C_EncounterTimeline.GetEventColor(eventID, [overrideTrigger])` | color | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetEventCountBySource(source)` | count | ✅ | ✅ |  |
+| `C_EncounterTimeline.GetEventHighlightTime()` | highlightTime | ✅ | ✅ |  |
+| `C_EncounterTimeline.GetEventInfo(eventID)` | info | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetEventList()` | events | ✅ | ✅ |  |
+| `C_EncounterTimeline.GetEventState(eventID)` | state | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetEventTimeElapsed(eventID)` | timeElapsed | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetEventTimeRemaining(eventID)` | timeRemaining | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetEventTimer(eventID)` | duration | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetEventTrack(eventID)` | track, trackSortIndex | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetSortedEventList([maxEventCount], [maxEventDuration], excludeTerminalStates, excludeHiddenEvents)` | events | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetTrackInfo(track)` | trackInfo | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetTrackList()` | tracks | ✅ | ✅ |  |
+| `C_EncounterTimeline.GetTrackMaxEventDuration(track)` | maxEventDuration | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetTrackType(track)` | trackType | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.GetViewType()` | viewType | ✅ | ✅ |  |
+| `C_EncounterTimeline.HasActiveEvents()` | hasActiveEvents | ✅ | ✅ |  |
+| `C_EncounterTimeline.HasAnyEvents()` | hasAnyEvents | ✅ | ✅ |  |
+| `C_EncounterTimeline.HasPausedEvents()` | hasPausedEvents | ✅ | ✅ |  |
+| `C_EncounterTimeline.HasVisibleEvents()` | hasVisibleEvents | ✅ | ✅ |  |
+| `C_EncounterTimeline.IsEventBlocked(eventID)` | blocked | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.IsFeatureAvailable()` | isAvailable | ✅ | ✅ |  |
+| `C_EncounterTimeline.IsFeatureEnabled()` | isAvailableAndEnabled | ✅ | ✅ |  |
+| `C_EncounterTimeline.PauseScriptEvent(eventID)` |  | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.ResumeScriptEvent(eventID)` |  | ✅ | ✅ | no secret args |
+| `C_EncounterTimeline.SetEventIconTextures(eventID, includeIcons, textures)` |  | ✅ | ✅ |  |
+| `C_EncounterTimeline.SetViewType(viewType)` |  | ✅ | ✅ | no secret args |
 
 ### Signatures
 
@@ -270,19 +272,19 @@ Flags: no secret args
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ENCOUNTER_TIMELINE_EVENT_ADDED` | eventInfo |  |
-| `ENCOUNTER_TIMELINE_EVENT_BLOCK_STATE_CHANGED` | eventID | unique |
-| `ENCOUNTER_TIMELINE_EVENT_COLOR_CHANGED` | eventID | unique |
-| `ENCOUNTER_TIMELINE_EVENT_HIGHLIGHT` | eventID | unique |
-| `ENCOUNTER_TIMELINE_EVENT_REMOVED` | eventID | unique |
-| `ENCOUNTER_TIMELINE_EVENT_STATE_CHANGED` | eventID | unique |
-| `ENCOUNTER_TIMELINE_EVENT_TRACK_CHANGED` | eventID | unique |
-| `ENCOUNTER_TIMELINE_LAYOUT_UPDATED` |  |  |
-| `ENCOUNTER_TIMELINE_STATE_UPDATED` |  | unique |
-| `ENCOUNTER_TIMELINE_VIEW_ACTIVATED` | viewType |  |
-| `ENCOUNTER_TIMELINE_VIEW_DEACTIVATED` | viewType |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ENCOUNTER_TIMELINE_EVENT_ADDED` | eventInfo | ✅ | ✅ |  |
+| `ENCOUNTER_TIMELINE_EVENT_BLOCK_STATE_CHANGED` | eventID | ✅ | ✅ | unique |
+| `ENCOUNTER_TIMELINE_EVENT_COLOR_CHANGED` | eventID | ✅ | ✅ | unique |
+| `ENCOUNTER_TIMELINE_EVENT_HIGHLIGHT` | eventID | ✅ | ✅ | unique |
+| `ENCOUNTER_TIMELINE_EVENT_REMOVED` | eventID | ✅ | ✅ | unique |
+| `ENCOUNTER_TIMELINE_EVENT_STATE_CHANGED` | eventID | ✅ | ✅ | unique |
+| `ENCOUNTER_TIMELINE_EVENT_TRACK_CHANGED` | eventID | ✅ | ✅ | unique |
+| `ENCOUNTER_TIMELINE_LAYOUT_UPDATED` |  | ✅ | ✅ |  |
+| `ENCOUNTER_TIMELINE_STATE_UPDATED` |  | ✅ | ✅ | unique |
+| `ENCOUNTER_TIMELINE_VIEW_ACTIVATED` | viewType | ✅ | ✅ |  |
+| `ENCOUNTER_TIMELINE_VIEW_DEACTIVATED` | viewType | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,32 +1,34 @@
 # SuperTrackManager (`C_SuperTrack`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_SuperTrack.ClearAllSuperTracked()` |  |  |
-| `C_SuperTrack.ClearSuperTrackedContent()` |  |  |
-| `C_SuperTrack.ClearSuperTrackedMapPin()` |  |  |
-| `C_SuperTrack.GetHighestPrioritySuperTrackingType()` | type |  |
-| `C_SuperTrack.GetSuperTrackedContent()` | trackableType, trackableID |  |
-| `C_SuperTrack.GetSuperTrackedItemName()` | name, description |  |
-| `C_SuperTrack.GetSuperTrackedMapPin()` | type, typeID |  |
-| `C_SuperTrack.GetSuperTrackedQuestID()` | questID |  |
-| `C_SuperTrack.GetSuperTrackedVignette()` | vignetteGUID |  |
-| `C_SuperTrack.IsSuperTrackingAnything()` | isSuperTracking |  |
-| `C_SuperTrack.IsSuperTrackingContent()` | isSuperTracking |  |
-| `C_SuperTrack.IsSuperTrackingCorpse()` | isSuperTracking |  |
-| `C_SuperTrack.IsSuperTrackingMapPin()` | isSuperTracking |  |
-| `C_SuperTrack.IsSuperTrackingQuest()` | isSuperTracking |  |
-| `C_SuperTrack.IsSuperTrackingUserWaypoint()` | isSuperTracking |  |
-| `C_SuperTrack.SetSuperTrackedContent(trackableType, trackableID)` |  |  |
-| `C_SuperTrack.SetSuperTrackedMapPin(type, typeID)` |  |  |
-| `C_SuperTrack.SetSuperTrackedQuestID(questID)` |  |  |
-| `C_SuperTrack.SetSuperTrackedUserWaypoint(superTracked)` |  |  |
-| `C_SuperTrack.SetSuperTrackedVignette(vignetteGUID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_SuperTrack.ClearAllSuperTracked()` |  | ✅ | ✅ |  |
+| `C_SuperTrack.ClearSuperTrackedContent()` |  | ✅ | ✅ |  |
+| `C_SuperTrack.ClearSuperTrackedMapPin()` |  | ✅ | ✅ |  |
+| `C_SuperTrack.GetHighestPrioritySuperTrackingType()` | type | ✅ | ✅ |  |
+| `C_SuperTrack.GetSuperTrackedContent()` | trackableType, trackableID | ✅ | ✅ |  |
+| `C_SuperTrack.GetSuperTrackedItemName()` | name, description | ✅ | ✅ |  |
+| `C_SuperTrack.GetSuperTrackedMapPin()` | type, typeID | ✅ | ✅ |  |
+| `C_SuperTrack.GetSuperTrackedQuestID()` | questID | ✅ | ✅ |  |
+| `C_SuperTrack.GetSuperTrackedVignette()` | vignetteGUID | ✅ | ✅ |  |
+| `C_SuperTrack.IsSuperTrackingAnything()` | isSuperTracking | ✅ | ✅ |  |
+| `C_SuperTrack.IsSuperTrackingContent()` | isSuperTracking | ✅ | ✅ |  |
+| `C_SuperTrack.IsSuperTrackingCorpse()` | isSuperTracking | ✅ | ✅ |  |
+| `C_SuperTrack.IsSuperTrackingMapPin()` | isSuperTracking | ✅ | ✅ |  |
+| `C_SuperTrack.IsSuperTrackingQuest()` | isSuperTracking | ✅ | ✅ |  |
+| `C_SuperTrack.IsSuperTrackingUserWaypoint()` | isSuperTracking | ✅ | ✅ |  |
+| `C_SuperTrack.SetSuperTrackedContent(trackableType, trackableID)` |  | ✅ | ✅ |  |
+| `C_SuperTrack.SetSuperTrackedMapPin(type, typeID)` |  | ✅ | ✅ |  |
+| `C_SuperTrack.SetSuperTrackedQuestID(questID)` |  | ✅ | ✅ |  |
+| `C_SuperTrack.SetSuperTrackedUserWaypoint(superTracked)` |  | ✅ | ✅ |  |
+| `C_SuperTrack.SetSuperTrackedVignette(vignetteGUID)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -137,8 +139,8 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `SUPER_TRACKING_CHANGED` |  | unique |
-| `SUPER_TRACKING_PATH_UPDATED` |  | unique |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `SUPER_TRACKING_CHANGED` |  | ✅ | ✅ | unique |
+| `SUPER_TRACKING_PATH_UPDATED` |  | ✅ | ✅ | unique |
 

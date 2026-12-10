@@ -1,30 +1,32 @@
 # Instance (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CanChangePlayerDifficulty()` | canChange, notOnCooldown |  |
-| `CanMapChangeDifficulty([mapID])` | canChange |  |
-| `CanShowResetInstances()` | result |  |
-| `GetBaseDifficultyID(difficultyID)` | baseDifficultyID |  |
-| `GetDifficultyInfo(difficultyID)` | name, instanceType, isHeroic, isChallengeMode, displayHeroic, displayMythic, toggleDifficultyID, isLFR, minPlayers, maxPlayers, isUserSelectable |  |
-| `GetDungeonDifficultyID()` | result |  |
-| `GetInstanceBootTimeRemaining()` | result |  |
-| `GetInstanceInfo()` | name, instanceType, difficultyID, difficultyName, maxPlayers, dynamicDifficulty, isDynamic, instanceID, instanceGroupSize, lfgDungeonID, hasWorldTier, instanceServerID |  |
-| `GetInstanceLockTimeRemaining()` | timeLeft, extending, encountersTotal, encountersCompleted |  |
-| `GetInstanceLockTimeRemainingEncounter(encounterIndex)` | encounterName, texture, isKilled, ineligible |  |
-| `GetLegacyRaidDifficultyID()` | result |  |
-| `GetRaidDifficultyID()` | result |  |
-| `IsInInstance()` | isInInstance, instanceType |  |
-| `IsLegacyDifficulty(difficultyID)` | result |  |
-| `ResetInstances()` |  |  |
-| `SetDungeonDifficultyID(difficultyID)` |  |  |
-| `SetLegacyRaidDifficultyID(difficultyID, force)` |  |  |
-| `SetRaidDifficultyID(difficultyID, force)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CanChangePlayerDifficulty()` | canChange, notOnCooldown | ✅ | ✅ |  |
+| `CanMapChangeDifficulty([mapID])` | canChange | ✅ | ✅ |  |
+| `CanShowResetInstances()` | result | ✅ | ✅ |  |
+| `GetBaseDifficultyID(difficultyID)` | baseDifficultyID | ✅ | ✅ |  |
+| `GetDifficultyInfo(difficultyID)` | name, instanceType, isHeroic, isChallengeMode, displayHeroic, displayMythic, toggleDifficultyID, isLFR, minPlayers, maxPlayers, isUserSelectable | ✅ | ✅ |  |
+| `GetDungeonDifficultyID()` | result | ✅ | ✅ |  |
+| `GetInstanceBootTimeRemaining()` | result | ✅ | ✅ |  |
+| `GetInstanceInfo()` | name, instanceType, difficultyID, difficultyName, maxPlayers, dynamicDifficulty, isDynamic, instanceID, instanceGroupSize, lfgDungeonID, hasWorldTier, instanceServerID | ✅ | ⚠️ differs |  |
+| `GetInstanceLockTimeRemaining()` | timeLeft, extending, encountersTotal, encountersCompleted | ✅ | ✅ |  |
+| `GetInstanceLockTimeRemainingEncounter(encounterIndex)` | encounterName, texture, isKilled, ineligible | ✅ | ✅ |  |
+| `GetLegacyRaidDifficultyID()` | result | ✅ | ✅ |  |
+| `GetRaidDifficultyID()` | result | ✅ | ✅ |  |
+| `IsInInstance()` | isInInstance, instanceType | ✅ | ✅ |  |
+| `IsLegacyDifficulty(difficultyID)` | result | ✅ | ✅ |  |
+| `ResetInstances()` |  | ✅ | ✅ |  |
+| `SetDungeonDifficultyID(difficultyID)` |  | ✅ | ✅ |  |
+| `SetLegacyRaidDifficultyID(difficultyID, force)` |  | ✅ | ✅ |  |
+| `SetRaidDifficultyID(difficultyID, force)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -69,6 +71,10 @@ GetInstanceBootTimeRemaining() -> result: number
 #### GetInstanceInfo
 ```lua
 GetInstanceInfo() -> name: cstring, instanceType: cstring, difficultyID: number, difficultyName: cstring, maxPlayers: number, dynamicDifficulty: number, isDynamic: bool?, instanceID: number, instanceGroupSize: number, lfgDungeonID: number?, hasWorldTier: bool, instanceServerID: number?
+```
+Forever signature differs:
+```lua
+GetInstanceInfo() -> name: cstring, instanceType: cstring, difficultyID: number, difficultyName: cstring, maxPlayers: number, dynamicDifficulty: number, isDynamic: bool?, instanceID: number, instanceGroupSize: number, lfgDungeonID: number?, hasWorldTier: bool
 ```
 
 #### GetInstanceLockTimeRemaining

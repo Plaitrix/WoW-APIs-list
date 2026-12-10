@@ -1,16 +1,12 @@
 ---
-name: Forever verification
-about: Report which API systems or functions exist in WoW Forever
-title: "Forever: "
-labels: forever-verification
+name: API data update
+about: Share a new APIDump file after a patch, or report a Forever/Retail difference
+title: "API data: "
+labels: api-data
 ---
 
-**Client build** (`/run print(GetBuildInfo())`):
+**Client and build** (`/run print(GetBuildInfo())`):
 
-**What you checked** (e.g. `/api system list`, range A–C, or a single function):
+**APIDump file** (attach `WTF/Account/<ACCOUNT>/SavedVariables/APIDump.lua`, see tools/APIDump):
 
-**Seen in Forever:**
-
-**Missing in Forever:**
-
-**Screenshots (optional):**
+**Or: what you found** (function or event, and what happens in game):

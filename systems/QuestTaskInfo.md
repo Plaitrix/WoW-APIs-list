@@ -1,24 +1,26 @@
 # QuestTaskInfo (`C_TaskQuest`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_TaskQuest.DoesMapShowTaskQuestObjectives(uiMapID)` | showsTaskQuestObjectives |  |
-| `C_TaskQuest.GetQuestInfoByQuestID(questID)` | questTitle, factionID, capped, displayAsObjective |  |
-| `C_TaskQuest.GetQuestLocation(questID, uiMapID)` | locationX, locationY |  |
-| `C_TaskQuest.GetQuestProgressBarInfo(questID)` | progress |  |
-| `C_TaskQuest.GetQuestTimeLeftMinutes(questID)` | minutesLeft |  |
-| `C_TaskQuest.GetQuestTimeLeftSeconds(questID)` | secondsLeft |  |
-| `C_TaskQuest.GetQuestUIWidgetSetByType(questID, type)` | widgetSet |  |
-| `C_TaskQuest.GetQuestZoneID(questID)` | uiMapID |  |
-| `C_TaskQuest.GetQuestsOnMap(uiMapID)` | taskPOIs |  |
-| `C_TaskQuest.GetThreatQuests()` | quests |  |
-| `C_TaskQuest.IsActive(questID)` | active |  |
-| `C_TaskQuest.RequestPreloadRewardData(questID)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_TaskQuest.DoesMapShowTaskQuestObjectives(uiMapID)` | showsTaskQuestObjectives | ✅ | ✅ |  |
+| `C_TaskQuest.GetQuestInfoByQuestID(questID)` | questTitle, factionID, capped, displayAsObjective | ✅ | ✅ |  |
+| `C_TaskQuest.GetQuestLocation(questID, uiMapID)` | locationX, locationY | ✅ | ✅ |  |
+| `C_TaskQuest.GetQuestProgressBarInfo(questID)` | progress | ✅ | ✅ |  |
+| `C_TaskQuest.GetQuestTimeLeftMinutes(questID)` | minutesLeft | ✅ | ✅ |  |
+| `C_TaskQuest.GetQuestTimeLeftSeconds(questID)` | secondsLeft | ✅ | ✅ |  |
+| `C_TaskQuest.GetQuestUIWidgetSetByType(questID, type)` | widgetSet | ✅ | ✅ |  |
+| `C_TaskQuest.GetQuestZoneID(questID)` | uiMapID | ✅ | ✅ |  |
+| `C_TaskQuest.GetQuestsOnMap(uiMapID)` | taskPOIs | ✅ | ✅ |  |
+| `C_TaskQuest.GetThreatQuests()` | quests | ✅ | ✅ |  |
+| `C_TaskQuest.IsActive(questID)` | active | ✅ | ✅ |  |
+| `C_TaskQuest.RequestPreloadRewardData(questID)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

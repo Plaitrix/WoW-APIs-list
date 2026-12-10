@@ -1,39 +1,41 @@
 # Intl (`C_Intl`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Intl.CompareStrings(left, right, strength)` | result |  |
-| `C_Intl.CreateLocaleContext(locale)` | context |  |
-| `C_Intl.FindBreaks(text, breakType)` | byteOffsets |  |
-| `C_Intl.FindStringMatches(text, pattern, strength)` | byteOffsets |  |
-| `C_Intl.FoldCase(text)` | result | secret args ok |
-| `C_Intl.FormatCurrency(number, currencyCode)` | result |  |
-| `C_Intl.FormatDate(unixTimeSeconds, style, timeZone)` | result |  |
-| `C_Intl.FormatDateTime(unixTimeSeconds, dateStyle, timeStyle, timeZone)` | result |  |
-| `C_Intl.FormatNumber(number, style)` | result | secret args ok |
-| `C_Intl.FormatTime(unixTimeSeconds, style, timeZone)` | result |  |
-| `C_Intl.GetCharacterProperties(text)` | result |  |
-| `C_Intl.GetCurrencyFractionDigits(currencyCode)` | result |  |
-| `C_Intl.GetCurrencyName(currencyCode, nameStyle)` | result |  |
-| `C_Intl.GetCurrentLocale()` | result |  |
-| `C_Intl.GetDisplayName(displayLocale)` | result |  |
-| `C_Intl.GetSortKey(text, strength)` | sortKey |  |
-| `C_Intl.IsNormalized(text, form)` | isNormalized |  |
-| `C_Intl.Length(text)` | result |  |
-| `C_Intl.Normalize(text, form)` | result | secret args ok |
-| `C_Intl.ParseCurrency(text)` | result |  |
-| `C_Intl.ParseNumber(text, style)` | result |  |
-| `C_Intl.SelectPlural(number, pluralType)` | result |  |
-| `C_Intl.ToLower(text)` | result | secret args ok |
-| `C_Intl.ToTitle(text)` | result | secret args ok |
-| `C_Intl.ToUpper(text)` | result | secret args ok |
-| `C_Intl.TransformLocale(transform)` | result |  |
-| `C_Intl.Transliterate(text, transliteratorID)` | result | secret args ok |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Intl.CompareStrings(left, right, strength)` | result | ✅ | ✅ |  |
+| `C_Intl.CreateLocaleContext(locale)` | context | ✅ | ✅ |  |
+| `C_Intl.FindBreaks(text, breakType)` | byteOffsets | ✅ | ✅ |  |
+| `C_Intl.FindStringMatches(text, pattern, strength)` | byteOffsets | ✅ | ✅ |  |
+| `C_Intl.FoldCase(text)` | result | ✅ | ✅ | secret args ok |
+| `C_Intl.FormatCurrency(number, currencyCode)` | result | ✅ | ✅ |  |
+| `C_Intl.FormatDate(unixTimeSeconds, style, timeZone)` | result | ✅ | ✅ |  |
+| `C_Intl.FormatDateTime(unixTimeSeconds, dateStyle, timeStyle, timeZone)` | result | ✅ | ✅ |  |
+| `C_Intl.FormatNumber(number, style)` | result | ✅ | ✅ | secret args ok |
+| `C_Intl.FormatTime(unixTimeSeconds, style, timeZone)` | result | ✅ | ✅ |  |
+| `C_Intl.GetCharacterProperties(text)` | result | ✅ | ✅ |  |
+| `C_Intl.GetCurrencyFractionDigits(currencyCode)` | result | ✅ | ✅ |  |
+| `C_Intl.GetCurrencyName(currencyCode, nameStyle)` | result | ✅ | ✅ |  |
+| `C_Intl.GetCurrentLocale()` | result | ✅ | ✅ |  |
+| `C_Intl.GetDisplayName(displayLocale)` | result | ✅ | ✅ |  |
+| `C_Intl.GetSortKey(text, strength)` | sortKey | ✅ | ✅ |  |
+| `C_Intl.IsNormalized(text, form)` | isNormalized | ✅ | ✅ |  |
+| `C_Intl.Length(text)` | result | ✅ | ✅ |  |
+| `C_Intl.Normalize(text, form)` | result | ✅ | ✅ | secret args ok |
+| `C_Intl.ParseCurrency(text)` | result | ✅ | ✅ |  |
+| `C_Intl.ParseNumber(text, style)` | result | ✅ | ✅ |  |
+| `C_Intl.SelectPlural(number, pluralType)` | result | ✅ | ✅ |  |
+| `C_Intl.ToLower(text)` | result | ✅ | ✅ | secret args ok |
+| `C_Intl.ToTitle(text)` | result | ✅ | ✅ | secret args ok |
+| `C_Intl.ToUpper(text)` | result | ✅ | ✅ | secret args ok |
+| `C_Intl.TransformLocale(transform)` | result | ✅ | ✅ |  |
+| `C_Intl.Transliterate(text, transliteratorID)` | result | ✅ | ✅ | secret args ok |
 
 ### Signatures
 

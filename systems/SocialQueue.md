@@ -1,20 +1,22 @@
 # SocialQueue (`C_SocialQueue`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_SocialQueue.GetAllGroups(allowNonJoinable, allowNonQueuedGroups)` | groupGUIDs |  |
-| `C_SocialQueue.GetConfig()` | config |  |
-| `C_SocialQueue.GetGroupForPlayer(playerGUID)` | groupGUID, isSoloQueueParty |  |
-| `C_SocialQueue.GetGroupInfo(groupGUID)` | canJoin, numQueues, needTank, needHealer, needDamage, isSoloQueueParty, questSessionActive, leaderGUID |  |
-| `C_SocialQueue.GetGroupMembers(groupGUID)` | groupMembers |  |
-| `C_SocialQueue.GetGroupQueues(groupGUID)` | queues |  |
-| `C_SocialQueue.RequestToJoin(groupGUID, applyAsTank, applyAsHealer, applyAsDamage)` | requestSuccessful |  |
-| `C_SocialQueue.SignalToastDisplayed(groupGUID, priority)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_SocialQueue.GetAllGroups(allowNonJoinable, allowNonQueuedGroups)` | groupGUIDs | ✅ | ✅ |  |
+| `C_SocialQueue.GetConfig()` | config | ✅ | ✅ |  |
+| `C_SocialQueue.GetGroupForPlayer(playerGUID)` | groupGUID, isSoloQueueParty | ✅ | ✅ |  |
+| `C_SocialQueue.GetGroupInfo(groupGUID)` | canJoin, numQueues, needTank, needHealer, needDamage, isSoloQueueParty, questSessionActive, leaderGUID | ✅ | ✅ |  |
+| `C_SocialQueue.GetGroupMembers(groupGUID)` | groupMembers | ✅ | ✅ |  |
+| `C_SocialQueue.GetGroupQueues(groupGUID)` | queues | ✅ | ✅ |  |
+| `C_SocialQueue.RequestToJoin(groupGUID, applyAsTank, applyAsHealer, applyAsDamage)` | requestSuccessful | ✅ | ✅ |  |
+| `C_SocialQueue.SignalToastDisplayed(groupGUID, priority)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -67,10 +69,10 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `SOCIAL_QUEUE_CONFIG_UPDATED` |  |  |
-| `SOCIAL_QUEUE_UPDATE` | groupGUID, numAddedItems |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `SOCIAL_QUEUE_CONFIG_UPDATED` |  | ✅ | ✅ |  |
+| `SOCIAL_QUEUE_UPDATE` | groupGUID, numAddedItems | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

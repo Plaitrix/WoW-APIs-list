@@ -1,40 +1,42 @@
 # SimpleStatusBarAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `GetFillStyle()` | fillStyle |  |
-| `GetInterpolatedValue()` | value | secret for aspect: Enum.SecretAspect.BarValue |
-| `GetMinMaxValues()` | minValue, maxValue | secret for aspect: Enum.SecretAspect.BarValue |
-| `GetOrientation()` | orientation |  |
-| `GetRenderMode()` | renderMode |  |
-| `GetReverseFill()` | isReverseFill |  |
-| `GetRotatesTexture()` | rotatesTexture |  |
-| `GetStatusBarColor()` | colorR, colorG, colorB, colorA | secret for aspect: Enum.SecretAspect.VertexColor, Enum.SecretAspect.Alpha |
-| `GetStatusBarDesaturation()` | desaturation | secret for aspect: Enum.SecretAspect.Desaturation |
-| `GetStatusBarTexture()` | texture |  |
-| `GetTimerDuration()` | duration |  |
-| `GetValue()` | value | secret for aspect: Enum.SecretAspect.BarValue |
-| `IsInterpolating()` | isInterpolating | secret for aspect: Enum.SecretAspect.BarValue |
-| `IsStatusBarDesaturated()` | desaturated | secret for aspect: Enum.SecretAspect.Desaturation |
-| `SetColorFill(colorR, colorG, colorB, [a])` |  |  |
-| `SetFillStyle(fillStyle)` |  |  |
-| `SetMinMaxValues(minValue, maxValue, interpolation)` |  | secret args ok |
-| `SetOrientation(orientation)` |  |  |
-| `SetRenderMode(renderMode)` |  |  |
-| `SetReverseFill(isReverseFill)` |  |  |
-| `SetRotatesTexture(rotatesTexture)` |  |  |
-| `SetStatusBarColor(colorR, colorG, colorB, [a])` |  | secret args ok |
-| `SetStatusBarDesaturated(desaturated)` |  | secret args ok |
-| `SetStatusBarDesaturation(desaturation)` |  | secret args ok |
-| `SetStatusBarTexture(asset)` | success |  |
-| `SetTimerDuration(duration, interpolation, direction)` |  |  |
-| `SetToTargetValue()` |  |  |
-| `SetValue(value, interpolation)` |  | secret args ok |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `GetFillStyle()` | fillStyle | ✅ | ✅ |  |
+| `GetInterpolatedValue()` | value | ✅ | ✅ | secret for aspect: Enum.SecretAspect.BarValue |
+| `GetMinMaxValues()` | minValue, maxValue | ✅ | ✅ | secret for aspect: Enum.SecretAspect.BarValue |
+| `GetOrientation()` | orientation | ✅ | ✅ |  |
+| `GetRenderMode()` | renderMode | ✅ | ✅ |  |
+| `GetReverseFill()` | isReverseFill | ✅ | ✅ |  |
+| `GetRotatesTexture()` | rotatesTexture | ✅ | ✅ |  |
+| `GetStatusBarColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ | secret for aspect: Enum.SecretAspect.VertexColor, Enum.SecretAspect.Alpha |
+| `GetStatusBarDesaturation()` | desaturation | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Desaturation |
+| `GetStatusBarTexture()` | texture | ✅ | ✅ |  |
+| `GetTimerDuration()` | duration | ✅ | ✅ |  |
+| `GetValue()` | value | ✅ | ✅ | secret for aspect: Enum.SecretAspect.BarValue |
+| `IsInterpolating()` | isInterpolating | ✅ | ✅ | secret for aspect: Enum.SecretAspect.BarValue |
+| `IsStatusBarDesaturated()` | desaturated | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Desaturation |
+| `SetColorFill(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
+| `SetFillStyle(fillStyle)` |  | ✅ | ✅ |  |
+| `SetMinMaxValues(minValue, maxValue, interpolation)` |  | ✅ | ✅ | secret args ok |
+| `SetOrientation(orientation)` |  | ✅ | ✅ |  |
+| `SetRenderMode(renderMode)` |  | ✅ | ✅ |  |
+| `SetReverseFill(isReverseFill)` |  | ✅ | ✅ |  |
+| `SetRotatesTexture(rotatesTexture)` |  | ✅ | ✅ |  |
+| `SetStatusBarColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ | secret args ok |
+| `SetStatusBarDesaturated(desaturated)` |  | ✅ | ✅ | secret args ok |
+| `SetStatusBarDesaturation(desaturation)` |  | ✅ | ✅ | secret args ok |
+| `SetStatusBarTexture(asset)` | success | ✅ | ✅ |  |
+| `SetTimerDuration(duration, interpolation, direction)` |  | ✅ | ✅ |  |
+| `SetToTargetValue()` |  | ✅ | ✅ |  |
+| `SetValue(value, interpolation)` |  | ✅ | ✅ | secret args ok |
 
 ### Signatures
 

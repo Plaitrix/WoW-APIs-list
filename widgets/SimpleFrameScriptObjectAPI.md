@@ -1,33 +1,35 @@
 # SimpleFrameScriptObjectAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `AddAccessRestrictions(restrictions)` |  | no secret args, restricted |
-| `AddForbiddenAspects(aspects)` |  | no secret args, restricted |
-| `AddSecretAspect(aspect)` |  | restricted |
-| `CanBeAccessedInContext()` | canAccess | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `GetAccessRestrictions()` | restrictions | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `GetForbiddenAspects()` | aspects | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `GetInheritableForbiddenAspects(path)` | aspects | no secret args, secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `GetName()` | name | secret for aspect: Enum.SecretAspect.ObjectName |
-| `GetObjectTable()` | objectTable |  |
-| `GetObjectType()` | objectType | secret for aspect: Enum.SecretAspect.ObjectType |
-| `HasAccessConstraints()` | hasAccessConstraints | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `HasAnyAccessRestrictions([restrictions])` | hasAnyAccessRestriction | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `HasAnyForbiddenAspects([aspects])` | hasAnyForbiddenAspect | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `HasAnySecretAspect()` | hasSecretAspect | secret for aspect: Enum.SecretAspect.ObjectSecrets |
-| `HasSecretAspect(aspect)` | hasSecretAspect | secret for aspect: Enum.SecretAspect.ObjectSecrets |
-| `HasSecretValues()` | hasSecretValues | secret for aspect: Enum.SecretAspect.ObjectSecrets |
-| `IsForbidden()` | isForbidden | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `IsObjectType(objectType)` | isType | secret for aspect: Enum.SecretAspect.ObjectType |
-| `IsPreventingSecretValues()` | isPreventingSecretValues | secret for aspect: Enum.SecretAspect.ObjectSecrets |
-| `SetForbidden()` |  | restricted |
-| `SetToDefaults()` |  | protected |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `AddAccessRestrictions(restrictions)` |  | ✅ | ✅ | no secret args, restricted |
+| `AddForbiddenAspects(aspects)` |  | ✅ | ✅ | no secret args, restricted |
+| `AddSecretAspect(aspect)` |  | ✅ | ✅ | restricted |
+| `CanBeAccessedInContext()` | canAccess | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `GetAccessRestrictions()` | restrictions | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `GetForbiddenAspects()` | aspects | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `GetInheritableForbiddenAspects(path)` | aspects | ✅ | ✅ | no secret args, secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `GetName()` | name | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectName |
+| `GetObjectTable()` | objectTable | ✅ | ✅ |  |
+| `GetObjectType()` | objectType | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectType |
+| `HasAccessConstraints()` | hasAccessConstraints | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `HasAnyAccessRestrictions([restrictions])` | hasAnyAccessRestriction | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `HasAnyForbiddenAspects([aspects])` | hasAnyForbiddenAspect | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `HasAnySecretAspect()` | hasSecretAspect | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecrets |
+| `HasSecretAspect(aspect)` | hasSecretAspect | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecrets |
+| `HasSecretValues()` | hasSecretValues | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecrets |
+| `IsForbidden()` | isForbidden | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `IsObjectType(objectType)` | isType | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectType |
+| `IsPreventingSecretValues()` | isPreventingSecretValues | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecrets |
+| `SetForbidden()` |  | ✅ | ✅ | restricted |
+| `SetToDefaults()` |  | ✅ | ✅ | protected |
 
 ### Signatures
 

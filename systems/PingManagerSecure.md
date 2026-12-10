@@ -1,32 +1,34 @@
 # PingManagerSecure (`C_PingSecure`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
 - **Environment:** SecureOnly
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PingSecure.ClearHitTestPingInfo()` |  | restricted |
-| `C_PingSecure.CreateFrame()` |  | restricted |
-| `C_PingSecure.DisplayError(error)` |  | restricted |
-| `C_PingSecure.GetTargetPingReceiver(mousePosX, mousePosY)` | frame | restricted |
-| `C_PingSecure.SendHitTestPing([type])` | result | restricted |
-| `C_PingSecure.SendPlayerItemPing(itemID)` | result | restricted |
-| `C_PingSecure.SendPlayerSpellCategoryPing(spellCategoryID)` | result | restricted |
-| `C_PingSecure.SendPlayerSpellPing(spellID)` | result | restricted |
-| `C_PingSecure.SendUnitPing(target, [type], [isPlayerResource])` | result | restricted |
-| `C_PingSecure.SetHitTestPingTarget(mousePosX, mousePosY, [forcePointPing])` | state | restricted |
-| `C_PingSecure.SetHitTestTargetAndSendPing()` | result | restricted |
-| `C_PingSecure.SetPendingPingOffScreenCallback(cb)` |  | restricted |
-| `C_PingSecure.SetPingCooldownStartedCallback(cb)` |  | restricted |
-| `C_PingSecure.SetPingPinFrameAddedCallback(cb)` |  | restricted |
-| `C_PingSecure.SetPingPinFrameRemovedCallback(cb)` |  | restricted |
-| `C_PingSecure.SetPingPinFrameScreenClampStateUpdatedCallback(cb)` |  | restricted |
-| `C_PingSecure.SetPingRadialWheelCreatedCallback(cb)` |  | restricted |
-| `C_PingSecure.SetSendMacroPingCallback(cb)` |  | restricted |
-| `C_PingSecure.SetTogglePingListenerCallback(cb)` |  | restricted |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PingSecure.ClearHitTestPingInfo()` |  | ✅ | ✅ | restricted |
+| `C_PingSecure.CreateFrame()` |  | ✅ | ✅ | restricted |
+| `C_PingSecure.DisplayError(error)` |  | ✅ | ✅ | restricted |
+| `C_PingSecure.GetTargetPingReceiver(mousePosX, mousePosY)` | frame | ✅ | ✅ | restricted |
+| `C_PingSecure.SendHitTestPing([type])` | result | ✅ | ✅ | restricted |
+| `C_PingSecure.SendPlayerItemPing(itemID)` | result | ✅ | ✅ | restricted |
+| `C_PingSecure.SendPlayerSpellCategoryPing(spellCategoryID)` | result | ✅ | ✅ | restricted |
+| `C_PingSecure.SendPlayerSpellPing(spellID)` | result | ✅ | ✅ | restricted |
+| `C_PingSecure.SendUnitPing(target, [type], [isPlayerResource])` | result | ✅ | ✅ | restricted |
+| `C_PingSecure.SetHitTestPingTarget(mousePosX, mousePosY, [forcePointPing])` | state | ✅ | ✅ | restricted |
+| `C_PingSecure.SetHitTestTargetAndSendPing()` | result | ✅ | ✅ | restricted |
+| `C_PingSecure.SetPendingPingOffScreenCallback(cb)` |  | ✅ | ✅ | restricted |
+| `C_PingSecure.SetPingCooldownStartedCallback(cb)` |  | ✅ | ✅ | restricted |
+| `C_PingSecure.SetPingPinFrameAddedCallback(cb)` |  | ✅ | ✅ | restricted |
+| `C_PingSecure.SetPingPinFrameRemovedCallback(cb)` |  | ✅ | ✅ | restricted |
+| `C_PingSecure.SetPingPinFrameScreenClampStateUpdatedCallback(cb)` |  | ✅ | ✅ | restricted |
+| `C_PingSecure.SetPingRadialWheelCreatedCallback(cb)` |  | ✅ | ✅ | restricted |
+| `C_PingSecure.SetSendMacroPingCallback(cb)` |  | ✅ | ✅ | restricted |
+| `C_PingSecure.SetTogglePingListenerCallback(cb)` |  | ✅ | ✅ | restricted |
 
 ### Signatures
 
@@ -146,10 +148,10 @@ Flags: restricted, secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `UNIT_PING_PIN_ADDED` | guid, uiTextureKit | restricted |
-| `UNIT_PING_PIN_REMOVED` | guid | restricted |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `UNIT_PING_PIN_ADDED` | guid, uiTextureKit | ✅ | ✅ | restricted |
+| `UNIT_PING_PIN_REMOVED` | guid | ✅ | ✅ | restricted |
 
 ## Tables (enums and structures)
 

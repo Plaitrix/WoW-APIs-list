@@ -1,32 +1,34 @@
 # FrameAPIDressUpModel (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `Dress()` |  |  |
-| `GetAutoDress()` | enabled |  |
-| `GetItemTransmogInfo(inventorySlot)` | itemTransmogInfo |  |
-| `GetItemTransmogInfoList()` | infoList |  |
-| `GetObeyHideInTransmogFlag()` | enabled |  |
-| `GetSheathed()` | sheathed |  |
-| `GetUseTransmogChoices()` | enabled |  |
-| `GetUseTransmogSkin()` | enabled |  |
-| `IsGeoReady()` | ready |  |
-| `IsSlotAllowed(slot)` | allowed |  |
-| `IsSlotVisible(slot)` | visible |  |
-| `SetAutoDress(enabled)` |  |  |
-| `SetItemTransmogInfo(itemTransmogInfo, [inventorySlot], ignoreChildItems)` | result |  |
-| `SetObeyHideInTransmogFlag(enabled)` |  |  |
-| `SetSheathed(sheathed, hideWeapons)` |  |  |
-| `SetUseTransmogChoices(enabled)` |  |  |
-| `SetUseTransmogSkin(enabled)` |  |  |
-| `TryOn(linkOrItemModifiedAppearanceID, [handSlotName], [spellEnchantID])` | result |  |
-| `Undress()` |  |  |
-| `UndressSlot(inventorySlot)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `Dress()` |  | ✅ | ✅ |  |
+| `GetAutoDress()` | enabled | ✅ | ✅ |  |
+| `GetItemTransmogInfo(inventorySlot)` | itemTransmogInfo | ✅ | ✅ |  |
+| `GetItemTransmogInfoList()` | infoList | ✅ | ✅ |  |
+| `GetObeyHideInTransmogFlag()` | enabled | ✅ | ✅ |  |
+| `GetSheathed()` | sheathed | ✅ | ✅ |  |
+| `GetUseTransmogChoices()` | enabled | ✅ | ✅ |  |
+| `GetUseTransmogSkin()` | enabled | ✅ | ✅ |  |
+| `IsGeoReady()` | ready | ✅ | ✅ |  |
+| `IsSlotAllowed(slot)` | allowed | ✅ | ✅ |  |
+| `IsSlotVisible(slot)` | visible | ✅ | ✅ |  |
+| `SetAutoDress(enabled)` |  | ✅ | ✅ |  |
+| `SetItemTransmogInfo(itemTransmogInfo, [inventorySlot], ignoreChildItems)` | result | ✅ | ✅ |  |
+| `SetObeyHideInTransmogFlag(enabled)` |  | ✅ | ✅ |  |
+| `SetSheathed(sheathed, hideWeapons)` |  | ✅ | ✅ |  |
+| `SetUseTransmogChoices(enabled)` |  | ✅ | ✅ |  |
+| `SetUseTransmogSkin(enabled)` |  | ✅ | ✅ |  |
+| `TryOn(linkOrItemModifiedAppearanceID, [handSlotName], [spellEnchantID])` | result | ✅ | ✅ |  |
+| `Undress()` |  | ✅ | ✅ |  |
+| `UndressSlot(inventorySlot)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

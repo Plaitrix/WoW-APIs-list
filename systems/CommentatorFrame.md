@@ -1,156 +1,158 @@
 # CommentatorFrame (`C_Commentator`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Commentator.AddPlayerOverrideName(playerName, overrideName)` |  |  |
-| `C_Commentator.AddTrackedDefensiveAuras(spellIDs)` |  |  |
-| `C_Commentator.AddTrackedOffensiveAuras(spellIDs)` |  |  |
-| `C_Commentator.AreTeamsSwapped()` | teamsAreSwapped |  |
-| `C_Commentator.AssignPlayerToTeam(playerName, teamName)` |  |  |
-| `C_Commentator.AssignPlayersToTeam(playerName, teamName)` |  |  |
-| `C_Commentator.AssignPlayersToTeamInCurrentInstance(teamIndex, teamName)` |  |  |
-| `C_Commentator.CanUseCommentatorCheats()` | canUseCommentatorCheats |  |
-| `C_Commentator.ClearCameraTarget()` |  |  |
-| `C_Commentator.ClearFollowTarget()` |  |  |
-| `C_Commentator.ClearLookAtTarget([lookAtIndex])` |  |  |
-| `C_Commentator.EnterInstance()` |  |  |
-| `C_Commentator.ExitInstance()` |  |  |
-| `C_Commentator.FindSpectatedUnit(unitToken)` | playerIndex, teamIndex, isPet |  |
-| `C_Commentator.FindTeamNameInCurrentInstance(teamIndex)` | teamName |  |
-| `C_Commentator.FindTeamNameInDirectory(playerNames)` | teamName |  |
-| `C_Commentator.FlushCommentatorHistory()` |  |  |
-| `C_Commentator.FollowPlayer(factionIndex, playerIndex, [forceInstantTransition])` |  |  |
-| `C_Commentator.FollowUnit(token)` |  |  |
-| `C_Commentator.ForceFollowTransition()` |  |  |
-| `C_Commentator.GetAdditionalCameraWeight()` | teamIndex, playerIndex |  |
-| `C_Commentator.GetAdditionalCameraWeightByToken(unitToken)` | weight |  |
-| `C_Commentator.GetAllPlayerOverrideNames()` | nameEntries |  |
-| `C_Commentator.GetCamera()` | xPos, yPos, zPos, yaw, pitch, roll, fov |  |
-| `C_Commentator.GetCameraCollision()` | isColliding |  |
-| `C_Commentator.GetCameraPosition()` | xPos, yPos, zPos |  |
-| `C_Commentator.GetCombatEventInfo()` |  |  |
-| `C_Commentator.GetCommentatorHistory()` | history |  |
-| `C_Commentator.GetCommentatorMatchDataState()` | state |  |
-| `C_Commentator.GetCurrentMapID()` | mapID |  |
-| `C_Commentator.GetDampeningPercent()` | percentage |  |
-| `C_Commentator.GetDistanceBeforeForcedHorizontalConvergence()` | distance |  |
-| `C_Commentator.GetDurationToForceHorizontalConvergence()` | ms |  |
-| `C_Commentator.GetExcludeDistance()` | excludeDistance |  |
-| `C_Commentator.GetHardlockWeight()` | weight |  |
-| `C_Commentator.GetHorizontalAngleThresholdToSmooth()` | angle |  |
-| `C_Commentator.GetIndirectSpellID(trackedSpellID)` | indirectSpellID |  |
-| `C_Commentator.GetInstanceInfo(mapIndex, instanceIndex)` | mapID, mapName, status, instanceIDLow, instanceIDHigh |  |
-| `C_Commentator.GetLookAtLerpAmount()` | amount |  |
-| `C_Commentator.GetMapInfo(mapIndex)` | teamSize, minLevel, maxLevel, numInstances |  |
-| `C_Commentator.GetMatchDuration()` | seconds |  |
-| `C_Commentator.GetMaxNumPlayersPerTeam()` | maxNumPlayersPerTeam |  |
-| `C_Commentator.GetMaxNumTeams()` | maxNumTeams |  |
-| `C_Commentator.GetMode()` | commentatorMode |  |
-| `C_Commentator.GetMsToHoldForHorizontalMovement()` | ms |  |
-| `C_Commentator.GetMsToHoldForVerticalMovement()` | ms |  |
-| `C_Commentator.GetMsToSmoothHorizontalChange()` | ms |  |
-| `C_Commentator.GetMsToSmoothVerticalChange()` | ms |  |
-| `C_Commentator.GetNumMaps()` | numMaps |  |
-| `C_Commentator.GetNumPlayers(factionIndex)` | numPlayers |  |
-| `C_Commentator.GetOrCreateSeries(teamName1, teamName2)` | data |  |
-| `C_Commentator.GetPlayerAuraInfo(teamIndex, playerIndex, spellID)` | startTime, duration, enable |  |
-| `C_Commentator.GetPlayerAuraInfoByUnit(token, spellID)` | startTime, duration, enable |  |
-| `C_Commentator.GetPlayerCooldownInfo(teamIndex, playerIndex, spellID)` | startTime, duration, enable |  |
-| `C_Commentator.GetPlayerCooldownInfoByUnit(unitToken, spellID)` | startTime, duration, enable |  |
-| `C_Commentator.GetPlayerCrowdControlInfo(teamIndex, playerIndex)` | spellID, expiration, duration |  |
-| `C_Commentator.GetPlayerCrowdControlInfoByUnit(token)` | spellID, expiration, duration |  |
-| `C_Commentator.GetPlayerData(teamIndex, playerIndex)` | info |  |
-| `C_Commentator.GetPlayerFlagInfo(teamIndex, playerIndex)` | hasFlag |  |
-| `C_Commentator.GetPlayerFlagInfoByUnit(unitToken)` | hasFlag |  |
-| `C_Commentator.GetPlayerItemCooldownInfo(teamIndex, playerIndex, itemID)` | startTime, duration, enable |  |
-| `C_Commentator.GetPlayerItemCooldownInfoByUnit(unitToken, itemID)` | startTime, duration, enable |  |
-| `C_Commentator.GetPlayerOverrideName(originalName)` | overrideName |  |
-| `C_Commentator.GetPlayerSpellCharges(teamIndex, playerIndex, spellID)` | charges, maxCharges, startTime, duration |  |
-| `C_Commentator.GetPlayerSpellChargesByUnit(unitToken, spellID)` | charges, maxCharges, startTime, duration |  |
-| `C_Commentator.GetPositionLerpAmount()` | amount |  |
-| `C_Commentator.GetSmoothFollowTransitioning()` | enabled |  |
-| `C_Commentator.GetSoftlockWeight()` | weight |  |
-| `C_Commentator.GetSpeedFactor()` | factor |  |
-| `C_Commentator.GetStartLocation(mapID)` | pos |  |
-| `C_Commentator.GetTeamColor(teamIndex)` | color |  |
-| `C_Commentator.GetTeamColorByUnit(unitToken)` | color |  |
-| `C_Commentator.GetTimeLeftInMatch()` | timeLeft |  |
-| `C_Commentator.GetTrackedSpellID(indirectSpellID)` | trackedSpellID |  |
-| `C_Commentator.GetTrackedSpells(teamIndex, playerIndex, category)` | spells, result |  |
-| `C_Commentator.GetTrackedSpellsByUnit(unitToken, category)` | spells, result |  |
-| `C_Commentator.GetUnitData(unitToken)` | data |  |
-| `C_Commentator.GetWargameInfo(listID)` | name, minPlayers, maxPlayers, isArena |  |
-| `C_Commentator.HasTrackedAuras(token)` | hasOffensiveAura, hasDefensiveAura |  |
-| `C_Commentator.IsSmartCameraLocked()` | isSmartCameraLocked |  |
-| `C_Commentator.IsSpectating()` | isSpectating |  |
-| `C_Commentator.IsTrackedDefensiveAura(spellID)` | isDefensiveTrigger |  |
-| `C_Commentator.IsTrackedOffensiveAura(spellID)` | isOffensiveTrigger |  |
-| `C_Commentator.IsTrackedSpell(teamIndex, playerIndex, spellID, category)` | isTracked |  |
-| `C_Commentator.IsTrackedSpellByUnit(unitToken, spellID, category)` | isTracked |  |
-| `C_Commentator.IsUsingSmartCamera()` | isUsingSmartCamera |  |
-| `C_Commentator.LookAtPlayer(factionIndex, playerIndex, [lookAtIndex])` |  |  |
-| `C_Commentator.RemoveAllOverrideNames()` |  |  |
-| `C_Commentator.RemovePlayerOverrideName(originalPlayerName)` |  |  |
-| `C_Commentator.RequestPlayerCooldownInfo(teamIndex, playerIndex)` |  |  |
-| `C_Commentator.ResetFoVTarget()` |  |  |
-| `C_Commentator.ResetSeriesScores(teamName1, teamName2)` |  |  |
-| `C_Commentator.ResetSettings()` |  |  |
-| `C_Commentator.ResetTrackedAuras()` |  |  |
-| `C_Commentator.SendAddonMessage(prefix, message, [chatType], [target])` | result |  |
-| `C_Commentator.SendAddonMessageLogged(prefix, message, [chatType], [target])` | result |  |
-| `C_Commentator.SetAdditionalCameraWeight(teamIndex, playerIndex, weight)` |  |  |
-| `C_Commentator.SetAdditionalCameraWeightByToken(unitToken, weight)` |  |  |
-| `C_Commentator.SetBlocklistedAuras(spellIDs)` |  |  |
-| `C_Commentator.SetBlocklistedCooldowns(specID, spellIDs)` |  |  |
-| `C_Commentator.SetBlocklistedItemCooldowns(itemIDs)` |  |  |
-| `C_Commentator.SetCamera(xPos, yPos, zPos, yaw, pitch, roll, fov)` |  |  |
-| `C_Commentator.SetCameraCollision(collide)` |  |  |
-| `C_Commentator.SetCameraPosition(xPos, yPos, zPos, snapToLocation)` |  |  |
-| `C_Commentator.SetCheatsEnabled(enableCheats)` |  |  |
-| `C_Commentator.SetCommentatorHistory(history)` |  |  |
-| `C_Commentator.SetDistanceBeforeForcedHorizontalConvergence(distance)` |  |  |
-| `C_Commentator.SetDurationToForceHorizontalConvergence(ms)` |  |  |
-| `C_Commentator.SetExcludeDistance(excludeDistance)` |  |  |
-| `C_Commentator.SetFollowCameraSpeeds(elasticSpeed, minSpeed)` |  |  |
-| `C_Commentator.SetHardlockWeight(weight)` |  |  |
-| `C_Commentator.SetHorizontalAngleThresholdToSmooth(angle)` |  |  |
-| `C_Commentator.SetLookAtLerpAmount(amount)` |  |  |
-| `C_Commentator.SetMapAndInstanceIndex(mapIndex, instanceIndex)` |  |  |
-| `C_Commentator.SetMouseDisabled(disabled)` |  |  |
-| `C_Commentator.SetMoveSpeed(newSpeed)` |  |  |
-| `C_Commentator.SetMsToHoldForHorizontalMovement(ms)` |  |  |
-| `C_Commentator.SetMsToHoldForVerticalMovement(ms)` |  |  |
-| `C_Commentator.SetMsToSmoothHorizontalChange(ms)` |  |  |
-| `C_Commentator.SetMsToSmoothVerticalChange(ms)` |  |  |
-| `C_Commentator.SetPositionLerpAmount(amount)` |  |  |
-| `C_Commentator.SetRequestedDebuffCooldowns(specID, spellIDs)` |  |  |
-| `C_Commentator.SetRequestedDefensiveCooldowns(specID, spellIDs)` |  |  |
-| `C_Commentator.SetRequestedItemCooldowns(itemIDs)` |  |  |
-| `C_Commentator.SetRequestedOffensiveCooldowns(specID, spellIDs)` |  |  |
-| `C_Commentator.SetSeriesScore(teamName1, teamName2, scoringTeamName, score)` |  |  |
-| `C_Commentator.SetSeriesScores(teamName1, teamName2, score1, score2)` |  |  |
-| `C_Commentator.SetSmartCameraLocked(locked)` |  |  |
-| `C_Commentator.SetSmoothFollowTransitioning(enabled)` |  |  |
-| `C_Commentator.SetSoftlockWeight(weight)` |  |  |
-| `C_Commentator.SetSpeedFactor(factor)` |  |  |
-| `C_Commentator.SetTargetHeightOffset(offset)` |  |  |
-| `C_Commentator.SetUseSmartCamera(useSmartCamera)` |  |  |
-| `C_Commentator.SnapCameraLookAtPoint()` |  |  |
-| `C_Commentator.SpellUsesItemCharges(spellID)` | spellUsesItemCharges |  |
-| `C_Commentator.StartWargame(listID, teamSize, tournamentRules, teamOneCaptain, teamTwoCaptain)` |  |  |
-| `C_Commentator.SwapTeamSides()` |  |  |
-| `C_Commentator.ToggleCheats()` |  |  |
-| `C_Commentator.UpdateMapInfo([targetPlayer])` |  |  |
-| `C_Commentator.UpdatePlayerInfo()` |  |  |
-| `C_Commentator.ZoomIn()` |  |  |
-| `C_Commentator.ZoomIn_Position([zoomAmount])` |  |  |
-| `C_Commentator.ZoomOut()` |  |  |
-| `C_Commentator.ZoomOut_Position([zoomAmount])` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Commentator.AddPlayerOverrideName(playerName, overrideName)` |  | ✅ | ✅ |  |
+| `C_Commentator.AddTrackedDefensiveAuras(spellIDs)` |  | ✅ | ✅ |  |
+| `C_Commentator.AddTrackedOffensiveAuras(spellIDs)` |  | ✅ | ✅ |  |
+| `C_Commentator.AreTeamsSwapped()` | teamsAreSwapped | ✅ | ✅ |  |
+| `C_Commentator.AssignPlayerToTeam(playerName, teamName)` |  | ✅ | ✅ |  |
+| `C_Commentator.AssignPlayersToTeam(playerName, teamName)` |  | ✅ | ✅ |  |
+| `C_Commentator.AssignPlayersToTeamInCurrentInstance(teamIndex, teamName)` |  | ✅ | ✅ |  |
+| `C_Commentator.CanUseCommentatorCheats()` | canUseCommentatorCheats | ✅ | ✅ |  |
+| `C_Commentator.ClearCameraTarget()` |  | ✅ | ✅ |  |
+| `C_Commentator.ClearFollowTarget()` |  | ✅ | ✅ |  |
+| `C_Commentator.ClearLookAtTarget([lookAtIndex])` |  | ✅ | ✅ |  |
+| `C_Commentator.EnterInstance()` |  | ✅ | ✅ |  |
+| `C_Commentator.ExitInstance()` |  | ✅ | ✅ |  |
+| `C_Commentator.FindSpectatedUnit(unitToken)` | playerIndex, teamIndex, isPet | ✅ | ✅ |  |
+| `C_Commentator.FindTeamNameInCurrentInstance(teamIndex)` | teamName | ✅ | ✅ |  |
+| `C_Commentator.FindTeamNameInDirectory(playerNames)` | teamName | ✅ | ✅ |  |
+| `C_Commentator.FlushCommentatorHistory()` |  | ✅ | ✅ |  |
+| `C_Commentator.FollowPlayer(factionIndex, playerIndex, [forceInstantTransition])` |  | ✅ | ✅ |  |
+| `C_Commentator.FollowUnit(token)` |  | ✅ | ✅ |  |
+| `C_Commentator.ForceFollowTransition()` |  | ✅ | ✅ |  |
+| `C_Commentator.GetAdditionalCameraWeight()` | teamIndex, playerIndex | ✅ | ✅ |  |
+| `C_Commentator.GetAdditionalCameraWeightByToken(unitToken)` | weight | ✅ | ✅ |  |
+| `C_Commentator.GetAllPlayerOverrideNames()` | nameEntries | ✅ | ✅ |  |
+| `C_Commentator.GetCamera()` | xPos, yPos, zPos, yaw, pitch, roll, fov | ✅ | ✅ |  |
+| `C_Commentator.GetCameraCollision()` | isColliding | ✅ | ✅ |  |
+| `C_Commentator.GetCameraPosition()` | xPos, yPos, zPos | ✅ | ✅ |  |
+| `C_Commentator.GetCombatEventInfo()` |  | ✅ | ✅ |  |
+| `C_Commentator.GetCommentatorHistory()` | history | ✅ | ✅ |  |
+| `C_Commentator.GetCommentatorMatchDataState()` | state | ✅ | ✅ |  |
+| `C_Commentator.GetCurrentMapID()` | mapID | ✅ | ✅ |  |
+| `C_Commentator.GetDampeningPercent()` | percentage | ✅ | ✅ |  |
+| `C_Commentator.GetDistanceBeforeForcedHorizontalConvergence()` | distance | ✅ | ✅ |  |
+| `C_Commentator.GetDurationToForceHorizontalConvergence()` | ms | ✅ | ✅ |  |
+| `C_Commentator.GetExcludeDistance()` | excludeDistance | ✅ | ✅ |  |
+| `C_Commentator.GetHardlockWeight()` | weight | ✅ | ✅ |  |
+| `C_Commentator.GetHorizontalAngleThresholdToSmooth()` | angle | ✅ | ✅ |  |
+| `C_Commentator.GetIndirectSpellID(trackedSpellID)` | indirectSpellID | ✅ | ✅ |  |
+| `C_Commentator.GetInstanceInfo(mapIndex, instanceIndex)` | mapID, mapName, status, instanceIDLow, instanceIDHigh | ✅ | ✅ |  |
+| `C_Commentator.GetLookAtLerpAmount()` | amount | ✅ | ✅ |  |
+| `C_Commentator.GetMapInfo(mapIndex)` | teamSize, minLevel, maxLevel, numInstances | ✅ | ✅ |  |
+| `C_Commentator.GetMatchDuration()` | seconds | ✅ | ✅ |  |
+| `C_Commentator.GetMaxNumPlayersPerTeam()` | maxNumPlayersPerTeam | ✅ | ✅ |  |
+| `C_Commentator.GetMaxNumTeams()` | maxNumTeams | ✅ | ✅ |  |
+| `C_Commentator.GetMode()` | commentatorMode | ✅ | ✅ |  |
+| `C_Commentator.GetMsToHoldForHorizontalMovement()` | ms | ✅ | ✅ |  |
+| `C_Commentator.GetMsToHoldForVerticalMovement()` | ms | ✅ | ✅ |  |
+| `C_Commentator.GetMsToSmoothHorizontalChange()` | ms | ✅ | ✅ |  |
+| `C_Commentator.GetMsToSmoothVerticalChange()` | ms | ✅ | ✅ |  |
+| `C_Commentator.GetNumMaps()` | numMaps | ✅ | ✅ |  |
+| `C_Commentator.GetNumPlayers(factionIndex)` | numPlayers | ✅ | ✅ |  |
+| `C_Commentator.GetOrCreateSeries(teamName1, teamName2)` | data | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerAuraInfo(teamIndex, playerIndex, spellID)` | startTime, duration, enable | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerAuraInfoByUnit(token, spellID)` | startTime, duration, enable | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerCooldownInfo(teamIndex, playerIndex, spellID)` | startTime, duration, enable | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerCooldownInfoByUnit(unitToken, spellID)` | startTime, duration, enable | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerCrowdControlInfo(teamIndex, playerIndex)` | spellID, expiration, duration | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerCrowdControlInfoByUnit(token)` | spellID, expiration, duration | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerData(teamIndex, playerIndex)` | info | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerFlagInfo(teamIndex, playerIndex)` | hasFlag | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerFlagInfoByUnit(unitToken)` | hasFlag | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerItemCooldownInfo(teamIndex, playerIndex, itemID)` | startTime, duration, enable | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerItemCooldownInfoByUnit(unitToken, itemID)` | startTime, duration, enable | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerOverrideName(originalName)` | overrideName | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerSpellCharges(teamIndex, playerIndex, spellID)` | charges, maxCharges, startTime, duration | ✅ | ✅ |  |
+| `C_Commentator.GetPlayerSpellChargesByUnit(unitToken, spellID)` | charges, maxCharges, startTime, duration | ✅ | ✅ |  |
+| `C_Commentator.GetPositionLerpAmount()` | amount | ✅ | ✅ |  |
+| `C_Commentator.GetSmoothFollowTransitioning()` | enabled | ✅ | ✅ |  |
+| `C_Commentator.GetSoftlockWeight()` | weight | ✅ | ✅ |  |
+| `C_Commentator.GetSpeedFactor()` | factor | ✅ | ✅ |  |
+| `C_Commentator.GetStartLocation(mapID)` | pos | ✅ | ✅ |  |
+| `C_Commentator.GetTeamColor(teamIndex)` | color | ✅ | ✅ |  |
+| `C_Commentator.GetTeamColorByUnit(unitToken)` | color | ✅ | ✅ |  |
+| `C_Commentator.GetTimeLeftInMatch()` | timeLeft | ✅ | ✅ |  |
+| `C_Commentator.GetTrackedSpellID(indirectSpellID)` | trackedSpellID | ✅ | ✅ |  |
+| `C_Commentator.GetTrackedSpells(teamIndex, playerIndex, category)` | spells, result | ✅ | ✅ |  |
+| `C_Commentator.GetTrackedSpellsByUnit(unitToken, category)` | spells, result | ✅ | ✅ |  |
+| `C_Commentator.GetUnitData(unitToken)` | data | ✅ | ✅ |  |
+| `C_Commentator.GetWargameInfo(listID)` | name, minPlayers, maxPlayers, isArena | ✅ | ✅ |  |
+| `C_Commentator.HasTrackedAuras(token)` | hasOffensiveAura, hasDefensiveAura | ✅ | ✅ |  |
+| `C_Commentator.IsSmartCameraLocked()` | isSmartCameraLocked | ✅ | ✅ |  |
+| `C_Commentator.IsSpectating()` | isSpectating | ✅ | ✅ |  |
+| `C_Commentator.IsTrackedDefensiveAura(spellID)` | isDefensiveTrigger | ✅ | ✅ |  |
+| `C_Commentator.IsTrackedOffensiveAura(spellID)` | isOffensiveTrigger | ✅ | ✅ |  |
+| `C_Commentator.IsTrackedSpell(teamIndex, playerIndex, spellID, category)` | isTracked | ✅ | ✅ |  |
+| `C_Commentator.IsTrackedSpellByUnit(unitToken, spellID, category)` | isTracked | ✅ | ✅ |  |
+| `C_Commentator.IsUsingSmartCamera()` | isUsingSmartCamera | ✅ | ✅ |  |
+| `C_Commentator.LookAtPlayer(factionIndex, playerIndex, [lookAtIndex])` |  | ✅ | ✅ |  |
+| `C_Commentator.RemoveAllOverrideNames()` |  | ✅ | ✅ |  |
+| `C_Commentator.RemovePlayerOverrideName(originalPlayerName)` |  | ✅ | ✅ |  |
+| `C_Commentator.RequestPlayerCooldownInfo(teamIndex, playerIndex)` |  | ✅ | ✅ |  |
+| `C_Commentator.ResetFoVTarget()` |  | ✅ | ✅ |  |
+| `C_Commentator.ResetSeriesScores(teamName1, teamName2)` |  | ✅ | ✅ |  |
+| `C_Commentator.ResetSettings()` |  | ✅ | ✅ |  |
+| `C_Commentator.ResetTrackedAuras()` |  | ✅ | ✅ |  |
+| `C_Commentator.SendAddonMessage(prefix, message, [chatType], [target])` | result | ✅ | ✅ |  |
+| `C_Commentator.SendAddonMessageLogged(prefix, message, [chatType], [target])` | result | ✅ | ✅ |  |
+| `C_Commentator.SetAdditionalCameraWeight(teamIndex, playerIndex, weight)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetAdditionalCameraWeightByToken(unitToken, weight)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetBlocklistedAuras(spellIDs)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetBlocklistedCooldowns(specID, spellIDs)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetBlocklistedItemCooldowns(itemIDs)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetCamera(xPos, yPos, zPos, yaw, pitch, roll, fov)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetCameraCollision(collide)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetCameraPosition(xPos, yPos, zPos, snapToLocation)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetCheatsEnabled(enableCheats)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetCommentatorHistory(history)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetDistanceBeforeForcedHorizontalConvergence(distance)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetDurationToForceHorizontalConvergence(ms)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetExcludeDistance(excludeDistance)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetFollowCameraSpeeds(elasticSpeed, minSpeed)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetHardlockWeight(weight)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetHorizontalAngleThresholdToSmooth(angle)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetLookAtLerpAmount(amount)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetMapAndInstanceIndex(mapIndex, instanceIndex)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetMouseDisabled(disabled)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetMoveSpeed(newSpeed)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetMsToHoldForHorizontalMovement(ms)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetMsToHoldForVerticalMovement(ms)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetMsToSmoothHorizontalChange(ms)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetMsToSmoothVerticalChange(ms)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetPositionLerpAmount(amount)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetRequestedDebuffCooldowns(specID, spellIDs)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetRequestedDefensiveCooldowns(specID, spellIDs)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetRequestedItemCooldowns(itemIDs)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetRequestedOffensiveCooldowns(specID, spellIDs)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetSeriesScore(teamName1, teamName2, scoringTeamName, score)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetSeriesScores(teamName1, teamName2, score1, score2)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetSmartCameraLocked(locked)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetSmoothFollowTransitioning(enabled)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetSoftlockWeight(weight)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetSpeedFactor(factor)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetTargetHeightOffset(offset)` |  | ✅ | ✅ |  |
+| `C_Commentator.SetUseSmartCamera(useSmartCamera)` |  | ✅ | ✅ |  |
+| `C_Commentator.SnapCameraLookAtPoint()` |  | ✅ | ✅ |  |
+| `C_Commentator.SpellUsesItemCharges(spellID)` | spellUsesItemCharges | ✅ | ✅ |  |
+| `C_Commentator.StartWargame(listID, teamSize, tournamentRules, teamOneCaptain, teamTwoCaptain)` |  | ✅ | ✅ |  |
+| `C_Commentator.SwapTeamSides()` |  | ✅ | ✅ |  |
+| `C_Commentator.ToggleCheats()` |  | ✅ | ✅ |  |
+| `C_Commentator.UpdateMapInfo([targetPlayer])` |  | ✅ | ✅ |  |
+| `C_Commentator.UpdatePlayerInfo()` |  | ✅ | ✅ |  |
+| `C_Commentator.ZoomIn()` |  | ✅ | ✅ |  |
+| `C_Commentator.ZoomIn_Position([zoomAmount])` |  | ✅ | ✅ |  |
+| `C_Commentator.ZoomOut()` |  | ✅ | ✅ |  |
+| `C_Commentator.ZoomOut_Position([zoomAmount])` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -971,18 +973,18 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `COMMENTATOR_COMBAT_EVENT` |  |  |
-| `COMMENTATOR_ENTER_WORLD` |  |  |
-| `COMMENTATOR_HISTORY_FLUSHED` |  |  |
-| `COMMENTATOR_IMMEDIATE_FOV_UPDATE` | fov |  |
-| `COMMENTATOR_MAP_UPDATE` |  |  |
-| `COMMENTATOR_PLAYER_NAME_OVERRIDE_UPDATE` | nameToOverride, overrideName |  |
-| `COMMENTATOR_PLAYER_UPDATE` |  | unique |
-| `COMMENTATOR_RESET_SETTINGS` |  |  |
-| `COMMENTATOR_TEAMS_SWAPPED` | swapped |  |
-| `COMMENTATOR_TEAM_NAME_UPDATE` | teamName |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `COMMENTATOR_COMBAT_EVENT` |  | ✅ | ✅ |  |
+| `COMMENTATOR_ENTER_WORLD` |  | ✅ | ✅ |  |
+| `COMMENTATOR_HISTORY_FLUSHED` |  | ✅ | ✅ |  |
+| `COMMENTATOR_IMMEDIATE_FOV_UPDATE` | fov | ✅ | ✅ |  |
+| `COMMENTATOR_MAP_UPDATE` |  | ✅ | ✅ |  |
+| `COMMENTATOR_PLAYER_NAME_OVERRIDE_UPDATE` | nameToOverride, overrideName | ✅ | ✅ |  |
+| `COMMENTATOR_PLAYER_UPDATE` |  | ✅ | ✅ | unique |
+| `COMMENTATOR_RESET_SETTINGS` |  | ✅ | ✅ |  |
+| `COMMENTATOR_TEAMS_SWAPPED` | swapped | ✅ | ✅ |  |
+| `COMMENTATOR_TEAM_NAME_UPDATE` | teamName | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

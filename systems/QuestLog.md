@@ -1,105 +1,107 @@
 # QuestLog (`C_QuestLog`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_QuestLog.AbandonQuest()` |  |  |
-| `C_QuestLog.AddQuestWatch(questID)` | wasWatched |  |
-| `C_QuestLog.AddWorldQuestWatch(questID, [watchType])` | wasWatched |  |
-| `C_QuestLog.CanAbandonQuest(questID)` | canAbandon |  |
-| `C_QuestLog.DoesQuestAwardReputationWithFaction(questID, targetFactionID)` | awardsReputation |  |
-| `C_QuestLog.GetAbandonQuest()` | questID |  |
-| `C_QuestLog.GetAbandonQuestItems()` | itemIDs |  |
-| `C_QuestLog.GetActivePreyQuest()` | questID |  |
-| `C_QuestLog.GetActiveThreatMaps()` | uiMapIDs |  |
-| `C_QuestLog.GetAllCompletedQuestIDs()` | quests |  |
-| `C_QuestLog.GetBountiesForMapID(uiMapID)` | bounties |  |
-| `C_QuestLog.GetBountySetInfoForMapID(uiMapID)` | displayLocation, lockQuestID, bountySetID, isActivitySet |  |
-| `C_QuestLog.GetDistanceSqToQuest(questID)` | distanceSq, onContinent |  |
-| `C_QuestLog.GetHeaderIndexForQuest(questID)` | index |  |
-| `C_QuestLog.GetInfo(questLogIndex)` | info |  |
-| `C_QuestLog.GetLogIndexForQuestID(questID)` | questLogIndex |  |
-| `C_QuestLog.GetMapForQuestPOIs()` | uiMapID |  |
-| `C_QuestLog.GetMaxNumQuests()` | maxNumQuests |  |
-| `C_QuestLog.GetMaxNumQuestsCanAccept()` | maxNumQuestsCanAccept |  |
-| `C_QuestLog.GetNextWaypoint(questID)` | mapID, x, y |  |
-| `C_QuestLog.GetNextWaypointForMap(questID, uiMapID)` | x, y |  |
-| `C_QuestLog.GetNextWaypointText(questID)` | waypointText |  |
-| `C_QuestLog.GetNumQuestLogEntries()` | numShownEntries, numQuests |  |
-| `C_QuestLog.GetNumQuestObjectives(questID)` | leaderboardCount |  |
-| `C_QuestLog.GetNumQuestWatches()` | numQuestWatches |  |
-| `C_QuestLog.GetNumWorldQuestWatches()` | numQuestWatches |  |
-| `C_QuestLog.GetQuestAdditionalHighlights(questID)` | uiMapID, worldQuests, worldQuestsElite, dungeons, treasures |  |
-| `C_QuestLog.GetQuestDetailsTheme(questID)` | theme |  |
-| `C_QuestLog.GetQuestDifficultyLevel(questID)` | level |  |
-| `C_QuestLog.GetQuestIDForLogIndex(questLogIndex)` | questID |  |
-| `C_QuestLog.GetQuestIDForQuestWatchIndex(questWatchIndex)` | questID |  |
-| `C_QuestLog.GetQuestIDForWorldQuestWatchIndex(questWatchIndex)` | questID |  |
-| `C_QuestLog.GetQuestLogMajorFactionReputationRewards(questID)` | reputationRewards |  |
-| `C_QuestLog.GetQuestLogPortraitGiver([questLogIndex])` | portraitGiver, portraitGiverText, portraitGiverName, portraitGiverMount, portraitGiverModelSceneID |  |
-| `C_QuestLog.GetQuestObjectives(questID)` | objectives |  |
-| `C_QuestLog.GetQuestRewardCurrencies(questID)` | questRewardCurrencies |  |
-| `C_QuestLog.GetQuestRewardCurrencyInfo(questID, currencyIndex, isChoice)` | questRewardCurrencyInfo |  |
-| `C_QuestLog.GetQuestTagInfo(questID)` | info |  |
-| `C_QuestLog.GetQuestTimers()` | questTimers |  |
-| `C_QuestLog.GetQuestType(questID)` | questType |  |
-| `C_QuestLog.GetQuestWatchType(questID)` | watchType |  |
-| `C_QuestLog.GetQuestsOnMap(uiMapID)` | quests |  |
-| `C_QuestLog.GetRequiredMoney([questID])` | requiredMoney |  |
-| `C_QuestLog.GetSelectedQuest()` | questID |  |
-| `C_QuestLog.GetSuggestedGroupSize(questID)` | suggestedGroupSize |  |
-| `C_QuestLog.GetTimeAllowed(questID)` | totalTime, elapsedTime |  |
-| `C_QuestLog.GetTitleForLogIndex(questLogIndex)` | title |  |
-| `C_QuestLog.GetTitleForQuestID(questID)` | title |  |
-| `C_QuestLog.GetTrivialRange()` | range |  |
-| `C_QuestLog.GetZoneStoryInfo(uiMapID)` | achievementID, storyMapID |  |
-| `C_QuestLog.HasActiveThreats()` | hasActiveThreats |  |
-| `C_QuestLog.IsAccountQuest(questID)` | isAccountQuest |  |
-| `C_QuestLog.IsComplete(questID)` | isComplete |  |
-| `C_QuestLog.IsEliteQuest(questID)` | isEliteQuest |  |
-| `C_QuestLog.IsFailed(questID)` | isFailed |  |
-| `C_QuestLog.IsImportantQuest(questID)` | isImportant |  |
-| `C_QuestLog.IsMetaQuest(questID)` | isMeta |  |
-| `C_QuestLog.IsOnMap(questID)` | onMap, hasLocalPOI |  |
-| `C_QuestLog.IsOnQuest(questID)` | isOnQuest |  |
-| `C_QuestLog.IsPushableQuest(questID)` | isPushable |  |
-| `C_QuestLog.IsQuestBounty(questID)` | isBounty |  |
-| `C_QuestLog.IsQuestCalling(questID)` | isCalling |  |
-| `C_QuestLog.IsQuestCriteriaForBounty(questID, bountyQuestID)` | isCriteriaForBounty |  |
-| `C_QuestLog.IsQuestDisabledForSession(questID)` | isDisabled |  |
-| `C_QuestLog.IsQuestFlaggedCompleted(questID)` | isCompleted |  |
-| `C_QuestLog.IsQuestFlaggedCompletedOnAccount(questID)` | isCompletedOnAccount |  |
-| `C_QuestLog.IsQuestFromContentPush(questID)` | isFromContentPush |  |
-| `C_QuestLog.IsQuestInvasion(questID)` | isInvasion |  |
-| `C_QuestLog.IsQuestReplayable(questID)` | isReplayable |  |
-| `C_QuestLog.IsQuestReplayedRecently(questID)` | recentlyReplayed |  |
-| `C_QuestLog.IsQuestTask(questID)` | isTask |  |
-| `C_QuestLog.IsQuestTrivial(questID)` | isTrivial |  |
-| `C_QuestLog.IsRepeatableQuest(questID)` | isRepeatable |  |
-| `C_QuestLog.IsThreatQuest(questID)` | isThreat |  |
-| `C_QuestLog.IsUnitOnQuest(unit, questID)` | isOnQuest |  |
-| `C_QuestLog.IsWorldQuest(questID)` | isWorldQuest |  |
-| `C_QuestLog.QuestCanHaveWarModeBonus(questID)` | hasBonus |  |
-| `C_QuestLog.QuestContainsFirstTimeRepBonusForPlayer(questID)` | questContainsFirstTimeRepBonusForPlayer |  |
-| `C_QuestLog.QuestHasQuestSessionBonus(questID)` | hasBonus |  |
-| `C_QuestLog.QuestHasWarModeBonus(questID)` | hasBonus |  |
-| `C_QuestLog.QuestIgnoresAccountCompletedFiltering(questID)` | questIgnoresAccountCompletedFiltering |  |
-| `C_QuestLog.ReadyForTurnIn(questID)` | readyForTurnIn |  |
-| `C_QuestLog.RemoveQuestWatch(questID)` | wasRemoved |  |
-| `C_QuestLog.RemoveWorldQuestWatch(questID)` | wasRemoved |  |
-| `C_QuestLog.RequestLoadQuestByID(questID)` |  |  |
-| `C_QuestLog.SetAbandonQuest()` |  |  |
-| `C_QuestLog.SetMapForQuestPOIs(uiMapID)` |  |  |
-| `C_QuestLog.SetSelectedQuest(questID)` |  |  |
-| `C_QuestLog.ShouldDisplayTimeRemaining(questID)` | displayTimeRemaining |  |
-| `C_QuestLog.ShouldShowQuestRewards(questID)` | shouldShow |  |
-| `C_QuestLog.SortQuestWatches()` |  |  |
-| `C_QuestLog.UnitIsRelatedToActiveQuest(unit)` | isRelatedToActiveQuest |  |
-| `C_QuestLog.UpdateCampaignHeaders()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_QuestLog.AbandonQuest()` |  | ✅ | ✅ |  |
+| `C_QuestLog.AddQuestWatch(questID)` | wasWatched | ✅ | ✅ |  |
+| `C_QuestLog.AddWorldQuestWatch(questID, [watchType])` | wasWatched | ✅ | ✅ |  |
+| `C_QuestLog.CanAbandonQuest(questID)` | canAbandon | ✅ | ✅ |  |
+| `C_QuestLog.DoesQuestAwardReputationWithFaction(questID, targetFactionID)` | awardsReputation | ✅ | ✅ |  |
+| `C_QuestLog.GetAbandonQuest()` | questID | ✅ | ✅ |  |
+| `C_QuestLog.GetAbandonQuestItems()` | itemIDs | ✅ | ✅ |  |
+| `C_QuestLog.GetActivePreyQuest()` | questID | ✅ | ✅ |  |
+| `C_QuestLog.GetActiveThreatMaps()` | uiMapIDs | ✅ | ✅ |  |
+| `C_QuestLog.GetAllCompletedQuestIDs()` | quests | ✅ | ✅ |  |
+| `C_QuestLog.GetBountiesForMapID(uiMapID)` | bounties | ✅ | ✅ |  |
+| `C_QuestLog.GetBountySetInfoForMapID(uiMapID)` | displayLocation, lockQuestID, bountySetID, isActivitySet | ✅ | ✅ |  |
+| `C_QuestLog.GetDistanceSqToQuest(questID)` | distanceSq, onContinent | ✅ | ✅ |  |
+| `C_QuestLog.GetHeaderIndexForQuest(questID)` | index | ✅ | ✅ |  |
+| `C_QuestLog.GetInfo(questLogIndex)` | info | ✅ | ✅ |  |
+| `C_QuestLog.GetLogIndexForQuestID(questID)` | questLogIndex | ✅ | ✅ |  |
+| `C_QuestLog.GetMapForQuestPOIs()` | uiMapID | ✅ | ✅ |  |
+| `C_QuestLog.GetMaxNumQuests()` | maxNumQuests | ✅ | ✅ |  |
+| `C_QuestLog.GetMaxNumQuestsCanAccept()` | maxNumQuestsCanAccept | ✅ | ✅ |  |
+| `C_QuestLog.GetNextWaypoint(questID)` | mapID, x, y | ✅ | ✅ |  |
+| `C_QuestLog.GetNextWaypointForMap(questID, uiMapID)` | x, y | ✅ | ✅ |  |
+| `C_QuestLog.GetNextWaypointText(questID)` | waypointText | ✅ | ✅ |  |
+| `C_QuestLog.GetNumQuestLogEntries()` | numShownEntries, numQuests | ✅ | ✅ |  |
+| `C_QuestLog.GetNumQuestObjectives(questID)` | leaderboardCount | ✅ | ✅ |  |
+| `C_QuestLog.GetNumQuestWatches()` | numQuestWatches | ✅ | ✅ |  |
+| `C_QuestLog.GetNumWorldQuestWatches()` | numQuestWatches | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestAdditionalHighlights(questID)` | uiMapID, worldQuests, worldQuestsElite, dungeons, treasures | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestDetailsTheme(questID)` | theme | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestDifficultyLevel(questID)` | level | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestIDForLogIndex(questLogIndex)` | questID | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestIDForQuestWatchIndex(questWatchIndex)` | questID | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestIDForWorldQuestWatchIndex(questWatchIndex)` | questID | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestLogMajorFactionReputationRewards(questID)` | reputationRewards | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestLogPortraitGiver([questLogIndex])` | portraitGiver, portraitGiverText, portraitGiverName, portraitGiverMount, portraitGiverModelSceneID | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestObjectives(questID)` | objectives | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestRewardCurrencies(questID)` | questRewardCurrencies | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestRewardCurrencyInfo(questID, currencyIndex, isChoice)` | questRewardCurrencyInfo | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestTagInfo(questID)` | info | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestTimers()` | questTimers | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestType(questID)` | questType | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestWatchType(questID)` | watchType | ✅ | ✅ |  |
+| `C_QuestLog.GetQuestsOnMap(uiMapID)` | quests | ✅ | ✅ |  |
+| `C_QuestLog.GetRequiredMoney([questID])` | requiredMoney | ✅ | ✅ |  |
+| `C_QuestLog.GetSelectedQuest()` | questID | ✅ | ✅ |  |
+| `C_QuestLog.GetSuggestedGroupSize(questID)` | suggestedGroupSize | ✅ | ✅ |  |
+| `C_QuestLog.GetTimeAllowed(questID)` | totalTime, elapsedTime | ✅ | ✅ |  |
+| `C_QuestLog.GetTitleForLogIndex(questLogIndex)` | title | ✅ | ✅ |  |
+| `C_QuestLog.GetTitleForQuestID(questID)` | title | ✅ | ✅ |  |
+| `C_QuestLog.GetTrivialRange()` | range | ✅ | ✅ |  |
+| `C_QuestLog.GetZoneStoryInfo(uiMapID)` | achievementID, storyMapID | ✅ | ✅ |  |
+| `C_QuestLog.HasActiveThreats()` | hasActiveThreats | ✅ | ✅ |  |
+| `C_QuestLog.IsAccountQuest(questID)` | isAccountQuest | ✅ | ✅ |  |
+| `C_QuestLog.IsComplete(questID)` | isComplete | ✅ | ✅ |  |
+| `C_QuestLog.IsEliteQuest(questID)` | isEliteQuest | ✅ | ✅ |  |
+| `C_QuestLog.IsFailed(questID)` | isFailed | ✅ | ✅ |  |
+| `C_QuestLog.IsImportantQuest(questID)` | isImportant | ✅ | ✅ |  |
+| `C_QuestLog.IsMetaQuest(questID)` | isMeta | ✅ | ✅ |  |
+| `C_QuestLog.IsOnMap(questID)` | onMap, hasLocalPOI | ✅ | ✅ |  |
+| `C_QuestLog.IsOnQuest(questID)` | isOnQuest | ✅ | ✅ |  |
+| `C_QuestLog.IsPushableQuest(questID)` | isPushable | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestBounty(questID)` | isBounty | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestCalling(questID)` | isCalling | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestCriteriaForBounty(questID, bountyQuestID)` | isCriteriaForBounty | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestDisabledForSession(questID)` | isDisabled | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestFlaggedCompleted(questID)` | isCompleted | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestFlaggedCompletedOnAccount(questID)` | isCompletedOnAccount | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestFromContentPush(questID)` | isFromContentPush | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestInvasion(questID)` | isInvasion | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestReplayable(questID)` | isReplayable | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestReplayedRecently(questID)` | recentlyReplayed | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestTask(questID)` | isTask | ✅ | ✅ |  |
+| `C_QuestLog.IsQuestTrivial(questID)` | isTrivial | ✅ | ✅ |  |
+| `C_QuestLog.IsRepeatableQuest(questID)` | isRepeatable | ✅ | ✅ |  |
+| `C_QuestLog.IsThreatQuest(questID)` | isThreat | ✅ | ✅ |  |
+| `C_QuestLog.IsUnitOnQuest(unit, questID)` | isOnQuest | ✅ | ✅ |  |
+| `C_QuestLog.IsWorldQuest(questID)` | isWorldQuest | ✅ | ✅ |  |
+| `C_QuestLog.QuestCanHaveWarModeBonus(questID)` | hasBonus | ✅ | ✅ |  |
+| `C_QuestLog.QuestContainsFirstTimeRepBonusForPlayer(questID)` | questContainsFirstTimeRepBonusForPlayer | ✅ | ✅ |  |
+| `C_QuestLog.QuestHasQuestSessionBonus(questID)` | hasBonus | ✅ | ✅ |  |
+| `C_QuestLog.QuestHasWarModeBonus(questID)` | hasBonus | ✅ | ✅ |  |
+| `C_QuestLog.QuestIgnoresAccountCompletedFiltering(questID)` | questIgnoresAccountCompletedFiltering | ✅ | ✅ |  |
+| `C_QuestLog.ReadyForTurnIn(questID)` | readyForTurnIn | ✅ | ✅ |  |
+| `C_QuestLog.RemoveQuestWatch(questID)` | wasRemoved | ✅ | ✅ |  |
+| `C_QuestLog.RemoveWorldQuestWatch(questID)` | wasRemoved | ✅ | ✅ |  |
+| `C_QuestLog.RequestLoadQuestByID(questID)` |  | ✅ | ✅ |  |
+| `C_QuestLog.SetAbandonQuest()` |  | ✅ | ✅ |  |
+| `C_QuestLog.SetMapForQuestPOIs(uiMapID)` |  | ✅ | ✅ |  |
+| `C_QuestLog.SetSelectedQuest(questID)` |  | ✅ | ✅ |  |
+| `C_QuestLog.ShouldDisplayTimeRemaining(questID)` | displayTimeRemaining | ✅ | ✅ |  |
+| `C_QuestLog.ShouldShowQuestRewards(questID)` | shouldShow | ✅ | ✅ |  |
+| `C_QuestLog.SortQuestWatches()` |  | ✅ | ✅ |  |
+| `C_QuestLog.UnitIsRelatedToActiveQuest(unit)` | isRelatedToActiveQuest | ✅ | ✅ |  |
+| `C_QuestLog.UpdateCampaignHeaders()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -653,25 +655,25 @@ C_QuestLog.UpdateCampaignHeaders()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `QUESTLINE_UPDATE` | requestRequired |  |
-| `QUEST_ACCEPTED` | questId |  |
-| `QUEST_AUTOCOMPLETE` | questId |  |
-| `QUEST_COMPLETE` |  |  |
-| `QUEST_DATA_LOAD_RESULT` | questID, success |  |
-| `QUEST_DETAIL` | questStartItemID |  |
-| `QUEST_LOG_CRITERIA_UPDATE` | questID, specificTreeID, description, numFulfilled, numRequired |  |
-| `QUEST_LOG_UPDATE` |  | unique |
-| `QUEST_POI_UPDATE` |  | unique |
-| `QUEST_REMOVED` | questID, wasReplayQuest |  |
-| `QUEST_TURNED_IN` | questID, xpReward, moneyReward |  |
-| `QUEST_WATCH_LIST_CHANGED` | questID, added | unique |
-| `QUEST_WATCH_UPDATE` | questID |  |
-| `TASK_PROGRESS_UPDATE` |  |  |
-| `TREASURE_PICKER_CACHE_FLUSH` |  |  |
-| `WAYPOINT_UPDATE` |  |  |
-| `WORLD_QUEST_COMPLETED_BY_SPELL` | questID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `QUESTLINE_UPDATE` | requestRequired | ✅ | ✅ |  |
+| `QUEST_ACCEPTED` | questId | ✅ | ✅ |  |
+| `QUEST_AUTOCOMPLETE` | questId | ✅ | ✅ |  |
+| `QUEST_COMPLETE` |  | ✅ | ✅ |  |
+| `QUEST_DATA_LOAD_RESULT` | questID, success | ✅ | ✅ |  |
+| `QUEST_DETAIL` | questStartItemID | ✅ | ✅ |  |
+| `QUEST_LOG_CRITERIA_UPDATE` | questID, specificTreeID, description, numFulfilled, numRequired | ✅ | ✅ |  |
+| `QUEST_LOG_UPDATE` |  | ✅ | ✅ | unique |
+| `QUEST_POI_UPDATE` |  | ✅ | ✅ | unique |
+| `QUEST_REMOVED` | questID, wasReplayQuest | ✅ | ✅ |  |
+| `QUEST_TURNED_IN` | questID, xpReward, moneyReward | ✅ | ✅ |  |
+| `QUEST_WATCH_LIST_CHANGED` | questID, added | ✅ | ✅ | unique |
+| `QUEST_WATCH_UPDATE` | questID | ✅ | ✅ |  |
+| `TASK_PROGRESS_UPDATE` |  | ✅ | ✅ |  |
+| `TREASURE_PICKER_CACHE_FLUSH` |  | ✅ | ✅ |  |
+| `WAYPOINT_UPDATE` |  | ✅ | ✅ |  |
+| `WORLD_QUEST_COMPLETED_BY_SPELL` | questID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

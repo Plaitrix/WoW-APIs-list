@@ -1,36 +1,37 @@
 # Minimap (`C_Minimap`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes
-- **Forever full check (2026-12-10):** 23 functions, 4 events, 2 tables. Identical to Retail.
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_Minimap.CanTrackBattlePets()` | CanTrackBattlePets |  |
-| `C_Minimap.ClearAllTracking()` |  |  |
-| `C_Minimap.ClearMinimapInsetInfo(id)` |  |  |
-| `C_Minimap.GetDefaultTrackingValue(filterType)` | defaultValue |  |
-| `C_Minimap.GetDrawGroundTextures()` | draw |  |
-| `C_Minimap.GetNumQuestPOIWorldEffects()` | worldEffectCount |  |
-| `C_Minimap.GetNumTrackingTypes()` | numTrackingTypes |  |
-| `C_Minimap.GetPOITextureCoords([index])` | textureCoordsX, textureCoordsY, textureCoordsZ, textureCoordsW |  |
-| `C_Minimap.GetTrackingFilter(spellIndex)` | trackingType |  |
-| `C_Minimap.GetTrackingInfo(spellIndex)` | trackingInfo |  |
-| `C_Minimap.GetUiMapID()` | uiMapID |  |
-| `C_Minimap.GetViewRadius()` | yards |  |
-| `C_Minimap.IsFilteredOut(filterType)` | isFiltered |  |
-| `C_Minimap.IsInsideQuestBlob(questID)` | isInside |  |
-| `C_Minimap.IsRotateMinimapIgnored()` | isIgnored |  |
-| `C_Minimap.IsTrackingAccountCompletedQuests()` | IsTrackingAccountCompletedQuests |  |
-| `C_Minimap.IsTrackingBattlePets()` | isTrackingBattlePets |  |
-| `C_Minimap.IsTrackingHiddenQuests()` | isTrackingHiddenQuests |  |
-| `C_Minimap.SetDrawGroundTextures(draw)` |  |  |
-| `C_Minimap.SetIgnoreRotateMinimap(ignore)` |  |  |
-| `C_Minimap.SetMinimapInsetInfo(id, minAngle, maxAngle, scalar, isCircular)` |  |  |
-| `C_Minimap.SetTracking(index, on)` |  |  |
-| `C_Minimap.ShouldUseHybridMinimap()` | shouldUse |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_Minimap.CanTrackBattlePets()` | CanTrackBattlePets | ✅ | ✅ |  |
+| `C_Minimap.ClearAllTracking()` |  | ✅ | ✅ |  |
+| `C_Minimap.ClearMinimapInsetInfo(id)` |  | ✅ | ⚠️ differs |  |
+| `C_Minimap.GetDefaultTrackingValue(filterType)` | defaultValue | ✅ | ✅ |  |
+| `C_Minimap.GetDrawGroundTextures()` | draw | ✅ | ✅ |  |
+| `C_Minimap.GetNumQuestPOIWorldEffects()` | worldEffectCount | ✅ | ✅ |  |
+| `C_Minimap.GetNumTrackingTypes()` | numTrackingTypes | ✅ | ✅ |  |
+| `C_Minimap.GetPOITextureCoords([index])` | textureCoordsX, textureCoordsY, textureCoordsZ, textureCoordsW | ✅ | ✅ |  |
+| `C_Minimap.GetTrackingFilter(spellIndex)` | trackingType | ✅ | ✅ |  |
+| `C_Minimap.GetTrackingInfo(spellIndex)` | trackingInfo | ✅ | ✅ |  |
+| `C_Minimap.GetUiMapID()` | uiMapID | ✅ | ✅ |  |
+| `C_Minimap.GetViewRadius()` | yards | ✅ | ✅ |  |
+| `C_Minimap.IsFilteredOut(filterType)` | isFiltered | ✅ | ✅ |  |
+| `C_Minimap.IsInsideQuestBlob(questID)` | isInside | ✅ | ✅ |  |
+| `C_Minimap.IsRotateMinimapIgnored()` | isIgnored | ✅ | ✅ |  |
+| `C_Minimap.IsTrackingAccountCompletedQuests()` | IsTrackingAccountCompletedQuests | ✅ | ✅ |  |
+| `C_Minimap.IsTrackingBattlePets()` | isTrackingBattlePets | ✅ | ✅ |  |
+| `C_Minimap.IsTrackingHiddenQuests()` | isTrackingHiddenQuests | ✅ | ✅ |  |
+| `C_Minimap.SetDrawGroundTextures(draw)` |  | ✅ | ✅ |  |
+| `C_Minimap.SetIgnoreRotateMinimap(ignore)` |  | ✅ | ✅ |  |
+| `C_Minimap.SetMinimapInsetInfo(id, minAngle, maxAngle, scalar, isCircular)` |  | ✅ | ⚠️ differs |  |
+| `C_Minimap.SetTracking(index, on)` |  | ✅ | ✅ |  |
+| `C_Minimap.ShouldUseHybridMinimap()` | shouldUse | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -47,6 +48,10 @@ C_Minimap.ClearAllTracking()
 #### C_Minimap.ClearMinimapInsetInfo
 ```lua
 C_Minimap.ClearMinimapInsetInfo(id: cstring)
+```
+Forever signature differs:
+```lua
+C_Minimap.ClearMinimapInsetInfo()
 ```
 Flags: secret args only when untainted
 
@@ -147,6 +152,10 @@ Flags: secret args only when untainted
 ```lua
 C_Minimap.SetMinimapInsetInfo(id: cstring, minAngle: number, maxAngle: number, scalar: number, isCircular: bool)
 ```
+Forever signature differs:
+```lua
+C_Minimap.SetMinimapInsetInfo(minAngle: number, maxAngle: number, scalar: number)
+```
 Flags: secret args only when untainted
 
 #### C_Minimap.SetTracking
@@ -162,12 +171,12 @@ C_Minimap.ShouldUseHybridMinimap() -> shouldUse: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `MINIMAP_PING` | unitTarget, y, x | restricted, callback |
-| `MINIMAP_UPDATE_TRACKING` |  | unique |
-| `MINIMAP_UPDATE_ZOOM` |  | unique |
-| `PLAYER_INSIDE_QUEST_BLOB_STATE_CHANGED` | questID, isInside |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `MINIMAP_PING` | unitTarget, y, x | ✅ | ✅ | restricted, callback |
+| `MINIMAP_UPDATE_TRACKING` |  | ✅ | ✅ | unique |
+| `MINIMAP_UPDATE_ZOOM` |  | ✅ | ✅ | unique |
+| `PLAYER_INSIDE_QUEST_BLOB_STATE_CHANGED` | questID, isInside | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

@@ -1,54 +1,56 @@
 # UIWidgetManager (`C_UIWidgetManager`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_UIWidgetManager.GetAllWidgetsBySetID(setID)` | widgets |  |
-| `C_UIWidgetManager.GetBelowMinimapWidgetSetID()` | setID |  |
-| `C_UIWidgetManager.GetBulletTextListWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetButtonHeaderWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetCaptureBarWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetCaptureZoneVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetDiscreteProgressStepsVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetDoubleIconAndTextWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetDoubleStateIconRowVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetDoubleStatusBarWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetFillUpFramesWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetHorizontalCurrenciesWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetIconAndTextWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetIconTextAndBackgroundWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetIconTextAndCurrenciesWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetItemDisplayVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetMapPinAnimationWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetObjectiveTrackerWidgetSetID()` | setID |  |
-| `C_UIWidgetManager.GetPowerBarWidgetSetID()` | setID |  |
-| `C_UIWidgetManager.GetPreyHuntProgressWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetScenarioHeaderCurrenciesAndBackgroundWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetScenarioHeaderDelvesWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetScenarioHeaderTimerWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetSpacerVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetSpellDisplayVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetStackedResourceTrackerWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetStatusBarWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetTextColumnRowVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetTextWithStateWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetTextWithSubtextWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetTextureAndTextRowVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetTextureAndTextVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetTextureWithAnimationVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetTopCenterWidgetSetID()` | setID |  |
-| `C_UIWidgetManager.GetTugOfWarWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetUnitPowerBarWidgetVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.GetWidgetSetInfo(widgetSetID)` | widgetSetInfo |  |
-| `C_UIWidgetManager.GetZoneControlVisualizationInfo(widgetID)` | widgetInfo |  |
-| `C_UIWidgetManager.RegisterUnitForWidgetUpdates(unitToken, isGuid)` |  |  |
-| `C_UIWidgetManager.SetProcessingUnit([unit])` |  |  |
-| `C_UIWidgetManager.SetProcessingUnitGuid([unit])` |  |  |
-| `C_UIWidgetManager.UnregisterUnitForWidgetUpdates(unitToken, isGuid)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_UIWidgetManager.GetAllWidgetsBySetID(setID)` | widgets | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetBelowMinimapWidgetSetID()` | setID | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetBulletTextListWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetButtonHeaderWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetCaptureBarWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetCaptureZoneVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetDiscreteProgressStepsVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetDoubleIconAndTextWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetDoubleStateIconRowVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetDoubleStatusBarWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetFillUpFramesWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetHorizontalCurrenciesWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetIconAndTextWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetIconTextAndBackgroundWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetIconTextAndCurrenciesWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetItemDisplayVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetMapPinAnimationWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetObjectiveTrackerWidgetSetID()` | setID | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetPowerBarWidgetSetID()` | setID | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetPreyHuntProgressWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetScenarioHeaderCurrenciesAndBackgroundWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetScenarioHeaderDelvesWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetScenarioHeaderTimerWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetSpacerVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetSpellDisplayVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetStackedResourceTrackerWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetStatusBarWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetTextColumnRowVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetTextWithStateWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetTextWithSubtextWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetTextureAndTextRowVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetTextureAndTextVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetTextureWithAnimationVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetTopCenterWidgetSetID()` | setID | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetTugOfWarWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetUnitPowerBarWidgetVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetWidgetSetInfo(widgetSetID)` | widgetSetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.GetZoneControlVisualizationInfo(widgetID)` | widgetInfo | ✅ | ✅ |  |
+| `C_UIWidgetManager.RegisterUnitForWidgetUpdates(unitToken, isGuid)` |  | ✅ | ✅ |  |
+| `C_UIWidgetManager.SetProcessingUnit([unit])` |  | ✅ | ✅ |  |
+| `C_UIWidgetManager.SetProcessingUnitGuid([unit])` |  | ✅ | ✅ |  |
+| `C_UIWidgetManager.UnregisterUnitForWidgetUpdates(unitToken, isGuid)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -302,10 +304,10 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `UPDATE_ALL_UI_WIDGETS` |  |  |
-| `UPDATE_UI_WIDGET` | widgetInfo |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `UPDATE_ALL_UI_WIDGETS` |  | ✅ | ✅ |  |
+| `UPDATE_UI_WIDGET` | widgetInfo | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

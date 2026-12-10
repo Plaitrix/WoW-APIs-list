@@ -1,67 +1,69 @@
 # ClubFinderInfo (`C_ClubFinder`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ClubFinder.ApplicantAcceptClubInvite(clubFinderGUID)` |  | restricted |
-| `C_ClubFinder.ApplicantDeclineClubInvite(clubFinderGUID)` |  | restricted |
-| `C_ClubFinder.CancelMembershipRequest(clubFinderGUID)` |  | restricted |
-| `C_ClubFinder.CheckAllPlayerApplicantSettings()` |  |  |
-| `C_ClubFinder.ClearAllFinderCache()` |  |  |
-| `C_ClubFinder.ClearClubApplicantsCache()` |  |  |
-| `C_ClubFinder.ClearClubFinderPostingsCache()` |  |  |
-| `C_ClubFinder.DoesPlayerBelongToClubFromClubGUID(clubFinderGUID)` | belongsToClub |  |
-| `C_ClubFinder.GetClubFinderDisableReason()` | disableReason |  |
-| `C_ClubFinder.GetClubRecruitmentSettings()` | settings |  |
-| `C_ClubFinder.GetClubTypeFromFinderGUID(clubFinderGUID)` | clubType |  |
-| `C_ClubFinder.GetFocusIndexFromFlag(flags)` | index |  |
-| `C_ClubFinder.GetPlayerApplicantLocaleFlags()` | localeFlags |  |
-| `C_ClubFinder.GetPlayerApplicantSettings()` | settings |  |
-| `C_ClubFinder.GetPlayerClubApplicationStatus(clubFinderGUID)` | clubStatus |  |
-| `C_ClubFinder.GetPlayerSettingsFocusFlagsSelectedCount()` | focusCount |  |
-| `C_ClubFinder.GetPostingIDFromClubFinderGUID(clubFinderGUID)` | postingID |  |
-| `C_ClubFinder.GetRecruitingClubInfoFromClubID(clubId)` | clubInfo |  |
-| `C_ClubFinder.GetRecruitingClubInfoFromFinderGUID(clubFinderGUID)` | clubInfo |  |
-| `C_ClubFinder.GetStatusOfPostingFromClubId(postingID)` | postingFlags |  |
-| `C_ClubFinder.GetTotalMatchingCommunityListSize()` | totalSize |  |
-| `C_ClubFinder.GetTotalMatchingGuildListSize()` | totalSize |  |
-| `C_ClubFinder.HasAlreadyAppliedToLinkedPosting(clubFinderGUID)` | hasAlreadyApplied |  |
-| `C_ClubFinder.HasPostingBeenDelisted(postingID)` | postingDelisted |  |
-| `C_ClubFinder.IsCommunityFinderEnabled()` | isEnabled |  |
-| `C_ClubFinder.IsEnabled()` | isEnabled |  |
-| `C_ClubFinder.IsListingEnabledFromFlags(flags)` | isListed |  |
-| `C_ClubFinder.IsPostingBanned(postingID)` | postingBanned |  |
-| `C_ClubFinder.IsValidSearchString(name)` | isApproved |  |
-| `C_ClubFinder.LookupClubPostingFromClubFinderGUID(clubFinderGUID, isLinkedPosting)` |  |  |
-| `C_ClubFinder.PlayerGetClubInvitationList()` | inviteList |  |
-| `C_ClubFinder.PlayerRequestPendingClubsList(type)` |  |  |
-| `C_ClubFinder.PlayerReturnPendingCommunitiesList()` | info |  |
-| `C_ClubFinder.PlayerReturnPendingGuildsList()` | info |  |
-| `C_ClubFinder.PostClub(clubId, itemLevelRequirement, name, description, avatarId, specs, type, crossFaction)` | succesful | restricted |
-| `C_ClubFinder.RequestApplicantList(type)` |  |  |
-| `C_ClubFinder.RequestClubsList(guildListRequested, searchString, specIDs)` |  | restricted |
-| `C_ClubFinder.RequestMembershipToClub(clubFinderGUID, comment, specIDs)` |  | restricted |
-| `C_ClubFinder.RequestNextCommunityPage(startingIndex, pageSize)` |  |  |
-| `C_ClubFinder.RequestNextGuildPage(startingIndex, pageSize)` |  |  |
-| `C_ClubFinder.RequestPostingInformationFromClubId(clubId)` | success |  |
-| `C_ClubFinder.RequestSubscribedClubPostingIDs()` |  |  |
-| `C_ClubFinder.ResetClubPostingMapCache()` |  |  |
-| `C_ClubFinder.RespondToApplicant(clubFinderGUID, playerGUID, shouldAccept, requestType, playerName, forceAccept, [reported])` |  | restricted |
-| `C_ClubFinder.ReturnClubApplicantList(clubId)` | info |  |
-| `C_ClubFinder.ReturnMatchingCommunityList()` | recruitingClubs |  |
-| `C_ClubFinder.ReturnMatchingGuildList()` | recruitingClubs |  |
-| `C_ClubFinder.ReturnPendingClubApplicantList(clubId)` | info |  |
-| `C_ClubFinder.SendChatWhisper(clubFinderGUID, playerGUID, applicantType, name)` |  |  |
-| `C_ClubFinder.SetAllRecruitmentSettings(value)` |  |  |
-| `C_ClubFinder.SetPlayerApplicantLocaleFlags(localeFlags)` |  |  |
-| `C_ClubFinder.SetPlayerApplicantSettings(index, checked)` |  |  |
-| `C_ClubFinder.SetRecruitmentLocale(locale)` |  |  |
-| `C_ClubFinder.SetRecruitmentSettings(index, checked)` |  |  |
-| `C_ClubFinder.ShouldShowClubFinder()` | shouldShow |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ClubFinder.ApplicantAcceptClubInvite(clubFinderGUID)` |  | ✅ | ✅ | restricted |
+| `C_ClubFinder.ApplicantDeclineClubInvite(clubFinderGUID)` |  | ✅ | ✅ | restricted |
+| `C_ClubFinder.CancelMembershipRequest(clubFinderGUID)` |  | ✅ | ✅ | restricted |
+| `C_ClubFinder.CheckAllPlayerApplicantSettings()` |  | ✅ | ✅ |  |
+| `C_ClubFinder.ClearAllFinderCache()` |  | ✅ | ✅ |  |
+| `C_ClubFinder.ClearClubApplicantsCache()` |  | ✅ | ✅ |  |
+| `C_ClubFinder.ClearClubFinderPostingsCache()` |  | ✅ | ✅ |  |
+| `C_ClubFinder.DoesPlayerBelongToClubFromClubGUID(clubFinderGUID)` | belongsToClub | ✅ | ✅ |  |
+| `C_ClubFinder.GetClubFinderDisableReason()` | disableReason | ✅ | ✅ |  |
+| `C_ClubFinder.GetClubRecruitmentSettings()` | settings | ✅ | ✅ |  |
+| `C_ClubFinder.GetClubTypeFromFinderGUID(clubFinderGUID)` | clubType | ✅ | ✅ |  |
+| `C_ClubFinder.GetFocusIndexFromFlag(flags)` | index | ✅ | ✅ |  |
+| `C_ClubFinder.GetPlayerApplicantLocaleFlags()` | localeFlags | ✅ | ✅ |  |
+| `C_ClubFinder.GetPlayerApplicantSettings()` | settings | ✅ | ✅ |  |
+| `C_ClubFinder.GetPlayerClubApplicationStatus(clubFinderGUID)` | clubStatus | ✅ | ✅ |  |
+| `C_ClubFinder.GetPlayerSettingsFocusFlagsSelectedCount()` | focusCount | ✅ | ✅ |  |
+| `C_ClubFinder.GetPostingIDFromClubFinderGUID(clubFinderGUID)` | postingID | ✅ | ✅ |  |
+| `C_ClubFinder.GetRecruitingClubInfoFromClubID(clubId)` | clubInfo | ✅ | ✅ |  |
+| `C_ClubFinder.GetRecruitingClubInfoFromFinderGUID(clubFinderGUID)` | clubInfo | ✅ | ✅ |  |
+| `C_ClubFinder.GetStatusOfPostingFromClubId(postingID)` | postingFlags | ✅ | ✅ |  |
+| `C_ClubFinder.GetTotalMatchingCommunityListSize()` | totalSize | ✅ | ✅ |  |
+| `C_ClubFinder.GetTotalMatchingGuildListSize()` | totalSize | ✅ | ✅ |  |
+| `C_ClubFinder.HasAlreadyAppliedToLinkedPosting(clubFinderGUID)` | hasAlreadyApplied | ✅ | ✅ |  |
+| `C_ClubFinder.HasPostingBeenDelisted(postingID)` | postingDelisted | ✅ | ✅ |  |
+| `C_ClubFinder.IsCommunityFinderEnabled()` | isEnabled | ✅ | ✅ |  |
+| `C_ClubFinder.IsEnabled()` | isEnabled | ✅ | ✅ |  |
+| `C_ClubFinder.IsListingEnabledFromFlags(flags)` | isListed | ✅ | ✅ |  |
+| `C_ClubFinder.IsPostingBanned(postingID)` | postingBanned | ✅ | ✅ |  |
+| `C_ClubFinder.IsValidSearchString(name)` | isApproved | ✅ | ✅ |  |
+| `C_ClubFinder.LookupClubPostingFromClubFinderGUID(clubFinderGUID, isLinkedPosting)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.PlayerGetClubInvitationList()` | inviteList | ✅ | ✅ |  |
+| `C_ClubFinder.PlayerRequestPendingClubsList(type)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.PlayerReturnPendingCommunitiesList()` | info | ✅ | ✅ |  |
+| `C_ClubFinder.PlayerReturnPendingGuildsList()` | info | ✅ | ✅ |  |
+| `C_ClubFinder.PostClub(clubId, itemLevelRequirement, name, description, avatarId, specs, type, crossFaction)` | succesful | ✅ | ✅ | restricted |
+| `C_ClubFinder.RequestApplicantList(type)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.RequestClubsList(guildListRequested, searchString, specIDs)` |  | ✅ | ✅ | restricted |
+| `C_ClubFinder.RequestMembershipToClub(clubFinderGUID, comment, specIDs)` |  | ✅ | ✅ | restricted |
+| `C_ClubFinder.RequestNextCommunityPage(startingIndex, pageSize)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.RequestNextGuildPage(startingIndex, pageSize)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.RequestPostingInformationFromClubId(clubId)` | success | ✅ | ✅ |  |
+| `C_ClubFinder.RequestSubscribedClubPostingIDs()` |  | ✅ | ✅ |  |
+| `C_ClubFinder.ResetClubPostingMapCache()` |  | ✅ | ✅ |  |
+| `C_ClubFinder.RespondToApplicant(clubFinderGUID, playerGUID, shouldAccept, requestType, playerName, forceAccept, [reported])` |  | ✅ | ✅ | restricted |
+| `C_ClubFinder.ReturnClubApplicantList(clubId)` | info | ✅ | ✅ |  |
+| `C_ClubFinder.ReturnMatchingCommunityList()` | recruitingClubs | ✅ | ✅ |  |
+| `C_ClubFinder.ReturnMatchingGuildList()` | recruitingClubs | ✅ | ✅ |  |
+| `C_ClubFinder.ReturnPendingClubApplicantList(clubId)` | info | ✅ | ✅ |  |
+| `C_ClubFinder.SendChatWhisper(clubFinderGUID, playerGUID, applicantType, name)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.SetAllRecruitmentSettings(value)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.SetPlayerApplicantLocaleFlags(localeFlags)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.SetPlayerApplicantSettings(index, checked)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.SetRecruitmentLocale(locale)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.SetRecruitmentSettings(index, checked)` |  | ✅ | ✅ |  |
+| `C_ClubFinder.ShouldShowClubFinder()` | shouldShow | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -376,23 +378,23 @@ C_ClubFinder.ShouldShowClubFinder() -> shouldShow: bool
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CLUB_FINDER_APPLICANT_INVITE_RECIEVED` | clubFinderGUIDs |  |
-| `CLUB_FINDER_APPLICATIONS_UPDATED` | type, clubFinderGUIDs |  |
-| `CLUB_FINDER_CAN_WHISPER_APPLICANT` | applicant |  |
-| `CLUB_FINDER_CLUB_LIST_RETURNED` | type |  |
-| `CLUB_FINDER_CLUB_REPORTED` | type, clubFinderGUID |  |
-| `CLUB_FINDER_COMMUNITY_OFFLINE_JOIN` | clubId |  |
-| `CLUB_FINDER_ENABLED_OR_DISABLED` |  |  |
-| `CLUB_FINDER_GUILD_REALM_NAME_UPDATED` | clubFinderGUID, realmName |  |
-| `CLUB_FINDER_LINKED_CLUB_RETURNED` | clubInfo |  |
-| `CLUB_FINDER_MEMBERSHIP_LIST_CHANGED` |  |  |
-| `CLUB_FINDER_PLAYER_PENDING_LIST_RECIEVED` | type |  |
-| `CLUB_FINDER_POST_UPDATED` | clubFinderGUIDs |  |
-| `CLUB_FINDER_RECRUITMENT_POST_RETURNED` | type |  |
-| `CLUB_FINDER_RECRUITS_UPDATED` | type |  |
-| `CLUB_FINDER_RECRUIT_LIST_CHANGED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CLUB_FINDER_APPLICANT_INVITE_RECIEVED` | clubFinderGUIDs | ✅ | ✅ |  |
+| `CLUB_FINDER_APPLICATIONS_UPDATED` | type, clubFinderGUIDs | ✅ | ✅ |  |
+| `CLUB_FINDER_CAN_WHISPER_APPLICANT` | applicant | ✅ | ✅ |  |
+| `CLUB_FINDER_CLUB_LIST_RETURNED` | type | ✅ | ✅ |  |
+| `CLUB_FINDER_CLUB_REPORTED` | type, clubFinderGUID | ✅ | ✅ |  |
+| `CLUB_FINDER_COMMUNITY_OFFLINE_JOIN` | clubId | ✅ | ✅ |  |
+| `CLUB_FINDER_ENABLED_OR_DISABLED` |  | ✅ | ✅ |  |
+| `CLUB_FINDER_GUILD_REALM_NAME_UPDATED` | clubFinderGUID, realmName | ✅ | ✅ |  |
+| `CLUB_FINDER_LINKED_CLUB_RETURNED` | clubInfo | ✅ | ✅ |  |
+| `CLUB_FINDER_MEMBERSHIP_LIST_CHANGED` |  | ✅ | ✅ |  |
+| `CLUB_FINDER_PLAYER_PENDING_LIST_RECIEVED` | type | ✅ | ✅ |  |
+| `CLUB_FINDER_POST_UPDATED` | clubFinderGUIDs | ✅ | ✅ |  |
+| `CLUB_FINDER_RECRUITMENT_POST_RETURNED` | type | ✅ | ✅ |  |
+| `CLUB_FINDER_RECRUITS_UPDATED` | type | ✅ | ✅ |  |
+| `CLUB_FINDER_RECRUIT_LIST_CHANGED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

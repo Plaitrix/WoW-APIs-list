@@ -1,69 +1,71 @@
 # SimpleFontStringAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CalculateScreenAreaFromCharacterSpan(leftIndex, rightIndex)` | areas | secret for aspect: Enum.SecretAspect.Text |
-| `CanNonSpaceWrap()` | wrap |  |
-| `CanWordWrap()` | wrap |  |
-| `ClearAlphaGradient()` |  |  |
-| `ClearText()` |  |  |
-| `FindCharacterIndexAtCoordinate(x, y)` | characterIndex, inside | secret for aspect: Enum.SecretAspect.Text |
-| `GetAlphaGradient()` | start, length |  |
-| `GetFieldSize()` | fieldSize |  |
-| `GetFont()` | fontFile, fontHeight, flags |  |
-| `GetFontHeight(calculated)` | height |  |
-| `GetFontObject()` | font |  |
-| `GetIndentedWordWrap()` | wrap |  |
-| `GetJustifyH()` | justifyH |  |
-| `GetJustifyV()` | justifyV |  |
-| `GetLineHeight()` | lineHeight |  |
-| `GetMaxLines()` | maxLines |  |
-| `GetNumLines()` | numLines |  |
-| `GetRotation()` | radians |  |
-| `GetScaleAnimationMode()` | scaleAnimationMode |  |
-| `GetShadowColor()` | colorR, colorG, colorB, colorA |  |
-| `GetShadowOffset()` | offsetX, offsetY |  |
-| `GetSmoothScaling()` | smoothScaling |  |
-| `GetSpacing()` | spacing |  |
-| `GetStringHeight()` | height |  |
-| `GetStringWidth()` | width |  |
-| `GetText()` | text | secret for aspect: Enum.SecretAspect.Text |
-| `GetTextColor()` | colorR, colorG, colorB, colorA | secret for aspect: Enum.SecretAspect.VertexColor, Enum.SecretAspect.Alpha |
-| `GetTextScale()` | textScale |  |
-| `GetUnboundedStringWidth()` | width |  |
-| `GetUnboundedStringWidthForText(text)` | width |  |
-| `GetWrappedWidth()` | width |  |
-| `IsTruncated()` | isTruncated |  |
-| `OnColorsUpdated()` |  |  |
-| `SetAlphaGradient(start, length)` | isWithinText |  |
-| `SetDesaturateEmbeddedTextures(desaturate)` |  |  |
-| `SetFixedColor(fixedColor)` |  |  |
-| `SetFont(fontFile, fontHeight, [flags])` | success |  |
-| `SetFontHeight(height)` |  |  |
-| `SetFontObject(font)` |  |  |
-| `SetFormattedText(text)` |  | secret args ok |
-| `SetIndentedWordWrap(wrap)` |  |  |
-| `SetJustifyH(justifyH)` |  |  |
-| `SetJustifyV(justifyV)` |  |  |
-| `SetMaxLines(maxLines)` |  |  |
-| `SetNonSpaceWrap(wrap)` |  |  |
-| `SetRotation(radians)` |  |  |
-| `SetScaleAnimationMode(scaleAnimationMode)` |  | no secret args |
-| `SetShadowColor(colorR, colorG, colorB, [a])` |  |  |
-| `SetShadowOffset(offsetX, offsetY)` |  |  |
-| `SetSmoothScaling(smoothScaling)` |  |  |
-| `SetSpacing(spacing)` |  |  |
-| `SetText(text)` |  | secret args ok |
-| `SetTextColor(colorR, colorG, colorB, [a])` |  | secret args ok |
-| `SetTextHeight(height)` |  |  |
-| `SetTextScale(textScale)` |  |  |
-| `SetTextToFit(text)` |  | secret args ok |
-| `SetWordWrap(wrap)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CalculateScreenAreaFromCharacterSpan(leftIndex, rightIndex)` | areas | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `CanNonSpaceWrap()` | wrap | ✅ | ✅ |  |
+| `CanWordWrap()` | wrap | ✅ | ✅ |  |
+| `ClearAlphaGradient()` |  | ✅ | ✅ |  |
+| `ClearText()` |  | ✅ | ✅ |  |
+| `FindCharacterIndexAtCoordinate(x, y)` | characterIndex, inside | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `GetAlphaGradient()` | start, length | ✅ | ✅ |  |
+| `GetFieldSize()` | fieldSize | ✅ | ✅ |  |
+| `GetFont()` | fontFile, fontHeight, flags | ✅ | ✅ |  |
+| `GetFontHeight(calculated)` | height | ✅ | ✅ |  |
+| `GetFontObject()` | font | ✅ | ✅ |  |
+| `GetIndentedWordWrap()` | wrap | ✅ | ✅ |  |
+| `GetJustifyH()` | justifyH | ✅ | ✅ |  |
+| `GetJustifyV()` | justifyV | ✅ | ✅ |  |
+| `GetLineHeight()` | lineHeight | ✅ | ✅ |  |
+| `GetMaxLines()` | maxLines | ✅ | ✅ |  |
+| `GetNumLines()` | numLines | ✅ | ✅ |  |
+| `GetRotation()` | radians | ✅ | ✅ |  |
+| `GetScaleAnimationMode()` | scaleAnimationMode | ✅ | ✅ |  |
+| `GetShadowColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ |  |
+| `GetShadowOffset()` | offsetX, offsetY | ✅ | ✅ |  |
+| `GetSmoothScaling()` | smoothScaling | ✅ | ✅ |  |
+| `GetSpacing()` | spacing | ✅ | ✅ |  |
+| `GetStringHeight()` | height | ✅ | ✅ |  |
+| `GetStringWidth()` | width | ✅ | ✅ |  |
+| `GetText()` | text | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Text |
+| `GetTextColor()` | colorR, colorG, colorB, colorA | ✅ | ✅ | secret for aspect: Enum.SecretAspect.VertexColor, Enum.SecretAspect.Alpha |
+| `GetTextScale()` | textScale | ✅ | ✅ |  |
+| `GetUnboundedStringWidth()` | width | ✅ | ✅ |  |
+| `GetUnboundedStringWidthForText(text)` | width | ✅ | ✅ |  |
+| `GetWrappedWidth()` | width | ✅ | ✅ |  |
+| `IsTruncated()` | isTruncated | ✅ | ✅ |  |
+| `OnColorsUpdated()` |  | ✅ | ✅ |  |
+| `SetAlphaGradient(start, length)` | isWithinText | ✅ | ✅ |  |
+| `SetDesaturateEmbeddedTextures(desaturate)` |  | ✅ | ✅ |  |
+| `SetFixedColor(fixedColor)` |  | ✅ | ✅ |  |
+| `SetFont(fontFile, fontHeight, [flags])` | success | ✅ | ✅ |  |
+| `SetFontHeight(height)` |  | ✅ | ✅ |  |
+| `SetFontObject(font)` |  | ✅ | ✅ |  |
+| `SetFormattedText(text)` |  | ✅ | ✅ | secret args ok |
+| `SetIndentedWordWrap(wrap)` |  | ✅ | ✅ |  |
+| `SetJustifyH(justifyH)` |  | ✅ | ✅ |  |
+| `SetJustifyV(justifyV)` |  | ✅ | ✅ |  |
+| `SetMaxLines(maxLines)` |  | ✅ | ✅ |  |
+| `SetNonSpaceWrap(wrap)` |  | ✅ | ✅ |  |
+| `SetRotation(radians)` |  | ✅ | ✅ |  |
+| `SetScaleAnimationMode(scaleAnimationMode)` |  | ✅ | ✅ | no secret args |
+| `SetShadowColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ |  |
+| `SetShadowOffset(offsetX, offsetY)` |  | ✅ | ✅ |  |
+| `SetSmoothScaling(smoothScaling)` |  | ✅ | ✅ |  |
+| `SetSpacing(spacing)` |  | ✅ | ✅ |  |
+| `SetText(text)` |  | ✅ | ✅ | secret args ok |
+| `SetTextColor(colorR, colorG, colorB, [a])` |  | ✅ | ✅ | secret args ok |
+| `SetTextHeight(height)` |  | ✅ | ✅ |  |
+| `SetTextScale(textScale)` |  | ✅ | ✅ |  |
+| `SetTextToFit(text)` |  | ✅ | ✅ | secret args ok |
+| `SetWordWrap(wrap)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

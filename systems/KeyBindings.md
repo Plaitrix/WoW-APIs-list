@@ -1,23 +1,25 @@
 # KeyBindings (`C_KeyBindings`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_KeyBindings.ActivateBindingContext(newContext)` |  | restricted |
-| `C_KeyBindings.DeactivateBindingContext(context)` |  | restricted |
-| `C_KeyBindings.GetBindingByKey(action, [context])` | binding |  |
-| `C_KeyBindings.GetBindingContextForAction(action)` | context |  |
-| `C_KeyBindings.GetBindingIndex(action)` | bindingIndex |  |
-| `C_KeyBindings.GetCustomBindingType(bindingIndex)` | customBindingType |  |
-| `C_KeyBindings.GetSearchTagsForAction(action)` | searchTags |  |
-| `C_KeyBindings.GetTurnStrafeStyle()` | style |  |
-| `C_KeyBindings.IsBindingContextActive(context)` | isActive |  |
-| `C_KeyBindings.SetTurnStrafeStyle(style)` |  |  |
-| `C_KeyBindings.UpdateTurnStrafeBindingsForCharacter()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_KeyBindings.ActivateBindingContext(newContext)` |  | ✅ | ✅ | restricted |
+| `C_KeyBindings.DeactivateBindingContext(context)` |  | ✅ | ✅ | restricted |
+| `C_KeyBindings.GetBindingByKey(action, [context])` | binding | ✅ | ✅ |  |
+| `C_KeyBindings.GetBindingContextForAction(action)` | context | ✅ | ✅ |  |
+| `C_KeyBindings.GetBindingIndex(action)` | bindingIndex | ✅ | ✅ |  |
+| `C_KeyBindings.GetCustomBindingType(bindingIndex)` | customBindingType | ✅ | ✅ |  |
+| `C_KeyBindings.GetSearchTagsForAction(action)` | searchTags | ✅ | ✅ |  |
+| `C_KeyBindings.GetTurnStrafeStyle()` | style | ✅ | ✅ |  |
+| `C_KeyBindings.IsBindingContextActive(context)` | isActive | ✅ | ✅ |  |
+| `C_KeyBindings.SetTurnStrafeStyle(style)` |  | ✅ | ✅ |  |
+| `C_KeyBindings.UpdateTurnStrafeBindingsForCharacter()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -88,12 +90,12 @@ C_KeyBindings.UpdateTurnStrafeBindingsForCharacter()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `BINDINGS_LOADED` |  |  |
-| `MODIFIER_STATE_CHANGED` | key, down |  |
-| `NOTIFY_TURN_STRAFE_CHANGE` |  |  |
-| `UPDATE_BINDINGS` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `BINDINGS_LOADED` |  | ✅ | ✅ |  |
+| `MODIFIER_STATE_CHANGED` | key, down | ✅ | ✅ |  |
+| `NOTIFY_TURN_STRAFE_CHANGE` |  | ✅ | ✅ |  |
+| `UPDATE_BINDINGS` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

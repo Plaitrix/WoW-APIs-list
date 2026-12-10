@@ -1,24 +1,26 @@
 # ReportSystem (`C_ReportSystem`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_ReportSystem.CanReportPlayer(playerLocation)` | canReport |  |
-| `C_ReportSystem.CanReportPlayerForLanguage(playerLocation)` | canReport |  |
-| `C_ReportSystem.GetMajorCategoriesForReportType(reportType)` | majorCategories |  |
-| `C_ReportSystem.GetMajorCategoryString(majorCategory)` | majorCategoryString |  |
-| `C_ReportSystem.GetMinorCategoriesForReportTypeAndMajorCategory(reportType, majorCategory)` | minorCategories |  |
-| `C_ReportSystem.GetMinorCategoryString(minorCategory)` | minorCategoryString |  |
-| `C_ReportSystem.ReportServerLag()` |  |  |
-| `C_ReportSystem.ReportStuckInCombat()` |  |  |
-| `C_ReportSystem.RequiresScreenshotForReportType(reportType, majorCategory)` | requiresScreenshot |  |
-| `C_ReportSystem.SendReport(reportInfo, [playerLocation])` |  | restricted |
-| `C_ReportSystem.SetScreenshotPreviewTexture(textureObject)` |  |  |
-| `C_ReportSystem.TakeReportScreenshot()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_ReportSystem.CanReportPlayer(playerLocation)` | canReport | ✅ | ✅ |  |
+| `C_ReportSystem.CanReportPlayerForLanguage(playerLocation)` | canReport | ✅ | ✅ |  |
+| `C_ReportSystem.GetMajorCategoriesForReportType(reportType)` | majorCategories | ✅ | ✅ |  |
+| `C_ReportSystem.GetMajorCategoryString(majorCategory)` | majorCategoryString | ✅ | ✅ |  |
+| `C_ReportSystem.GetMinorCategoriesForReportTypeAndMajorCategory(reportType, majorCategory)` | minorCategories | ✅ | ✅ |  |
+| `C_ReportSystem.GetMinorCategoryString(minorCategory)` | minorCategoryString | ✅ | ✅ |  |
+| `C_ReportSystem.ReportServerLag()` |  | ✅ | ✅ |  |
+| `C_ReportSystem.ReportStuckInCombat()` |  | ✅ | ✅ |  |
+| `C_ReportSystem.RequiresScreenshotForReportType(reportType, majorCategory)` | requiresScreenshot | ✅ | ✅ |  |
+| `C_ReportSystem.SendReport(reportInfo, [playerLocation])` |  | ✅ | ✅ | restricted |
+| `C_ReportSystem.SetScreenshotPreviewTexture(textureObject)` |  | ✅ | ✅ |  |
+| `C_ReportSystem.TakeReportScreenshot()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -94,8 +96,8 @@ C_ReportSystem.TakeReportScreenshot()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `REPORT_PLAYER_RESULT` | result, reportType |  |
-| `REPORT_SCREENSHOT_READY` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `REPORT_PLAYER_RESULT` | result, reportType | ✅ | ✅ |  |
+| `REPORT_SCREENSHOT_READY` |  | ✅ | ✅ |  |
 

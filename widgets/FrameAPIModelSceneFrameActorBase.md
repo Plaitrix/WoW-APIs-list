@@ -1,64 +1,66 @@
 # FrameAPIModelSceneFrameActorBase (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ⚠️ yes, but differs from Retail (see marks below)
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `ClearModel()` |  |  |
-| `GetActiveBoundingBox()` | boxBottom, boxTop |  |
-| `GetAlpha()` | alpha | secret for aspect: Enum.SecretAspect.Alpha |
-| `GetAnimation()` | animation |  |
-| `GetAnimationBlendOperation()` | blendOp |  |
-| `GetAnimationVariation()` | variation |  |
-| `GetDesaturation()` | strength |  |
-| `GetMaxBoundingBox()` | boxBottom, boxTop |  |
-| `GetModelFileID()` | file |  |
-| `GetModelPath()` | path |  |
-| `GetModelUnitGUID()` | guid |  |
-| `GetParticleOverrideScale()` | scale |  |
-| `GetPitch()` | pitch |  |
-| `GetPosition()` | positionX, positionY, positionZ |  |
-| `GetRoll()` | roll |  |
-| `GetScale()` | scale |  |
-| `GetSpellVisualKit()` | spellVisualKitID |  |
-| `GetYaw()` | yaw |  |
-| `Hide()` |  |  |
-| `IsLoaded()` | isLoaded |  |
-| `IsPreferringModelCollisionBounds()` | preferringCollisionBounds |  |
-| `IsShowingFloatingProjectedTextures()` | isShowing |  |
-| `IsShown()` | isShown |  |
-| `IsUsingCenterForOrigin()` | x, y, z |  |
-| `IsVisible()` | isVisible |  |
-| `PlayAnimationKit(animationKit, isLooping)` |  |  |
-| `SetAlpha(alpha)` |  |  |
-| `SetAnimation(animation, [variation], animSpeed, animOffsetSeconds)` |  |  |
-| `SetAnimationBlendOperation(blendOp)` |  |  |
-| `SetDesaturation(strength)` |  |  |
-| `SetGradientMask(gradientIndex0, gradientIndex1, gradientIndex2, gradientIndex3)` |  |  |
-| `SetGradientMaskWithDyes([grad0DyeColorID], [grad1DyeColorID], [grad2DyeColorID])` |  |  |
-| `SetModelByCreatureDisplayID(creatureDisplayID, useActivePlayerCustomizations)` | success |  |
-| `SetModelByFileID(asset, useMips)` | success |  |
-| `SetModelByPath(asset, useMips)` | success |  |
-| `SetModelByUnit(unit, sheatheWeapons, autoDress, hideWeapons, usePlayerNativeForm, holdBowString, [customRaceID])` | success |  |
-| `SetModelByUnitCreatureDisplayID(unit)` | success |  |
-| `SetParticleOverrideScale([scale])` |  |  |
-| `SetPitch(pitch)` |  |  |
-| `SetPlayerModelFromGlues([characterIndex], sheatheWeapons, autoDress, hideWeapons, usePlayerNativeForm, [customRaceID])` | success |  |
-| `SetPosition(positionX, positionY, positionZ)` |  |  |
-| `SetPreferModelCollisionBounds(preferCollisionBounds)` |  |  |
-| `SetRoll(roll)` |  |  |
-| `SetScale(scale)` |  |  |
-| `SetShowFloatingProjectedTextures(show)` |  |  |
-| `SetShown(show)` |  |  |
-| `SetSpellVisualKit(spellVisualKitID, oneShot)` |  |  |
-| `SetUseCenterForOrigin(x, y, z)` |  |  |
-| `SetYaw(yaw)` |  |  |
-| `Show()` |  |  |
-| `StopAnimationKit()` |  |  |
-| `TryOn(itemLinkOrItemModifiedAppearanceID, [handSlotName], spellEnchantmentID)` | reason |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `ClearModel()` |  | ✅ | ✅ |  |
+| `GetActiveBoundingBox()` | boxBottom, boxTop | ✅ | ✅ |  |
+| `GetAlpha()` | alpha | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Alpha |
+| `GetAnimation()` | animation | ✅ | ✅ |  |
+| `GetAnimationBlendOperation()` | blendOp | ✅ | ✅ |  |
+| `GetAnimationVariation()` | variation | ✅ | ✅ |  |
+| `GetDesaturation()` | strength | ✅ | ✅ |  |
+| `GetMaxBoundingBox()` | boxBottom, boxTop | ✅ | ✅ |  |
+| `GetModelFileID()` | file | ✅ | ✅ |  |
+| `GetModelPath()` | path | ✅ | ✅ |  |
+| `GetModelUnitGUID()` | guid | ✅ | ✅ |  |
+| `GetParticleOverrideScale()` | scale | ✅ | ✅ |  |
+| `GetPitch()` | pitch | ✅ | ✅ |  |
+| `GetPosition()` | positionX, positionY, positionZ | ✅ | ✅ |  |
+| `GetRoll()` | roll | ✅ | ✅ |  |
+| `GetScale()` | scale | ✅ | ✅ |  |
+| `GetSpellVisualKit()` | spellVisualKitID | ✅ | ✅ |  |
+| `GetYaw()` | yaw | ✅ | ✅ |  |
+| `Hide()` |  | ✅ | ✅ |  |
+| `IsLoaded()` | isLoaded | ✅ | ✅ |  |
+| `IsPreferringModelCollisionBounds()` | preferringCollisionBounds | ✅ | ✅ |  |
+| `IsShowingFloatingProjectedTextures()` | isShowing | ✅ | ❌ |  |
+| `IsShown()` | isShown | ✅ | ✅ |  |
+| `IsUsingCenterForOrigin()` | x, y, z | ✅ | ✅ |  |
+| `IsVisible()` | isVisible | ✅ | ✅ |  |
+| `PlayAnimationKit(animationKit, isLooping)` |  | ✅ | ✅ |  |
+| `SetAlpha(alpha)` |  | ✅ | ✅ |  |
+| `SetAnimation(animation, [variation], animSpeed, animOffsetSeconds)` |  | ✅ | ✅ |  |
+| `SetAnimationBlendOperation(blendOp)` |  | ✅ | ✅ |  |
+| `SetDesaturation(strength)` |  | ✅ | ✅ |  |
+| `SetGradientMask(gradientIndex0, gradientIndex1, gradientIndex2, gradientIndex3)` |  | ✅ | ✅ |  |
+| `SetGradientMaskWithDyes([grad0DyeColorID], [grad1DyeColorID], [grad2DyeColorID])` |  | ✅ | ✅ |  |
+| `SetModelByCreatureDisplayID(creatureDisplayID, useActivePlayerCustomizations)` | success | ✅ | ✅ |  |
+| `SetModelByFileID(asset, useMips)` | success | ✅ | ✅ |  |
+| `SetModelByPath(asset, useMips)` | success | ✅ | ✅ |  |
+| `SetModelByUnit(unit, sheatheWeapons, autoDress, hideWeapons, usePlayerNativeForm, holdBowString, [customRaceID])` | success | ✅ | ✅ |  |
+| `SetModelByUnitCreatureDisplayID(unit)` | success | ✅ | ✅ |  |
+| `SetParticleOverrideScale([scale])` |  | ✅ | ✅ |  |
+| `SetPitch(pitch)` |  | ✅ | ✅ |  |
+| `SetPlayerModelFromGlues([characterIndex], sheatheWeapons, autoDress, hideWeapons, usePlayerNativeForm, [customRaceID])` | success | ✅ | ✅ |  |
+| `SetPosition(positionX, positionY, positionZ)` |  | ✅ | ✅ |  |
+| `SetPreferModelCollisionBounds(preferCollisionBounds)` |  | ✅ | ✅ |  |
+| `SetRoll(roll)` |  | ✅ | ✅ |  |
+| `SetScale(scale)` |  | ✅ | ✅ |  |
+| `SetShowFloatingProjectedTextures(show)` |  | ✅ | ❌ |  |
+| `SetShown(show)` |  | ✅ | ✅ |  |
+| `SetSpellVisualKit(spellVisualKitID, oneShot)` |  | ✅ | ✅ |  |
+| `SetUseCenterForOrigin(x, y, z)` |  | ✅ | ✅ |  |
+| `SetYaw(yaw)` |  | ✅ | ✅ |  |
+| `Show()` |  | ✅ | ✅ |  |
+| `StopAnimationKit()` |  | ✅ | ✅ |  |
+| `TryOn(itemLinkOrItemModifiedAppearanceID, [handSlotName], spellEnchantmentID)` | reason | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -172,6 +174,7 @@ IsPreferringModelCollisionBounds() -> preferringCollisionBounds: bool
 ```lua
 IsShowingFloatingProjectedTextures() -> isShowing: bool
 ```
+Not in Forever.
 
 #### IsShown
 ```lua
@@ -307,6 +310,7 @@ Flags: secret args only when untainted
 ```lua
 SetShowFloatingProjectedTextures(show: bool)
 ```
+Not in Forever.
 Flags: secret args only when untainted
 
 #### SetShown

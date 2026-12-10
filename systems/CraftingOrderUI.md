@@ -1,48 +1,50 @@
 # CraftingOrderUI (`C_CraftingOrders`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_CraftingOrders.AreOrderNotesDisabled()` | areNotesDisabled |  |
-| `C_CraftingOrders.CalculateCraftingOrderPostingFee(skillLineAbilityID, orderType, orderDuration)` | deposit |  |
-| `C_CraftingOrders.CanOrderSkillAbility(skillLineAbilityID)` | canOrder |  |
-| `C_CraftingOrders.CancelOrder(orderID)` |  |  |
-| `C_CraftingOrders.ClaimOrder(orderID, profession)` |  | restricted |
-| `C_CraftingOrders.CloseCrafterCraftingOrders()` |  |  |
-| `C_CraftingOrders.CloseCustomerCraftingOrders()` |  |  |
-| `C_CraftingOrders.FulfillOrder(orderID, crafterNote, profession)` |  |  |
-| `C_CraftingOrders.GetClaimedOrder()` | order |  |
-| `C_CraftingOrders.GetCrafterBuckets()` | buckets |  |
-| `C_CraftingOrders.GetCrafterOrders()` | orders |  |
-| `C_CraftingOrders.GetCraftingOrderTime()` | time |  |
-| `C_CraftingOrders.GetCustomerCategories()` | categories |  |
-| `C_CraftingOrders.GetCustomerOptions(params)` | results |  |
-| `C_CraftingOrders.GetCustomerOrders()` | customerOrders |  |
-| `C_CraftingOrders.GetDefaultOrdersSkillLine()` | skillLineID |  |
-| `C_CraftingOrders.GetMyOrders()` | myOrders |  |
-| `C_CraftingOrders.GetNumFavoriteCustomerOptions()` | numFavorites |  |
-| `C_CraftingOrders.GetOrderClaimInfo(profession)` | claimInfo |  |
-| `C_CraftingOrders.GetPersonalOrdersInfo()` | infos |  |
-| `C_CraftingOrders.HasFavoriteCustomerOptions()` | hasFavorites |  |
-| `C_CraftingOrders.IsCustomerOptionFavorited(recipeID)` | favorited |  |
-| `C_CraftingOrders.ListMyOrders(request)` |  |  |
-| `C_CraftingOrders.OpenCrafterCraftingOrders()` |  |  |
-| `C_CraftingOrders.OpenCustomerCraftingOrders()` |  |  |
-| `C_CraftingOrders.OrderCanBeRecrafted(orderID)` | recraftable |  |
-| `C_CraftingOrders.ParseCustomerOptions()` |  |  |
-| `C_CraftingOrders.PlaceNewOrder(orderInfo)` |  | restricted |
-| `C_CraftingOrders.RejectOrder(orderID, crafterNote, profession)` |  |  |
-| `C_CraftingOrders.ReleaseOrder(orderID, profession)` |  |  |
-| `C_CraftingOrders.RequestCrafterOrders(request)` |  |  |
-| `C_CraftingOrders.RequestCustomerOrders(request)` |  |  |
-| `C_CraftingOrders.SetCustomerOptionFavorited(recipeID, favorited)` |  |  |
-| `C_CraftingOrders.ShouldShowCraftingOrderTab()` | showTab |  |
-| `C_CraftingOrders.SkillLineHasOrders(skillLineID)` | hasOrders |  |
-| `C_CraftingOrders.UpdateIgnoreList()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_CraftingOrders.AreOrderNotesDisabled()` | areNotesDisabled | ✅ | ✅ |  |
+| `C_CraftingOrders.CalculateCraftingOrderPostingFee(skillLineAbilityID, orderType, orderDuration)` | deposit | ✅ | ✅ |  |
+| `C_CraftingOrders.CanOrderSkillAbility(skillLineAbilityID)` | canOrder | ✅ | ✅ |  |
+| `C_CraftingOrders.CancelOrder(orderID)` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.ClaimOrder(orderID, profession)` |  | ✅ | ✅ | restricted |
+| `C_CraftingOrders.CloseCrafterCraftingOrders()` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.CloseCustomerCraftingOrders()` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.FulfillOrder(orderID, crafterNote, profession)` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.GetClaimedOrder()` | order | ✅ | ✅ |  |
+| `C_CraftingOrders.GetCrafterBuckets()` | buckets | ✅ | ✅ |  |
+| `C_CraftingOrders.GetCrafterOrders()` | orders | ✅ | ✅ |  |
+| `C_CraftingOrders.GetCraftingOrderTime()` | time | ✅ | ✅ |  |
+| `C_CraftingOrders.GetCustomerCategories()` | categories | ✅ | ✅ |  |
+| `C_CraftingOrders.GetCustomerOptions(params)` | results | ✅ | ✅ |  |
+| `C_CraftingOrders.GetCustomerOrders()` | customerOrders | ✅ | ✅ |  |
+| `C_CraftingOrders.GetDefaultOrdersSkillLine()` | skillLineID | ✅ | ✅ |  |
+| `C_CraftingOrders.GetMyOrders()` | myOrders | ✅ | ✅ |  |
+| `C_CraftingOrders.GetNumFavoriteCustomerOptions()` | numFavorites | ✅ | ✅ |  |
+| `C_CraftingOrders.GetOrderClaimInfo(profession)` | claimInfo | ✅ | ✅ |  |
+| `C_CraftingOrders.GetPersonalOrdersInfo()` | infos | ✅ | ✅ |  |
+| `C_CraftingOrders.HasFavoriteCustomerOptions()` | hasFavorites | ✅ | ✅ |  |
+| `C_CraftingOrders.IsCustomerOptionFavorited(recipeID)` | favorited | ✅ | ✅ |  |
+| `C_CraftingOrders.ListMyOrders(request)` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.OpenCrafterCraftingOrders()` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.OpenCustomerCraftingOrders()` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.OrderCanBeRecrafted(orderID)` | recraftable | ✅ | ✅ |  |
+| `C_CraftingOrders.ParseCustomerOptions()` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.PlaceNewOrder(orderInfo)` |  | ✅ | ✅ | restricted |
+| `C_CraftingOrders.RejectOrder(orderID, crafterNote, profession)` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.ReleaseOrder(orderID, profession)` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.RequestCrafterOrders(request)` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.RequestCustomerOrders(request)` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.SetCustomerOptionFavorited(recipeID, favorited)` |  | ✅ | ✅ |  |
+| `C_CraftingOrders.ShouldShowCraftingOrderTab()` | showTab | ✅ | ✅ |  |
+| `C_CraftingOrders.SkillLineHasOrders(skillLineID)` | hasOrders | ✅ | ✅ |  |
+| `C_CraftingOrders.UpdateIgnoreList()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -245,32 +247,32 @@ C_CraftingOrders.UpdateIgnoreList()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CRAFTINGORDERS_CAN_REQUEST` |  |  |
-| `CRAFTINGORDERS_CLAIMED_ORDER_ADDED` |  |  |
-| `CRAFTINGORDERS_CLAIMED_ORDER_REMOVED` |  |  |
-| `CRAFTINGORDERS_CLAIMED_ORDER_UPDATED` | orderID |  |
-| `CRAFTINGORDERS_CLAIM_ORDER_RESPONSE` | result, orderID |  |
-| `CRAFTINGORDERS_CRAFT_ORDER_RESPONSE` | result, orderID |  |
-| `CRAFTINGORDERS_CUSTOMER_FAVORITES_CHANGED` |  |  |
-| `CRAFTINGORDERS_CUSTOMER_OPTIONS_PARSED` |  |  |
-| `CRAFTINGORDERS_DISPLAY_CRAFTER_FULFILLED_MSG` | orderTypeString, itemNameString, playerNameString, tipAmount, quantityCrafted |  |
-| `CRAFTINGORDERS_FULFILL_ORDER_RESPONSE` | result, orderID |  |
-| `CRAFTINGORDERS_HIDE_CRAFTER` |  |  |
-| `CRAFTINGORDERS_HIDE_CUSTOMER` |  |  |
-| `CRAFTINGORDERS_ORDER_CANCEL_RESPONSE` | result |  |
-| `CRAFTINGORDERS_ORDER_PLACEMENT_RESPONSE` | result |  |
-| `CRAFTINGORDERS_REJECT_ORDER_RESPONSE` | result, orderID |  |
-| `CRAFTINGORDERS_RELEASE_ORDER_RESPONSE` | result, orderID |  |
-| `CRAFTINGORDERS_SHOW_CRAFTER` |  |  |
-| `CRAFTINGORDERS_SHOW_CUSTOMER` |  |  |
-| `CRAFTINGORDERS_UNEXPECTED_ERROR` |  |  |
-| `CRAFTINGORDERS_UPDATE_CUSTOMER_NAME` | customerName, orderID |  |
-| `CRAFTINGORDERS_UPDATE_ORDER_COUNT` | orderType, numOrders |  |
-| `CRAFTINGORDERS_UPDATE_PERSONAL_ORDER_COUNTS` |  |  |
-| `CRAFTINGORDERS_UPDATE_REWARDS` | npcOrderRewards, orderID |  |
-| `CRAFTING_HOUSE_DISABLED` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CRAFTINGORDERS_CAN_REQUEST` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_CLAIMED_ORDER_ADDED` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_CLAIMED_ORDER_REMOVED` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_CLAIMED_ORDER_UPDATED` | orderID | ✅ | ✅ |  |
+| `CRAFTINGORDERS_CLAIM_ORDER_RESPONSE` | result, orderID | ✅ | ✅ |  |
+| `CRAFTINGORDERS_CRAFT_ORDER_RESPONSE` | result, orderID | ✅ | ✅ |  |
+| `CRAFTINGORDERS_CUSTOMER_FAVORITES_CHANGED` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_CUSTOMER_OPTIONS_PARSED` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_DISPLAY_CRAFTER_FULFILLED_MSG` | orderTypeString, itemNameString, playerNameString, tipAmount, quantityCrafted | ✅ | ✅ |  |
+| `CRAFTINGORDERS_FULFILL_ORDER_RESPONSE` | result, orderID | ✅ | ✅ |  |
+| `CRAFTINGORDERS_HIDE_CRAFTER` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_HIDE_CUSTOMER` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_ORDER_CANCEL_RESPONSE` | result | ✅ | ✅ |  |
+| `CRAFTINGORDERS_ORDER_PLACEMENT_RESPONSE` | result | ✅ | ✅ |  |
+| `CRAFTINGORDERS_REJECT_ORDER_RESPONSE` | result, orderID | ✅ | ✅ |  |
+| `CRAFTINGORDERS_RELEASE_ORDER_RESPONSE` | result, orderID | ✅ | ✅ |  |
+| `CRAFTINGORDERS_SHOW_CRAFTER` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_SHOW_CUSTOMER` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_UNEXPECTED_ERROR` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_UPDATE_CUSTOMER_NAME` | customerName, orderID | ✅ | ✅ |  |
+| `CRAFTINGORDERS_UPDATE_ORDER_COUNT` | orderType, numOrders | ✅ | ✅ |  |
+| `CRAFTINGORDERS_UPDATE_PERSONAL_ORDER_COUNTS` |  | ✅ | ✅ |  |
+| `CRAFTINGORDERS_UPDATE_REWARDS` | npcOrderRewards, orderID | ✅ | ✅ |  |
+| `CRAFTING_HOUSE_DISABLED` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

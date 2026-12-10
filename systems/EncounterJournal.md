@@ -1,34 +1,36 @@
 # EncounterJournal (`C_EncounterJournal`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_EncounterJournal.GetBaseDifficultyID(difficultyID)` | baseDifficultyID |  |
-| `C_EncounterJournal.GetDungeonEntrancesForMap(uiMapID)` | dungeonEntrances |  |
-| `C_EncounterJournal.GetEncounterJournalLink(linkType, ID, displayText, difficultyID)` | link |  |
-| `C_EncounterJournal.GetEncountersOnMap(uiMapID)` | encounters |  |
-| `C_EncounterJournal.GetInstanceForGameMap(mapID)` | journalInstanceID |  |
-| `C_EncounterJournal.GetLootInfo(id)` | itemInfo |  |
-| `C_EncounterJournal.GetLootInfoByIndex(index, [encounterIndex])` | itemInfo |  |
-| `C_EncounterJournal.GetSectionIconFlags(sectionID)` | iconFlags |  |
-| `C_EncounterJournal.GetSectionInfo(sectionID)` | info |  |
-| `C_EncounterJournal.GetSlotFilter()` | filter |  |
-| `C_EncounterJournal.InitalizeSelectedTier()` |  |  |
-| `C_EncounterJournal.InstanceHasDifficultyID(difficultyID)` | hasDifficultyID |  |
-| `C_EncounterJournal.InstanceHasLoot([instanceID])` | hasLoot |  |
-| `C_EncounterJournal.IsEncounterComplete(journalEncounterID)` | isEncounterComplete |  |
-| `C_EncounterJournal.OnClose()` |  | restricted |
-| `C_EncounterJournal.OnOpen()` |  | restricted |
-| `C_EncounterJournal.ResetSlotFilter()` |  |  |
-| `C_EncounterJournal.SetPreviewMythicPlusLevel(level)` |  |  |
-| `C_EncounterJournal.SetPreviewPvpTier(tier)` |  |  |
-| `C_EncounterJournal.SetSlotFilter(filterSlot)` |  |  |
-| `C_EncounterJournal.SetTab(tabIdx)` |  | restricted |
-| `C_EncounterJournal.StartArathiRPE()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_EncounterJournal.GetBaseDifficultyID(difficultyID)` | baseDifficultyID | ✅ | ✅ |  |
+| `C_EncounterJournal.GetDungeonEntrancesForMap(uiMapID)` | dungeonEntrances | ✅ | ✅ |  |
+| `C_EncounterJournal.GetEncounterJournalLink(linkType, ID, displayText, difficultyID)` | link | ✅ | ✅ |  |
+| `C_EncounterJournal.GetEncountersOnMap(uiMapID)` | encounters | ✅ | ✅ |  |
+| `C_EncounterJournal.GetInstanceForGameMap(mapID)` | journalInstanceID | ✅ | ✅ |  |
+| `C_EncounterJournal.GetLootInfo(id)` | itemInfo | ✅ | ✅ |  |
+| `C_EncounterJournal.GetLootInfoByIndex(index, [encounterIndex])` | itemInfo | ✅ | ✅ |  |
+| `C_EncounterJournal.GetSectionIconFlags(sectionID)` | iconFlags | ✅ | ✅ |  |
+| `C_EncounterJournal.GetSectionInfo(sectionID)` | info | ✅ | ✅ |  |
+| `C_EncounterJournal.GetSlotFilter()` | filter | ✅ | ✅ |  |
+| `C_EncounterJournal.InitalizeSelectedTier()` |  | ✅ | ✅ |  |
+| `C_EncounterJournal.InstanceHasDifficultyID(difficultyID)` | hasDifficultyID | ✅ | ✅ |  |
+| `C_EncounterJournal.InstanceHasLoot([instanceID])` | hasLoot | ✅ | ✅ |  |
+| `C_EncounterJournal.IsEncounterComplete(journalEncounterID)` | isEncounterComplete | ✅ | ✅ |  |
+| `C_EncounterJournal.OnClose()` |  | ✅ | ✅ | restricted |
+| `C_EncounterJournal.OnOpen()` |  | ✅ | ✅ | restricted |
+| `C_EncounterJournal.ResetSlotFilter()` |  | ✅ | ✅ |  |
+| `C_EncounterJournal.SetPreviewMythicPlusLevel(level)` |  | ✅ | ✅ |  |
+| `C_EncounterJournal.SetPreviewPvpTier(tier)` |  | ✅ | ✅ |  |
+| `C_EncounterJournal.SetSlotFilter(filterSlot)` |  | ✅ | ✅ |  |
+| `C_EncounterJournal.SetTab(tabIdx)` |  | ✅ | ✅ | restricted |
+| `C_EncounterJournal.StartArathiRPE()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -164,11 +166,11 @@ C_EncounterJournal.StartArathiRPE()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `EJ_DIFFICULTY_UPDATE` | difficultyID |  |
-| `EJ_LOOT_DATA_RECIEVED` | itemID | unique |
-| `SHOW_JOURNEYS_UI` | factionID |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `EJ_DIFFICULTY_UPDATE` | difficultyID | ✅ | ✅ |  |
+| `EJ_LOOT_DATA_RECIEVED` | itemID | ✅ | ✅ | unique |
+| `SHOW_JOURNEYS_UI` | factionID | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

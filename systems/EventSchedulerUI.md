@@ -1,23 +1,25 @@
 # EventSchedulerUI (`C_EventScheduler`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_EventScheduler.CanShowEvents()` | canShow |  |
-| `C_EventScheduler.ClearReminder(eventKey)` |  |  |
-| `C_EventScheduler.GetActiveContinentName()` | name |  |
-| `C_EventScheduler.GetEventUiMapID(areaPoiID)` | uiMapID |  |
-| `C_EventScheduler.GetEventZoneName(areaPoiID)` | name |  |
-| `C_EventScheduler.GetOngoingEvents()` | events |  |
-| `C_EventScheduler.GetScheduledEvents()` | events |  |
-| `C_EventScheduler.HasData()` | hasData |  |
-| `C_EventScheduler.HasSavedReminders()` | hasSavedReminders |  |
-| `C_EventScheduler.RequestEvents()` |  |  |
-| `C_EventScheduler.SetReminder(eventKey)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_EventScheduler.CanShowEvents()` | canShow | ✅ | ✅ |  |
+| `C_EventScheduler.ClearReminder(eventKey)` |  | ✅ | ✅ |  |
+| `C_EventScheduler.GetActiveContinentName()` | name | ✅ | ✅ |  |
+| `C_EventScheduler.GetEventUiMapID(areaPoiID)` | uiMapID | ✅ | ✅ |  |
+| `C_EventScheduler.GetEventZoneName(areaPoiID)` | name | ✅ | ✅ |  |
+| `C_EventScheduler.GetOngoingEvents()` | events | ✅ | ✅ |  |
+| `C_EventScheduler.GetScheduledEvents()` | events | ✅ | ✅ |  |
+| `C_EventScheduler.HasData()` | hasData | ✅ | ✅ |  |
+| `C_EventScheduler.HasSavedReminders()` | hasSavedReminders | ✅ | ✅ |  |
+| `C_EventScheduler.RequestEvents()` |  | ✅ | ✅ |  |
+| `C_EventScheduler.SetReminder(eventKey)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -93,9 +95,9 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `EVENT_SCHEDULER_UPDATE` |  |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `EVENT_SCHEDULER_UPDATE` |  | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

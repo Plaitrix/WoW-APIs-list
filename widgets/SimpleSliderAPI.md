@@ -1,31 +1,33 @@
 # SimpleSliderAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `Disable()` |  |  |
-| `Enable()` |  |  |
-| `GetMinMaxValues()` | minValue, maxValue |  |
-| `GetObeyStepOnDrag()` | isObeyStepOnDrag |  |
-| `GetOrientation()` | orientation |  |
-| `GetStepsPerPage()` | stepsPerPage |  |
-| `GetThumbTexture()` | texture |  |
-| `GetValue()` | value |  |
-| `GetValueStep()` | valueStep |  |
-| `IsDraggingThumb()` | isDraggingThumb |  |
-| `IsEnabled()` | enabled |  |
-| `SetEnabled(enabled)` |  |  |
-| `SetMinMaxValues(minValue, maxValue)` |  |  |
-| `SetObeyStepOnDrag(obeyStepOnDrag)` |  |  |
-| `SetOrientation(orientation)` |  |  |
-| `SetStepsPerPage(stepsPerPage)` |  |  |
-| `SetThumbTexture(asset)` |  |  |
-| `SetValue(value, treatAsMouseEvent)` |  |  |
-| `SetValueStep(valueStep)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `Disable()` |  | ✅ | ✅ |  |
+| `Enable()` |  | ✅ | ✅ |  |
+| `GetMinMaxValues()` | minValue, maxValue | ✅ | ✅ |  |
+| `GetObeyStepOnDrag()` | isObeyStepOnDrag | ✅ | ✅ |  |
+| `GetOrientation()` | orientation | ✅ | ✅ |  |
+| `GetStepsPerPage()` | stepsPerPage | ✅ | ✅ |  |
+| `GetThumbTexture()` | texture | ✅ | ✅ |  |
+| `GetValue()` | value | ✅ | ✅ |  |
+| `GetValueStep()` | valueStep | ✅ | ✅ |  |
+| `IsDraggingThumb()` | isDraggingThumb | ✅ | ✅ |  |
+| `IsEnabled()` | enabled | ✅ | ✅ |  |
+| `SetEnabled(enabled)` |  | ✅ | ✅ |  |
+| `SetMinMaxValues(minValue, maxValue)` |  | ✅ | ✅ |  |
+| `SetObeyStepOnDrag(obeyStepOnDrag)` |  | ✅ | ✅ |  |
+| `SetOrientation(orientation)` |  | ✅ | ✅ |  |
+| `SetStepsPerPage(stepsPerPage)` |  | ✅ | ✅ |  |
+| `SetThumbTexture(asset)` |  | ✅ | ✅ |  |
+| `SetValue(value, treatAsMouseEvent)` |  | ✅ | ✅ |  |
+| `SetValueStep(valueStep)` |  | ✅ | ✅ |  |
 
 ### Signatures
 

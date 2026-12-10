@@ -1,23 +1,25 @@
 # PhotoSharingUI (`C_PhotoSharing`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PhotoSharing.BeginAuthorizationFlow()` |  |  |
-| `C_PhotoSharing.ClearAuthorization()` |  |  |
-| `C_PhotoSharing.CompleteAuthorizationFlow(callbackURL)` |  |  |
-| `C_PhotoSharing.GetCropRatio()` | cropRatio |  |
-| `C_PhotoSharing.GetPhotoSharingAuthURL()` | authUrl |  |
-| `C_PhotoSharing.GetStatus()` | status |  |
-| `C_PhotoSharing.IsAuthorized()` | authorized |  |
-| `C_PhotoSharing.IsEnabled()` | enabled |  |
-| `C_PhotoSharing.SetScreenshotPreviewTexture(textureObject)` |  |  |
-| `C_PhotoSharing.TakePhoto()` |  |  |
-| `C_PhotoSharing.UploadPhotoToService(optionalTitle, optionalDescription)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PhotoSharing.BeginAuthorizationFlow()` |  | ✅ | ✅ |  |
+| `C_PhotoSharing.ClearAuthorization()` |  | ✅ | ✅ |  |
+| `C_PhotoSharing.CompleteAuthorizationFlow(callbackURL)` |  | ✅ | ✅ |  |
+| `C_PhotoSharing.GetCropRatio()` | cropRatio | ✅ | ✅ |  |
+| `C_PhotoSharing.GetPhotoSharingAuthURL()` | authUrl | ✅ | ✅ |  |
+| `C_PhotoSharing.GetStatus()` | status | ✅ | ✅ |  |
+| `C_PhotoSharing.IsAuthorized()` | authorized | ✅ | ✅ |  |
+| `C_PhotoSharing.IsEnabled()` | enabled | ✅ | ✅ |  |
+| `C_PhotoSharing.SetScreenshotPreviewTexture(textureObject)` |  | ✅ | ✅ |  |
+| `C_PhotoSharing.TakePhoto()` |  | ✅ | ✅ |  |
+| `C_PhotoSharing.UploadPhotoToService(optionalTitle, optionalDescription)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -81,11 +83,11 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `PHOTO_SHARING_AUTHORIZATION_NEEDED` |  |  |
-| `PHOTO_SHARING_AUTHORIZATION_UPDATED` | showNotification |  |
-| `PHOTO_SHARING_PHOTO_UPLOAD_STATUS` | uploadStatus |  |
-| `PHOTO_SHARING_SCREENSHOT_READY` |  |  |
-| `PHOTO_SHARING_THIRD_PARTY_AUTHORIZATION_NEEDED` | authUrl |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `PHOTO_SHARING_AUTHORIZATION_NEEDED` |  | ✅ | ✅ |  |
+| `PHOTO_SHARING_AUTHORIZATION_UPDATED` | showNotification | ✅ | ✅ |  |
+| `PHOTO_SHARING_PHOTO_UPLOAD_STATUS` | uploadStatus | ✅ | ✅ |  |
+| `PHOTO_SHARING_SCREENSHOT_READY` |  | ✅ | ✅ |  |
+| `PHOTO_SHARING_THIRD_PARTY_AUTHORIZATION_NEEDED` | authUrl | ✅ | ✅ |  |
 

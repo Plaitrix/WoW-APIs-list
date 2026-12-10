@@ -1,42 +1,44 @@
 # HousingNeighborhoodUI (`C_HousingNeighborhood`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_HousingNeighborhood.CanReturnAfterVisitingHouse()` | canReturn |  |
-| `C_HousingNeighborhood.CancelInviteToNeighborhood(playerName)` |  |  |
-| `C_HousingNeighborhood.DemoteToResident(playerGUID)` |  |  |
-| `C_HousingNeighborhood.GetCornerstoneHouseInfo()` | houseInfo |  |
-| `C_HousingNeighborhood.GetCornerstoneNeighborhoodInfo()` | neighborhoodInfo |  |
-| `C_HousingNeighborhood.GetCornerstonePurchaseMode()` | purchaseMode |  |
-| `C_HousingNeighborhood.GetCurrentNeighborhoodTextureSuffix()` | neighborhoodTextureSuffix |  |
-| `C_HousingNeighborhood.GetDiscountedMovePrice()` | movePrice |  |
-| `C_HousingNeighborhood.GetMoveCooldownTime()` | movecooldownTime |  |
-| `C_HousingNeighborhood.GetNeighborhoodMapData()` | neighborhoodPlots |  |
-| `C_HousingNeighborhood.GetNeighborhoodName()` | neighborhoodName |  |
-| `C_HousingNeighborhood.GetNeighborhoodPlotName(plotIndex)` | neighborhoodName |  |
-| `C_HousingNeighborhood.GetPreviousHouseIdentifier()` | previousHouseIdentifier |  |
-| `C_HousingNeighborhood.HasPermissionToPurchase()` | cantPurchaseReason |  |
-| `C_HousingNeighborhood.InvitePlayerToNeighborhood(playerName)` |  |  |
-| `C_HousingNeighborhood.IsNeighborhoodManager()` | isManager |  |
-| `C_HousingNeighborhood.IsNeighborhoodOwner()` | isOwner |  |
-| `C_HousingNeighborhood.IsPlayerInOtherPlayersPlot()` | isInUnownedPlot |  |
-| `C_HousingNeighborhood.IsPlotAvailableForPurchase()` | isAvailable |  |
-| `C_HousingNeighborhood.IsPlotOwnedByPlayer()` | isPlayerOwned |  |
-| `C_HousingNeighborhood.OnBulletinBoardClosed()` |  |  |
-| `C_HousingNeighborhood.OnCornerstoneClosed()` |  |  |
-| `C_HousingNeighborhood.PromoteToManager(playerGUID)` |  |  |
-| `C_HousingNeighborhood.RequestNeighborhoodInfo()` |  |  |
-| `C_HousingNeighborhood.RequestNeighborhoodRoster()` |  |  |
-| `C_HousingNeighborhood.RequestPendingNeighborhoodInvites()` |  |  |
-| `C_HousingNeighborhood.TransferNeighborhoodOwnership(playerGUID)` |  |  |
-| `C_HousingNeighborhood.TryEvictPlayer(plotID)` |  |  |
-| `C_HousingNeighborhood.TryMoveHouse()` |  |  |
-| `C_HousingNeighborhood.TryPurchasePlot()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_HousingNeighborhood.CanReturnAfterVisitingHouse()` | canReturn | ✅ | ✅ |  |
+| `C_HousingNeighborhood.CancelInviteToNeighborhood(playerName)` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.DemoteToResident(playerGUID)` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.GetCornerstoneHouseInfo()` | houseInfo | ✅ | ✅ |  |
+| `C_HousingNeighborhood.GetCornerstoneNeighborhoodInfo()` | neighborhoodInfo | ✅ | ✅ |  |
+| `C_HousingNeighborhood.GetCornerstonePurchaseMode()` | purchaseMode | ✅ | ✅ |  |
+| `C_HousingNeighborhood.GetCurrentNeighborhoodTextureSuffix()` | neighborhoodTextureSuffix | ✅ | ✅ |  |
+| `C_HousingNeighborhood.GetDiscountedMovePrice()` | movePrice | ✅ | ✅ |  |
+| `C_HousingNeighborhood.GetMoveCooldownTime()` | movecooldownTime | ✅ | ✅ |  |
+| `C_HousingNeighborhood.GetNeighborhoodMapData()` | neighborhoodPlots | ✅ | ✅ |  |
+| `C_HousingNeighborhood.GetNeighborhoodName()` | neighborhoodName | ✅ | ✅ |  |
+| `C_HousingNeighborhood.GetNeighborhoodPlotName(plotIndex)` | neighborhoodName | ✅ | ✅ |  |
+| `C_HousingNeighborhood.GetPreviousHouseIdentifier()` | previousHouseIdentifier | ✅ | ✅ |  |
+| `C_HousingNeighborhood.HasPermissionToPurchase()` | cantPurchaseReason | ✅ | ✅ |  |
+| `C_HousingNeighborhood.InvitePlayerToNeighborhood(playerName)` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.IsNeighborhoodManager()` | isManager | ✅ | ✅ |  |
+| `C_HousingNeighborhood.IsNeighborhoodOwner()` | isOwner | ✅ | ✅ |  |
+| `C_HousingNeighborhood.IsPlayerInOtherPlayersPlot()` | isInUnownedPlot | ✅ | ✅ |  |
+| `C_HousingNeighborhood.IsPlotAvailableForPurchase()` | isAvailable | ✅ | ✅ |  |
+| `C_HousingNeighborhood.IsPlotOwnedByPlayer()` | isPlayerOwned | ✅ | ✅ |  |
+| `C_HousingNeighborhood.OnBulletinBoardClosed()` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.OnCornerstoneClosed()` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.PromoteToManager(playerGUID)` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.RequestNeighborhoodInfo()` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.RequestNeighborhoodRoster()` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.RequestPendingNeighborhoodInvites()` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.TransferNeighborhoodOwnership(playerGUID)` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.TryEvictPlayer(plotID)` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.TryMoveHouse()` |  | ✅ | ✅ |  |
+| `C_HousingNeighborhood.TryPurchasePlot()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -219,21 +221,21 @@ C_HousingNeighborhood.TryPurchasePlot()
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `CANCEL_NEIGHBORHOOD_INVITE_RESPONSE` | result, playerName |  |
-| `CLOSE_PLOT_CORNERSTONE` |  |  |
-| `NEIGHBORHOOD_INFO_UPDATED` | neighborhoodInfo |  |
-| `NEIGHBORHOOD_INVITE_RESPONSE` | result |  |
-| `NEIGHBORHOOD_MAP_DATA_UPDATED` |  | unique |
-| `NEIGHBORHOOD_NAME_UPDATED` | neighborhoodGuid, neighborhoodName | unique |
-| `OPEN_PLOT_CORNERSTONE` |  |  |
-| `PENDING_NEIGHBORHOOD_INVITES_RECIEVED` | result, pendingInviteList |  |
-| `PURCHASE_PLOT_RESULT` | result |  |
-| `SHOW_PLAYER_EVICTED_DIALOG` |  |  |
-| `UPDATE_BULLETIN_BOARD_MEMBER_TYPE` | player, residentType |  |
-| `UPDATE_BULLETIN_BOARD_ROSTER` | neighborhoodInfo, rosterMemberList |  |
-| `UPDATE_BULLETIN_BOARD_ROSTER_STATUSES` | rosterMemberList |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `CANCEL_NEIGHBORHOOD_INVITE_RESPONSE` | result, playerName | ✅ | ✅ |  |
+| `CLOSE_PLOT_CORNERSTONE` |  | ✅ | ✅ |  |
+| `NEIGHBORHOOD_INFO_UPDATED` | neighborhoodInfo | ✅ | ✅ |  |
+| `NEIGHBORHOOD_INVITE_RESPONSE` | result | ✅ | ✅ |  |
+| `NEIGHBORHOOD_MAP_DATA_UPDATED` |  | ✅ | ✅ | unique |
+| `NEIGHBORHOOD_NAME_UPDATED` | neighborhoodGuid, neighborhoodName | ✅ | ✅ | unique |
+| `OPEN_PLOT_CORNERSTONE` |  | ✅ | ✅ |  |
+| `PENDING_NEIGHBORHOOD_INVITES_RECIEVED` | result, pendingInviteList | ✅ | ✅ |  |
+| `PURCHASE_PLOT_RESULT` | result | ✅ | ✅ |  |
+| `SHOW_PLAYER_EVICTED_DIALOG` |  | ✅ | ✅ |  |
+| `UPDATE_BULLETIN_BOARD_MEMBER_TYPE` | player, residentType | ✅ | ✅ |  |
+| `UPDATE_BULLETIN_BOARD_ROSTER` | neighborhoodInfo, rosterMemberList | ✅ | ✅ |  |
+| `UPDATE_BULLETIN_BOARD_ROSTER_STATUSES` | rosterMemberList | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

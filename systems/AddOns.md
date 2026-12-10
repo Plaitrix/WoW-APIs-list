@@ -1,41 +1,43 @@
 # AddOns (`C_AddOns`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_AddOns.DisableAddOn(name, character)` |  |  |
-| `C_AddOns.DisableAllAddOns([character])` |  |  |
-| `C_AddOns.DoesAddOnExist(name)` | exists |  |
-| `C_AddOns.DoesAddOnHaveLoadError(name)` | hadError |  |
-| `C_AddOns.EnableAddOn(name, character)` |  |  |
-| `C_AddOns.EnableAllAddOns([character])` |  |  |
-| `C_AddOns.GetAddOnDependencies(name)` | deps |  |
-| `C_AddOns.GetAddOnEnableState(name, character)` | state |  |
-| `C_AddOns.GetAddOnInfo(name)` | name, title, notes, loadable, reason, security |  |
-| `C_AddOns.GetAddOnInterfaceVersion(name)` | interfaceVersion |  |
-| `C_AddOns.GetAddOnLocalTable(name)` | table |  |
-| `C_AddOns.GetAddOnMetadata(name, variable)` | value |  |
-| `C_AddOns.GetAddOnName(index)` | name |  |
-| `C_AddOns.GetAddOnNotes(name)` | notes |  |
-| `C_AddOns.GetAddOnOptionalDependencies(name)` | deps |  |
-| `C_AddOns.GetAddOnSecurity(name)` | security |  |
-| `C_AddOns.GetAddOnTitle(name)` | title |  |
-| `C_AddOns.GetNumAddOns()` | numAddOns |  |
-| `C_AddOns.GetScriptsDisallowedForBeta()` | disallowed |  |
-| `C_AddOns.IsAddOnDefaultEnabled(name)` | defaultEnabled |  |
-| `C_AddOns.IsAddOnLoadOnDemand(name)` | loadOnDemand |  |
-| `C_AddOns.IsAddOnLoadable(name, character, demandLoaded)` | loadable, reason |  |
-| `C_AddOns.IsAddOnLoaded(name)` | loadedOrLoading, loaded |  |
-| `C_AddOns.IsAddonVersionCheckEnabled()` | isEnabled |  |
-| `C_AddOns.LoadAddOn(name)` | loaded, value |  |
-| `C_AddOns.ResetAddOns()` |  |  |
-| `C_AddOns.ResetDisabledAddOns()` |  |  |
-| `C_AddOns.SaveAddOns()` |  |  |
-| `C_AddOns.SetAddonVersionCheck(enabled)` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_AddOns.DisableAddOn(name, character)` |  | ✅ | ✅ |  |
+| `C_AddOns.DisableAllAddOns([character])` |  | ✅ | ✅ |  |
+| `C_AddOns.DoesAddOnExist(name)` | exists | ✅ | ✅ |  |
+| `C_AddOns.DoesAddOnHaveLoadError(name)` | hadError | ✅ | ✅ |  |
+| `C_AddOns.EnableAddOn(name, character)` |  | ✅ | ✅ |  |
+| `C_AddOns.EnableAllAddOns([character])` |  | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnDependencies(name)` | deps | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnEnableState(name, character)` | state | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnInfo(name)` | name, title, notes, loadable, reason, security | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnInterfaceVersion(name)` | interfaceVersion | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnLocalTable(name)` | table | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnMetadata(name, variable)` | value | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnName(index)` | name | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnNotes(name)` | notes | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnOptionalDependencies(name)` | deps | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnSecurity(name)` | security | ✅ | ✅ |  |
+| `C_AddOns.GetAddOnTitle(name)` | title | ✅ | ✅ |  |
+| `C_AddOns.GetNumAddOns()` | numAddOns | ✅ | ✅ |  |
+| `C_AddOns.GetScriptsDisallowedForBeta()` | disallowed | ✅ | ✅ |  |
+| `C_AddOns.IsAddOnDefaultEnabled(name)` | defaultEnabled | ✅ | ✅ |  |
+| `C_AddOns.IsAddOnLoadOnDemand(name)` | loadOnDemand | ✅ | ✅ |  |
+| `C_AddOns.IsAddOnLoadable(name, character, demandLoaded)` | loadable, reason | ✅ | ✅ |  |
+| `C_AddOns.IsAddOnLoaded(name)` | loadedOrLoading, loaded | ✅ | ✅ |  |
+| `C_AddOns.IsAddonVersionCheckEnabled()` | isEnabled | ✅ | ✅ |  |
+| `C_AddOns.LoadAddOn(name)` | loaded, value | ✅ | ✅ |  |
+| `C_AddOns.ResetAddOns()` |  | ✅ | ✅ |  |
+| `C_AddOns.ResetDisabledAddOns()` |  | ✅ | ✅ |  |
+| `C_AddOns.SaveAddOns()` |  | ✅ | ✅ |  |
+| `C_AddOns.SetAddonVersionCheck(enabled)` |  | ✅ | ✅ |  |
 
 ### Signatures
 
@@ -210,11 +212,11 @@ Flags: secret args only when untainted
 
 ## Events
 
-| Event | Payload | Notes |
-|---|---|---|
-| `ADDONS_UNLOADING` | closingClient |  |
-| `ADDON_LOADED` | addOnName, containsBindings |  |
-| `SAVED_VARIABLES_TOO_LARGE` | addOnName |  |
+| Event | Payload | Retail | Forever | Notes |
+|---|---|---|---|---|
+| `ADDONS_UNLOADING` | closingClient | ✅ | ✅ |  |
+| `ADDON_LOADED` | addOnName, containsBindings | ✅ | ✅ |  |
+| `SAVED_VARIABLES_TOO_LARGE` | addOnName | ✅ | ✅ |  |
 
 ## Tables (enums and structures)
 

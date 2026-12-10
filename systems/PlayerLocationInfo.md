@@ -1,19 +1,21 @@
 # PlayerLocationInfo (`C_PlayerInfo`)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ❔ unverified
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `C_PlayerInfo.GUIDIsPlayer(guid)` | isPlayer |  |
-| `C_PlayerInfo.GetClass(playerLocation)` | className, classFilename, classID |  |
-| `C_PlayerInfo.GetName(playerLocation)` | name |  |
-| `C_PlayerInfo.GetRace(playerLocation)` | raceID |  |
-| `C_PlayerInfo.GetSex(playerLocation)` | sex |  |
-| `C_PlayerInfo.IsConnected([playerLocation])` | isConnected |  |
-| `C_PlayerInfo.UnitIsSameServer(playerLocation)` | unitIsSameServer |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `C_PlayerInfo.GUIDIsPlayer(guid)` | isPlayer | ✅ | ✅ |  |
+| `C_PlayerInfo.GetClass(playerLocation)` | className, classFilename, classID | ✅ | ✅ |  |
+| `C_PlayerInfo.GetName(playerLocation)` | name | ✅ | ✅ |  |
+| `C_PlayerInfo.GetRace(playerLocation)` | raceID | ✅ | ✅ |  |
+| `C_PlayerInfo.GetSex(playerLocation)` | sex | ✅ | ✅ |  |
+| `C_PlayerInfo.IsConnected([playerLocation])` | isConnected | ✅ | ✅ |  |
+| `C_PlayerInfo.UnitIsSameServer(playerLocation)` | unitIsSameServer | ✅ | ✅ |  |
 
 ### Signatures
 

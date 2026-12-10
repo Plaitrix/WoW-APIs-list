@@ -1,67 +1,69 @@
 # SimpleScriptRegionAPI (global functions)
 
-- **Retail:** ✅ in Retail 12.1.7 (build 71401)
-- **Forever:** ✅ yes (system listed by `/api` in Forever)
+- **Retail** (12.1.7, build 71401, interface 120107): ✅ yes
+- **Forever** (1.60.1, build 71346, interface 16001): ✅ yes, identical to Retail
+
+Marks: ✅ available, ❌ not available, ⚠️ exists but the signature or payload differs.
 
 ## Functions
 
-| Function | Returns | Flags |
-|---|---|---|
-| `CanChangeProtectedState()` | canChange | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `CanPropagateMouseClicks()` | canPropagate |  |
-| `CanPropagateMouseMotion()` | canPropagate |  |
-| `ClearScripts()` |  |  |
-| `CollapsesLayout()` | collapsesLayout |  |
-| `EnableMouse(enable)` |  | no secret args, protected |
-| `EnableMouseMotion(enable)` |  | no secret args, protected |
-| `EnableMouseWheel(enable)` |  | no secret args, protected |
-| `FocusEnter(fromMouseMotion)` |  | no secret args, protected |
-| `FocusExit(fromMouseMotion)` |  | no secret args, protected |
-| `GetBottom()` | bottom |  |
-| `GetCenter()` | x, y |  |
-| `GetHeight(ignoreRect)` | height |  |
-| `GetLeft()` | left |  |
-| `GetRect()` | left, bottom, width, height |  |
-| `GetRight()` | right |  |
-| `GetRoundLayoutToNearestPixel()` | enabled |  |
-| `GetScaledRect()` | left, bottom, width, height |  |
-| `GetScript(scriptTypeName, bindingType)` | script |  |
-| `GetSize(ignoreRect)` | width, height |  |
-| `GetSourceLocation()` | location | secret for aspect: Enum.SecretAspect.ObjectDebug |
-| `GetTop()` | top |  |
-| `GetWidth(ignoreRect)` | width |  |
-| `HasScript(scriptName)` | hasScript | secret for aspect: Enum.SecretAspect.ObjectType |
-| `Hide()` |  |  |
-| `HookScript(scriptTypeName, script, bindingType)` | success |  |
-| `Intersects(region)` | intersects |  |
-| `IsAnchoringRestricted()` | isRestricted | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `IsAnchoringSecret()` | isSecret | secret for aspect: Enum.SecretAspect.ObjectSecrets |
-| `IsCollapsed()` | isCollapsed |  |
-| `IsDragging()` | isDragging |  |
-| `IsMouseClickEnabled()` | enabled |  |
-| `IsMouseEnabled()` | enabled |  |
-| `IsMouseMotionEnabled()` | enabled |  |
-| `IsMouseMotionFocus()` | isMouseMotionFocus |  |
-| `IsMouseOver(offsetTop, offsetBottom, offsetLeft, offsetRight)` | isMouseOver |  |
-| `IsMouseWheelEnabled()` | enabled |  |
-| `IsProtected()` | isProtected, isProtectedExplicitly | secret for aspect: Enum.SecretAspect.ObjectSecurity |
-| `IsRectValid()` | isValid |  |
-| `IsShown()` | isShown | secret for aspect: Enum.SecretAspect.Shown |
-| `IsVisible()` | isVisible | secret for aspect: Enum.SecretAspect.Shown |
-| `MouseDown(button)` |  | no secret args, protected |
-| `MouseUp(button)` |  | no secret args, protected |
-| `SetCollapsesLayout(collapsesLayout)` |  | no secret args, protected |
-| `SetMouseClickEnabled(enabled)` |  | no secret args, protected |
-| `SetMouseMotionEnabled(enabled)` |  | no secret args, protected |
-| `SetParent([parent])` |  | no secret args, protected |
-| `SetPassThroughButtons(buttons)` |  | no secret args, protected, restricted |
-| `SetPropagateMouseClicks(propagate)` |  | no secret args, protected, restricted |
-| `SetPropagateMouseMotion(propagate)` |  | no secret args, protected, restricted |
-| `SetRoundLayoutToNearestPixel(enabled)` |  | no secret args, protected |
-| `SetScript(scriptTypeName, [script])` |  |  |
-| `SetShown(show)` |  |  |
-| `ShouldButtonPassThrough(button)` | shouldPassThrough |  |
-| `Show()` |  |  |
+| Function | Returns | Retail | Forever | Flags |
+|---|---|---|---|---|
+| `CanChangeProtectedState()` | canChange | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `CanPropagateMouseClicks()` | canPropagate | ✅ | ✅ |  |
+| `CanPropagateMouseMotion()` | canPropagate | ✅ | ✅ |  |
+| `ClearScripts()` |  | ✅ | ✅ |  |
+| `CollapsesLayout()` | collapsesLayout | ✅ | ✅ |  |
+| `EnableMouse(enable)` |  | ✅ | ✅ | no secret args, protected |
+| `EnableMouseMotion(enable)` |  | ✅ | ✅ | no secret args, protected |
+| `EnableMouseWheel(enable)` |  | ✅ | ✅ | no secret args, protected |
+| `FocusEnter(fromMouseMotion)` |  | ✅ | ✅ | no secret args, protected |
+| `FocusExit(fromMouseMotion)` |  | ✅ | ✅ | no secret args, protected |
+| `GetBottom()` | bottom | ✅ | ✅ |  |
+| `GetCenter()` | x, y | ✅ | ✅ |  |
+| `GetHeight(ignoreRect)` | height | ✅ | ✅ |  |
+| `GetLeft()` | left | ✅ | ✅ |  |
+| `GetRect()` | left, bottom, width, height | ✅ | ✅ |  |
+| `GetRight()` | right | ✅ | ✅ |  |
+| `GetRoundLayoutToNearestPixel()` | enabled | ✅ | ✅ |  |
+| `GetScaledRect()` | left, bottom, width, height | ✅ | ✅ |  |
+| `GetScript(scriptTypeName, bindingType)` | script | ✅ | ✅ |  |
+| `GetSize(ignoreRect)` | width, height | ✅ | ✅ |  |
+| `GetSourceLocation()` | location | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectDebug |
+| `GetTop()` | top | ✅ | ✅ |  |
+| `GetWidth(ignoreRect)` | width | ✅ | ✅ |  |
+| `HasScript(scriptName)` | hasScript | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectType |
+| `Hide()` |  | ✅ | ✅ |  |
+| `HookScript(scriptTypeName, script, bindingType)` | success | ✅ | ✅ |  |
+| `Intersects(region)` | intersects | ✅ | ✅ |  |
+| `IsAnchoringRestricted()` | isRestricted | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `IsAnchoringSecret()` | isSecret | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecrets |
+| `IsCollapsed()` | isCollapsed | ✅ | ✅ |  |
+| `IsDragging()` | isDragging | ✅ | ✅ |  |
+| `IsMouseClickEnabled()` | enabled | ✅ | ✅ |  |
+| `IsMouseEnabled()` | enabled | ✅ | ✅ |  |
+| `IsMouseMotionEnabled()` | enabled | ✅ | ✅ |  |
+| `IsMouseMotionFocus()` | isMouseMotionFocus | ✅ | ✅ |  |
+| `IsMouseOver(offsetTop, offsetBottom, offsetLeft, offsetRight)` | isMouseOver | ✅ | ✅ |  |
+| `IsMouseWheelEnabled()` | enabled | ✅ | ✅ |  |
+| `IsProtected()` | isProtected, isProtectedExplicitly | ✅ | ✅ | secret for aspect: Enum.SecretAspect.ObjectSecurity |
+| `IsRectValid()` | isValid | ✅ | ✅ |  |
+| `IsShown()` | isShown | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Shown |
+| `IsVisible()` | isVisible | ✅ | ✅ | secret for aspect: Enum.SecretAspect.Shown |
+| `MouseDown(button)` |  | ✅ | ✅ | no secret args, protected |
+| `MouseUp(button)` |  | ✅ | ✅ | no secret args, protected |
+| `SetCollapsesLayout(collapsesLayout)` |  | ✅ | ✅ | no secret args, protected |
+| `SetMouseClickEnabled(enabled)` |  | ✅ | ✅ | no secret args, protected |
+| `SetMouseMotionEnabled(enabled)` |  | ✅ | ✅ | no secret args, protected |
+| `SetParent([parent])` |  | ✅ | ✅ | no secret args, protected |
+| `SetPassThroughButtons(buttons)` |  | ✅ | ✅ | no secret args, protected, restricted |
+| `SetPropagateMouseClicks(propagate)` |  | ✅ | ✅ | no secret args, protected, restricted |
+| `SetPropagateMouseMotion(propagate)` |  | ✅ | ✅ | no secret args, protected, restricted |
+| `SetRoundLayoutToNearestPixel(enabled)` |  | ✅ | ✅ | no secret args, protected |
+| `SetScript(scriptTypeName, [script])` |  | ✅ | ✅ |  |
+| `SetShown(show)` |  | ✅ | ✅ |  |
+| `ShouldButtonPassThrough(button)` | shouldPassThrough | ✅ | ✅ |  |
+| `Show()` |  | ✅ | ✅ |  |
 
 ### Signatures
 
