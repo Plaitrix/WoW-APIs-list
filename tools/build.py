@@ -3,6 +3,7 @@
 
 Usage:
   python tools/build.py <path-to-Blizzard_APIDocumentationGenerated> [--label "Retail 12.1.7 (71401)"]
+  python tools/build.py <path-to>/SavedVariables/APIDump.lua      (a dump made in game with tools/APIDump)
 
 Reads data/forever-status.json for what has been confirmed in WoW Forever
 via the in-game /api command, and writes:
@@ -79,7 +80,17 @@ class TableParser:
                     self.take(); out.append(self.table())
         return out
 
+def load_savedvars(path):
+    """Read an APIDump SavedVariables file (tools/APIDump) written by the game."""
+    text = open(path, encoding="utf-8").read()
+    parser = TableParser(text[text.index("APIDumpDB"):])
+    parser.take(); parser.take(); parser.take()  # APIDumpDB = {
+    db = parser.table()
+    return [d for d in db.get("systems", []) if isinstance(d, dict) and d.get("Type")], db.get("meta", {})
+
 def load_docs(src):
+    if os.path.isfile(src):
+        return load_savedvars(src)[0]
     docs = []
     for fn in sorted(os.listdir(src)):
         if fn.endswith(".lua"):
@@ -236,6 +247,9 @@ def main():
     ap.add_argument("--label", default="Retail")
     a = ap.parse_args()
     docs = load_docs(a.src)
+    if os.path.isfile(a.src) and a.label == "Retail":
+        m = load_savedvars(a.src)[1]
+        a.label = f"client {m.get('version')} (build {m.get('build')}, interface {m.get('interface')})"
     with open(os.path.join(ROOT, "data", "forever-status.json"), encoding="utf-8") as f:
         fs = json.load(f)
     FS.update(fs)

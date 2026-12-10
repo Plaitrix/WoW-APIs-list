@@ -27,3 +27,10 @@ A Forever export would let us generate Forever pages directly instead of marking
 | `data/forever-status.json` | Which systems were seen (or confirmed missing) in Forever via `/api` |
 | `data/essentials.json` | Feature groups for ESSENTIALS.md |
 | `tools/mark_checked.py` | Paste Forever `/api <System> list` output into a file, run this to compare it with Retail and record it, then rerun `build.py` |
+
+## Dumping a client's API from inside the game (best for Forever)
+`tools/APIDump` is a tiny addon that saves the game's own `/api` documentation to a file, so nothing has to be copied from chat.
+1. Copy the `APIDump` folder into the game's `Interface/AddOns` folder.
+2. In game type `/apidump`, then `/reload`.
+3. The file is `WTF/Account/<ACCOUNT>/SavedVariables/APIDump.lua`. Build pages from it with
+   `python tools/build.py path/to/APIDump.lua`, or attach it to an issue.

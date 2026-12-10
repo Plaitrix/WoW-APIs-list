@@ -3,6 +3,10 @@
 Thanks for helping! The most valuable thing right now is **checking which systems exist in WoW Forever**.
 
 ## 1. Verify Forever systems (no coding needed)
+
+**Easiest:** install the [APIDump](tools/APIDump) addon, type `/apidump` then `/reload`, and attach `WTF/Account/<ACCOUNT>/SavedVariables/APIDump.lua` to an issue. That covers every system at once.
+
+By hand:
 1. Log in to WoW Forever and type `/api system list`.
 2. Compare what you see with the ❔ rows in [INDEX.md](INDEX.md).
 3. For a single system, `/api <SystemName> list` shows every function, event and table. Paste the output into a text file and run `python tools/mark_checked.py dump.txt`: it compares it with Retail and records the result. Or just paste the output into an issue.
