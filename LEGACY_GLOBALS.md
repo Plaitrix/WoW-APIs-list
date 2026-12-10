@@ -129,3 +129,20 @@ GetPlayerTradeMoney() -> copper: number
 ```lua
 GetTargetTradeMoney() -> copper: number
 ```
+
+## Statistics
+
+## GetStatisticsCategoryList
+✅ **Exists in Forever** (checked 2026-12-10, used by a working addon). Signature still from community docs.
+```lua
+GetStatisticsCategoryList() -> categoryIDs: table
+```
+Category IDs of the Statistics tab in the achievement window. Get each category's entries with `GetCategoryNumAchievements(categoryID)` and `GetAchievementInfo(categoryID, index)`.
+
+## GetStatistic
+✅ **Exists in Forever** (checked 2026-12-10, used by a working addon). Signature still from community docs.
+```lua
+GetStatistic(statisticID) -> value: string
+```
+The value as display text (for example `"1,234"` or `"--"`), not a number. Strip separators before doing math with it.
+

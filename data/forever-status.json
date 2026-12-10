@@ -21,6 +21,8 @@
   "TakeInboxItem": "exists in Forever: /run print(TakeInboxItem ~= nil) printed true, 2026-12-10",
   "GetTradePlayerItemInfo": "exists in Forever: /run print(GetTradePlayerItemInfo ~= nil) printed true, 2026-12-10",
   "GetPlayerTradeMoney": "exists in Forever: /run print(GetPlayerTradeMoney ~= nil) printed true, 2026-12-10",
-  "GetTargetTradeMoney": "exists in Forever: /run print(GetTargetTradeMoney ~= nil) printed true, 2026-12-10"
+  "GetTargetTradeMoney": "exists in Forever: /run print(GetTargetTradeMoney ~= nil) printed true, 2026-12-10",
+  "GetStatistic": "exists in Forever: /run print(GetStatistic ~= nil) printed true, 2026-12-10; works in a live addon",
+  "GetStatisticsCategoryList": "exists in Forever: /run print(GetStatisticsCategoryList ~= nil) printed true, 2026-12-10; works in a live addon"
  }
 }

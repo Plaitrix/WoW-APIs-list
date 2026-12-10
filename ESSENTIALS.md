@@ -164,6 +164,8 @@ The APIs a loot, gold and farming tracker actually needs, grouped by feature. A 
 | `C_PvP.IsPVPMap` | function | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
 | `C_PvP.GetActiveMatchState` | function | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
 | `PVP_MATCH_COMPLETE` | event | [PvpInfo](systems/PvpInfo.md) | ✅ | ✅ |
+| `GetStatisticsCategoryList` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getstatisticscategorylist) | ❔ | ✅ |
+| `GetStatistic` | function | 📜 [legacy global](LEGACY_GLOBALS.md#getstatistic) | ❔ | ✅ |
 
 ## Secret values (Midnight rules)
 
